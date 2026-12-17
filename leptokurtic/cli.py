@@ -44,19 +44,28 @@ def cmd_discover(a) -> int:
         c = cfg["arxiv"]
         for q in c["queries"]:
             print(f"[arxiv] {q}")
-            for p in arxiv.search(q, max_results=a.limit or c["max_results_per_query"]):
-                if not cat.known(p.key):
-                    outcomes[cat.ingest(p)[0]] += 1
+            try:
+                for p in arxiv.search(q, max_results=a.limit or c["max_results_per_query"]):
+                    if not cat.known(p.key):
+                        outcomes[cat.ingest(p)[0]] += 1
+            except Exception as e:  # one bad query or a source outage must not stop the daily run
+                print(f"  ! skipped: {type(e).__name__}: {e}")
+                outcomes["query_failed"] += 1
     if a.source in ("openalex", "all"):
         c = cfg["openalex"]
         for q in c["queries"]:
             print(f"[openalex] {q}")
-            for p in openalex.search(q, max_results=a.limit or c["max_results_per_query"],
-                                     from_year=c.get("from_year")):
-                if not cat.known(p.key):
-                    outcomes[cat.ingest(p)[0]] += 1
+            try:
+                for p in openalex.search(q, max_results=a.limit or c["max_results_per_query"],
+                                         from_year=c.get("from_year")):
+                    if not cat.known(p.key):
+                        outcomes[cat.ingest(p)[0]] += 1
+            except Exception as e:
+                print(f"  ! skipped: {type(e).__name__}: {e}")
+                outcomes["query_failed"] += 1
     _report(outcomes)
-    return 0
+    total = sum(c["queries"].__len__() for k, c in cfg.items() if k in ("arxiv", "openalex") and a.source in (k, "all"))
+    return 1 if total and outcomes["query_failed"] >= total else 0   # fail only if every query failed
 
 
 def cmd_ingest(a) -> int:

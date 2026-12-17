@@ -308,7 +308,10 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         "/notebooks/*\n  Content-Type: application/x-ipynb+json\n  Content-Disposition: attachment\n"
         "/static/*\n  Cache-Control: public, max-age=86400\n"
         "/pagefind/*\n  Cache-Control: public, max-age=3600\n"
-        "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n",
+        "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
+        f"  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Content-Security-Policy: {CSP}\n"
+        "  X-Frame-Options: SAMEORIGIN\n  Cross-Origin-Opener-Policy: same-origin\n"
+        "  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()\n",
         encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
@@ -321,6 +324,13 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         + "".join(f"  <url><loc>{ctx['base_url']}/{u}</loc></url>\n" for u in urls) + "</urlset>\n",
         encoding="utf-8")
     return 7 + len(cards) + len(review_pages) + len(glossary_pages)
+
+
+# Security headers (served by Cloudflare from site/_headers). The site loads nothing from other hosts;
+# inline scripts/styles are needed by the page config, Pagefind UI and KaTeX; Pagefind search needs WebAssembly.
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; "
+       "img-src 'self' data:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; "
+       "base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests")
 
 
 def run_pagefind(out_dir: str = "site") -> bool:

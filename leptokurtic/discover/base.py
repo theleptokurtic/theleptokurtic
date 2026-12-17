@@ -9,7 +9,6 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-_SAFE = ':,()+"|'
 USER_AGENT ="theleptokurtic/0.1 (+https://theleptokurtic.com; research catalog)"
 
 
@@ -28,8 +27,8 @@ class HttpClient:
 
     def get(self, url: str, params: dict | None = None) -> bytes:
         if params:
-            # keep arXiv query syntax readable; quote_plus turns spaces into '+'
-            query = urllib.parse.urlencode(params, safe=_SAFE)
+            # Fully percent-encode: arXiv now answers 400 to raw quotes/brackets in the URL
+            query = urllib.parse.urlencode(params)
             url = f"{url}?{query}"
         mailto = os.getenv("LEPTO_CONTACT_EMAIL")
         headers = {"User-Agent": USER_AGENT + (f" mailto:{mailto}" if mailto else "")}

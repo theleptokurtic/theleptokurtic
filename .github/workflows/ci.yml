@@ -25,7 +25,7 @@ jobs:
       - name: Strategy safety checks
         run: |
           for f in strategies/examples/*.py strategies/generated/*.py; do
-            [ -f "$f" ] && lepto check-strategy "$f"
+            if [ -f "$f" ]; then lepto check-strategy "$f"; fi
           done
       - name: Site builds
         run: lepto build-site --out site --no-search --notebooks-dir /tmp/nb

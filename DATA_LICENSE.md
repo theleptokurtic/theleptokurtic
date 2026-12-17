@@ -10,7 +10,7 @@ Exceptions, which keep their own terms:
 - **OpenAlex abstracts** are not republished; cards store our extracted facts and a link.
 - **Practitioner reviews**: titles, ratings and test facts are © Oxford Capital Strategies Ltd. All rights reserved.
   They are reproduced for informational purposes with attribution, as their terms allow. Summaries are our own words.
-- **Glossary** (`catalog/glossary/`): *Discretionary/Quant Hedge Fund Glossary*, Revision 2, compiled by James Cotterman,
-  published here with the compiler's attribution on every page. It is not covered by the CC BY 4.0 grant above unless
+- **Glossary** (`catalog/glossary/`): *Discretionary/Quant Hedge Fund Glossary*, Revision 2,
+  third-party content. It is not covered by the CC BY 4.0 grant above unless
   the compiler says so; contact the project for reuse.
 - Quoted snippets on cards are short excerpts used to verify extracted facts; copyright remains with the authors.

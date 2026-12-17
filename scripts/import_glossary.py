@@ -281,9 +281,9 @@ def main(docx_path: str) -> None:
         (OUT / "media").mkdir(parents=True)
         for img in (Path(tmp) / "media").glob("*"):
             shutil.copy(img, OUT / "media" / img.name)
-    meta = {"title": "Discretionary/Quant Hedge Fund Glossary", "revision": "2", "author": "James Cotterman",
+    meta = {"title": "Discretionary/Quant Hedge Fund Glossary", "revision": "2",
             "date": "2026-10-31", "source_file": Path(docx_path).name, "count": len(entries)}
-    (OUT / "glossary.json").write_text(json.dumps({"meta": meta, "entries": entries, "references_html": references}, ensure_ascii=False, indent=1),
+    (OUT / "glossary.json").write_text(json.dumps({"meta": meta, "entries": entries, "references_html": ""}, ensure_ascii=False, indent=1),
                                        encoding="utf-8")
     print(f"{len(entries)} terms -> {OUT / 'glossary.json'}")
 

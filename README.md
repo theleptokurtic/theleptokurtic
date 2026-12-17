@@ -17,7 +17,7 @@ Discovered → Carded → Scored → Replicated → Verdict → Monitored
 | **Verdict** | APPROVE / CONDITIONAL / REJECT from walk-forward, block-bootstrap Monte Carlo and PBO. The decision rule ships in `leptokurtic/replicate.py`. | 🟡 rule ✅ · metrics v0.2 |
 | **Monitored** | Quarterly re-runs to measure post-publication decay. | ⏳ v0.3 |
 
-It also hosts an **interactive A–Z glossary of 1,616 quant and hedge fund terms**, compiled by James Cotterman (Revision 2). It offers instant search by name, browsing by letter or topic, expandable cards, cross-reference links, rendered formulas and a deep link to every term.
+It also hosts an **interactive A–Z glossary of 1,616 quant and hedge fund terms**. It offers instant search by name, browsing by letter or topic, expandable cards, cross-reference links, rendered formulas and a deep link to every term.
 
 Every entry also gets a **beginner-friendly Jupyter notebook**: free data, a strategy written against one simple interface, a backtest after costs, an equity curve, a look-ahead truncation test and an out-of-sample check. The site has *Copy code*, *Download .ipynb* and *Open in Colab* buttons on every page, a ten-minute learning path, and hover definitions for every technical term.
 
@@ -100,4 +100,4 @@ See [DEPLOY.md](DEPLOY.md) for step-by-step instructions. In short: push to GitH
 
 ## Licences
 
-Code: MIT ([LICENSE](LICENSE)). Catalog data and site text: CC BY 4.0 ([DATA_LICENSE.md](DATA_LICENSE.md)). arXiv metadata is CC0. OpenAlex abstracts are never republished. Practitioner reviews are © Oxford Capital Strategies Ltd and are reproduced as facts with attribution under their terms. The glossary is the work of James Cotterman and is credited on every glossary page. KaTeX (MIT) is bundled for formulas. Nothing here is investment advice.
+Code: MIT ([LICENSE](LICENSE)). Catalog data and site text: CC BY 4.0 ([DATA_LICENSE.md](DATA_LICENSE.md)). arXiv metadata is CC0. OpenAlex abstracts are never republished. Practitioner reviews are © Oxford Capital Strategies Ltd and are reproduced as facts with attribution under their terms. The glossary is third-party content and is not covered by CC BY 4.0. KaTeX (MIT) is bundled for formulas. Nothing here is investment advice.

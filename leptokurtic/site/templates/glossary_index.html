@@ -62,12 +62,6 @@
   </div>
 </section>
 
-{% if g.references_html %}
-<details class="gl-refs">
-  <summary>Sources and further reading (from the glossary's author)</summary>
-  <div class="gl-def">{{ g.references_html|safe }}</div>
-</details>
-{% endif %}
-<p class="gl-credit">{{ g.title }} · Revision {{ g.revision }} · compiled by {{ g.author }} ({{ g.date }}). {{ g.count }} terms. Topics follow the author's draft edition where available; the rest are assigned automatically. <a href="{{ root }}start.html">New to quant? Start with the 10-minute learning path.</a></p>
+<p class="gl-credit"><a href="../start.html">New to quant? Start with the 10-minute learning path.</a></p>
 {% endblock %}
 {% block scripts %}<script src="{{ root }}static/glossary.js" defer></script>{% endblock %}

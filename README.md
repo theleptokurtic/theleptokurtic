@@ -90,7 +90,7 @@ Most cards start from the abstract only. Three steps fill in the rest, without s
 
 ## Deploy to theleptokurtic.com
 
-See [DEPLOY.md](DEPLOY.md) for step-by-step instructions. In short: push to GitHub, connect the repo to **Cloudflare Pages** (build command `bash cloudflare-build.sh`, output `site`), and attach `theleptokurtic.com`. A daily GitHub Action discovers papers and commits them, and every commit republishes the site.
+See [DEPLOY.md](DEPLOY.md) for step-by-step instructions. In short: push to GitHub, connect the repo to a **Cloudflare Worker** (build command `bash cloudflare-build.sh`, deploy command `npx wrangler deploy`; `wrangler.jsonc` serves `./site`) or to **Cloudflare Pages** (same build command, output `site`), and attach `theleptokurtic.com`. A daily GitHub Action discovers papers and commits them, and every commit republishes the site.
 
 ## Roadmap
 

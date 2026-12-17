@@ -1,0 +1,10 @@
+// Cloudflare Workers static-assets config: serves the built site from ./site
+// Build command (Cloudflare dashboard): bash cloudflare-build.sh    Deploy command: npx wrangler deploy
+{
+  "name": "theleptokurtic",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash"
+  }
+}

@@ -1,0 +1,38 @@
+# Discovery queries. Each runs weekly against arXiv and/or OpenAlex.
+# Scope: US equities, ETFs, futures. Options are deferred (see ROADMAP in README).
+# Add a query by pull request; triage still decides what is in scope.
+
+arxiv:
+  max_results_per_query: 200
+  queries:
+    # q-fin categories most likely to hold tradable strategies
+    - '(cat:q-fin.TR OR cat:q-fin.PM OR cat:q-fin.ST) AND (abs:backtest OR abs:"trading strategy" OR abs:"trading rule")'
+    - '(cat:q-fin.PM OR cat:q-fin.ST) AND (abs:momentum OR abs:"trend following" OR abs:reversal)'
+    - '(cat:q-fin.TR OR cat:q-fin.PM) AND (abs:futures OR abs:ETF OR abs:"S&P 500")'
+    - '(cat:q-fin.ST OR cat:q-fin.PM) AND (abs:anomaly OR abs:"cross-section of stock returns" OR abs:factor)'
+    - '(cat:q-fin.TR OR cat:q-fin.PM) AND (abs:"regime" OR abs:"hidden Markov")'
+    - '(cat:q-fin.ST OR cat:q-fin.PM) AND (abs:"backtest overfitting" OR abs:"deflated Sharpe" OR abs:"multiple testing")'
+
+openalex:
+  max_results_per_query: 200
+  from_year: 1990
+  queries:
+    # Mapped to the gaps in the project's curriculum gap analysis
+    - time series momentum futures
+    - cross-sectional momentum US stocks
+    - short-term reversal stock returns
+    - stock return anomalies replication
+    - factor zoo multiple testing
+    - backtest overfitting deflated Sharpe ratio
+    - volatility managed portfolios
+    - VIX futures term structure trading
+    - commodity futures carry basis momentum
+    - sector ETF rotation strategy
+    - pairs trading cointegration US equities
+    - regime switching asset allocation
+    - market breadth indicator stock returns
+    - overnight returns intraday momentum
+    - transaction costs anomalies trading costs
+    - post earnings announcement drift
+    - index addition deletion effect S&P 500
+    - trend following managed futures CTA

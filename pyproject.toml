@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theleptokurtic"
+version = "0.3.0"
+description = "Open research catalog of quantitative trading papers (US equities, ETFs, futures) with transparent credibility scoring."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "The Leptokurtic contributors" }]
+dependencies = [
+  "pydantic>=2.5",
+  "jinja2>=3.1",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "pandas>=2.0", "numpy>=1.26", "matplotlib>=3.7"]
+data = ["pandas>=2.0", "yfinance>=0.2"]
+pdf = ["pypdf>=4.0"]
+glossary = ["beautifulsoup4>=4.12", "python-docx>=1.1"]
+
+[project.scripts]
+lepto = "leptokurtic.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["leptokurtic*"]
+
+[tool.setuptools.package-data]
+"leptokurtic.site" = ["templates/*.html", "static/*", "static/katex/*", "static/katex/fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["*.ipynb", "site", "notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# regex vocabularies, prompts and fixture builders read better unwrapped
+"leptokurtic/taxonomy.py" = ["E501"]
+"leptokurtic/extract/*.py" = ["E501"]
+"leptokurtic/notebooks.py" = ["E501"]
+"leptokurtic/site/glossary.py" = ["E501"]
+"leptokurtic/site/glossary_categories.py" = ["E501"]
+"scripts/*" = ["E501", "E741"]

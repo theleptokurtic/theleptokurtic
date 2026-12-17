@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Real arXiv API response captured 2026-12-16 (entries 1-20 of 128) for:
+     (cat:q-fin.TR OR cat:q-fin.PM) AND (abs:backtest OR abs:"trading strategy")
+     AND (abs:futures OR abs:ETF OR abs:"U.S. stocks" OR abs:"S&P 500"), sortBy=relevance.
+     Trimmed to the fields the parser reads; for 1912.04492 the Spanish half of the abstract and the
+     English-edition note in the comment were dropped. arXiv metadata is CC0. -->
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <opensearch:totalResults>128</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/abs/2207.10071v1</id>
+    <title>DDPG based on multi-scale strokes for financial time series trading strategy</title>
+    <link href="https://arxiv.org/pdf/2207.10071v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the development of artificial intelligence,more and more financial practitioners apply deep reinforcement learning to financial trading strategies.However,It is difficult to extract accurate features due to the characteristics of considerable noise,highly non-stationary,and non-linearity of single-scale time series,which makes it hard to obtain high returns.In this paper,we extract a multi-scale feature matrix on multiple time scales of financial time series,according to the classic financial theory-Chan Theory,and put forward to an approach of multi-scale stroke deep deterministic policy gradient reinforcement learning model(MSSDDPG)to search for the optimal trading strategy.We carried out experiments on the datasets of the Dow Jones,S&amp;P 500 of U.S. stocks, and China's CSI 300,SSE Composite,evaluate the performance of our approach compared with turtle trading strategy, Deep Q-learning(DQN)reinforcement learning strategy,and deep deterministic policy gradient (DDPG) reinforcement learning strategy.The result shows that our approach gets the best performance in China CSI 300,SSE Composite,and get an outstanding result in Dow Jones,S&amp;P 500 of U.S.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-05T13:10:05Z</published>
+    <arxiv:comment>10 pages,5 figures,to be published in 2022 8th International Conference on Computer Technology Applications conference</arxiv:comment>
+    <author><name>Jun-Cheng Chen</name></author>
+    <author><name>Cong-Xiao Chen</name></author>
+    <author><name>Li-Juan Duan</name></author>
+    <author><name>Zhi Cai</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.12002v1</id>
+    <title>On the impact of publicly available news and information transfer to financial markets</title>
+    <link href="https://arxiv.org/pdf/2010.12002v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We quantify the propagation and absorption of large-scale publicly available news articles from the World Wide Web to financial markets. To extract publicly available information, we use the news archives from the Common Crawl, a nonprofit organization that crawls a large part of the web. We develop a processing pipeline to identify news articles associated with the constituent companies in the S\&amp;P 500 index, an equity market index that measures the stock performance of U.S. companies. Using machine learning techniques, we extract sentiment scores from the Common Crawl News data and employ tools from information theory to quantify the information transfer from public news articles to the U.S. stock market. Furthermore, we analyze and quantify the economic significance of the news-based information with a simple sentiment-based portfolio trading strategy. Our findings provides support for that information in publicly available news on the World Wide Web has a statistically and economically significant impact on events in financial markets.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-22T19:33:20Z</published>
+    <author><name>Metod Jazbec</name></author>
+    <author><name>Barna Pásztor</name></author>
+    <author><name>Felix Faltings</name></author>
+    <author><name>Nino Antulov-Fantulin</name></author>
+    <author><name>Petter N. Kolm</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.05681v3</id>
+    <title>Forecasting dynamic return distributions based on ordered binary choice</title>
+    <link href="https://arxiv.org/pdf/1711.05681v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a simple approach to forecasting conditional probability distributions of asset returns. We work with a parsimonious specification of ordered binary choice regression that imposes a connection on sign predictability across different quantiles. The model forecasts the future conditional probability distributions of returns quite precisely when using a past indicator and past volatility proxy as predictors. Direct benefits of the model are revealed in an empirical application to the 29 most liquid U.S. stocks. The forecast probability distribution is translated to significant economic gains in a simple trading strategy. Our approach can also be useful in many other applications where conditional distribution forecasts are desired.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-15T17:16:21Z</published>
+    <author><name>Stanislav Anatolyev</name></author>
+    <author><name>Jozef Barunik</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.02016v3</id>
+    <title>Trading Signals In VIX Futures</title>
+    <link href="https://arxiv.org/pdf/2103.02016v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a new approach for trading VIX futures. We assume that the term structure of VIX futures follows a Markov model. Our trading strategy selects a position in VIX futures by maximizing the expected utility for a day-ahead horizon given the current shape and level of the term structure. Computationally, we model the functional dependence between the VIX futures curve, the VIX futures positions, and the expected utility as a deep neural network with five hidden layers. Out-of-sample backtests of the VIX futures trading strategy suggest that this approach gives rise to reasonable portfolio performance, and to positions in which the investor will be either long or short VIX futures contracts depending on the market environment.</summary>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-02T20:42:21Z</published>
+    <author><name>M. Avellaneda</name></author>
+    <author><name>T. N. Li</name></author>
+    <author><name>A. Papanicolaou</name></author>
+    <author><name>G. Wang</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.12282v1</id>
+    <title>A comparative study of the MACD-base trading strategies: evidence from the US stock market</title>
+    <link href="https://arxiv.org/pdf/2206.12282v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, more and more investors use technical analysis methods in their own trading. Evaluating the effectiveness of technical analysis has become more feasible due to increasing computing capability and blooming public data, which indie investors can perform stock analysis and backtest their own trading strategy conveniently. The Moving Average Convergence Divergence (MACD) indicator is one of the popular technical indicators that are widely used in different strategies. In order to verify the MACD effectiveness, in this thesis, I use the MACD indicator with traditional parameters (12, 26, 9) to build various trading strategies. Then, I apply these strategies to stocks listed on three indices in the US stock market (i.e., Dow-Jones, Nasdaq, and S&amp;P 500) and evaluate its performance in terms of win rate, profitability, Sharpe ratio, number of trades and maximum drawdown. The backtesting is programmed using Python, covering the period between 01/01/2015 and 28-08-2021. The result shows that the win-rate of the strategy with only the MACD indicator is less than 50%. However, the win-rate is improved for the trading strategies that combine the MACD indicator with other momentum indicators like the Money Flow Index (MFI) and the Relative Strength Index (RSI). Based on this result, I redesign the MACD mathematical formula by taking the trading volume and daily price volatility into consideration to derive a new indicator called VPVMA. The results show that the win-rate and risk-adjust performance of this new trading strategy have been improved significantly. In general, the findings suggest that while all the MACD trading strategies mentioned above can generate positive returns, the performance is not good without using other momentum indicators. Hence, the VPVMA indicator performs better.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-18T11:33:55Z</published>
+    <author><name>Pat Tong Chio</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.11532v1</id>
+    <title>DNN-ForwardTesting: A New Trading Strategy Validation using Statistical Timeseries Analysis and Deep Neural Networks</title>
+    <link href="https://arxiv.org/pdf/2210.11532v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In general, traders test their trading strategies by applying them on the historical market data (backtesting), and then apply to the future trades the strategy that achieved the maximum profit on such past data. In this paper, we propose a new trading strategy, called DNN-forwardtesting, that determines the strategy to apply by testing it on the possible future predicted by a deep neural network that has been designed to perform stock price forecasts and trained with the market historical data. In order to generate such an historical dataset, we first perform an exploratory data analysis on a set of ten securities and, in particular, analize their volatility through a novel k-means-based procedure. Then, we restrict the dataset to a small number of assets with the same volatility coefficient and use such data to train a deep feed-forward neural network that forecasts the prices for the next 30 days of open stocks market. Finally, our trading system calculates the most effective technical indicator by applying it to the DNNs predictions and uses such indicator to guide its trades. The results confirm that neural networks outperform classical statistical techniques when performing such forecasts, and their predictions allow to select a trading strategy that, when applied to the real future, increases Expectancy, Sharpe, Sortino, and Calmar ratios with respect to the strategy selected through traditional backtesting.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-20T19:00:59Z</published>
+    <author><name>Ivan Letteri</name></author>
+    <author><name>Giuseppe Della Penna</name></author>
+    <author><name>Giovanni De Gasperis</name></author>
+    <author><name>Abeer Dyoub</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.04492v1</id>
+    <title>151 Estrategias de Trading (151 Trading Strategies)</title>
+    <link href="https://arxiv.org/pdf/1912.04492v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This book, which is in Spanish, provides detailed descriptions, including over 550 mathematical formulas, for over 150 trading strategies across a host of asset classes (and trading styles). This includes stocks, options, fixed income, futures, ETFs, indexes, commodities, foreign exchange, convertibles, structured assets, volatility (as an asset class), real estate, distressed assets, cash, cryptocurrencies, miscellany (such as weather, energy, inflation), global macro, infrastructure, and tax arbitrage. Some strategies are based on machine learning algorithms (such as artificial neural networks, Bayes, k-nearest neighbors). We also give: source code for illustrating out-of-sample backtesting with explanatory notes; around 2,000 bibliographic references; and over 900 glossary, acronym and math definitions. The presentation is intended to be descriptive and pedagogical.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-14T14:58:13Z</published>
+    <arxiv:comment>398 pages; in Spanish; complete English version is freely downloadable from https://ssrn.com/abstract=3247865</arxiv:comment>
+    <arxiv:journal_ref>151 Estrategias de Trading (Spanish Edition, 2019), 398 pp; ISBN 978-1071261873</arxiv:journal_ref>
+    <author><name>Zura Kakushadze</name></author>
+    <author><name>Juan Andrés Serur</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.13036v1</id>
+    <title>Trading Strategies of a Leveraged ETF in a Continuous Double Auction Market Using an Agent-Based Simulation</title>
+    <link href="https://arxiv.org/pdf/2010.13036v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A leveraged ETF is a fund aimed at achieving a rate of return several times greater than that of the underlying asset such as Nikkei 225 futures. Recently, it has been suggested that rebalancing trades of a leveraged ETF may destabilize the financial markets. An empirical study using an agent-based simulation indicated that a rebalancing trade strategy could affect the price formation of an underlying asset market. However, no leveraged ETF trading method for suppressing the increase in volatility as much as possible has yet been proposed. In this paper, we compare different strategies of trading for a proposed trading model and report the results of our investigation regarding how best to suppress an increase in market volatility. As a result, it was found that as the minimum number of orders in a rebalancing trade increases, the impact on the market price formation decreases.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-25T05:04:20Z</published>
+    <arxiv:journal_ref>Complexity, 3497689, Vol. 2020</arxiv:journal_ref>
+    <author><name>Isao Yagi</name></author>
+    <author><name>Shunya Maruyama</name></author>
+    <author><name>Takanobu Mizuta</name></author>
+    <arxiv:doi>10.1155/2020/3497689</arxiv:doi>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.08437v1</id>
+    <title>Deep reinforcement learning on a multi-asset environment for trading</title>
+    <link href="https://arxiv.org/pdf/2106.08437v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Financial trading has been widely analyzed for decades with market participants and academics always looking for advanced methods to improve trading performance. Deep reinforcement learning (DRL), a recently reinvigorated method with significant success in multiple domains, still has to show its benefit in the financial markets. We use a deep Q-network (DQN) to design long-short trading strategies for futures contracts. The state space consists of volatility-normalized daily returns, with buying or selling being the reinforcement learning action and the total reward defined as the cumulative profits from our actions. Our trading strategy is trained and tested both on real and simulated price series and we compare the results with an index benchmark. We analyze how training based on a combination of artificial data and actual price series can be successfully deployed in real markets. The trained reinforcement learning agent is applied to trading the E-mini S&amp;P 500 continuous futures contract. Our results in this study are preliminary and need further improvement.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-15T21:09:19Z</published>
+    <author><name>Ali Hirsa</name></author>
+    <author><name>Joerg Osterrieder</name></author>
+    <author><name>Branka Hadji-Misheva</name></author>
+    <author><name>Jan-Alexander Posth</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1202.2447v2</id>
+    <title>Ensemble properties of high frequency data and intraday trading rules</title>
+    <link href="https://arxiv.org/pdf/1202.2447v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Regarding the intraday sequence of high frequency returns of the S&amp;P index as daily realizations of a given stochastic process, we first demonstrate that the scaling properties of the aggregated return distribution can be employed to define a martingale stochastic model which consistently replicates conditioned expectations of the S&amp;P 500 high frequency data in the morning of each trading day. Then, a more general formulation of the above scaling properties allows to extend the model to the afternoon trading session. We finally outline an application in which conditioned forecasting is used to implement a trend-following trading strategy capable of exploiting linear correlations present in the S&amp;P dataset and absent in the model. Trading signals are model-based and not derived from chartist criteria. In-sample and out-of-sample tests indicate that the model-based trading strategy performs better than a benchmark one established on an asymmetric GARCH process, and show the existence of small arbitrage opportunities. We remark that in the absence of linear correlations the trading profit would vanish and discuss why the trading strategy is potentially interesting to hedge volatility risk for S&amp;P index-based products.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-02-11T14:38:01Z</published>
+    <arxiv:comment>21 pages, 10 figures. Throughout revision and correction of the first version. Extension of the trading strategy to the whole day</arxiv:comment>
+    <author><name>Fulvio Baldovin</name></author>
+    <author><name>Francesco Camana</name></author>
+    <author><name>Massimiliano Caporin</name></author>
+    <author><name>Michele Caraglio</name></author>
+    <author><name>Attilio L. Stella</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1612.04370v1</id>
+    <title>S&amp;P500 Forecasting and Trading using Convolution Analysis of Major Asset Classes</title>
+    <link href="https://arxiv.org/pdf/1612.04370v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>By monitoring the time evolution of the most liquid Futures contracts traded globally as acquired using the Bloomberg API from 03 January 2000 until 15 December 2014 we were able to forecast the S&amp;P 500 index beating the Buy and Hold trading strategy. Our approach is based on convolution computations of 42 of the most liquid Futures contracts of four basic financial asset classes, namely, equities, bonds, commodities and foreign exchange. These key assets were selected on the basis of the global GDP ranking across countries worldwide according to the lists published by the International Monetary Fund (IMF, Report for Selected Country Groups and Subjects, 2015). The main hypothesis is that the shifts between the asset classes are smooth and are shaped by slow dynamics as trading decisions are shaped by several constraints associated with the portfolios allocation, as well as rules restrictions imposed by state financial authorities. This hypothesis is grounded on recent research based on the added value generated by diversification targets of market participants specialized on active asset management, who try to efficiently and smoothly navigate the market's volatility.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-12-13T14:22:13Z</published>
+    <author><name>Panagiotis Papaioannou</name></author>
+    <author><name>Thomas Dionysopoulos</name></author>
+    <author><name>Dietmar Janetzko</name></author>
+    <author><name>Constantinos Siettos</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.02164v5</id>
+    <title>Statistical Arbitrage for Multiple Co-Integrated Stocks</title>
+    <link href="https://arxiv.org/pdf/1908.02164v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, we analyse optimal statistical arbitrage strategies from stochastic control and optimisation problems for multiple co-integrated stocks with eigenportfolios being factors. Optimal portfolio weights are found by solving a Hamilton-Jacobi-Bellman (HJB) partial differential equation, which we solve for both an unconstrained portfolio and a portfolio constrained to be market neutral. Our analyses demonstrate sufficient conditions on the model parameters to ensure long-term stability of the HJB solutions and stable growth rates for the optimal portfolios. To gauge how these optimal portfolios behave in practice, we perform backtests on historical stock prices of the S&amp;P 500 constituents from year 2000 through year 2021. These backtests suggest three key conclusions: that the proposed co-integrated model with eigenportfolios being factors can generate a large number of co-integrated stocks over a long time horizon, that the optimal portfolios are sensitive to parameter estimation, and that the statistical arbitrage strategies are more profitable in periods when overall market volatilities are high.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-06T13:49:27Z</published>
+    <author><name>T. N. Li</name></author>
+    <author><name>A. Papanicolaou</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.09739v1</id>
+    <title>Enhancing Trading Performance Through Sentiment Analysis with Large Language Models: Evidence from the S&amp;P 500</title>
+    <link href="https://arxiv.org/pdf/2507.09739v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study integrates real-time sentiment analysis from financial news, GPT-2 and FinBERT, with technical indicators and time-series models like ARIMA and ETS to optimize S&amp;P 500 trading strategies. By merging sentiment data with momentum and trend-based metrics, including a benchmark buy-and-hold and sentiment-based approach, is evaluated through assets values and returns. Results show that combining sentiment-driven insights with traditional models improves trading performance, offering a more dynamic approach to stock trading that adapts to market changes in volatile environments.</summary>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-13T18:30:57Z</published>
+    <author><name>Haojie Liu</name></author>
+    <author><name>Zihan Lin</name></author>
+    <author><name>Randall R. Rojas</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.14914v2</id>
+    <title>Trading via Selective Classification</title>
+    <link href="https://arxiv.org/pdf/2110.14914v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A binary classifier that tries to predict if the price of an asset will increase or decrease naturally gives rise to a trading strategy that follows the prediction and thus always has a position in the market. Selective classification extends a binary or many-class classifier to allow it to abstain from making a prediction for certain inputs, thereby allowing a trade-off between the accuracy of the resulting selective classifier against coverage of the input feature space. Selective classifiers give rise to trading strategies that do not take a trading position when the classifier abstains. We investigate the application of binary and ternary selective classification to trading strategy design. For ternary classification, in addition to classes for the price going up or down, we include a third class that corresponds to relatively small price moves in either direction, and gives the classifier another way to avoid making a directional prediction. We use a walk-forward train-validate-test approach to evaluate and compare binary and ternary, selective and non-selective classifiers across several different feature sets based on four classification approaches: logistic regression, random forests, feed-forward, and recurrent neural networks. We then turn these classifiers into trading strategies for which we perform backtests on commodity futures markets. Our empirical results demonstrate the potential of selective classification for trading.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-28T06:38:05Z</published>
+    <arxiv:comment>(8 pages, 6 figures, 4 tables, ICAIF'21)</arxiv:comment>
+    <author><name>Nestoras Chalkidis</name></author>
+    <author><name>Rahul Savani</name></author>
+    <arxiv:doi>10.1145/3490354.3494379</arxiv:doi>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.05310v1</id>
+    <title>Mitigating Return Drag and Regime Whipsaws in Sector Rotation: An Asymmetric Downside-Aware Nested Clustered Optimization Framework</title>
+    <link href="https://arxiv.org/pdf/2611.05310v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hierarchical clustering and Nested Clustered Optimization (NCO) mitigate the mathematical ill-conditioning of classical Markowitz covariance matrices. However, two structural vulnerabilities persist in equity markets: (1) symmetric variance penalizes upside and downside return dispersion identically, inducing acute return drag against soaring momentum sectors; and (2) unconstrained Hidden Markov Models (HMM) exhibit hyper-active regime switching (whipsaw instability), incurring excessive turnover and transaction drag. We propose Asymmetric Downside-Risk Nested Clustered Optimization with Sticky Regime Dynamics (Asym-Sticky-NCO) for tactical sector rotation across all 11 S&amp;P 500 GICS sectors. The framework substitutes symmetric covariance with the Bawa-Lindenberg downside semi-covariance matrix across both hierarchical tree clustering and two-stage allocation. Furthermore, we introduce a Sticky Gaussian HMM incorporating a diagonal self-transition persistence prior (\k{appa}) and confidence-adaptive boundaries (δ) to enforce macroeconomic persistence. Strictly non-anticipative walk-forward backtesting across 65 out-of-sample months (August 2020 to December 2025) demonstrates that the architecture elevates CAGR from 10.65% (Plain NCO) to 13.41% (+276 bps/year), delivers a 97.74% total return versus 72.99%, suppresses maximum drawdown to 14.22% (versus 23.93% for the S&amp;P 500), and achieves a Calmar ratio of 0.94 (+38.2% over S&amp;P 500; +84.3% over Baseline Regime-NCO). Crucially, sticky dynamics cut regime whipsaws by 75.0% (from 16 to 4 switches) and reduce monthly turnover from 60.78% to 30.48%, addressing core limitations of machine learning asset allocation.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-03T18:19:23Z</published>
+    <arxiv:comment>7 pages, 6 figures, 4 tables. Code available at: https://github.com/obo-cloud/sp500-asymmetric-nco</arxiv:comment>
+    <author><name> Supriadi</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.10450v1</id>
+    <title>A singular stochastic control approach for optimal pairs trading with proportional transaction costs</title>
+    <link href="https://arxiv.org/pdf/1911.10450v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Optimal trading strategies for pairs trading have been studied by models that try to find either optimal shares of stocks by assuming no transaction costs or optimal timing of trading fixed numbers of shares of stocks with transaction costs. To find optimal strategies which determine optimally both trade times and number of shares in pairs trading process, we use a singular stochastic control approach to study an optimal pairs trading problem with proportional transaction costs. Assuming a cointegrated relationship for a pair of stock log-prices, we consider a portfolio optimization problem which involves dynamic trading strategies with proportional transaction costs. We show that the value function of the control problem is the unique viscosity solution of a nonlinear quasi-variational inequality, which is equivalent to a free boundary problem for the singular stochastic control value function. We then develop a discrete time dynamic programming algorithm to compute the transaction regions, and show the convergence of the discretization scheme. We illustrate our approach with numerical examples and discuss the impact of different parameters on transaction regions. We study the out-of-sample performance in an empirical study that consists of six pairs of U.S. stocks selected from different industry sectors, and demonstrate the efficiency of the optimal strategy.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-24T02:57:10Z</published>
+    <author><name>Haipeng Xing</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.12539v1</id>
+    <title>Hunting Tomorrow's Leaders: Using Machine Learning to Forecast S&amp;P 500 Additions &amp; Removal</title>
+    <link href="https://arxiv.org/pdf/2412.12539v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study applies machine learning to predict S&amp;P 500 membership changes: key events that profoundly impact investor behavior and market dynamics. Quarterly data from WRDS datasets (2013 onwards) was used, incorporating features such as industry classification, financial data, market data, and corporate governance indicators. Using a Random Forest model, we achieved a test F1 score of 0.85, outperforming logistic regression and SVC models. This research not only showcases the power of machine learning for financial forecasting but also emphasizes model transparency through SHAP analysis and feature engineering. The model's real world applicability is demonstrated with predicted changes for Q3 2023, such as the addition of Uber (UBER) and the removal of SolarEdge Technologies (SEDG). By incorporating these predictions into a trading strategy i.e. buying stocks announced for addition and shorting those marked for removal, we anticipate capturing alpha and enhancing investment decision making, offering valuable insights into index dynamics</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-17T05:05:25Z</published>
+    <author><name>Vidhi Agrawal</name></author>
+    <author><name>Eesha Khalid</name></author>
+    <author><name>Tianyu Tan</name></author>
+    <author><name>Doris Xu</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.19617v1</id>
+    <title>Hybrid Models for Financial Forecasting: Combining Econometric, Machine Learning, and Deep Learning Models</title>
+    <link href="https://arxiv.org/pdf/2505.19617v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This research systematically develops and evaluates various hybrid modeling approaches by combining traditional econometric models (ARIMA and ARFIMA models) with machine learning and deep learning techniques (SVM, XGBoost, and LSTM models) to forecast financial time series. The empirical analysis is based on two distinct financial assets: the S&amp;P 500 index and Bitcoin. By incorporating over two decades of daily data for the S&amp;P 500 and almost ten years of Bitcoin data, the study provides a comprehensive evaluation of forecasting methodologies across different market conditions and periods of financial distress. Models' training and hyperparameter tuning procedure is performed using a novel three-fold dynamic cross-validation method. The applicability of applied models is evaluated using both forecast error metrics and trading performance indicators. The obtained findings indicate that the proper construction process of hybrid models plays a crucial role in developing profitable trading strategies, outperforming their individual components and the benchmark Buy&amp;Hold strategy. The most effective hybrid model architecture was achieved by combining the econometric ARIMA model with either SVM or LSTM, under the assumption of a non-additive relationship between the linear and nonlinear components.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-26T07:32:23Z</published>
+    <arxiv:comment>30 pages, 9 figures, 7 tables</arxiv:comment>
+    <author><name>Dominik Stempień</name></author>
+    <author><name>Robert Ślepaczuk</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.16595v3</id>
+    <title>Empirical Analysis of the Model-Free Valuation Approach: Hedging Gaps, Conservatism, and Trading Opportunities</title>
+    <link href="https://arxiv.org/pdf/2508.16595v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we study the quality of model-free valuation approaches for financial derivatives by systematically evaluating the difference between model-free super-hedging strategies and the realized payoff of financial derivatives using historical option prices from several constituents of the S&amp;P 500 between 2018 and 2022. Our study allows in particular to describe the realized gap between payoff and model-free hedging strategy empirically so that we can quantify to which degree model-free approaches are overly conservative. Our results imply that the model-free hedging approach is only marginally more conservative than industry-standard models such as the Heston-model while being model-free at the same time. This finding, its statistical description and the model-independence of the hedging approach enable us to construct an explicit trading strategy which, as we demonstrate, can be profitably applied in financial markets, and additionally possesses the desirable feature with an explicit control of its downside risk due to its model-free construction preventing losses pathwise.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-09T00:06:12Z</published>
+    <author><name>Zixing Chen</name></author>
+    <author><name>Yihan Qi</name></author>
+    <author><name>Shanlan Que</name></author>
+    <author><name>Julian Sester</name></author>
+    <author><name>Xiao Zhang</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.14156v1</id>
+    <title>On Evaluating Loss Functions for Stock Ranking: An Empirical Analysis With Transformer Model</title>
+    <link href="https://arxiv.org/pdf/2510.14156v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantitative trading strategies rely on accurately ranking stocks to identify profitable investments. Effective portfolio management requires models that can reliably order future stock returns. Transformer models are promising for understanding financial time series, but how different training loss functions affect their ability to rank stocks well is not yet fully understood. Financial markets are challenging due to their changing nature and complex relationships between stocks. Standard loss functions, which aim for simple prediction accuracy, often aren't enough. They don't directly teach models to learn the correct order of stock returns. While many advanced ranking losses exist from fields such as information retrieval, there hasn't been a thorough comparison to see how well they work for ranking financial returns, especially when used with modern Transformer models for stock selection. This paper addresses this gap by systematically evaluating a diverse set of advanced loss functions including pointwise, pairwise, listwise for daily stock return forecasting to facilitate rank-based portfolio selection on S&amp;P 500 data. We focus on assessing how each loss function influences the model's ability to discern profitable relative orderings among assets. Our research contributes a comprehensive benchmark revealing how different loss functions impact a model's ability to learn cross-sectional and temporal patterns crucial for portfolio selection, thereby offering practical guidance for optimizing ranking-based trading strategies.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-15T23:06:02Z</published>
+    <arxiv:comment>This paper has been submitted to CIKM 2025</arxiv:comment>
+    <author><name>Jan Kwiatkowski</name></author>
+    <author><name>Jarosław A. Chudziak</name></author>
+    <arxiv:doi>10.1145/3746252.3760812</arxiv:doi>
+  </entry>
+</feed>

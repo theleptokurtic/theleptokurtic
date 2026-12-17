@@ -1,0 +1,264 @@
+"""Command line: `lepto <command>`.
+
+  lepto discover [--source arxiv|openalex|all] [--limit N]   search, triage, extract, score
+  lepto ingest FILE                                         same, from a saved arXiv XML or RawPaper JSON
+  lepto reviews [--no-details] [--max-details N]            refresh Oxford Capital Strategies reviews
+  lepto rescore                                             recompute scores after a rubric change
+  lepto build-site [--out site]                             render the static website
+  lepto codegen CARD_ID                                     paper -> code (LLM), gated by static checks
+  lepto add-fulltext CARD_ID PDF                            re-assess a card from a licensed full-text PDF
+  lepto check-strategy FILE                                 run the look-ahead / sandbox checks on a file
+  lepto stats                                               print catalog counts
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+import yaml
+
+from leptokurtic.catalog import Catalog
+from leptokurtic.discover import arxiv, openalex
+from leptokurtic.schema import RawPaper
+
+ROOT = Path.cwd()
+
+
+def _load_config(path: str) -> dict:
+    return yaml.safe_load(Path(path).read_text(encoding="utf-8"))
+
+
+def _report(outcomes: Counter) -> None:
+    print("  " + ", ".join(f"{k}: {v}" for k, v in sorted(outcomes.items())) if outcomes else "  nothing new")
+
+
+def cmd_discover(a) -> int:
+    cfg = _load_config(a.config)
+    cat = Catalog(a.catalog)
+    outcomes: Counter = Counter()
+    if a.source in ("arxiv", "all"):
+        c = cfg["arxiv"]
+        for q in c["queries"]:
+            print(f"[arxiv] {q}")
+            for p in arxiv.search(q, max_results=a.limit or c["max_results_per_query"]):
+                if not cat.known(p.key):
+                    outcomes[cat.ingest(p)[0]] += 1
+    if a.source in ("openalex", "all"):
+        c = cfg["openalex"]
+        for q in c["queries"]:
+            print(f"[openalex] {q}")
+            for p in openalex.search(q, max_results=a.limit or c["max_results_per_query"],
+                                     from_year=c.get("from_year")):
+                if not cat.known(p.key):
+                    outcomes[cat.ingest(p)[0]] += 1
+    _report(outcomes)
+    return 0
+
+
+def cmd_ingest(a) -> int:
+    cat = Catalog(a.catalog)
+    raw = Path(a.file).read_text(encoding="utf-8")
+    if raw.lstrip().startswith("<"):
+        papers, _ = arxiv.parse_feed(raw.encode())
+    else:
+        data = json.loads(raw)
+        papers = [RawPaper.model_validate(d) for d in (data["papers"] if isinstance(data, dict) else data)]
+    outcomes = Counter(cat.ingest(p)[0] for p in papers)
+    _report(outcomes)
+    return 0
+
+
+def cmd_reviews(a) -> int:
+    from leptokurtic.external import oxfordstrat
+
+    out = Path(a.catalog) / "external" / "oxfordstrat.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    reviews = oxfordstrat.fetch_all(details=not a.no_details, max_details=a.max_details)
+    ranked = oxfordstrat.rank(reviews)
+    out.write_text(json.dumps([r.model_dump(mode="json") for r in ranked], indent=2, ensure_ascii=False) + "\n",
+                   encoding="utf-8")
+    print(f"  {len(ranked)} reviews -> {out}")
+    return 0
+
+
+def cmd_rescore(a) -> int:
+    print(f"  rescored {Catalog(a.catalog).rescore_all()} cards")
+    return 0
+
+
+def cmd_build_site(a) -> int:
+    from leptokurtic.site.build import build, run_pagefind
+
+    n = build(catalog_dir=a.catalog, out_dir=a.out, base_url=a.base_url, repo=a.repo,
+              notebooks_dir=a.notebooks_dir)
+    print(f"  built {n} pages -> {a.out}")
+    if not a.no_search:
+        run_pagefind(a.out)
+    return 0
+
+
+def cmd_codegen(a) -> int:
+    from leptokurtic.codegen import generate
+
+    path = Path(a.catalog) / "cards" / f"{a.card_id}.json"
+    if path.exists():
+        card = json.loads(path.read_text(encoding="utf-8"))
+    else:   # practitioner review id
+        reviews = json.loads((Path(a.catalog) / "external" / "oxfordstrat.json").read_text(encoding="utf-8"))
+        card = next((r for r in reviews if r["id"] == a.card_id), None)
+        if card is None:
+            print(f"  no card or review with id {a.card_id}")
+            return 1
+    if a.pdf:
+        from leptokurtic.fulltext import pdf_text, strip_references
+
+        card["fulltext_excerpt"] = " ".join(strip_references(pdf_text(a.pdf)[0]).split())[:20000]
+    out, res = generate(card, out_dir=a.out)
+    for e in res.errors:
+        print("  ERROR  ", e)
+    for w in res.warnings:
+        print("  warning", w)
+    print(f"  saved {out}" if out else "  rejected by static checks; nothing saved")
+    return 0 if out else 2
+
+
+def cmd_check(a) -> int:
+    from leptokurtic.codegen import static_check
+
+    res = static_check(Path(a.file).read_text(encoding="utf-8"))
+    for e in res.errors:
+        print("  ERROR  ", e)
+    for w in res.warnings:
+        print("  warning", w)
+    print("  PASS" if res.ok else "  FAIL")
+    return 0 if res.ok else 2
+
+
+def cmd_fulltext(a) -> int:
+    from leptokurtic.fulltext import add_fulltext
+
+    cat = Catalog(a.catalog)
+    jobs = [(a.card_id, a.pdf)] if a.pdf else [(f.stem, f) for f in sorted(Path(a.card_id).glob("*.pdf"))]
+    for cid, pdf in jobs:
+        try:
+            r = add_fulltext(cat, cid, pdf)
+            print(f"  {cid}: grade {r['grade']} ({r['score']:.0f}/100), coverage {r['coverage']:.0%}")
+        except Exception as e:
+            print(f"  {cid}: skipped ({e})")
+    return 0
+
+
+def cmd_oa(a) -> int:
+    from leptokurtic import openaccess
+
+    for e in openaccess.run(a.catalog, limit=a.limit):
+        print("  " + json.dumps(e))
+    return 0
+
+
+def cmd_code(a) -> int:
+    from leptokurtic import codefinder
+
+    for e in codefinder.run(a.catalog, limit=a.limit):
+        print("  " + json.dumps(e))
+    return 0
+
+
+def cmd_check_submission(a) -> int:
+    from leptokurtic.submissions import parse_issue_form, report
+
+    text, ok = report(parse_issue_form(Path(a.body_file).read_text(encoding="utf-8")), Catalog(a.catalog))
+    print(text)
+    return 0 if ok else 3
+
+
+def cmd_apply_submission(a) -> int:
+    from leptokurtic.submissions import apply, parse_issue_form
+
+    r = apply(parse_issue_form(Path(a.body_file).read_text(encoding="utf-8")), Catalog(a.catalog), a.issue, a.user)
+    print(json.dumps(r))
+    return 0
+
+
+def cmd_stats(a) -> int:
+    cat = Catalog(a.catalog)
+    grades = Counter(c.score.grade for c in cat.cards)
+    print(f"  cards: {len(cat.cards)}  rejected: {len(cat._rejected)}  grades: {dict(sorted(grades.items()))}")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="lepto", description="The Leptokurtic research catalog")
+    ap.add_argument("--catalog", default="catalog")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    d = sub.add_parser("discover")
+    d.add_argument("--source", choices=["arxiv", "openalex", "all"], default="all")
+    d.add_argument("--limit", type=int)
+    d.add_argument("--config", default="config/queries.yaml")
+    d.set_defaults(fn=cmd_discover)
+
+    i = sub.add_parser("ingest")
+    i.add_argument("file")
+    i.set_defaults(fn=cmd_ingest)
+
+    r = sub.add_parser("reviews")
+    r.add_argument("--no-details", action="store_true")
+    r.add_argument("--max-details", type=int)
+    r.set_defaults(fn=cmd_reviews)
+
+    sub.add_parser("rescore").set_defaults(fn=cmd_rescore)
+
+    b = sub.add_parser("build-site")
+    b.add_argument("--out", default="site")
+    b.add_argument("--base-url", default="https://theleptokurtic.com")
+    b.add_argument("--no-search", action="store_true", help="skip building the Pagefind search index")
+    b.add_argument("--notebooks-dir", default="notebooks", help="also write notebooks here (for Open in Colab)")
+    b.add_argument("--repo", help="owner/name on GitHub for correction links (default: $GITHUB_REPOSITORY)")
+    b.set_defaults(fn=cmd_build_site)
+
+    g = sub.add_parser("codegen", help="paper -> code: generate a strategy from a card (needs an LLM key)")
+    g.add_argument("card_id")
+    g.add_argument("--out", default="strategies/generated")
+    g.add_argument("--pdf", help="full text from a PDF you are licensed to read (gives exact rules)")
+    g.set_defaults(fn=cmd_codegen)
+
+    ft = sub.add_parser("add-fulltext", help="re-assess a card from a PDF you are licensed to read")
+    ft.add_argument("card_id", help="card id, or a folder of PDFs named <card-id>.pdf")
+    ft.add_argument("pdf", nargs="?")
+    ft.set_defaults(fn=cmd_fulltext)
+
+    oa = sub.add_parser("fulltext-oa", help="read legal open-access full texts (arXiv, OpenAlex, Unpaywall)")
+    oa.add_argument("--limit", type=int, default=25)
+    oa.set_defaults(fn=cmd_oa)
+
+    fc = sub.add_parser("find-code", help="search GitHub for repositories that cite each paper")
+    fc.add_argument("--limit", type=int, default=30)
+    fc.set_defaults(fn=cmd_code)
+
+    cs = sub.add_parser("check-submission", help="check a 'Submit facts' issue body; prints a markdown report")
+    cs.add_argument("--body-file", required=True)
+    cs.set_defaults(fn=cmd_check_submission)
+
+    ap_ = sub.add_parser("apply-submission", help="apply an approved 'Submit facts' issue to its card")
+    ap_.add_argument("--body-file", required=True)
+    ap_.add_argument("--issue", type=int, required=True)
+    ap_.add_argument("--user", required=True)
+    ap_.set_defaults(fn=cmd_apply_submission)
+
+    k = sub.add_parser("check-strategy", help="static look-ahead and sandbox checks for a strategy file")
+    k.add_argument("file")
+    k.set_defaults(fn=cmd_check)
+
+    sub.add_parser("stats").set_defaults(fn=cmd_stats)
+
+    a = ap.parse_args(argv)
+    return a.fn(a)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

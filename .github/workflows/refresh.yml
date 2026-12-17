@@ -1,0 +1,66 @@
+name: Daily refresh
+
+# Every day: discover new papers (arXiv + OpenAlex), read legal open-access full texts, search
+# GitHub for code that cites each paper, rebuild the Colab notebooks, and commit everything. Mondays (and on demand) also refresh the Oxford Capital Strategies reviews.
+# The commit triggers Cloudflare Pages, which rebuilds and publishes theleptokurtic.com.
+
+on:
+  schedule:
+    - cron: "17 9 * * *"          # daily 09:17 UTC (02:17 in Phoenix)
+  workflow_dispatch:
+    inputs:
+      reviews:
+        description: "Also refresh practitioner reviews"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LEPTO_CONTACT_EMAIL: ${{ vars.LEPTO_CONTACT_EMAIL }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      # Optional verified LLM extraction. Leave unset to run on heuristics only.
+      LEPTO_LLM_PROVIDER: ${{ vars.LEPTO_LLM_PROVIDER }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[pdf]"
+      - name: Discover new papers
+        run: lepto discover --source all
+      - name: Read open-access full texts (arXiv, OpenAlex, Unpaywall)
+        run: lepto fulltext-oa --limit 25 || echo "open-access step had errors; continuing"
+      - name: Find code on GitHub that cites each paper
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: lepto find-code --limit 30 || echo "code search had errors; continuing"
+      - name: Refresh practitioner reviews (on demand)
+        if: github.event_name == 'workflow_dispatch' && inputs.reviews
+        run: lepto reviews || echo "reviews refresh failed; keeping previous data"
+      - name: Refresh practitioner reviews on Mondays
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(date -u +%u)" = "1" ]; then lepto reviews || echo "reviews refresh failed; keeping previous data"; fi
+      - name: Rebuild notebooks (for Open in Colab)
+        run: lepto build-site --out /tmp/site --no-search --notebooks-dir notebooks --repo "$GITHUB_REPOSITORY"
+      - name: Commit changes
+        run: |
+          git config user.name "leptokurtic-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add catalog notebooks
+          git diff --cached --quiet && echo "nothing new today" && exit 0
+          git commit -m "daily refresh $(date -u +%F): $(lepto stats | tr -s ' ')"
+          git push

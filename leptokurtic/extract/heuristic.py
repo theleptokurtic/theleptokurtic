@@ -1,0 +1,149 @@
+"""Rule-based extraction of scoreable facts from a paper's text.
+
+Design rule: every value we keep carries the exact snippet it was read from, so the
+website can show "Sharpe 1.2 <- '...a Sharpe ratio of 1.2 after costs...'" and anyone can
+check it. When a fact is not stated we leave it as None: unknown is never scored as good.
+"""
+
+from __future__ import annotations
+
+import re
+from datetime import date
+
+from leptokurtic import taxonomy as tx
+from leptokurtic.schema import Evidence, Extraction, RawPaper
+from leptokurtic.triage import paper_text
+
+_YEAR = r"(?:19[5-9]\d|20[0-4]\d)"
+_SNIP = 70
+
+
+def _snippet(text: str, m: re.Match) -> str:
+    a, b = max(0, m.start() - _SNIP), min(len(text), m.end() + _SNIP)
+    return ("…" if a else "") + text[a:b].strip() + ("…" if b < len(text) else "")
+
+
+def _first(text: str, patterns: list[str]) -> Evidence:
+    for p in patterns:
+        m = re.search(p, text, flags=re.I)
+        if m:
+            return Evidence(value=True, snippet=_snippet(text, m))
+    return Evidence()
+
+
+def _tags(text: str, vocab: dict[str, list[str]]) -> list[str]:
+    return [k for k, pats in vocab.items() if any(re.search(p, text, re.I) for p in pats)]
+
+
+def extract_sharpe(text: str) -> Evidence:
+    pats = [
+        r"sharpe(?: ratio)?s?(?: of| is| was| equals| equal to| =| reaches| reaching| around| about| above| near)?\s*(?:approximately |about |roughly |~)?(-?\d+(?:\.\d+)?)",
+        r"(-?\d+(?:\.\d+)?)\s*(?:annuali[sz]ed )?sharpe",
+    ]
+    for p in pats:
+        for m in re.finditer(p, text, flags=re.I):
+            v = float(m.group(1))
+            if -3 < v < 10:                      # reject years, percentages, etc.
+                return Evidence(value=v, snippet=_snippet(text, m))
+    return Evidence()
+
+
+def extract_t_stat(text: str) -> Evidence:
+    m = re.search(r"t[- ]?stat(?:istic)?s?(?: of| =| above| exceeding)?\s*(-?\d+(?:\.\d+)?)", text, re.I)
+    if m and abs(float(m.group(1))) < 50:
+        return Evidence(value=float(m.group(1)), snippet=_snippet(text, m))
+    return Evidence()
+
+
+def extract_sample(text: str, published: date | None) -> tuple[Evidence, Evidence, Evidence]:
+    """Find the test period. Returns (start, end, years).
+
+    Strategy: scan year tokens left to right and take the first pair (y0 < y1) that sits
+    within 45 characters and is joined by a range connector, so all of these parse:
+    "from 2000 through 2021", "2015-2021", "August 2020 to December 2025",
+    "03 January 2000 until 15 December 2014", "between 01/01/2015 and 28-08-2021",
+    "(1980/01/01−2015/07/31)". Falls back to "N years / two decades / 65 months".
+    """
+    max_year = date.today().year            # data can run past v1 of a revised preprint
+    years = [(m.start(), m.end(), int(m.group(0))) for m in re.finditer(rf"(?<!\d){_YEAR}(?!\d)", text)]
+    for (s0, e0, y0), (s1, e1, y1) in zip(years, years[1:], strict=False):
+        between = text[e0:s1]
+        if s1 - e0 > 45 or not (y0 < y1 <= max_year) or y1 - y0 > 120:
+            continue
+        # allow date tails like "/01/01" or "-08" after the first year, month names / day numbers before the second
+        tail = re.sub(r"^[/.-]\d{1,2}([/.-]\d{1,2})?", "", between)
+        if re.search(r"\b(to|through|thru|until|till|and)\b|[-–−]", tail, re.I) and not re.search(r"[;:]|\bin\b", tail):
+            m = re.search(re.escape(text[s0:e1]), text)
+            snip = _snippet(text, m)
+            return (Evidence(value=y0, snippet=snip), Evidence(value=y1, snippet=snip),
+                    Evidence(value=float(y1 - y0), snippet=snip))
+    m = re.search(rf"(?:since |from )?({_YEAR})\s*(?:\)\s*)?(?:onwards|onward|to date|to (?:the )?present|-present|–present)",
+                  text, re.I)
+    if m:
+        y0, y1 = int(m.group(1)), (published.year if published else max_year)
+        if y0 < y1:
+            snip = _snippet(text, m)
+            return (Evidence(value=y0, snippet=snip), Evidence(value=y1, snippet=snip + " [end = publication year]"),
+                    Evidence(value=float(y1 - y0), snippet=snip))
+    words = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "ten": 10, "twenty": 20}
+    m = re.search(r"(\d{1,3}|one|two|three|four|five|ten|twenty)[- ](?:\+ )?(?:[a-z-]+ )?(years?|decades?|months?)\b",
+                  text, re.I)
+    if m:
+        n = int(m.group(1)) if m.group(1).isdigit() else words[m.group(1).lower()]
+        unit = m.group(2).lower()
+        yrs = n * 10 if unit.startswith("decade") else (n / 12 if unit.startswith("month") else n)
+        if 0 < yrs <= 150:
+            return Evidence(), Evidence(), Evidence(value=round(float(yrs), 2), snippet=_snippet(text, m))
+    return Evidence(), Evidence(), Evidence()
+
+
+def extract_code_url(p: RawPaper, text: str) -> Evidence:
+    m = re.search(r"https?://(?:www\.)?(?:github\.com|gitlab\.com|bitbucket\.org)/[\w./-]+", text)
+    if m:
+        return Evidence(value=m.group(0).rstrip("."), snippet=_snippet(text, m))
+    m = re.search(r"(code|replication files?)\s+(is|are)\s+(publicly |freely )?available", text, re.I)
+    if m:
+        return Evidence(value=True, snippet=_snippet(text, m))
+    return Evidence()
+
+
+def extract_instruments(text: str) -> list[str]:
+    found = []
+    for label, pat in [
+        ("S&P 500", r"s&p ?500"), ("Dow Jones", r"dow jones"), ("Nasdaq", r"nasdaq"),
+        ("E-mini S&P 500 futures", r"e-?mini"), ("VIX futures", r"vix futures"),
+        ("Commodity futures", r"commodit(y|ies) futures"), ("Sector ETFs", r"sector (etfs?|funds?)"),
+        ("GICS sectors", r"gics sectors"),
+        ("CRSP stocks", r"\bcrsp\b"), ("Russell", r"russell \d{4}"),
+    ]:
+        if re.search(pat, text, re.I):
+            found.append(label)
+    m = re.search(r"(\d{1,4})\s+(?:most liquid )?(?:u\.?s\.? )?(stocks|futures (?:contracts|markets)|etfs)", text, re.I)
+    if m:
+        found.append(m.group(0))
+    return found
+
+
+def extract(p: RawPaper) -> Extraction:
+    text = paper_text(p)
+    start, end, years = extract_sample(text, p.published)
+    sim = _first(text, tx.NON_STRATEGY["simulation_only"])
+    return Extraction(
+        families=_tags(text, tx.FAMILIES),
+        methods=_tags(text, tx.METHODS),
+        instruments=extract_instruments(text),
+        sharpe=extract_sharpe(text),
+        t_stat=extract_t_stat(text),
+        sample_start=start,
+        sample_end=end,
+        sample_years=years,
+        out_of_sample=_first(text, tx.OOS_PATTERNS),
+        walk_forward=_first(text, tx.WALK_FORWARD_PATTERNS),
+        multiple_testing=_first(text, tx.MULTIPLE_TESTING_PATTERNS),
+        transaction_costs=_first(text, tx.COST_PATTERNS),
+        capacity=_first(text, tx.CAPACITY_PATTERNS),
+        code_url=extract_code_url(p, text),
+        data_public=_first(text, tx.DATA_PUBLIC_PATTERNS),
+        simulation_only=sim,
+        text_basis="abstract",
+    )

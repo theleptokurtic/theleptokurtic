@@ -1,0 +1,108 @@
+name: "Submit facts / claim a paper"
+description: "Authors and readers with full-text access: add the key facts of a paper, each with a quote, to improve its card."
+title: "Facts: "
+labels: ["facts-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the catalog accurate. **Every number needs a quote copied word for word from the paper.**
+        A bot checks your quotes within a minute; a maintainer then reviews and approves. Approved cards get an
+        **Author-verified** or **Reader-verified** badge. Please do not paste whole pages or attach the PDF.
+  - type: input
+    id: card_id
+    attributes:
+      label: Card ID
+      description: "The last part of the paper's page address, e.g. trading-signals-in-vix-futures"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your relationship to the paper
+      options:
+        - I am an author of this paper
+        - I am a reader with access to the full text
+    validations:
+      required: true
+  - type: input
+    id: sharpe
+    attributes:
+      label: Sharpe ratio (annualised, as reported)
+      placeholder: "e.g. 0.85"
+  - type: textarea
+    id: sharpe_quote
+    attributes:
+      label: Quote supporting the Sharpe ratio
+      placeholder: "\"...the strategy earns an annualized Sharpe ratio of 0.85 after costs...\" (Table 3, p. 14)"
+  - type: input
+    id: t_stat
+    attributes:
+      label: t-statistic of the main result
+      placeholder: "e.g. 3.2"
+  - type: textarea
+    id: t_quote
+    attributes:
+      label: Quote supporting the t-statistic
+  - type: input
+    id: sample_start
+    attributes:
+      label: Test period start year
+      placeholder: "e.g. 1990"
+  - type: input
+    id: sample_end
+    attributes:
+      label: Test period end year
+      placeholder: "e.g. 2020"
+  - type: textarea
+    id: sample_quote
+    attributes:
+      label: Quote supporting the test period
+  - type: dropdown
+    id: oos
+    attributes:
+      label: Out-of-sample or walk-forward test?
+      options:
+        - Not stated
+        - Yes, a hold-out out-of-sample period
+        - Yes, walk-forward / rolling re-estimation
+        - No
+  - type: textarea
+    id: oos_quote
+    attributes:
+      label: Quote supporting the out-of-sample answer
+  - type: dropdown
+    id: costs
+    attributes:
+      label: Are transaction costs included in the results?
+      options:
+        - Not stated
+        - "Yes"
+        - "No"
+  - type: textarea
+    id: costs_quote
+    attributes:
+      label: Quote supporting the cost answer (ideally with the assumed cost, e.g. bps per trade)
+  - type: input
+    id: code_url
+    attributes:
+      label: Link to code (GitHub, GitLab, journal replication package)
+  - type: dropdown
+    id: data_public
+    attributes:
+      label: Is the data publicly available?
+      options:
+        - Not stated
+        - "Yes"
+        - "No"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (optional)
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: The quotes are copied exactly from the paper, and I have not attached or pasted the paper itself.
+          required: true

@@ -1,0 +1,66 @@
+name: Fact submissions
+
+# 1) When a "Submit facts" issue is opened or edited: check it and comment with the result.
+# 2) When a maintainer adds the label "approved": apply the facts to the card, commit, close.
+# The issue body is passed through an environment variable and parsed as data only.
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: submissions-${{ github.event.issue.number }}
+
+jobs:
+  check:
+    if: github.event.action != 'labeled' && (startsWith(github.event.issue.title, 'Facts:') || contains(github.event.issue.labels.*.name, 'facts-submission'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Check the submission
+        env:
+          BODY: ${{ github.event.issue.body }}
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          printf '%s' "$BODY" > /tmp/body.md
+          lepto check-submission --body-file /tmp/body.md > /tmp/report.md || true
+          gh issue comment "$ISSUE" --body-file /tmp/report.md
+
+  apply:
+    if: github.event.action == 'labeled' && github.event.label.name == 'approved' && (startsWith(github.event.issue.title, 'Facts:') || contains(github.event.issue.labels.*.name, 'facts-submission'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Apply, commit and close
+        env:
+          BODY: ${{ github.event.issue.body }}
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          SUBMITTER: ${{ github.event.issue.user.login }}
+          APPROVER: ${{ github.event.sender.login }}
+        run: |
+          printf '%s' "$BODY" > /tmp/body.md
+          if ! lepto apply-submission --body-file /tmp/body.md --issue "$ISSUE" --user "$SUBMITTER" > /tmp/result.json; then
+            gh issue comment "$ISSUE" --body "Could not apply: the automatic check still fails. Please see the check comment."
+            exit 1
+          fi
+          git config user.name "leptokurtic-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add catalog
+          git commit -m "facts: issue #$ISSUE by @$SUBMITTER, approved by @$APPROVER"
+          git push
+          gh issue comment "$ISSUE" --body "✅ Applied and published on the next site build. Result: \`$(cat /tmp/result.json)\`. Thank you!"
+          gh issue close "$ISSUE"

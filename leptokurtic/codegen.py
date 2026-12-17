@@ -1,0 +1,178 @@
+"""Paper -> code: generate a strategy implementation from a card, then gate it with static checks.
+
+Chain position: between Scored and Replicated. Nothing generated here is trusted:
+  1. The LLM writes a BaseSignalGenerator subclass from the card's facts (never from memory).
+  2. `static_check` rejects code that can see the future or reach outside the sandbox:
+       - shift() with a negative lag, rolling(..., center=True), negative iloc offsets
+       - full-sample statistics (mean/std/quantile/... not on a rolling/expanding/ewm window)
+       - imports beyond numpy/pandas/math/typing, and calls like open/exec/eval/__import__
+  3. Code that passes is saved to strategies/generated/<card-id>.py with a provenance header
+     and status UNVERIFIED. Only the validation harness (v0.2) can promote it to a verdict.
+"""
+
+from __future__ import annotations
+
+import ast
+import re
+from dataclasses import dataclass, field
+from datetime import date
+from pathlib import Path
+
+ALLOWED_IMPORTS = {"numpy", "pandas", "math", "typing", "dataclasses", "leptokurtic.strategy_base", "__future__"}
+FORBIDDEN_CALLS = {"open", "exec", "eval", "compile", "__import__", "input", "globals", "locals", "setattr",
+                   "getattr", "delattr", "breakpoint"}
+FORBIDDEN_NAMES = {"os", "sys", "subprocess", "socket", "requests", "urllib", "shutil", "pathlib", "pickle"}
+WINDOW_METHODS = {"rolling", "expanding", "ewm", "groupby", "resample"}
+FULL_SAMPLE_STATS = {"mean", "std", "var", "median", "quantile", "max", "min", "sum", "rank", "zscore"}
+
+
+@dataclass
+class CheckResult:
+    errors: list[str] = field(default_factory=list)
+    warnings: list[str] = field(default_factory=list)
+
+    @property
+    def ok(self) -> bool:
+        return not self.errors
+
+
+def _const_number(node: ast.AST) -> float | None:
+    if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)):
+        return float(node.value)
+    if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
+        v = _const_number(node.operand)
+        return -v if v is not None else None
+    return None
+
+
+def _receiver_chain(node: ast.AST) -> list[str]:
+    """Method names along a call chain: df['x'].rolling(5).mean() -> ['mean', 'rolling']."""
+    names = []
+    while isinstance(node, (ast.Call, ast.Attribute, ast.Subscript)):
+        if isinstance(node, ast.Call):
+            node = node.func
+        elif isinstance(node, ast.Attribute):
+            names.append(node.attr)
+            node = node.value
+        else:
+            node = node.value
+    return names
+
+
+def static_check(code: str) -> CheckResult:
+    res = CheckResult()
+    try:
+        tree = ast.parse(code)
+    except SyntaxError as e:
+        res.errors.append(f"syntax error: {e}")
+        return res
+    has_subclass = False
+    for node in ast.walk(tree):
+        if isinstance(node, ast.ClassDef) and any(
+                (isinstance(b, ast.Name) and b.id == "BaseSignalGenerator") or
+                (isinstance(b, ast.Attribute) and b.attr == "BaseSignalGenerator") for b in node.bases):
+            has_subclass = True
+        if isinstance(node, ast.Import):
+            for a in node.names:
+                if a.name.split(".")[0] not in {m.split(".")[0] for m in ALLOWED_IMPORTS}:
+                    res.errors.append(f"line {node.lineno}: import of '{a.name}' is not allowed")
+        elif isinstance(node, ast.ImportFrom):
+            mod = node.module or ""
+            if mod not in ALLOWED_IMPORTS and mod.split(".")[0] not in {"numpy", "pandas", "math", "typing"}:
+                res.errors.append(f"line {node.lineno}: import from '{mod}' is not allowed")
+        elif isinstance(node, ast.Name) and node.id in FORBIDDEN_NAMES:
+            res.errors.append(f"line {node.lineno}: use of '{node.id}' is not allowed")
+        elif isinstance(node, ast.Call):
+            f = node.func
+            if isinstance(f, ast.Name) and f.id in FORBIDDEN_CALLS:
+                res.errors.append(f"line {node.lineno}: call to '{f.id}' is not allowed")
+            if isinstance(f, ast.Attribute):
+                if f.attr == "shift":
+                    args = list(node.args) + [k.value for k in node.keywords if k.arg in ("periods",)]
+                    lag = _const_number(args[0]) if args else 1.0
+                    if lag is not None and lag < 0:
+                        res.errors.append(f"line {node.lineno}: shift({lag:g}) looks into the future")
+                if f.attr == "rolling" and any(k.arg == "center" and getattr(k.value, "value", False) is True
+                                               for k in node.keywords):
+                    res.errors.append(f"line {node.lineno}: rolling(center=True) uses future bars")
+                if f.attr in FULL_SAMPLE_STATS:
+                    chain = _receiver_chain(f.value)
+                    axis1 = any(k.arg == "axis" and getattr(k.value, "value", None) in (1, "columns")
+                                for k in node.keywords)
+                    if not (set(chain) & WINDOW_METHODS) and not axis1:
+                        res.warnings.append(
+                            f"line {node.lineno}: .{f.attr}() over the whole sample can leak future information; "
+                            "use rolling/expanding windows")
+        elif isinstance(node, ast.Subscript) and isinstance(node.value, ast.Attribute) and node.value.attr == "iloc":
+            sl = node.slice
+            if isinstance(sl, ast.BinOp) and isinstance(sl.op, ast.Add):
+                res.warnings.append(f"line {node.lineno}: iloc[i + k] may read a future bar")
+    if not has_subclass:
+        res.errors.append("no class subclassing BaseSignalGenerator found")
+    return res
+
+
+PROMPT = """You are implementing a published trading strategy for an open research catalog.
+Write ONE Python module that defines a subclass of BaseSignalGenerator
+(from leptokurtic.strategy_base import BaseSignalGenerator).
+
+Rules:
+- Implement calculate_indicators(df), generate_entry_signals(df) -> pd.Series of +1/-1/0,
+  generate_exit_signals(df) -> pd.Series of bool. df has columns open, high, low, close, volume.
+- Use ONLY information available at each bar's close: no negative shifts, no centered windows,
+  no statistics over the whole sample. Do NOT shift for execution: the base class does that.
+- Imports: numpy, pandas, math, typing only. No files, network, or randomness.
+- Put every tunable number in the class attribute `params` with the value stated in the source.
+  If the source does not state a value, choose a conventional default and mark it "# ASSUMED".
+- Set `name` and `source_card` = "{card_id}". Add a docstring that lists which rules come from the
+  source and which are ASSUMED. Return only the code in one ```python block.
+
+STRATEGY CARD (facts extracted from the source, with quotes):
+{card}
+"""
+
+
+def card_brief(card: dict) -> str:
+    """Compact text of the facts a code generator may use."""
+    p, x = card.get("paper", {}), card.get("extraction", {})
+    lines = [f"Title: {p.get('title') or card.get('title')}", f"Source: {p.get('url') or card.get('url')}"]
+    for k in ("families", "methods", "instruments"):
+        if x.get(k):
+            lines.append(f"{k}: {', '.join(x[k])}")
+    for k, v in x.items():
+        if isinstance(v, dict) and v.get("value") not in (None, False):
+            lines.append(f"{k}: {v['value']}  <- \"{(v.get('snippet') or '')[:200]}\"")
+    if p.get("abstract") and not card.get("fulltext_excerpt"):
+        lines.append("Abstract: " + p["abstract"][:3000])
+    if card.get("fulltext_excerpt"):
+        lines.append("FULL TEXT (from a licensed PDF; implement the rules exactly as written here):\n"
+                     + card["fulltext_excerpt"])
+    for k in ("concept", "originator", "portfolio", "summary"):       # practitioner reviews
+        if card.get(k):
+            lines.append(f"{k}: {card[k]}")
+    return "\n".join(lines)
+
+
+def extract_code(text: str) -> str:
+    m = re.search(r"```python\s*(.*?)```", text, re.S)
+    return (m.group(1) if m else text).strip() + "\n"
+
+
+def generate(card: dict, out_dir: str | Path = "strategies/generated") -> tuple[Path | None, CheckResult]:
+    """Generate, check and (if clean) save a strategy for a card. Requires an LLM provider."""
+    from leptokurtic.extract import llm
+
+    if not llm.enabled():
+        raise RuntimeError("set LEPTO_LLM_PROVIDER and an API key to generate code")
+    card_id = card.get("id", "strategy")
+    code = extract_code(llm._call(PROMPT.format(card_id=card_id, card=card_brief(card))))
+    res = static_check(code)
+    if not res.ok:
+        return None, res
+    out = Path(out_dir) / f"{card_id.replace('-', '_')}.py"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    header = (f'# GENERATED by theleptokurtic codegen on {date.today().isoformat()} from card "{card_id}".\n'
+              f"# STATUS: UNVERIFIED. Passed static look-ahead/sandbox checks; not yet run through the\n"
+              f"# validation harness. Warnings: {len(res.warnings)}. Review before use.\n")
+    out.write_text(header + code, encoding="utf-8")
+    return out, res

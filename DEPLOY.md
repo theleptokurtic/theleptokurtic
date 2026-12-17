@@ -77,6 +77,12 @@ About 20 minutes, all in a web browser. You need a GitHub account and your Cloud
 
 Nothing in the ladder stores or publishes PDFs or full text: cards keep facts and short quotes only. The Paper → Python notebook runs entirely in each reader's own Colab session.
 
+## Troubleshooting Cloudflare
+
+- **The site shows "Hello world".** Cloudflare is serving its starter Worker because no build has succeeded yet. Check the newest row in the Worker's **Deployments** tab.
+- **Pushes don't start a build.** On GitHub, go to **Settings → Applications → Cloudflare Workers and Pages → Configure** and make sure `theleptokurtic` is among the allowed repositories. In Cloudflare, the Worker's **Settings → Builds** must not say "disconnected from your Git account".
+- **Worker settings:** build command `bash cloudflare-build.sh`, deploy command `npx wrangler deploy`, root directory `/`. `wrangler.jsonc` tells the Worker to serve the built `./site` folder.
+
 ## Alternative: GitHub Pages instead of Cloudflare Pages
 
 Set the repository variable `DEPLOY_TARGET` = `github-pages`, then **Settings → Pages → Source: GitHub Actions**. Point DNS at GitHub following GitHub's guide "Managing a custom domain for your GitHub Pages site". In Cloudflare, set those records to "DNS only" (grey cloud).

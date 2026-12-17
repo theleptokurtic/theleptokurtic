@@ -37,10 +37,13 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 120
 target-version = "py310"
-extend-exclude = ["*.ipynb", "site", "notebooks"]
+extend-exclude = ["*.ipynb"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["leptokurtic"]
 
 [tool.ruff.lint.per-file-ignores]
 # regex vocabularies, prompts and fixture builders read better unwrapped

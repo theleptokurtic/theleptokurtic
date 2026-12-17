@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Full text wanted · {{ site_name }}{% endblock %}
+{% block description %}Papers whose cards are built from the abstract only, ranked by how much the full text would help. Authors and readers can add the missing facts.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Help wanted · {{ wanted|length }} papers</p>
+  <h1>Full text wanted</h1>
+  <p class="lede">These cards were built from the <strong>abstract only</strong>, so their grades are provisional. Facts such as the test period, the out-of-sample design and the cost assumptions usually sit in the body of the paper. If you wrote one of these papers, or you can read it through a library, you can fill the gaps in a few minutes.</p>
+</section>
+
+<div class="prose" data-pagefind-body><span data-pagefind-filter="type:Guide"></span>
+<div class="steps3">
+  <div class="step3"><span class="n">1</span><h3>Every day, automatically</h3><p>Our daily job looks for a free, legal copy (arXiv, OpenAlex, Unpaywall) and reads it. It also searches GitHub for code that cites the paper.</p></div>
+  <div class="step3"><span class="n">2</span><h3>Authors and readers</h3><p>Press <b>Submit facts</b>. Type each number with the sentence it comes from. A bot checks that every number appears in its quote; a maintainer approves it.</p></div>
+  <div class="step3"><span class="n">3</span><h3>Your own copy</h3><p>Use <a href="paper-to-python.html">Paper → Python</a> in your own Colab. Your PDF stays with you. Only the facts you choose to submit come back here.</p></div>
+</div>
+<p class="muted small">Priority = missing facts (up to 50) + citations ÷ 4 (up to 50) + 10 if the paper reports a Sharpe ratio or t-statistic + 5 if we recognised the strategy family. Papers with full text or verified facts drop off this list.</p>
+</div>
+
+{% if wanted %}
+<table class="wanted">
+  <thead><tr><th scope="col">Priority</th><th scope="col">Paper</th><th scope="col" class="hide-sm">Grade now</th><th scope="col" class="hide-sm">Cited by</th><th scope="col">Help</th></tr></thead>
+  <tbody>
+  {% for w in wanted %}
+  <tr>
+    <td class="num"><span class="prio">{{ w.priority|round|int }}</span></td>
+    <td><a href="paper/{{ w.id }}.html"><b>{{ w.title }}</b></a><br><span class="muted small">{{ w.authors[:3]|join(', ') }}{% if w.authors|length > 3 %} et al.{% endif %}{% if w.year %} · {{ w.year }}{% endif %} · {{ w.venue }}{% if w.oa_checked %} · no free copy found{% endif %}</span></td>
+    <td class="num hide-sm"><span class="grade grade-{{ w.grade }} grade-prov" role="img" aria-label="Credibility grade {{ w.grade }}, provisional"><span class="g" aria-hidden="true">{{ w.grade }}</span><span class="n" aria-hidden="true">{{ w.score|round|int }}</span></span></td>
+    <td class="num hide-sm">{{ w.cited_by if w.cited_by is not none else '–' }}</td>
+    <td><div class="acts">
+      <a href="{{ repo_url }}/issues/new?template=submit-facts.yml&amp;title=Facts:%20{{ w.id }}&amp;card_id={{ w.id }}" rel="noopener">✍️ Submit facts</a>
+      <a href="{{ w.url }}" rel="noopener">📄 Find the paper</a>
+    </div></td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="callout"><span class="callout-icon" aria-hidden="true">🎉</span><span>Every card has its full text or verified facts.</span></p>
+{% endif %}
+
+<details class="prose" style="margin-top:28px"><summary><b>For maintainers with library access</b></summary>
+<p>Save PDFs you are licensed to read as <code>inbox/&lt;card-id&gt;.pdf</code> and run <code>lepto add-fulltext inbox/</code>. Facts and short quotes are kept; the PDFs and their text are never stored or published (<code>inbox/</code> is git-ignored). Library licences do not allow bulk automatic downloading, so add papers one at a time, starting from the top of this list.</p>
+</details>
+{% endblock %}

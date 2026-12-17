@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Glossary: {{ L }} · {{ entries|length }} quant &amp; hedge fund terms{% if topic %} by topic{% endif %} · {{ site_name }}{% endblock %}
+{% block description %}Quant trading and hedge fund terms {% if topic %}about {{ L|lower }}{% else %}starting with {{ L }}{% endif %}: {{ entries[:6]|map(attribute='term')|join(', ') }} and more.{% endblock %}
+{% block content %}
+<div class="gl-top">
+  <p class="crumbs" data-pagefind-ignore><a href="index.html">Glossary</a> / {{ L }}</p>
+  <div class="gl-search gl-search-sm" role="search">
+    <label class="sr" for="gq">Search the glossary by term name</label>
+    <input id="gq" type="search" autocomplete="off" spellcheck="false" placeholder="Search all {{ total }} terms…"
+           aria-controls="gl-results" aria-expanded="false" aria-autocomplete="list" role="combobox">
+    <label class="gl-deep"><input type="checkbox" id="gdeep"> definitions too</label>
+    <ul id="gl-results" class="gl-results" role="listbox" hidden></ul>
+  </div>
+</div>
+<nav class="az az-sticky" aria-label="Browse by letter" data-pagefind-ignore>
+  {% for X in letters %}{% if counts.get(X) %}<a href="{{ X|letterfile }}" {% if X == L and not topic %}aria-current="page"{% endif %}>{{ X }}</a>{% else %}<span aria-hidden="true">{{ X }}</span>{% endif %}{% endfor %}
+</nav>
+<header class="gl-head">
+  {% if topic %}<h1><span class="gl-bigL cat-bg-{{ topic }}" aria-hidden="true">{{ L[:1] }}</span> {{ L }} <span class="muted">· {{ entries|length }} terms</span></h1>
+  {% else %}<h1><span class="gl-bigL">{{ L }}</span> {{ entries|length }} terms</h1>{% endif %}
+  <div class="gl-actions">
+    <label class="gl-filter"><span class="sr">Filter terms on this page</span>
+      <input id="gfilter" type="search" placeholder="Filter this page…" autocomplete="off"></label>
+    <button type="button" class="btn btn-line" id="gexpand" aria-pressed="false">Expand all</button>
+  </div>
+</header>
+{% if not topic %}
+<div class="gl-cats" role="group" aria-label="Show only one category">
+  <button type="button" class="gl-cat on" data-cat="">All</button>
+  {% for k, v in categories.items() %}{% set n = entries|selectattr('cat', 'equalto', k)|list|length %}{% if n %}<button type="button" class="gl-cat cat-{{ k }}" data-cat="{{ k }}">{{ v }} <span>{{ n }}</span></button>{% endif %}{% endfor %}
+</div>
+{% endif %}
+<div class="gl-layout">
+  <nav class="gl-toc" aria-label="Terms starting with {{ L }}" data-pagefind-ignore>
+    <ol>{% for e in entries %}<li><a href="#{{ e.slug }}">{{ e.term }}</a></li>{% endfor %}</ol>
+  </nav>
+  <div class="gl-list" data-pagefind-body>
+    <span data-pagefind-filter="type:Glossary"></span>
+    {% for e in entries %}
+    <details class="gl-entry" id="{{ e.slug }}" data-term="{{ e.term|lower }}" data-cat="{{ e.cat }}">
+      <summary><span class="gl-tag cat-{{ e.cat }}">{{ categories[e.cat] }}</span><h2>{{ e.term }}</h2><span class="gl-prev">{{ e.preview }}</span><span class="gl-plus" aria-hidden="true">+</span></summary>
+      <div class="gl-def">{{ e.html|safe }}</div>
+      <p class="gl-tools" data-pagefind-ignore>
+        <button type="button" class="gl-copy" data-link="{{ e.letter|letterfile }}#{{ e.slug }}">🔗 Copy link</button>
+        {% if topic %}<a href="{{ e.letter|letterfile }}#{{ e.slug }}">Open in A–Z</a>{% else %}<a href="topic-{{ e.cat }}.html#{{ e.slug }}">More {{ categories[e.cat]|lower }} terms</a>{% endif %}
+        {% if e.see %}<span class="muted">See also:</span> {% for s in e.see %}<a href="{{ by_slug[s].letter|letterfile }}#{{ s }}">{{ by_slug[s].term }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}
+      </p>
+    </details>
+    {% endfor %}
+    <p class="gl-credit">{{ g.title }} · Revision {{ g.revision }} · compiled by {{ g.author }} ({{ g.date }}).</p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+{% if has_math %}
+<link rel="stylesheet" href="{{ root }}static/katex/katex.min.css">
+<script src="{{ root }}static/katex/katex.min.js" defer></script>
+<script src="{{ root }}static/katex/auto-render.min.js" defer></script>
+{% endif %}
+<script src="{{ root }}static/glossary.js" defer></script>
+{% endblock %}

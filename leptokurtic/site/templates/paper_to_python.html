@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Paper → Python · {{ site_name }}{% endblock %}
+{% block description %}Turn a trading paper you can read into a tested Python strategy in your own Google Colab. Your PDF never leaves your session.{% endblock %}
+{% block band %}
+<section class="hero-band">
+  <div class="wrap"><div class="hero">
+    <p class="kicker">Bring your own paper</p>
+    <h1>Paper → Python</h1>
+    <p class="lede">Have a trading paper you can read: your own, open access, or from your library? Open our notebook in Google Colab, upload the PDF, and in a few minutes you have its key facts with quotes, a credibility grade, Python code checked for look-ahead bias, and a backtest after costs.</p>
+    <p class="hero-ctas">
+      <a class="btn btn-primary" href="{{ p2p_colab }}" rel="noopener">▶ Open in Google Colab</a>
+      <a class="btn btn-ghost" href="notebooks/paper_to_python.ipynb" download>⬇ Download .ipynb</a>
+    </p>
+  </div></div>
+</section>
+{% endblock %}
+{% block content %}
+
+<div class="prose" data-pagefind-body><span data-pagefind-filter="type:Guide"></span>
+<p class="privacy"><b>🔒 Your PDF is never uploaded to us.</b> It goes only into <em>your</em> Colab session, which Google runs under your account and deletes when you close it. The Leptokurtic has no server that receives papers. If you choose to add your own AI key (optional), the paper's text goes to that provider under your account, exactly as if you used it yourself.</p>
+
+<h2>How it works</h2>
+<div class="steps3">
+  <div class="step3"><span class="n">1</span><h3>Upload</h3><p>Run the first cells. Colab asks you to pick the PDF from your computer.</p></div>
+  <div class="step3"><span class="n">2</span><h3>Read</h3><p>The notebook reads the full text and finds the Sharpe ratio, t-statistic, test period, out-of-sample design, costs and code link, each with the sentence it came from. Then it grades the paper with the same <a href="methodology.html">rubric</a> as the catalog.</p></div>
+  <div class="step3"><span class="n">3</span><h3>Code</h3><p><b>With your AI key:</b> an implementation of the paper's own rules. <b>Without one:</b> a clean starter strategy from the same family, with the parts to change marked <code>#&nbsp;STARTER</code>. Both must pass our automatic look-ahead and safety checks.</p></div>
+  <div class="step3"><span class="n">4</span><h3>Test</h3><p>Backtest on free daily data after costs, a truncation test that proves no future data leaks in, and an in-sample vs out-of-sample comparison.</p></div>
+</div>
+
+<h2>What goes where</h2>
+<table class="flowtbl">
+<thead><tr><th scope="col">Item</th><th scope="col">Where it goes</th></tr></thead>
+<tbody>
+<tr><td>Your PDF and its text</td><td>Only your own Colab session. Deleted when the session ends.</td></tr>
+<tr><td>Your AI key (optional)</td><td>Typed into a hidden prompt in your session; never saved in the notebook.</td></tr>
+<tr><td>The code and backtest</td><td>Your session. Save them to your Google Drive or download them.</td></tr>
+<tr><td>Facts you decide to share</td><td>Only if you press the link in the last cell: it opens a pre-filled <a href="{{ repo_url }}/issues/new?template=submit-facts.yml" rel="noopener">Submit facts</a> form on GitHub, which you review before sending. Numbers and short quotes only, never the paper.</td></tr>
+</tbody></table>
+
+<h2>Good to know</h2>
+<ul>
+  <li><b>Only use papers you are allowed to read.</b> Reading a paper you have access to, for your own research, is ordinary use. Don't share the PDF itself.</li>
+  <li><b>Scanned PDFs</b> (images of pages) have no text layer; the notebook will find few facts. Use the publisher's PDF where you can.</li>
+  <li><b>Automatic extraction misses things.</b> Always check the quotes. A fact the notebook missed is "not found", not "not in the paper".</li>
+  <li><b>A backtest is not a forecast.</b> Free data has survivorship bias and no delisted stocks. Read <a href="start.html">Start here</a> before trusting any result.</li>
+</ul>
+
+<h2>Run it locally instead</h2>
+<pre class="code"><code>pip install "theleptokurtic[pdf,data] @ git+{{ repo_url }}"
+lepto codegen &lt;card-id&gt; --pdf my_paper.pdf    # with an LLM key set: LEPTO_LLM_PROVIDER, ANTHROPIC_API_KEY</code></pre>
+</div>
+{% endblock %}

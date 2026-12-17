@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% from "_macros.html" import term, fam_chip, code_box with context %}
+{% set p = c.paper %}{% set x = c.extraction %}{% set s = c.score %}{% set t = c.triage %}
+{% block title %}{{ p.title }} · {{ site_name }}{% endblock %}
+{% block description %}Credibility {{ s.grade }} ({{ s.total|round|int }}/100). {{ c.plain[0][:150] }}{% endblock %}
+{% block content %}
+<p class="crumbs" data-pagefind-ignore><a href="../index.html">Research</a> / paper</p>
+<article class="card-detail" data-pagefind-body>
+  <span data-pagefind-filter="type:Research paper"></span><span data-pagefind-filter="credibility grade:{{ s.grade }}"></span>
+  {% for f in x.families %}<span data-pagefind-filter="family:{{ f|family }}"></span>{% endfor %}
+  {% for a in t.asset_classes if a in ['equities','etfs','futures'] %}<span data-pagefind-filter="asset:{{ a|asset }}"></span>{% endfor %}
+  <span data-pagefind-sort="score:{{ '%05.1f'|format(s.total) }}"></span>
+  <span data-pagefind-meta="grade:Credibility {{ s.grade }} · {{ s.total|round|int }}/100{% if s.coverage < 0.5 %} (provisional){% endif %}"></span>
+
+  <header class="cd-head">
+    <div>
+      <h1>{{ p.title }}</h1>
+      <p class="cd-meta">{{ p.authors|join(', ') }}{% if p.published %} · {{ p.published[:4] }}{% endif %} ·
+        {% if p.venue %}{{ p.venue }}{% elif p.source == 'arxiv' %}arXiv {{ p.source_id }}{% endif %}{% if p.journal_ref %} · published: {{ p.journal_ref }}{% endif %}</p>
+      {% set v = c.verification or {} %}
+      {% if v.status or c.fulltext %}<p class="badges">
+        {% if v.status %}<span class="vbadge vbadge-{{ v.status.split('-')[0] }}" title="Facts confirmed with quotes in issue #{{ v.issue }} on {{ v.date }}">✔ {{ v.status|replace('-', ' ')|capitalize }}</span>{% endif %}
+        {% if c.fulltext %}<span class="vbadge vbadge-full" title="{{ c.fulltext.source }}">📄 Full text read</span>{% endif %}
+      </p>{% endif %}
+      <p class="cd-links"><a href="{{ p.url }}" rel="noopener">Read the paper</a>{% if p.pdf_url %} · <a href="{{ p.pdf_url }}" rel="noopener">PDF</a>{% endif %} · <a href="#code-{{ c.id }}">Get the code ↓</a></p>
+    </div>
+    <div class="grade grade-{{ s.grade }} grade-lg{% if s.coverage < 0.5 %} grade-prov{% endif %}" role="img"
+         aria-label="Credibility grade {{ s.grade }}, {{ s.total|round|int }} out of 100{% if s.coverage < 0.5 %}, provisional{% endif %}">
+      <span class="g" aria-hidden="true">{{ s.grade }}</span><span class="n" aria-hidden="true">{{ s.total|round|int }}/100</span>
+    </div>
+  </header>
+
+  <ol class="mini-chain" aria-label="Progress through the research chain" data-pagefind-ignore>
+    {% for st in stages %}<li class="{% if stages.index(st) <= stages.index(c.stage) %}done{% endif %}" title="{{ stage_help[st] }}">{{ stage_labels[st] }}</li>{% endfor %}
+  </ol>
+
+  <section class="plain" aria-labelledby="plain-h">
+    <h2 id="plain-h">💡 What this means, in plain English</h2>
+    {% for line in c.plain %}<p>{{ line }}</p>{% endfor %}
+  </section>
+
+  {% if s.flags %}<p class="flags">{% for f in s.flags %}<span class="flag">{% if f == 'abstract_only' %}Scored from the abstract only{% elif f == 'low_coverage' %}Only {{ (s.coverage*100)|round|int }}% of the checklist could be verified{% elif f == 'scope_review' %}Market or asset class needs a human check{% else %}{{ f }}{% endif %}</span>{% endfor %}</p>{% endif %}
+
+  <div class="cd-grid">
+    <section class="panel" aria-labelledby="card-h">
+      <h2 id="card-h">Strategy card</h2>
+      {% if x.summary %}<p class="summary">{{ x.summary }} <span class="tag">summary by an LLM; facts below are quoted</span></p>{% endif %}
+      <dl class="facts">
+        <dt>Signal family</dt><dd>{% for f in x.families %}{{ fam_chip(f) }}{% else %}<span class="unk">not identified</span>{% endfor %}</dd>
+        <dt>Method</dt><dd>{% for m in x.methods %}<span class="chip chip-m">{{ m|method }}</span>{% else %}<span class="unk">not stated</span>{% endfor %}</dd>
+        <dt>Assets</dt><dd>{% for a in t.asset_classes %}<span class="chip chip-a">{{ a|asset }}</span>{% else %}<span class="unk">not stated</span>{% endfor %} <span class="muted">· region: {{ t.region|replace('_',' ') }}</span></dd>
+        {% if x.instruments %}<dt>Instruments</dt><dd>{{ x.instruments|join(' · ') }}</dd>{% endif %}
+        {% for key, label, gk in [('sharpe','Sharpe ratio','sharpe'),('t_stat','t-statistic','t_stat'),('sample_years','Years of data',None),('out_of_sample','Out-of-sample test','out_of_sample'),('walk_forward','Walk-forward test','walk_forward'),('multiple_testing','Multiple-testing control','multiple_testing'),('transaction_costs','Trading costs included','transaction_costs'),('capacity','Capacity / liquidity',None),('code_url','Authors\' code',None),('data_public','Public data',None)] %}
+          {% set ev = x[key] %}
+          <dt>{% if gk %}{{ term(gk, label, '../') }}{% else %}{{ label }}{% endif %}</dt>
+          <dd>{% if ev.value is none or ev.value == false %}<span class="unk">not stated</span>{% else %}
+            <strong class="val">{% if ev.value == true %}yes{% elif key == 'code_url' %}<a href="{{ ev.value }}" rel="noopener">{{ ev.value }}</a>{% else %}{{ ev.value }}{% endif %}</strong>
+            {% if key == 'sample_years' and x.sample_start.value %}<span class="muted">({{ x.sample_start.value }}–{{ x.sample_end.value }})</span>{% endif %}
+            {% if ev.snippet %}<q class="ev" title="read by: {{ ev.method }}">{{ ev.snippet }}</q>{% endif %}
+          {% endif %}</dd>
+        {% endfor %}
+      </dl>
+    </section>
+
+    <section class="panel" aria-labelledby="score-h">
+      <h2 id="score-h">{{ term('credibility', 'Credibility score', '../') }} · {{ s.total }}/100</h2>
+      <table class="rubric">
+        <caption class="sr">Score components</caption>
+        <tbody>
+        {% for comp in s.components %}
+          <tr><th scope="row">{{ comp.name }}</th>
+            <td class="bar" aria-hidden="true"><span style="--w: {{ (comp.points / comp.max_points * 100) if comp.max_points else 0 }}%"></span></td>
+            <td class="pts">{{ comp.points|round|int }}/{{ comp.max_points|int }}</td></tr>
+          <tr class="why"><td colspan="3">{{ comp.reason }}</td></tr>
+        {% endfor %}
+        {% for pen in s.penalties %}
+          <tr class="pen"><th scope="row">⚠ {{ pen.name }}</th><td></td><td class="pts">{{ pen.points|int }}</td></tr>
+          <tr class="why"><td colspan="3">{{ pen.reason }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="muted small">Missing facts score zero. A low score often means "not shown in what we read", not "wrong". See the <a href="../methodology.html">methodology</a>.</p>
+      <h2>Replication</h2>
+      {% if c.replication and c.replication.verdict %}<p class="verdict verdict-{{ c.replication.verdict }}">{{ c.replication.verdict }}</p>
+      {% else %}<p class="muted">Not yet replicated. Entries go through the validation harness ({{ term('walk_forward', 'walk-forward', '../') }}, Monte Carlo, {{ term('pbo', 'PBO', '../') }}) in order of score and data availability.</p>{% endif %}
+      <h2>Why it's in the catalog</h2>
+      <ul class="reasons">{% for r in t.reasons %}<li>{{ r }}</li>{% endfor %}</ul>
+    </section>
+  </div>
+
+  {{ code_box(c, '../', 'paper') }}
+
+  {% set v = c.verification or {} %}
+  <section class="improve" aria-labelledby="improve-h" data-pagefind-ignore>
+    <h2 id="improve-h">Help improve this card</h2>
+    <p class="muted">
+      {% if c.fulltext %}Facts were read from the full text ({{ c.fulltext.source }}, {{ c.fulltext.added }}).
+      {% elif v.status %}Facts were confirmed by the paper's {{ v.status.split('-')[0] }} (issue #{{ v.issue }}).
+      {% else %}This card is built from the <strong>abstract only</strong>, so many facts are still unknown.
+      {% if v.oa_checked_none %}We found no free legal copy of the full text.{% endif %}{% endif %}
+    </p>
+    <div class="improve-grid">
+      <a class="btn btn-soft" href="{{ repo_url }}/issues/new?template=submit-facts.yml&amp;title=Facts:%20{{ c.id }}&amp;card_id={{ c.id }}" rel="noopener">✍️ Submit facts (authors &amp; readers)</a>
+      <a class="btn btn-line" href="../paper-to-python.html">🐍 Turn your copy into Python</a>
+    </div>
+    {% set cands = v.code_candidates or [] %}
+    {% if cands %}<h3>Code found on GitHub</h3><ul class="code-cands">
+      {% for h in cands %}<li><a href="{{ h.url }}" rel="noopener nofollow">{{ h.url.split('github.com/')[-1] }}</a>
+        <span class="tag {{ 'tag-ok' if h.match == 'strong' else 'tag-warn' }}">{{ 'cites this paper' if h.match == 'strong' else 'possible match, unconfirmed' }}</span>
+        <span class="muted small">★ {{ h.stars }}</span></li>{% endfor %}</ul>
+    {% elif v.code_checked %}<p class="muted small">Searched GitHub for code on {{ v.code_checked }}: nothing cites this paper yet.</p>{% endif %}
+  </section>
+
+  {% if p.abstract %}
+  <section class="abstract"><h2>Abstract <span class="muted">(arXiv metadata, CC0)</span></h2><p>{{ p.abstract }}</p></section>
+  {% endif %}
+  <p class="muted small">First seen {{ c.first_seen }} · updated {{ c.last_updated }} · spotted a mistake? <a href="{{ repo_url }}/issues/new?title=Correction:%20{{ c.id }}">File a correction</a>.</p>
+</article>
+{% endblock %}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{% block title %}{{ site_name }}: quant research, stress-tested{% endblock %}</title>
+<meta name="claude:search" content="The Leptokurtic: an open research catalog of quantitative trading papers and practitioner strategy reviews for US equities, ETFs and futures. Visitors search and filter papers, read plain-English credibility grades with quoted evidence, and copy or download starter Python notebooks. Colourful, beginner-friendly research library, similar to a strategy database or paper index.">
+<meta name="description" content="{% block description %}An open, beginner-friendly catalog of quantitative trading research on US equities, ETFs and futures. Every paper scored for credibility, with runnable Python notebooks.{% endblock %}">
+<link rel="icon" href="{{ root }}static/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ root }}static/style.css">
+</head>
+<body class="page-{{ page }}">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lk-grad" x1="0" x2="1"><stop offset="0" stop-color="#6366f1"/><stop offset=".5" stop-color="#e8553e"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs></svg>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="{{ root }}index.html" aria-label="{{ site_name }} home">
+      <svg class="brand-mark" viewBox="0 0 64 32" aria-hidden="true">
+        <path class="normal" d="M2 30 C 18 30, 22 4, 32 4 S 46 30, 62 30" />
+        <path class="lepto" d="M2 28 C 14 27, 24 22, 28 8 Q 32 -2 36 8 C 40 22, 50 27, 62 28" />
+      </svg>
+      <span class="brand-name"><span class="brand-the">The</span> Leptokurtic</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ root }}start.html" class="{% if page != 'start' %}nav-start{% endif %}" {% if page == 'start' %}aria-current="page"{% endif %}>New? Start here</a>
+      <a href="{{ root }}index.html" {% if page == 'index' %}aria-current="page"{% endif %}>Research</a>
+      <a href="{{ root }}reviews.html" {% if page == 'reviews' %}aria-current="page"{% endif %}>Practitioner reviews</a>
+      <a href="{{ root }}paper-to-python.html" {% if page == 'p2p' %}aria-current="page"{% endif %}>Paper → Python</a>
+      <a href="{{ root }}glossary/index.html" {% if page == 'glossary' %}aria-current="page"{% endif %}>Glossary</a>
+      <a href="{{ root }}methodology.html" {% if page == 'methodology' %}aria-current="page"{% endif %}>Methodology</a>
+      <a href="{{ root }}about.html" {% if page == 'about' %}aria-current="page"{% endif %}>About</a>
+    </nav>
+  </div>
+</header>
+{% block band %}{% endblock %}
+<main id="main" class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>{{ site_name }}</strong> · open research catalog · v{{ version }} · rubric v{{ rubric_version }} · updated {{ built }}</p>
+    <p class="fine">Educational research summaries and scores, not investment advice. Backtested and hypothetical results do not represent actual trading and are designed with hindsight. Code MIT-licensed; catalog data CC BY 4.0; third-party content belongs to its owners and is linked, not copied.
+    <a href="{{ root }}fulltext-wanted.html">Full text wanted</a> · <a href="{{ root }}catalog.json">catalog.json</a> · <a href="{{ root }}reviews.json">reviews.json</a> · <a href="{{ repo_url }}">GitHub</a></p>
+  </div>
+</footer>
+<script src="{{ root }}static/site.js" defer></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

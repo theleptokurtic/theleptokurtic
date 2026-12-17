@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% from "_macros.html" import term, fam_chip, code_box with context %}
+{% block title %}{{ r.title }}{% if r.test %} ({{ r.test }}){% endif %} · practitioner review · {{ site_name }}{% endblock %}
+{% block description %}{{ (r.summary or r.title)[:155] }}{% endblock %}
+{% block content %}
+<p class="crumbs" data-pagefind-ignore><a href="../reviews.html">Practitioner reviews</a> / review</p>
+<article class="card-detail" data-pagefind-body>
+  <span data-pagefind-filter="type:Practitioner review"></span><span data-pagefind-filter="asset:Futures"></span>
+  {% if r.rating %}<span data-pagefind-filter="provider rating:{{ r.rating }}"></span><span data-pagefind-meta="grade:Oxford Capital Strategies rating {{ r.rating }}"></span>{% endif %}
+  {% for f in r.families %}<span data-pagefind-filter="family:{{ f|family }}"></span>{% endfor %}
+  <header class="cd-head">
+    <div>
+      <h1>{{ r.title }}</h1>
+      <p class="cd-meta">{% if r.test %}Test: {{ r.test }} · {% endif %}Independent review by {{ r.provider }}</p>
+      <p class="cd-links"><a href="{{ r.url }}" rel="noopener">Read the full review, charts and specification on oxfordstrat.com</a></p>
+    </div>
+    <div class="grade grade-{{ r.rating or 'E' }} grade-lg" title="Rating published by {{ r.provider }}"><span class="g">{{ r.rating or '–' }}</span><span class="n">provider</span></div>
+  </header>
+  <ol class="mini-chain" aria-label="Chain stage" data-pagefind-ignore>
+    {% for st in stages %}<li class="{% if stages.index(st) <= stages.index('replicated') %}done{% endif %}" title="{{ stage_help[st] }}">{{ stage_labels[st] }}</li>{% endfor %}
+  </ol>
+  <div class="cd-grid">
+    <section class="panel">
+      <h2>Our summary</h2>
+      <p class="summary">{{ r.summary or 'Details are added on the next weekly refresh.' }}</p>
+      <dl class="facts">
+        <dt>Signal family</dt><dd>{% for f in r.families %}{{ fam_chip(f) }}{% else %}<span class="unk">not classified</span>{% endfor %}</dd>
+        <dt>Rules from</dt><dd>{{ r.originator_short or r.originator or '' }}{% if not r.originator %}<span class="unk">not recorded</span>{% endif %}</dd>
+        <dt>Portfolio</dt><dd>{{ r.portfolio or '' }}{% if not r.portfolio %}<span class="unk">not recorded</span>{% endif %}</dd>
+        <dt>Data</dt><dd>{% if r.data_start %}<strong class="val">{{ r.data_start }}–{{ r.data_end or '' }}</strong> {% if r.data_years %}<span class="muted">({{ r.data_years|int }} years)</span>{% endif %}{% else %}<span class="unk">not recorded</span>{% endif %}</dd>
+        <dt>{{ term('transaction_costs', 'Trading costs', '../') }}</dt><dd>{% if r.costs_tested %}<strong class="val">{{ r.costs_tested }}</strong> <span class="muted">(results shown with and without)</span>{% else %}<span class="unk">not recorded</span>{% endif %}</dd>
+        <dt>Parameter grid</dt><dd>{% if r.sensitivity_points %}<strong class="val">{{ '{:,}'.format(r.sensitivity_points) }}</strong> <span class="muted">settings shown, full surface</span>{% else %}<span class="unk">not recorded</span>{% endif %}</dd>
+        <dt>{{ term('out_of_sample', 'Out-of-sample test', '../') }}</dt><dd>{% if r.oos_reported %}yes{% elif r.oos_reported == false %}<span class="unk">none reported</span>{% else %}<span class="unk">not checked</span>{% endif %}</dd>
+        <dt>Platform</dt><dd>{{ r.platform or '' }}</dd>
+      </dl>
+    </section>
+    <section class="panel">
+      <h2>How to read this</h2>
+      <p>This idea comes from a book or a practitioner, not an academic paper. Someone other than its originator re-tested it on {% if r.data_years %}{{ r.data_years|int }} years of{% else %}historical{% endif %} US futures data{% if r.sensitivity_points %} and showed the full parameter surface{% endif %}, so you can see whether profits come from one lucky setting. The rating is {{ r.provider }}'s own.</p>
+      <p class="muted">What it does not show: a separate out-of-sample period, or any adjustment for having tried many variants. Our validation harness adds both when this idea is queued for in-house replication.</p>
+      <p class="rv-copy">{{ r.copyright }} Facts and rating reproduced for informational purposes with attribution; summary written by {{ site_name }}.</p>
+    </section>
+  </div>
+  {{ code_box(r, '../', 'review') }}
+</article>
+{% endblock %}

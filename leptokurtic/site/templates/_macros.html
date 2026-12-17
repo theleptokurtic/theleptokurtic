@@ -1,0 +1,31 @@
+{# Glossary term with hover/tap definition and a link to the full entry on the Start page. #}
+{% macro term(key, label=None, root='') -%}
+{%- set g = glossary[key] -%}
+<a class="term" href="{{ root }}start.html#{{ key }}" data-tip="{{ g.short }}" aria-label="{{ label or g.term }}: {{ g.short }}">{{ label or g.term }}</a>
+{%- endmacro %}
+
+{% macro fam_chip(f) -%}<span class="chip h-{{ f|famkey }}">{{ f|family }}</span>{%- endmacro %}
+
+{# Starter code box: copy, download .ipynb, open in Colab. #}
+{% macro code_box(entry, root, kind) -%}
+<section class="code-box" aria-labelledby="code-{{ entry.id }}" data-pagefind-ignore>
+  <div class="code-head">
+    <div>
+      <h2 id="code-{{ entry.id }}">{% if entry.nb.template == 'example' %}Verified Python implementation{% else %}Starter code in Python{% endif %}</h2>
+      <p>{% if entry.nb.template == 'example' %}Passes our look-ahead checks. The notebook downloads free data, backtests it after costs and plots the result.
+         {% else %}A runnable starting point in the same strategy family, <b>not</b> the source's exact method. The notebook explains which lines to replace.{% endif %}</p>
+    </div>
+    <div class="code-actions">
+      <button type="button" class="btn btn-line" data-copy="#src-{{ entry.id }}" aria-label="Copy the Python code to the clipboard">⧉ Copy code</button>
+      <a class="btn btn-soft" href="{{ root }}{{ entry.nb.file }}" download>⬇ Download .ipynb</a>
+      <a class="btn btn-line" href="{{ entry.nb.colab }}" rel="noopener">▶ Open in Colab</a>
+    </div>
+  </div>
+  <pre class="code" tabindex="0" aria-label="Python code"><code id="src-{{ entry.id }}">{{ entry.nb.code }}</code></pre>
+  <div class="code-foot">
+    <b>New to Python?</b> Click <i>Open in Colab</i>, then <i>Runtime → Run all</i>. Nothing to install. The notebook:
+    <ol><li>loads free daily prices,</li><li>runs the strategy with a one-day delay so it can't peek at the future,</li>
+    <li>subtracts trading costs and plots the result against buy-and-hold,</li><li>runs a {{ term('look_ahead', 'look-ahead', root) }} test and an {{ term('out_of_sample', 'out-of-sample', root) }} check.</li></ol>
+  </div>
+</section>
+{%- endmacro %}

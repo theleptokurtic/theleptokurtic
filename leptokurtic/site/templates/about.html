@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}About · why The Leptokurtic exists · {{ site_name }}{% endblock %}
+{% block description %}Why we built an open research catalog for quant trading: the gaps in how trading research is found, judged, tested and taught, and how this site fills each one. Built with Claude.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">About</p>
+  <h1>Real returns have fat tails. So does the research.</h1>
+  <p class="lede">A <em>leptokurtic</em> distribution has fatter tails than the bell curve: extreme outcomes happen far more often than models assume. Trading research works the same way. A few results are real and durable, and many more are noise that happened to look good in one sample. This site helps you tell them apart.</p>
+</section>
+
+<div class="prose" data-pagefind-body>
+<span data-pagefind-filter="type:Guide"></span>
+
+<h2>Why we built this</h2>
+<p>Thousands of trading papers and backtests are published every year. Anyone who wants to use them, whether a fund analyst, a student or a self-taught trader, hits the same wall: the tools for finding, judging, testing and learning from that research each solve one piece, and nobody connects the pieces in the open.</p>
+</div>
+
+<section class="gaps" aria-labelledby="gaps-h">
+  <h2 class="sec-h" id="gaps-h">The gaps, and how we fill them</h2>
+  <div class="gap-grid">
+    <article class="gap">
+      <p class="gap-k">Gap 1 · Finding research</p>
+      <h3>The good ideas are locked away or scattered</h3>
+      <p class="gap-problem">The best curated strategy databases are paid and closed. Free alternatives are mostly link lists with no structure or ranking. Papers sit across arXiv, SSRN, journals and practitioner blogs.</p>
+      <p class="gap-fix"><b>How we fill it:</b> automated daily discovery across arXiv and OpenAlex (journals, SSRN, NBER), filtered to strategies you can actually trade in US equities, ETFs and futures. Every paper set aside is logged with its reason. Everything is free and open, including the data as JSON.</p>
+    </article>
+    <article class="gap">
+      <p class="gap-k">Gap 2 · Judging research</p>
+      <h3>Headline numbers are taken at face value</h3>
+      <p class="gap-problem">A high Sharpe ratio in an abstract says nothing about sample length, trading costs, out-of-sample testing or how many variants were tried before the winner was reported.</p>
+      <p class="gap-fix"><b>How we fill it:</b> a <a href="methodology.html">credibility score</a> computed by fixed, published rules: the t &gt; 3 hurdle for multiple testing, sample length, validation, costs, transparency and peer review. Every number on a card shows the sentence it came from, facts that aren't shown score zero, and the score says how much it could actually check.</p>
+    </article>
+    <article class="gap">
+      <p class="gap-k">Gap 3 · Testing research</p>
+      <h3>Almost nothing is independently re-tested</h3>
+      <p class="gap-problem">Rigorous replication projects exist, but each covers one slice of the market and they rarely update. AI tools that turn papers into code are quick, but their results are unreliable, and nothing checks the code for cheating with future data.</p>
+      <p class="gap-fix"><b>How we fill it:</b> independent <a href="reviews.html">practitioner reviews</a> linked and ranked as external replications; generated code that must pass automatic look-ahead and safety checks before it runs; and a validation harness (walk-forward, Monte Carlo, PBO) that gives an APPROVE / CONDITIONAL / REJECT verdict.</p>
+    </article>
+    <article class="gap">
+      <p class="gap-k">Gap 4 · After publication</p>
+      <h3>Nobody tracks what stopped working</h3>
+      <p class="gap-problem">Academic studies find that anomaly returns fall substantially once they are published, yet databases keep showing the original backtest as if it were still current.</p>
+      <p class="gap-fix"><b>How we fill it:</b> every entry moves along one chain, <i>Discovered → Carded → Scored → Replicated → Verdict → Monitored</i>, and the final stage re-runs tested ideas on new data to measure decay openly.</p>
+    </article>
+    <article class="gap">
+      <p class="gap-k">Gap 5 · Learning</p>
+      <h3>Beginners face a wall of jargon and no runnable code</h3>
+      <p class="gap-problem">New starters meet terms like walk-forward, deflated Sharpe and survivorship bias with no plain explanation, and papers rarely come with code they can run.</p>
+      <p class="gap-fix"><b>How we fill it:</b> a <a href="start.html">ten-minute learning path</a>, an interactive <a href="glossary/index.html">A–Z glossary of 1,600+ terms</a>, a plain-English "what this means" box on every paper, and a Python notebook for every entry that you can copy, download or open in Colab with one click.</p>
+    </article>
+    <article class="gap">
+      <p class="gap-k">Gap 6 · Paywalls</p>
+      <h3>Most catalogs only read the abstract</h3>
+      <p class="gap-problem">Key facts such as the test period, costs and out-of-sample design sit in the body of a paper, often behind a paywall. Grading from the abstract alone is guesswork.</p>
+      <p class="gap-fix"><b>How we fill it:</b> a three-step ladder. Every day we read free legal copies (arXiv, OpenAlex, Unpaywall) and search GitHub for code that cites each paper. Authors and readers can add facts with quotes through a <a href="fulltext-wanted.html">checked form</a>, and earn an <i>Author-verified</i> or <i>Reader-verified</i> badge. And anyone can turn their own copy into Python with <a href="paper-to-python.html">Paper → Python</a>, without uploading it to us.</p>
+    </article>
+    <article class="gap gap-sum">
+      <p class="gap-k">The result</p>
+      <h3>One open chain, from paper to verdict</h3>
+      <p>No other open project takes a trading idea all the way from discovery to a verdict on whether it still works, and teaches you how to check it yourself along the way. That chain is the reason this site exists.</p>
+      <p><a class="btn btn-primary" href="index.html">Explore the research</a> <a class="btn btn-line" href="start.html">Start learning</a></p>
+    </article>
+  </div>
+</section>
+
+<div class="prose">
+<h2>Principles</h2>
+<ul>
+<li><b>Every number is checkable.</b> Each fact on a card links to the sentence it came from.</li>
+<li><b>Unknown is not good.</b> Missing evidence scores zero, and coverage is shown openly.</li>
+<li><b>Open by default.</b> The code is MIT-licensed and the catalog is CC BY 4.0, downloadable as JSON.</li>
+<li><b>Respect sources.</b> We link to papers and reviews instead of copying them, follow each source's licence, and credit authors, including the glossary's compiler, James Cotterman.</li>
+</ul>
+</div>
+
+<section class="claude-box" aria-labelledby="claude-h">
+  <div class="claude-mark" aria-hidden="true">✳</div>
+  <div>
+    <h2 id="claude-h">Built with Claude</h2>
+    <p>The Leptokurtic was designed and built in collaboration with <b>Claude</b>, Anthropic's AI model. Claude wrote the discovery pipeline, the scoring rules, the website, the notebooks and the tests, working under the direction of a practising quant who set the scope, the standards and the final calls.</p>
+    <p>We use AI the same way we ask you to use research: carefully. Scores come from fixed rules, not from a model's opinion. When an AI helps extract a fact, the fact is kept only if its quote appears word for word in the paper, and AI-written summaries are labelled as such. All of the code is open, so you can check every step yourself.</p>
+  </div>
+</section>
+
+<div class="prose">
+<h2>Contribute</h2>
+<p>Wrote one of the papers, or can read it through a library? Start with the <a href="fulltext-wanted.html">Full text wanted</a> list and press <b>Submit facts</b>: a bot checks every number against its quote and a maintainer approves it. You can also suggest a paper, correct a card, or add a discovery query on <a href="{{ repo_url }}">GitHub</a>. Every change is recorded in the commit history.</p>
+<h2>Disclaimer</h2>
+<p>Nothing here is investment advice. Scores describe the quality of published evidence, not future returns. Backtests are hypothetical and are designed with hindsight.</p>
+</div>
+{% endblock %}

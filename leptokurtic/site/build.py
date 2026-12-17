@@ -1,0 +1,337 @@
+"""Static site generator for theleptokurtic.com.
+
+Output is plain HTML/CSS/JS (no server, no build tools) so it deploys anywhere:
+GitHub Pages, Cloudflare Pages, Netlify or any static host. Search and filters run in the
+browser over catalog.json, which is also published as open data.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+from collections import Counter
+from datetime import date
+from pathlib import Path
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+from leptokurtic import __version__
+from leptokurtic.catalog import Catalog
+from leptokurtic.chain import STAGE_HELP, STAGE_LABELS, STAGES, stage_of
+from leptokurtic.notebooks import build_notebook, write_notebook
+from leptokurtic.score import GRADES, RUBRIC_VERSION
+from leptokurtic.site.glossary import GLOSSARY, LEARNING_PATH
+
+HERE = Path(__file__).parent
+# each strategy family gets its own colour, used consistently on chips across the site
+FAMILY_HUES = {
+    "momentum": "violet", "trend_following": "indigo", "mean_reversion": "teal", "stat_arb_pairs": "cyan",
+    "value_fundamental": "emerald", "carry_term_structure": "lime", "volatility": "rose",
+    "seasonality_calendar": "amber", "event_driven": "orange", "sentiment_text": "pink",
+    "technical_indicators": "sky", "factor_investing": "blue", "allocation_portfolio": "fuchsia",
+    "regime_macro": "purple", "microstructure_execution": "slate",
+}
+FAMILY_LABELS = {
+    "momentum": "Momentum", "trend_following": "Trend following", "mean_reversion": "Mean reversion",
+    "stat_arb_pairs": "Stat arb / pairs", "value_fundamental": "Value / fundamental",
+    "carry_term_structure": "Carry / term structure", "volatility": "Volatility",
+    "seasonality_calendar": "Seasonality", "event_driven": "Event-driven", "sentiment_text": "Sentiment / text",
+    "technical_indicators": "Technical indicators", "factor_investing": "Factor investing",
+    "allocation_portfolio": "Allocation", "regime_macro": "Regime / macro",
+    "microstructure_execution": "Microstructure",
+}
+METHOD_LABELS = {"deep_learning": "Deep learning", "reinforcement_learning": "Reinforcement learning",
+                 "llm": "LLM", "classical_ml": "Classical ML", "econometric": "Econometric",
+                 "stochastic_control": "Stochastic control"}
+ASSET_LABELS = {"equities": "US equities", "etfs": "ETFs", "futures": "Futures", "options": "Options",
+                "fx": "FX", "crypto": "Crypto", "fixed_income": "Fixed income"}
+
+
+GRADE_WORDS = {
+    "A": "strong evidence by our checklist",
+    "B": "solid evidence with some gaps",
+    "C": "mixed evidence",
+    "D": "weak evidence",
+    "E": "very weak or mostly unverifiable evidence",
+}
+
+
+def plain_english(d: dict) -> list[str]:
+    """Three or four short sentences a beginner can act on, built only from the card's facts."""
+    x, s, t = d["extraction"], d["score"], d["triage"]
+    fams = [FAMILY_LABELS.get(f, f).lower() for f in x["families"][:2]]
+    assets = [ASSET_LABELS.get(a, a) for a in t["asset_classes"] if a in ("equities", "etfs", "futures")]
+    what = f"a {' / '.join(fams)} strategy" if fams else "a trading strategy"
+    where = f" on {x['instruments'][0]}" if x["instruments"] else (f" on {' and '.join(assets)}" if assets else "")
+    yrs = x["sample_years"]["value"]
+    when = ""
+    if x["sample_start"]["value"]:
+        when = f", using data from {x['sample_start']['value']} to {x['sample_end']['value']}"
+    elif yrs:
+        when = f", using about {yrs:g} years of data"
+    out = [x.get("summary") or f"This paper tests {what}{where}{when}."]
+    checked = round(s["coverage"] * 6)
+    trust = f"Our grade is {s['grade']} ({s['total']:.0f}/100): {GRADE_WORDS[s['grade']]}."
+    if s["coverage"] < 0.5:
+        trust += (f" It's provisional: we've only read the abstract, which shows {checked} of the 6 things we check. "
+                  "The full paper may well cover more.")
+    out.append(trust)
+    gaps = []
+    if x["t_stat"]["value"] is None and x["sharpe"]["value"] is None:
+        gaps.append("no headline statistic (Sharpe ratio or t-stat)")
+    if not (x["out_of_sample"]["value"] or x["walk_forward"]["value"]):
+        gaps.append("no out-of-sample test mentioned")
+    if not x["transaction_costs"]["value"]:
+        gaps.append("trading costs not mentioned")
+    if yrs is not None and yrs < 10:
+        gaps.append(f"a short test period ({yrs:g} years)")
+    if any(pen["name"] == "Overfitting risk" for pen in s["penalties"]):
+        gaps.append("a flexible model on limited data, which raises overfitting risk")
+    if gaps:
+        out.append("What to watch for: " + "; ".join(gaps[:3]) + ".")
+    out.append("Treat it as an idea to test, not a result to trade. "
+               "The notebook below gives you a runnable starting point.")
+    return out
+
+
+def _index_row(d: dict) -> dict:
+    p, x, s = d["paper"], d["extraction"], d["score"]
+    return {
+        "id": d["id"], "title": p["title"], "authors": p["authors"][:6], "year": (p["published"] or "")[:4],
+        "venue": p["venue"] or ("arXiv " + p["source_id"] if p["source"] == "arxiv" else p["source"]),
+        "score": s["total"], "grade": s["grade"], "coverage": s["coverage"], "flags": s["flags"],
+        "families": x["families"], "methods": x["methods"],
+        "assets": [a for a in d["triage"]["asset_classes"] if a in ("equities", "etfs", "futures")],
+        "region": d["triage"]["region"], "stage": stage_of(d), "decision": d["triage"]["decision"],
+        "summary": x.get("summary") or "", "url": p["url"],
+        "hues": [FAMILY_HUES.get(f, "slate") for f in x["families"]],
+        "verified": (d.get("verification") or {}).get("status"),
+        "fulltext": bool(d.get("fulltext")),
+    }
+
+
+def fulltext_priority(d: dict) -> float:
+    """Rank abstract-only cards by how much a full text would help (higher first).
+
+    Low coverage means many facts are unknown; citations measure interest; a reported Sharpe or
+    t-statistic means a strong claim that deserves checking; the family is the reader's interest.
+    """
+    s, x, p = d["score"], d["extraction"], d["paper"]
+    claim = 10 if (x["sharpe"]["value"] is not None or x["t_stat"]["value"] is not None) else 0
+    return round((1 - s["coverage"]) * 50 + min(p.get("cited_by") or 0, 200) / 4 + claim
+                 + (5 if x["families"] else 0), 1)
+
+
+def fulltext_wanted(cards: list[dict]) -> list[dict]:
+    out = []
+    for d in cards:
+        if d.get("fulltext") or (d.get("verification") or {}).get("status"):
+            continue
+        if d["triage"]["decision"] == "reject":
+            continue
+        out.append({**_index_row(d), "priority": fulltext_priority(d), "cited_by": d["paper"].get("cited_by"),
+                    "doi": d["paper"].get("doi"), "oa_checked": (d.get("verification") or {}).get("oa_checked_none")})
+    return sorted(out, key=lambda r: -r["priority"])
+
+
+GLOSSARY_LETTERS = [chr(c) for c in range(65, 91)] + ["0-9", "#"]
+FEATURED_TERMS = ["Sharpe ratio", "Maximum drawdown", "Drawdown", "Alpha", "Beta", "Backtest", "Look-ahead bias",
+                  "Overfitting", "Momentum", "Mean reversion", "Volatility", "Walk-forward", "Transaction costs",
+                  "Survivorship bias", "Out-of-sample", "Hedge fund"]
+
+
+def letter_file(L: str) -> str:
+    return {"0-9": "0-9.html", "#": "symbols.html"}.get(L, f"{L.lower()}.html")
+
+
+def build_glossary(env, out: Path, catalog_dir: str, render) -> list[str]:
+    """Render glossary/index.html and one page per letter from catalog/glossary/glossary.json."""
+    src = Path(catalog_dir) / "glossary" / "glossary.json"
+    if not src.exists():
+        return []
+    data = json.loads(src.read_text(encoding="utf-8"))
+    entries, meta = data["entries"], data["meta"]
+    gdir = out / "glossary"
+    gdir.mkdir()
+    if (src.parent / "media").exists():
+        shutil.copytree(src.parent / "media", gdir / "media")
+    from leptokurtic.site.glossary_categories import CATEGORIES, classify, load_draft
+
+    draft = load_draft(src.parent / "draft_categories.json")
+    by_slug = {e["slug"]: e for e in entries}
+    for e in entries:
+        e["preview"] = (e["text"][:118] + "…") if len(e["text"]) > 120 else e["text"]
+        e["cat"] = classify(e["term"], e["text"], draft)
+    cat_counts = Counter(e["cat"] for e in entries)
+    counts = Counter(e["letter"] for e in entries)
+    g = {**meta, "count": len(entries), "references_html": data.get("references_html", "")}
+    featured, seen = [], set()
+    for name in FEATURED_TERMS:
+        hit = next((e for e in entries if e["term"].casefold() == name.casefold()), None) or \
+              next((e for e in entries if e["term"].casefold().startswith(name.casefold())), None)
+        if hit and hit["slug"] not in seen and len(featured) < 9:
+            featured.append(hit)
+            seen.add(hit["slug"])
+    examples = {L: [e["term"] for e in entries if e["letter"] == L][:3] for L in counts}
+    common = dict(g=g, letters=GLOSSARY_LETTERS, counts=counts, by_slug=by_slug, total=len(entries),
+                  categories=CATEGORIES, cat_counts=cat_counts,
+                  n_images=sum("<img" in e["html"] for e in entries),
+                  n_formulas=sum('class="math' in e["html"] for e in entries))
+    render("glossary_index.html", gdir / "index.html", page="glossary", root="../", featured=featured,
+           examples=examples, **common)
+    pages = ["glossary/index.html"]
+    for L in GLOSSARY_LETTERS:
+        group = [e for e in entries if e["letter"] == L]
+        if not group:
+            continue
+        render("glossary_letter.html", gdir / letter_file(L), page="glossary", root="../",
+               L=L if L != "#" else "Symbols",
+               entries=group, has_math=any('class="math' in e["html"] for e in group), **common)
+        pages.append(f"glossary/{letter_file(L)}")
+    for cat, label in CATEGORIES.items():
+        group = sorted([e for e in entries if e["cat"] == cat], key=lambda e: e["sort"])
+        render("glossary_letter.html", gdir / f"topic-{cat}.html", page="glossary", root="../", L=label,
+               topic=cat, entries=group, has_math=any('class="math' in e["html"] for e in group), **common)
+        pages.append(f"glossary/topic-{cat}.html")
+    (gdir / "terms.json").write_text(json.dumps(
+        [{"t": e["term"], "s": e["slug"], "f": letter_file(e["letter"]), "p": e["preview"], "c": e["cat"]}
+         for e in entries],
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (gdir / "text.json").write_text(json.dumps({e["slug"]: e["text"].lower() for e in entries}, ensure_ascii=False,
+                                               separators=(",", ":")), encoding="utf-8")
+    return pages
+
+
+def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "https://theleptokurtic.com",
+          repo: str | None = None, notebooks_dir: str | None = None) -> int:
+    cat = Catalog(catalog_dir)
+    out = Path(out_dir)
+    if out.exists():
+        shutil.rmtree(out)
+    (out / "paper").mkdir(parents=True)
+    (out / "review").mkdir()
+    (out / "notebooks").mkdir()
+    shutil.copytree(HERE / "static", out / "static")
+
+    env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html"]))
+    env.filters["family"] = lambda k: FAMILY_LABELS.get(k, k.replace("_", " ").title())
+    env.filters["method"] = lambda k: METHOD_LABELS.get(k, k.replace("_", " ").title())
+    env.filters["asset"] = lambda k: ASSET_LABELS.get(k, k)
+    env.filters["famkey"] = lambda k: FAMILY_HUES.get(k, "slate")
+    env.filters["letterfile"] = letter_file
+
+    cards = [c.public_dict() for c in cat.cards]
+    for d in cards:
+        d["stage"] = stage_of(d)
+        d["plain"] = plain_english(d)
+    rows = [_index_row(d) for d in cards]
+
+    reviews_path = Path(catalog_dir) / "external" / "oxfordstrat.json"
+    reviews = json.loads(reviews_path.read_text(encoding="utf-8")) if reviews_path.exists() else []
+    review_ratings = Counter(r.get("rating") or "unrated" for r in reviews if r.get("section") != "data")
+
+    stage_counts = Counter(r["stage"] for r in rows)
+    reached = {s: sum(v for k, v in stage_counts.items() if STAGES.index(k) >= STAGES.index(s)) for s in STAGES}
+    reached["discovered"] += len(cat._rejected)      # discovered includes papers triage turned away
+
+    ctx = dict(
+        site_name="The Leptokurtic", base_url=base_url.rstrip("/"), version=__version__,
+        repo_url="https://github.com/" + (repo or os.getenv("LEPTO_REPO") or os.getenv("GITHUB_REPOSITORY")
+                                          or "trbaluv30/theleptokurtic"),
+        built=date.today().isoformat(), rubric_version=RUBRIC_VERSION, grades=GRADES,
+        stages=STAGES, stage_labels=STAGE_LABELS, stage_help=STAGE_HELP, reached=reached,
+        n_papers=len(rows), n_rejected=len(cat._rejected),
+        n_reviews=sum(review_ratings.values()), review_ratings=review_ratings,
+        grade_counts=Counter(r["grade"] for r in rows),
+        family_labels=FAMILY_LABELS, method_labels=METHOD_LABELS, asset_labels=ASSET_LABELS,
+        family_hues=FAMILY_HUES, glossary=GLOSSARY, learning_path=LEARNING_PATH,
+    )
+    repo_url = ctx["repo_url"]
+
+    def attach_notebook(entry: dict, kind: str) -> None:
+        nb, code = build_notebook(entry, kind, site_url=ctx["base_url"])
+        write_notebook(nb, out / "notebooks" / f"{entry['id']}.ipynb")
+        if notebooks_dir:
+            write_notebook(nb, Path(notebooks_dir) / f"{entry['id']}.ipynb")
+        entry["nb"] = {"file": f"notebooks/{entry['id']}.ipynb", "code": code,
+                       "template": nb["metadata"]["theleptokurtic"]["template"],
+                       "colab": f"https://colab.research.google.com/github/{repo_url.split('github.com/')[1]}"
+                                f"/blob/main/notebooks/{entry['id']}.ipynb"}
+
+    def render(tpl: str, path: Path, **kw) -> None:
+        path.write_text(env.get_template(tpl).render(**ctx, **kw), encoding="utf-8")
+
+    for d in cards:
+        attach_notebook(d, "paper")
+    for r in reviews:
+        if r.get("section") != "data":
+            attach_notebook(r, "review")
+
+    render("index.html", out / "index.html", page="index", root="")
+    render("start.html", out / "start.html", page="start", root="")
+    glossary_pages = build_glossary(env, out, catalog_dir, render)
+    render("reviews.html", out / "reviews.html", page="reviews", root="", reviews=reviews)
+    render("methodology.html", out / "methodology.html", page="methodology", root="")
+    render("about.html", out / "about.html", page="about", root="")
+    wanted = fulltext_wanted(cards)
+    render("fulltext_wanted.html", out / "fulltext-wanted.html", page="wanted", root="", wanted=wanted)
+    from leptokurtic.byo_notebook import build_paper_to_python
+    p2p = build_paper_to_python(repo_url.split("github.com/")[1], site_url=ctx["base_url"])
+    write_notebook(p2p, out / "notebooks" / "paper_to_python.ipynb")
+    if notebooks_dir:
+        write_notebook(p2p, Path(notebooks_dir) / "paper_to_python.ipynb")
+    render("paper_to_python.html", out / "paper-to-python.html", page="p2p", root="",
+           p2p_colab=f"https://colab.research.google.com/github/{repo_url.split('github.com/')[1]}"
+                     "/blob/main/notebooks/paper_to_python.ipynb")
+    for d in cards:
+        render("paper.html", out / "paper" / f"{d['id']}.html", page="paper", root="../", c=d)
+    from leptokurtic.external.oxfordstrat import short_citation
+    review_pages = [r for r in reviews if r.get("section") != "data"]
+    for r in review_pages:
+        r["originator_short"] = short_citation(r.get("originator"))
+    for r in review_pages:
+        render("review.html", out / "review" / f"{r['id']}.html", page="review", root="../", r=r)
+
+    (out / "catalog.json").write_text(json.dumps({"generated": ctx["built"], "rubric_version": RUBRIC_VERSION,
+                                                  "papers": rows}, ensure_ascii=False), encoding="utf-8")
+    (out / "catalog-full.json").write_text(
+        json.dumps([{k: v for k, v in d.items() if k not in ("nb", "plain")} for d in cards], ensure_ascii=False),
+        encoding="utf-8")
+    (out / "reviews.json").write_text(
+        json.dumps([{k: v for k, v in r.items() if k not in ("nb", "originator_short")} for r in reviews],
+                   ensure_ascii=False), encoding="utf-8")
+    (out / "CNAME").write_text("theleptokurtic.com\n", encoding="utf-8")
+    (out / ".nojekyll").write_text("", encoding="utf-8")
+    # Cloudflare Pages headers: notebooks download as files; static assets cache well
+    (out / "_headers").write_text(
+        "/notebooks/*\n  Content-Type: application/x-ipynb+json\n  Content-Disposition: attachment\n"
+        "/static/*\n  Cache-Control: public, max-age=86400\n"
+        "/pagefind/*\n  Cache-Control: public, max-age=3600\n"
+        "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n",
+        encoding="utf-8")
+    (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
+                                    encoding="utf-8")
+    urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "fulltext-wanted.html",
+             "paper-to-python.html"]
+            + [f"paper/{d['id']}.html" for d in cards] + glossary_pages
+            + [f"review/{r['id']}.html" for r in review_pages])
+    (out / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{ctx['base_url']}/{u}</loc></url>\n" for u in urls) + "</urlset>\n",
+        encoding="utf-8")
+    return 7 + len(cards) + len(review_pages) + len(glossary_pages)
+
+
+def run_pagefind(out_dir: str = "site") -> bool:
+    """Build the static search index with Pagefind (needs Node; `npx` fetches it on first use)."""
+    import shutil as _sh
+    import subprocess
+
+    npx = _sh.which("npx")
+    if not npx:
+        print("  npx not found: skipping search index (browse list still works)")
+        return False
+    r = subprocess.run([npx, "-y", "pagefind@1.6.0", "--site", out_dir], capture_output=True, text=True)
+    print("  " + (r.stdout.strip().splitlines() or ["pagefind: no output"])[-1])
+    return r.returncode == 0

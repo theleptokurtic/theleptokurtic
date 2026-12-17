@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% from "_macros.html" import term with context %}
+{% block title %}New to quant trading? Start here · {{ site_name }}{% endblock %}
+{% block description %}A ten-minute learning path for quant trading research: backtests, Sharpe ratio, look-ahead bias, overfitting, walk-forward testing and more, with runnable Python notebooks.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Learning path · about 10 minutes</p>
+  <h1>New to quant trading? Start here.</h1>
+  <p class="lede">You don't need a PhD to read trading research critically. Learn the handful of ideas below and you'll be able to tell a promising result from a lucky one, then test it yourself in Python.</p>
+</section>
+
+<div class="steps-try">
+  <div><b>1 · Learn the words</b><p>Six short sections below, plus the full <a href="glossary/index.html">A–Z glossary</a> of 1,600+ terms. Dotted-underlined terms show a definition when you hover over or tap them.</p></div>
+  <div><b>2 · Pick a strategy</b><p>Browse the <a href="index.html#browse-h">research</a> or the <a href="reviews.html">practitioner reviews</a>. Start with a B-rated review: the rules are simple.</p></div>
+  <div><b>3 · Run the notebook</b><p>Every page has <i>Open in Colab</i>. Click it, then <i>Runtime → Run all</i>. It runs in your browser, with nothing to install.</p></div>
+</div>
+
+<ol class="path" data-pagefind-body>
+  <span data-pagefind-filter="type:Guide"></span>
+  {% for title, keys in learning_path %}
+  <li>
+    <div>
+      <h2>{{ title }}</h2>
+      <dl class="gloss">
+        {% for k in keys %}{% set g = glossary[k] %}
+        <dt id="{{ k }}">{{ g.term }}</dt>
+        <dd>{{ g.long }}</dd>
+        {% endfor %}
+      </dl>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+
+<section class="prose">
+  <h2>Your first hour in Python</h2>
+  <ol>
+    <li>Open the <a href="review/oxfordstrat-gap-pattern.html">Gap Pattern review</a>, a simple rule with a verified implementation.</li>
+    <li>Click <b>Open in Colab</b> and run all cells. You'll see an equity curve, a statistics table and two honesty checks.</li>
+    <li>Change <code>TICKER = "SPY"</code> to <code>"QQQ"</code> or <code>"GLD"</code> and rerun. Does the result hold up?</li>
+    <li>Raise <code>COST_BPS</code> from 5 to 20. How much of the edge survives realistic costs?</li>
+    <li>Read the <a href="methodology.html">methodology</a> to see how we grade evidence.</li>
+  </ol>
+  <p class="muted">Everything here is educational. Backtests are hypothetical and are designed with hindsight; none of this is investment advice.</p>
+</section>
+{% endblock %}

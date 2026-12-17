@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% from "_macros.html" import term, fam_chip with context %}
+{% block title %}Practitioner reviews · {{ site_name }}{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">External replications · Oxford Capital Strategies</p>
+  <h1>Classic technical strategies, independently re-tested.</h1>
+  <p class="lede">Oxford Capital Strategies has back-tested about {{ n_reviews }} public-domain trading strategies. Most were run on a portfolio of 42 US futures markets from 1980 onward, across full parameter grids and with and without trading costs. We rank them by the firm's own rating, then by how much evidence each test gives. Each summary is ours, built from the review's stated facts. The full charts and analysis are on their site.</p>
+  <p class="rating-dist">
+    {% for g in ['A','B','C','D'] %}<span class="rd rd-{{ g }}"><b>{{ review_ratings.get(g, 0) }}</b> rated {{ g }}</span>{% endfor %}
+    {% if review_ratings.get('unrated') %}<span class="rd"><b>{{ review_ratings['unrated'] }}</b> unrated</span>{% endif %}
+  </p>
+  <p class="insight">What the distribution says: by the provider's own tests, almost none of the well-known pattern and indicator rules earns better than a C on its own, and none earns an A. Every B-rated review we have read in detail trades a short-term pattern in the direction of a move already under way, which fits the academic evidence on time-series momentum.</p>
+</section>
+
+<ol class="reviews">
+{% for r in reviews if r.section != 'data' %}
+  <li class="review">
+    <div class="rv-rank">{{ loop.index }}</div>
+    <div class="rv-body">
+      <h3><a href="review/{{ r.id }}.html">{{ r.title }}</a>{% if r.test %} <span class="muted">· test: {{ r.test }}</span>{% endif %}</h3>
+      <p class="rv-chips">{% for f in r.families %}{{ fam_chip(f) }}{% endfor %}{% if r.section == 'indicator' %}<span class="chip chip-m">Indicator</span>{% endif %}</p>
+      {% if r.summary %}<p class="rv-sum">{{ r.summary }}</p>
+      {% else %}<p class="rv-sum muted">Details are filled in on the next weekly refresh. The listing shows rating {{ r.rating or 'n/a' }}.</p>{% endif %}
+      {% if r.detail_fetched %}
+      <p class="rv-facts">
+        {% if r.data_start %}<span>Data {{ r.data_start }}–{{ r.data_end or '' }}</span>{% endif %}
+        {% if r.costs_tested %}<span>Costs: {{ r.costs_tested }}</span>{% else %}<span class="unk">Costs not tested</span>{% endif %}
+        {% if r.sensitivity_points %}<span>Grid: {{ '{:,}'.format(r.sensitivity_points) }} settings</span>{% endif %}
+        {% if r.platform %}<span>{{ r.platform }}</span>{% endif %}
+      </p>{% endif %}
+      <p class="r-actions"><a href="review/{{ r.id }}.html">Details &amp; Python notebook</a><a href="notebooks/{{ r.id }}.ipynb" download>⬇ .ipynb</a><a href="{{ r.url }}" rel="noopener">Full review on oxfordstrat.com</a></p>
+      <p class="rv-copy">{{ r.copyright }}</p>
+    </div>
+    <div class="rv-grade grade grade-{{ r.rating or 'E' }}" role="img" aria-label="Provider rating {{ r.rating or 'none' }}"><span class="g" aria-hidden="true">{{ r.rating or '–' }}</span><span class="n" aria-hidden="true">provider</span></div>
+  </li>
+{% endfor %}
+</ol>
+<p class="muted small">Hypothetical or simulated results have limits: unlike an actual performance record, they do not represent actual trading and are designed with hindsight (CFTC Rule 4.41). Ratings are Oxford Capital Strategies' and are reproduced for informational purposes with attribution.</p>
+{% endblock %}

@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Methodology · {{ site_name }}{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Rubric v{{ rubric_version }}</p>
+  <h1>How a paper earns its grade</h1>
+  <p class="lede">The score answers one question: how much should a practitioner trust that this result is real and tradable? It is not a return forecast. Fixed rules compute it from the card, so the same card always gets the same score, and every point can be traced to a quote.</p>
+</section>
+<div class="prose" data-pagefind-body><span data-pagefind-filter="type:Guide"></span>
+<h2>The six components</h2>
+<table class="method">
+<thead><tr><th>Component</th><th>Max</th><th>How points are earned</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Evidence strength</td><td>25</td><td>t ≥ 3.0: 25 · 2.0–3.0: 12 · below 2: 0. When no t-stat is given, we use an implied t = annual Sharpe × √years. A Sharpe ratio with no sample length earns 6.</td><td>Hundreds of factors have been tested, so the usual t > 2 bar is too low. Harvey, Liu &amp; Zhu (2016, <i>RFS</i>) propose t > 3.0.</td></tr>
+<tr><td>Sample length</td><td>20</td><td>≥ 20 years: 20 · ≥ 10: 14 · ≥ 5: 8 · shorter: 3 · not stated: 0</td><td>The standard error of a Sharpe ratio shrinks with √T (Lo 2002, <i>FAJ</i>). Short samples cover few market regimes.</td></tr>
+<tr><td>Validation</td><td>20</td><td>Walk-forward or non-anticipative testing: 12, or an out-of-sample hold-out: 8. A multiple-testing control (Deflated Sharpe, PBO, Reality Check, FDR) adds 8.</td><td>Bailey &amp; López de Prado (2014) on the Deflated Sharpe Ratio; White (2000) on data snooping.</td></tr>
+<tr><td>Implementability</td><td>15</td><td>Transaction costs modelled: 10 · capacity or liquidity discussed: 5</td><td>Many anomalies shrink sharply after trading costs (Novy-Marx &amp; Velikov 2016, <i>RFS</i>).</td></tr>
+<tr><td>Transparency</td><td>10</td><td>Code available: 6 · public data: 4</td><td>Anyone can re-run a result that has code and public data.</td></tr>
+<tr><td>Peer review</td><td>10</td><td>ABDC A* journal: 10 · A: 9 · other journal: 6 · preprint later published: 5 · preprint: 2</td><td>Venue quality comes from the journal lists in OpenAlex metadata.</td></tr>
+</tbody></table>
+<h3>Penalties</h3>
+<ul>
+<li><b>Overfitting risk, −10:</b> a flexible model (deep learning, reinforcement learning, LLM) tested on fewer than 10 years, or on a period that isn't stated.</li>
+<li><b>Simulation only, −15:</b> evidence comes from simulated markets, not real prices.</li>
+</ul>
+<h3>Grades</h3>
+<p>{% for cut, g in grades %}<span class="grade grade-{{ g }} grade-inline"><span class="g">{{ g }}</span></span> ≥ {{ cut }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+
+<h2>What the score cannot do</h2>
+<ul>
+<li><b>Unknown scores zero.</b> Most cards start from the abstract only, so a low score often means "not shown in the text we read". Each card shows its <i>coverage</i>, the share of the rubric we could check.</li>
+<li><b>It rates evidence, not ideas.</b> A strong idea backed by weak evidence scores low until someone replicates it.</li>
+<li><b>Published results decay.</b> McLean &amp; Pontiff (2016, <i>J. Finance</i>) find anomaly returns fall substantially after publication. The <i>Monitored</i> stage exists to measure that decay for each idea.</li>
+</ul>
+
+<h2>How facts are extracted</h2>
+<p>Regular-expression rules read every paper first, and each value is stored with the exact snippet it came from. An optional LLM pass can fill gaps, but a value it proposes is kept only if its quoted snippet appears word for word in the paper. Numbers must also appear inside that quote. Anything else is discarded. LLM-written summaries are labelled as such.</p>
+
+<h2>Where facts come from</h2>
+<table class="method">
+<thead><tr><th>Source</th><th>Label on the card</th><th>How it is checked</th></tr></thead>
+<tbody>
+<tr><td>Abstract</td><td>provisional grade (dashed)</td><td>Pattern rules, plus an optional AI pass whose values are kept only if the quote appears word for word.</td></tr>
+<tr><td>Open-access full text (arXiv, OpenAlex, Unpaywall)</td><td>📄 Full text read</td><td>Same rules on the whole paper, reference list removed. Read daily, then discarded; only facts and quotes of up to 220 characters are kept.</td></tr>
+<tr><td>Author or reader submission</td><td>✔ Author verified / Reader verified</td><td>Each number must appear inside its own quote (checked automatically), then a maintainer approves it in public on GitHub.</td></tr>
+<tr><td>GitHub code search</td><td>"cites this paper"</td><td>Counts as code only when the repository's README cites the paper's arXiv ID or DOI. Title-only matches are shown as unconfirmed and don't score.</td></tr>
+</tbody></table>
+<p>Papers still waiting for full text are ranked on the <a href="fulltext-wanted.html">Full text wanted</a> page.</p>
+<h2>Scope</h2>
+<p>US equities, ETFs and futures. Triage rejects papers tested only outside the US, simulation-only studies, surveys and books, and options pricing. Options get a release of their own. Every rejection is logged with its reason in <code>catalog/rejected.jsonl</code>.</p>
+
+<h2>Sources and licensing</h2>
+<p>arXiv metadata is CC0, so arXiv abstracts are shown. OpenAlex abstracts come from publishers, so we never republish them; we show our extracted facts and a link instead. Practitioner reviews from Oxford Capital Strategies appear as facts, our own summaries, and their published rating, with their copyright notice on each entry, as their terms require.</p>
+
+<h2>References</h2>
+<ul class="refs">
+<li>Bailey, D. H., &amp; López de Prado, M. (2014). The Deflated Sharpe Ratio. <i>Journal of Portfolio Management</i>.</li>
+<li>Chen, A. Y., &amp; Zimmermann, T. (2022). Open Source Cross-Sectional Asset Pricing. <i>Critical Finance Review</i>.</li>
+<li>Harvey, C. R., Liu, Y., &amp; Zhu, H. (2016). …and the Cross-Section of Expected Returns. <i>Review of Financial Studies</i>.</li>
+<li>Lo, A. W. (2002). The Statistics of Sharpe Ratios. <i>Financial Analysts Journal</i>.</li>
+<li>McLean, R. D., &amp; Pontiff, J. (2016). Does Academic Research Destroy Stock Return Predictability? <i>Journal of Finance</i>.</li>
+<li>Novy-Marx, R., &amp; Velikov, M. (2016). A Taxonomy of Anomalies and Their Trading Costs. <i>Review of Financial Studies</i>.</li>
+<li>White, H. (2000). A Reality Check for Data Snooping. <i>Econometrica</i>.</li>
+</ul>
+</div>
+{% endblock %}

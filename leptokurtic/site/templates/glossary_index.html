@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}Quant & hedge fund glossary: {{ g.count }} terms A–Z · {{ site_name }}{% endblock %}
+{% block description %}An interactive A–Z glossary of {{ g.count }} quant trading and hedge fund terms, from absolute momentum to z-scores. Search by name, browse by letter, follow cross-references.{% endblock %}
+{% block band %}
+<section class="hero-band gl-hero">
+  <div class="wrap">
+    <div class="hero">
+      <p class="kicker">Glossary · {{ g.count }} terms</p>
+      <h1>The quant &amp; hedge fund glossary</h1>
+      <p class="lede">Look up a term by name, browse A to Z, or follow the cross-references. Written for new starters, precise enough for practitioners.</p>
+      <div class="gl-search" role="search">
+        <label class="sr" for="gq">Search the glossary by term name</label>
+        <input id="gq" type="search" autocomplete="off" spellcheck="false" placeholder="Type a term: Sharpe, drawdown, beta, momentum…"
+               aria-controls="gl-results" aria-expanded="false" aria-autocomplete="list" role="combobox">
+        <label class="gl-deep"><input type="checkbox" id="gdeep"> also search inside definitions</label>
+        <ul id="gl-results" class="gl-results" role="listbox" hidden></ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+{% block content %}
+<div class="gl-stats" data-pagefind-ignore>
+  <div><b>{{ g.count }}</b><span>terms</span></div>
+  <div><b>{{ counts|length }}</b><span>letters A–Z</span></div>
+  <div><b>{{ categories|length }}</b><span>topics</span></div>
+  <div><b>{{ n_formulas }}</b><span>entries with formulas</span></div>
+  <div><b>{{ n_images }}</b><span>with diagrams</span></div>
+</div>
+<nav class="az" aria-label="Browse by letter" data-pagefind-ignore>
+  {% for L in letters %}{% if counts.get(L) %}<a href="{{ L|letterfile }}" title="{{ counts[L] }} terms">{{ L }}</a>{% else %}<span aria-hidden="true">{{ L }}</span>{% endif %}{% endfor %}
+</nav>
+
+<section class="gl-start" aria-labelledby="gl-start-h">
+  <h2 class="sec-h" id="gl-start-h">Good first terms for new starters</h2>
+  <div class="gl-cards">
+    {% for e in featured %}
+    <a class="gl-card" href="{{ e.letter|letterfile }}#{{ e.slug }}">
+      <b>{{ e.term }}</b><span>{{ e.preview }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  <p class="gl-random"><button type="button" class="btn btn-soft" id="grand">🎲 Show me a random term</button> <span class="muted small">a quick way to learn one new idea a day</span></p>
+</section>
+
+<section aria-labelledby="gl-topics-h">
+  <h2 class="sec-h" id="gl-topics-h">Learn by topic</h2>
+  <div class="gl-topics">
+    {% for k, v in categories.items() %}
+    <a class="gl-topic cat-{{ k }}" href="topic-{{ k }}.html"><b>{{ v }}</b><span>{{ cat_counts.get(k, 0) }} terms</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+<section aria-labelledby="gl-letters-h">
+  <h2 class="sec-h" id="gl-letters-h">Browse A to Z</h2>
+  <div class="gl-letters">
+    {% for L in letters if counts.get(L) %}
+    <a class="gl-letter" href="{{ L|letterfile }}"><span class="gl-L">{{ L }}</span><span class="gl-n">{{ counts[L] }} terms</span>
+      <span class="gl-ex">{{ examples[L]|join(' · ') }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+{% if g.references_html %}
+<details class="gl-refs">
+  <summary>Sources and further reading (from the glossary's author)</summary>
+  <div class="gl-def">{{ g.references_html|safe }}</div>
+</details>
+{% endif %}
+<p class="gl-credit">{{ g.title }} · Revision {{ g.revision }} · compiled by {{ g.author }} ({{ g.date }}). {{ g.count }} terms. Topics follow the author's draft edition where available; the rest are assigned automatically. <a href="{{ root }}start.html">New to quant? Start with the 10-minute learning path.</a></p>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/glossary.js" defer></script>{% endblock %}

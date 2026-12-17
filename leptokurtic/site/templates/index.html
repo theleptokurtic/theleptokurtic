@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% from "_macros.html" import term with context %}
+{% block band %}
+<section class="hero-band">
+  <div class="wrap">
+    <div class="hero">
+      <p class="kicker">Quant trading research · US equities · ETFs · futures</p>
+      <h1>Every claim, followed to a verdict.</h1>
+      <p class="lede">Most {{ term('backtest', 'backtests') }} don't survive new data. We find trading research, pull out the key facts with a quote for each, score how much to trust it, and give you runnable Python to try it yourself. Free and open.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#search-h">Search the research</a>
+        <a class="btn btn-ghost" href="start.html">New to quant? Start here →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+{% block content %}
+<section class="chain" aria-label="Research chain">
+  <ol class="chain-steps">
+  {% for s in stages %}
+    <li class="chain-step {% if reached[s] == 0 and not (s == 'replicated' and n_reviews) %}is-empty{% endif %}">
+      <span class="chain-n">{{ reached[s] }}</span>{% if s == 'replicated' and n_reviews %}<span class="chain-plus">+ {{ n_reviews }} external reviews</span>{% endif %}
+      <span class="chain-label">{{ stage_labels[s] }}</span>
+      <span class="chain-help">{{ stage_help[s] }}</span>
+    </li>
+  {% endfor %}
+  </ol>
+  <p class="chain-note">How many research papers have reached each step. Discovered includes {{ n_rejected }} papers set aside as out of scope, each logged with its reason. The {{ n_reviews }} practitioner reviews are independent re-tests, so they start at Replicated. Verdicts arrive with the validation harness in the next release.</p>
+</section>
+
+<aside class="callout">
+  <span class="callout-icon" aria-hidden="true">🎓</span>
+  <div><h2>Just getting started?</h2>
+  <p>Learn the six ideas you need in about ten minutes: {{ term('sharpe') }}, {{ term('look_ahead') }}, {{ term('overfitting') }} and more. Look up any of 1,600+ terms in the <a href="glossary/index.html">A–Z glossary</a>. Every paper below comes with a notebook you can run in your browser.</p></div>
+  <a class="btn btn-soft" href="start.html">Open the learning path</a>
+</aside>
+
+<section class="search" aria-labelledby="search-h">
+  <h2 class="sec-h" id="search-h">Search everything</h2>
+  <div id="search"></div>
+  <p class="finder-meta">Searches {{ n_papers }} papers, {{ n_reviews }} practitioner reviews and the guides, including every quoted fact. Use the filters for type, strategy family, asset and grade.</p>
+</section>
+
+<section class="finder" aria-labelledby="browse-h">
+  <h2 class="sec-h" id="browse-h">Browse research papers</h2>
+  <div class="finder-bar">
+    <label class="sr" for="q">Filter papers by keyword</label>
+    <input id="q" type="search" placeholder="Filter: momentum, VIX, pairs…" autocomplete="off">
+    <label class="sr" for="f-family">Strategy family</label>
+    <select id="f-family"><option value="">All families</option>
+      {% for k, v in family_labels.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}
+    </select>
+    <label class="sr" for="f-asset">Asset class</label>
+    <select id="f-asset"><option value="">All assets</option>
+      <option value="equities">US equities</option><option value="etfs">ETFs</option><option value="futures">Futures</option>
+    </select>
+    <label class="sr" for="f-grade">Minimum grade</label>
+    <select id="f-grade"><option value="">Any grade</option>
+      {% for cut, g in grades if g != 'E' %}<option value="{{ g }}">{{ g }} or better</option>{% endfor %}
+    </select>
+    <label class="sr" for="f-sort">Sort by</label>
+    <select id="f-sort"><option value="score">Highest score</option><option value="year">Newest</option><option value="title">Title A–Z</option></select>
+  </div>
+  <div class="legend" aria-label="Grade legend">
+    <span>{{ term('credibility', 'Credibility grade') }}:</span>
+    {% for cut, g in grades %}<span><span class="grade grade-{{ g }}"><span class="g">{{ g }}</span></span> {{ cut }}+</span>{% endfor %}
+    <span><span class="grade grade-E grade-prov"><span class="g">E</span></span> dashed = provisional (scored from the abstract only)</span>
+  </div>
+  <p class="finder-meta" aria-live="polite"><span id="count">{{ n_papers }}</span> papers shown · <label><input type="checkbox" id="f-hide-review"> hide entries still needing a scope check</label></p>
+  <ol id="results" class="results"></ol>
+  <noscript><p>Turn on JavaScript to filter, or download <a href="catalog.json">catalog.json</a>.</p></noscript>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.LEPTO = { families: {{ family_labels|tojson }}, methods: {{ method_labels|tojson }}, assets: {{ asset_labels|tojson }} };</script>
+<script src="static/app.js" defer></script>
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<script src="pagefind/pagefind-ui.js" onerror="document.querySelector('.search').hidden=true"></script>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  if (!window.PagefindUI) { var s = document.querySelector(".search"); if (s) s.hidden = true; return; }
+  new PagefindUI({ element: "#search", showSubResults: true, showImages: false, resetStyles: false,
+                   translations: { placeholder: "Try: momentum, VIX futures, gap pattern, walk-forward, transaction costs" } });
+  var q = new URLSearchParams(location.search).get("q");
+  if (q) { var i = document.querySelector("#search input"); if (i) { i.value = q; i.dispatchEvent(new Event("input")); } }
+});
+</script>
+{% endblock %}

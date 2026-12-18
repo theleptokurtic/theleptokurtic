@@ -19,7 +19,7 @@ About 20 minutes, all in a web browser. You need a GitHub account and your Cloud
    No terminal? Install **GitHub Desktop**, choose *File → Add local repository*, pick the folder, then **Publish repository** (untick "Keep this code private").
 4. On GitHub, go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, then **Save**. This lets the daily job commit new papers.
 5. Optional, but improves results: **Settings → Secrets and variables → Actions**
-   - *Variables* tab: `LEPTO_CONTACT_EMAIL` = your email (polite contact for the paper APIs)
+   - *Secrets* tab: `LEPTO_CONTACT_EMAIL` = your email (polite contact for the paper APIs; a secret so it stays out of public logs)
    - *Secrets* tab: `OPENALEX_API_KEY` (if you have one)
    - For verified LLM extraction: variable `LEPTO_LLM_PROVIDER` = `anthropic`, secret `ANTHROPIC_API_KEY`
 6. Run the first refresh now: **Actions → Daily refresh → Run workflow**. In 5–15 minutes it discovers papers, rebuilds the notebooks and commits them. After that it runs every day at 09:17 UTC by itself.
@@ -70,7 +70,7 @@ About 20 minutes, all in a web browser. You need a GitHub account and your Cloud
 
 ## Step 5: Turn on the full-text ladder (5 minutes)
 
-1. **Contact email (needed for Unpaywall).** Settings → Secrets and variables → Actions → **Variables** → New variable: `LEPTO_CONTACT_EMAIL` = an address you read. Unpaywall and OpenAlex ask for it; it is not published.
+1. **Contact email (needed for Unpaywall).** Settings → Secrets and variables → Actions → **Secrets** → New repository secret: `LEPTO_CONTACT_EMAIL` = an address you read. Unpaywall and OpenAlex ask for it. Use a secret, not a variable: the repo is public and variables show in job logs.
 2. **Labels.** Issues → Labels → New label: `facts-submission` (any colour) and `approved` (green). Or in a terminal: `gh label create facts-submission` and `gh label create approved --color 2da44e`.
 3. **Let workflows write.** Settings → Actions → General → Workflow permissions: **Read and write permissions**. If you protect `main` with required reviews, allow GitHub Actions to push, or the daily job and approvals can't commit.
 4. **Try it.** Open any paper page on the site → **Submit facts**. The form opens with the card ID filled in. Within a minute the bot comments ✅ or ❌. Only people with triage or write access can add `approved`, so approval stays with you.

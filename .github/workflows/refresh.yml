@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      LEPTO_CONTACT_EMAIL: ${{ vars.LEPTO_CONTACT_EMAIL }}
+      LEPTO_CONTACT_EMAIL: ${{ secrets.LEPTO_CONTACT_EMAIL }}
       OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       # Optional verified LLM extraction. Leave unset to run on heuristics only.
       LEPTO_LLM_PROVIDER: ${{ vars.LEPTO_LLM_PROVIDER }}

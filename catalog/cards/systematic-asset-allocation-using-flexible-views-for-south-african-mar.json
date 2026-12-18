@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…nd Equally Weighted (EW) benchmark models. The framework displays low probability of backtest overfitting and the out-of-sample net returns and Sharpe ratio point estimates of…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…towards understanding market environments. Concretely, we compare the out-of-sample performance for a specific configuration of the HS-FP model relative…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "systematic-asset-allocation-using-flexible-views-for-south-african-mar",
+  "key": "arxiv:1910.05555",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We implement a systematic asset allocation model using the Historical Simulation with Flexible Probabilities (HS-FP) framework developed by Meucci. The HS-FP framework is a flexible non-parametric estimation approach that considers future asset class behavior to be conditional on time and market environments, and derives a forward looking distribution that is consistent with this view while remaining close as possible to the prior distribution. The framework derives the forward looking distribution by applying unequal time and state conditioned probabilities to historical observations of asset class returns. This is achieved using relative entropy to find estimates with the least distortion to the prior distribution. Here, we use the HS-FP framework on South African financial market data for asset allocation purposes; by estimating expected returns, correlations and volatilities that are better represented through the measured market cycle. We demonstrated a range of state variables that can be useful towards understanding market environments. Concretely, we compare the out-of-sample performance for a specific configuration of the HS-FP model relative to classic Mean Variance Optimization(MVO) and Equally Weighted (EW) benchmark models. The framework displays low probability of backtest overfitting and the out-of-sample net returns and Sharpe ratio point estimates of the HS-FP model outperforms the benchmark models. However, the results are inconsistent when training windows are varied, the Sharpe ratio is seen to be inflated, and the method does not demonstrate statistically significant out-performance on a gross and net basis.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Ann Sebastian",
+      "Tim Gebbie"
+    ],
+    "categories": [
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": "22 pages and 11 figures",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/1910.05555v1",
+    "published": "2019-10-12",
+    "source": "arxiv",
+    "source_id": "1910.05555v1",
+    "title": "Systematic Asset Allocation using Flexible Views for South African Markets",
+    "url": "https://arxiv.org/abs/1910.05555v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 18.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

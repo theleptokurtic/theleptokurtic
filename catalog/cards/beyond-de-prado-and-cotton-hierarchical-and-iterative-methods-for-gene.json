@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…iances unchanged, off-diagonal correlations shrunk-with $γ$ tuned for out-of-sample Sharpe rather than covariance-estimation loss. In Monte Carlo experim…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "beyond-de-prado-and-cotton-hierarchical-and-iterative-methods-for-gene",
+  "key": "arxiv:2604.23833",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Hierarchical Risk Parity (De Pardo) and the Schur-complement generalization of Cotton are among the most widely adopted regularised portfolio construction methods, yet both are signal-blind: they solve only the minimum-variance problem and cannot accommodate an arbitrary expected-return forecast. This paper introduces three methods that incorporate alpha signals into hierarchical and regularised portfolio construction. HRP-$μ$ is a hierarchical allocator that accepts an arbitrary signal $μ$ and nests standard HRP when $γ= 0$ and $μ=\\mathbf{1}$. It preserves the tree-based structure of HRP while extending it beyond the minimum-variance setting. HRP-$Σμ$ strengthens this construction by replacing inverse-variance representatives with recursive local mean-variance optima, thereby using richer within-cluster covariance information at the same $O(N^2)$ asymptotic cost. CRISP (Correlation-Regularised Iterative Shrinkage Portfolios) is an iterative solver for $P_γw = μ$ with $P_γ= (1-γ)\\operatorname{diag}(Σ) + γΣ$, so that $γ$ interpolates between a diagonal portfolio rule and full Markowitz. At convergence, CRISP is Markowitz applied to a variance-preserving shrunk covariance-diagonal variances unchanged, off-diagonal correlations shrunk-with $γ$ tuned for out-of-sample Sharpe rather than covariance-estimation loss. In Monte Carlo experiments across multiple covariance regimes and estimation ratios, HRP-$μ$ and HRP-$Σμ$ both outperform plain HRP with HRP-$Σμ$ consistently improving on HRP-$μ$. CRISP at intermediate $γ$ is the dominant method in both regimes, outperforming HRP, Cotton, Ledoit-Wolf shrinkage, direct Markowitz, and the signal-aware hierarchical methods.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Bernd Johannes Wuebben"
+    ],
+    "categories": [
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": "93 pages, 8 figures",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2604.23833v1",
+    "published": "2026-04-26",
+    "source": "arxiv",
+    "source_id": "2604.23833v1",
+    "title": "Beyond De Prado and Cotton: Hierarchical and Iterative Methods for General Mean-Variance Portfolios",
+    "url": "https://arxiv.org/abs/2604.23833v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

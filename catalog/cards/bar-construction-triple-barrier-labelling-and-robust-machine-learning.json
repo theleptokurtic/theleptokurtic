@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…Binance BTC/USDT and ETH/USDT perpetual-futures aggregate trades over 2020–2024 and records 4.43 billion raw observations. Hourly bars are compared w…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…Binance BTC/USDT and ETH/USDT perpetual-futures aggregate trades over 2020–2024 and records 4.43 billion raw observations. Hourly bars are compared w…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…Binance BTC/USDT and ETH/USDT perpetual-futures aggregate trades over 2020–2024 and records 4.43 billion raw observations. Hourly bars are compared w…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "bar-construction-triple-barrier-labelling-and-robust-machine-learning",
+  "key": "doi:10.1080/23322039.2026.2749158",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "High-frequency cryptocurrency trades require aggregation before machine-learning prediction. We examine whether bar construction changes predictive and economic conclusions under close-confirmed triple-barrier labelling, purged validation and transaction-cost assumptions. The analysis uses Binance BTC/USDT and ETH/USDT perpetual-futures aggregate trades over 2020–2024 and records 4.43 billion raw observations. Hourly bars are compared with tick, volume, dollar, tick-imbalance, volume-imbalance, CUSUM and range bars using 13 bar-close features, Random Forest and histogram gradient boosting. Labels share a 24-hour calendar horizon; the economic score instead refreshes directional positions after each bar. For histogram gradient boosting, BTC/USDT accuracy is 0.537 on hourly bars and 0.528 on range bars, against majority-class proportions of 0.508 and 0.522. ETH/USDT accuracy is 0.543 on hourly bars and 0.531 on range bars, with the latter below its 0.535 majority proportion. CUSUM Sharpe ratios are positive, but maximum drawdowns reach 66.7% for BTC/USDT and effectively 100% for ETH/USDT. None of the 16 strategies within either asset passes the submitted one-sided 5% deflated-Sharpe screen. These findings provide no basis for deployment. Economic interpretation remains conditional on verification of the archived price path, extreme hourly compounded returns, omitted trading frictions and the stated strategy-selection family. Comparisons apply to these assets, venue, classifiers and sampling thresholds.",
+    "abstract_license": null,
+    "authors": [
+      "Edson Pindza",
+      "Hopolang Phillip Mashele"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/23322039.2026.2749158",
+    "journal_ref": null,
+    "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23322039.2026.2749158?needAccess=true",
+    "published": "2026-12-16",
+    "source": "openalex",
+    "source_id": "W7252683259",
+    "title": "Bar construction, triple-barrier labelling and robust machine-learning prediction in cryptocurrency futures",
+    "url": "https://doi.org/10.1080/23322039.2026.2749158",
+    "venue": "Cogent Economics & Finance",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Cogent Economics & Finance"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fx",
+      "crypto"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

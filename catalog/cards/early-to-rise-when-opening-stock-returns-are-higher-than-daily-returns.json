@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…mented U-shaped intraday pattern of stock returns (e.g., Wood et al. (1985), Jain and Joh (1988), Pagano et al. (2008)) and the well-known concept of stock price ove…",
+      "value": 1988
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…mented U-shaped intraday pattern of stock returns (e.g., Wood et al. (1985), Jain and Joh (1988), Pagano et al. (2008)) and the well-known concept of stock price ove…",
+      "value": 1985
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…mented U-shaped intraday pattern of stock returns (e.g., Wood et al. (1985), Jain and Joh (1988), Pagano et al. (2008)) and the well-known concept of stock price ove…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "early-to-rise-when-opening-stock-returns-are-higher-than-daily-returns",
+  "key": "title:early to rise when opening stock returns are higher than daily returns",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In present study, I explore intraday behavior of stock prices. In particular, I try to shed light on the relationship between the widely-documented U-shaped intraday pattern of stock returns (e.g., Wood et al. (1985), Jain and Joh (1988), Pagano et al. (2008)) and the well-known concept of stock price overreaction resulting in potentially profitable investment strategies based on short-term price reversals (e.g., Zarowin (1989), Cox and Peterson (1994), Park (1995), Nam et al. (2001)). Employing the stocks making up the Dow Jones Industrial Index, I document that for the majority of stocks, open-to-close returns tend to be significantly lower, and in most cases negative, if on that respective day their opening returns are higher than the average or median opening return on the stocks in the sample. That is, relatively high opening stock returns may serve an indication for subsequent intraday price reversals and for even more pronounced intraday U-shaped return pattern. Based on these findings, I suggest two versions of a daily-adjusted reversal-based investment strategy yielding significantly higher returns and with significantly less risk, than the strategies involving passively holding the index or an equally-weighted portfolio of stocks.",
+    "abstract_license": null,
+    "authors": [
+      "Andrey Kudryavtsev"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "http://eccsf.ulbsibiu.ro/RePEc/blg/journl/735kudryavtsev.pdf",
+    "published": "2012-01-01",
+    "source": "openalex",
+    "source_id": "W2232898656",
+    "title": "EARLY TO RISE: WHEN OPENING STOCK RETURNS ARE HIGHER THAN DAILY RETURNS?",
+    "url": "http://eccsf.ulbsibiu.ro/RePEc/blg/journl/735kudryavtsev.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.51"
+    ],
+    "region": "us",
+    "relevance": 0.51
+  },
+  "verification": null
+}

@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-replacement-principle-when-monitoring-backfires-in-delegated-portf",
+  "key": "doi:10.1016/j.finr.2026.100200",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Monitoring sharpens the measurement of a portfolio manager’s current technology, but it can also change how long that technology survives. We study this interaction when a manager jointly chooses hidden disaster exposure and how often to replace the decision rule. Replacement makes the inherited track record stale, and we price that loss through an allocator’s capital decision. Monitoring speeds up replacement only under an explicit, institutionally interpretable condition; when it does, monitoring lowers welfare exactly when the induced exposure, replacement, and staleness losses exceed its direct precision gain net of cost. Below the attention cap, whenever monitoring does not slow replacement, the range of harmful monitoring intensities weakly widens as the incumbent’s track record becomes more informative, and where the owner’s derivative crosses zero once, the reversal threshold falls, so oversight turns harmful soonest for the managers with the most informative records. An allocator paid in oversight rents can monitor past the owner’s optimum. A fixed-technology Blackwell ordering is preserved for gross decision value. Empirically, we show that three readily available public proxies (13F holdings churn, venue-latency shocks, and tournament-score disagreement) do not identify the mechanism, and a single-specification comparison of hedge-fund style and passive-ETF Sharpe ratios finds no distinguishable differential decline.",
+    "abstract_license": null,
+    "authors": [
+      "Simarjot Monga"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.finr.2026.100200",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S3050700626001106/pdf",
+    "published": "2026-12-02",
+    "source": "openalex",
+    "source_id": "W7242266739",
+    "title": "The Replacement Principle: When monitoring backfires in delegated portfolio management",
+    "url": "https://doi.org/10.1016/j.finr.2026.100200",
+    "venue": "Finance Research Open",
+    "venue_lists": [
+      "cwts-core",
+      "doaj"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Finance Research Open"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

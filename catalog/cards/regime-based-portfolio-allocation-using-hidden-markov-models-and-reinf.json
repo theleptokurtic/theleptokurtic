@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "reinforcement_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…We evaluate rule-based rotation and RL-driven strategies using a 30% out-of-sample test window with a one-day execution lag to avoid look-ahead bias. Bo…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…long-term Treasuries (TLT), and gold (GLD). Using daily ETF data from 2004-2025, we first characterize market behavior through a discrete Markov chai…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…long-term Treasuries (TLT), and gold (GLD). Using daily ETF data from 2004-2025, we first characterize market behavior through a discrete Markov chai…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…long-term Treasuries (TLT), and gold (GLD). Using daily ETF data from 2004-2025, we first characterize market behavior through a discrete Markov chai…",
+      "value": 21.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "regime-based-portfolio-allocation-using-hidden-markov-models-and-reinf",
+  "key": "arxiv:2605.27848",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study develops a regime-aware portfolio allocation framework that integrates Markov switching models with Reinforcement Learning (RL) to dynamically allocate across equities (SPY), long-term Treasuries (TLT), and gold (GLD). Using daily ETF data from 2004-2025, we first characterize market behavior through a discrete Markov chain and then estimate a three-state Gaussian Hidden Markov Model (HMM) selected by the Bayesian Information Criterion (BIC). The estimated regimes-low-volatility, transitional, and high-volatility-exhibit strong persistence and state-dependent return dynamics consistent with recent findings on nonlinear market states (Ardia et al., 2024; Gupta & Pierdzioch, 2023). State-conditional analysis shows that SPY dominates in stable regimes, while TLT and GLD provide protection during stressed periods, motivating regime-conditioned allocation rules. We evaluate rule-based rotation and RL-driven strategies using a 30% out-of-sample test window with a one-day execution lag to avoid look-ahead bias. Both HMM-based allocations outperform a passive SPY benchmark, while the RL policy achieves the highest risk-adjusted performance, delivering the strongest Sharpe ratio and materially lower drawdowns, yet remains fully interpretable through discrete regime-dependent actions. Sensitivity analysis confirms the robustness of the three-state specification relative to two-state alternatives. Overall, the results demonstrate that RL can systematically enhance HMM-based regime detection, providing a transparent, adaptive, and empirically grounded framework for tactical asset allocation. The combined HMM-RL system provides a transparent, rules-based approach to tactical allocation that improves risk-adjusted performance relative to standard benchmark strategies.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Ajay Kumar Verma",
+      "Nunik Srikandi Putri",
+      "Neo Paul Lesupi"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "econ.EM",
+      "q-fin.CP",
+      "q-fin.MF",
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2605.27848v1",
+    "published": "2026-05-27",
+    "source": "arxiv",
+    "source_id": "2605.27848v1",
+    "title": "Regime-Based Portfolio Allocation Using Hidden Markov Models and Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2605.27848v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "21 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 30.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

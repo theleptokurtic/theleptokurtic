@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "volatility",
+      "sentiment_text",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "range-based-volatility-timing",
+  "key": "doi:10.3905/jpm.2023.1.569",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A managed equity market portfolio that takes less risk when realized return volatility is high produces large alphas. In this article, the author documents that this surprising feature of the data is driven by momentum because realized return volatility has significant and robust predictive power for momentum profits. The author finds that a volatility proxy based on the intraday price range not only presents a convenient, easily computed alternative but also embeds superior priced information. A managed equity portfolio that takes more risk when range-based volatility is low generates a significant equity risk-adjusted alpha and significantly outperforms a realized return volatility-managed portfolio. In particular, range-based volatility timing foresees the attractiveness of the mean–variance trade-off. Managing range-based volatility is in contrast to conventional investment wisdom because the strategy takes relatively less risk in recessions, which rules out typical risk-based explanations. In line with research on slow-moving belief, the results suggest that investors initially underreact to volatility news followed by a delayed overreaction. The results also question the findings of empirical asset pricing studies that typically rely on monthly realized return volatility.",
+    "abstract_license": null,
+    "authors": [
+      "Thorsten Lehnert"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jpm.2023.1.569",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2023-12-06",
+    "source": "openalex",
+    "source_id": "W4389382494",
+    "title": "Range-Based Volatility Timing",
+    "url": "https://doi.org/10.3905/jpm.2023.1.569",
+    "venue": "The Journal of Portfolio Management",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Portfolio Management (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.78
+  },
+  "verification": null
+}

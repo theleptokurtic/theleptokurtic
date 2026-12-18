@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "regime_macro",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…turns in Bursa Malaysia by utilizing historical daily price data from 1994 to 2017 by probabilistic regression approaches. The authors divide the study…",
+      "value": 2017
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…turns in Bursa Malaysia by utilizing historical daily price data from 1994 to 2017 by probabilistic regression approaches. The authors divide the study…",
+      "value": 1994
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…turns in Bursa Malaysia by utilizing historical daily price data from 1994 to 2017 by probabilistic regression approaches. The authors divide the study…",
+      "value": 23.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "an-investigation-of-magnet-effect-via-overnight-returns-the-malaysian",
+  "key": "doi:10.1108/jcms-04-2018-0012",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose Magnet effect entails a hypothesis in market microstructure entailing a systemic likelihood of prices being sucked toward the theoretical threshold. The purpose of this paper is to investigate the existence of magnet effect in Bursa Malaysia via overnight returns. Design/methodology/approach This study investigates the existence of magnet effect via overnight returns in Bursa Malaysia by utilizing historical daily price data from 1994 to 2017 by probabilistic regression approaches. The authors divide the study period into three distinct regimes based on regulatory limit mechanisms. Findings Based on demarcated regimes, the authors find evidence of magnet effect in Bursa Malaysia throughout all regimes, with a heightened magnitude detected between 2002 and 2013. Moreover, upper limit scenarios exhibit a greater propensity for magnet effect. The authors end the paper with implications of the findings for portfolio managers, intraday traders, and policymakers. Originality/value The research is the first of its kind in attempting to measure the magnet effect in Malaysia via overnight jumps.",
+    "abstract_license": null,
+    "authors": [
+      "Imtiaz Mohammad Sifat",
+      "Azhar Mohamad",
+      "Zarinah Hamid"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/jcms-04-2018-0012",
+    "journal_ref": null,
+    "pdf_url": "https://www.emerald.com/insight/content/doi/10.1108/JCMS-04-2018-0012/full/pdf?title=an-investigation-of-magnet-effect-via-overnight-returns-the-malaysian-case",
+    "published": "2018-11-02",
+    "source": "openalex",
+    "source_id": "W2899393280",
+    "title": "An investigation of magnet effect via overnight returns: the Malaysian case",
+    "url": "https://doi.org/10.1108/jcms-04-2018-0012",
+    "venue": "Journal of Capital Markets Studies",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "erih-plus"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "23 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Capital Markets Studies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.99
+  },
+  "verification": null
+}

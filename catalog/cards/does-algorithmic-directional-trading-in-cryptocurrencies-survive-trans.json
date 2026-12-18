@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…t no horizon produces an AUC significantly different from chance. The Deflated Sharpe Ratio (DSR), applied to the best candidate (observed Sharpe of 0.237,…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…Deflated Sharpe Ratio (DSR), applied to the best candidate (observed Sharpe of 0.237, N=45 directional trials), results in 0.0000. As a methodological con…",
+      "value": 0.237
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "Does Algorithmic Directional Trading in Cryptocurrencies Survive Transaction Costs? An Empirical Study with Public Binance Futures Data Abstract This st…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…public data from Binance Futures was utilized. The protocol includes walk-forward validation with horizon-scaled purging, a point-in-time (PIT) univers…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "does-algorithmic-directional-trading-in-cryptocurrencies-survive-trans",
+  "key": "doi:10.5281/zenodo.23174952",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Abstract This study empirically evaluates whether algorithmic directional trading in cryptocurrencies possesses an exploitable edge after realistic transaction costs. We evaluated 60 configurations, approximately 45 of which were directional, organized into eight methodological categories: supervised machine learning, genetic algorithms, microstructure, multi-temporal ensembles, latent state models, asymmetric beta, quantized waves, and horizon analysis. Exclusively public data from Binance Futures was utilized. The protocol includes walk-forward validation with horizon-scaled purging, a point-in-time (PIT) universe including delisted assets, and round-trip (RT) costs of 0.20%. Five robustness criteria were pre-registered before observing any results. The ceiling for directional AUC using OHLCV features is ~0.53. Microstructure models reached an AUC of 0.540. Horizon analysis shows that the 90-day AUC reaches 0.710 under the legacy protocol, but drops to 0.644 under correct purging, and collapses to 0.528 under non-overlapping subsampling—an unbiased estimator indistinguishable from random chance. The operational backtest yields a Calmar ratio of 0.115. Block bootstrap confirms that no horizon produces an AUC significantly different from chance. The Deflated Sharpe Ratio (DSR), applied to the best candidate (observed Sharpe of 0.237, N=45 directional trials), results in 0.0000. As a methodological control, a canonical momentum rule achieves a Calmar of 1.101, but fails the pre-set institutional criteria. None of the complex systems even reach that baseline level. We conclude that, using public data and retail costs, there is no robust directional edge that meets institutional standards, and that complex algorithmic systems fail to outperform simple rules found in the literature.",
+    "abstract_license": null,
+    "authors": [
+      "Jorge Luis Flores Campins"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.23174952",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/23174953/files/Does%20Algorithmic%20Directional%20Trading%20in%20Cryptocurrencies%20Survive%20Transaction%20Costs.pdf",
+    "published": "2026-10-06",
+    "source": "openalex",
+    "source_id": "W7220683315",
+    "title": "Does Algorithmic Directional Trading in Cryptocurrencies Survive Transaction Costs? An Empirical Study with Public Binance Futures Data",
+    "url": "https://doi.org/10.5281/zenodo.23174952",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 0.237 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 38.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures",
+      "fx",
+      "crypto"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

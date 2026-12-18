@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": "…portfolio generates a monthly return of 122 (106) basis points and a t-statistic above 4 (2.8) with respect to Fama-French factor models. The paper reports th…",
+      "value": 4.0
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "customer-momentum",
+  "key": "arxiv:2301.11394",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines customer momentum, defined as a positive relationship between a firm's returns and past returns of its customers. I confirm previous evidence (Cohen and Frazzini 2008) that customer momentum is both statistically and economically significant. Long-short equally-weighted (value-weighted) decile portfolio generates a monthly return of 122 (106) basis points and a t-statistic above 4 (2.8) with respect to Fama-French factor models. The paper reports that customer momentum neither explains nor is explained by price momentum and earnings momentum. Customer momentum is partially driven by the lead-lag relationship between small and large stocks. I find that in the post-discovery sample, customer momentum has a smaller magnitude and loses statistical significance. The results are consistent with the hypothesis that after its discovery, customer momentum decreased due to exploitation by investors.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Mykola Pinchuk"
+    ],
+    "categories": [
+      "q-fin.PR",
+      "q-fin.GN",
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2301.11394v1",
+    "published": "2023-01-26",
+    "source": "arxiv",
+    "source_id": "2301.11394v1",
+    "title": "Customer Momentum",
+    "url": "https://arxiv.org/abs/2301.11394v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "t-stat = 4.00: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.48
+  },
+  "verification": null
+}

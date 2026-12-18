@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "volatility"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "application-of-volatility-managed-portfolios-in-the-context-of-a-volat",
+  "key": "title:application of volatility managed portfolios in the context of a volatility index",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper studies the volatility-managed portfolios of Moreira and Muir (2017) and analyses whether the volatility-management trading strategy provides a large utility gain for mean-variance investors for the CBOE Volatility Index (VIX) across multiple equity factors. Upon direct comparison, we document that the volatility-managed scaled factor earns higher returns compared to its original unscaled counterpart. The results from our in-sample spanning regression supports the above findings indicating that volatility-managed factors outperform the original factor by extending the mean-variance frontier even after controlling for additional factors. This result is significant in particular with the volatility-managed momentum factor. The ex-post optimization parameters also suggest a positive Sharpe ratio and CER percent (Certainty Equivalent Return) across equity factors.",
+    "abstract_license": null,
+    "authors": [
+      "Abhishek Subramanian",
+      "Parthajit Kayal"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://www.mse.ac.in/wp-content/uploads/2023/09/WORKING-PAPER-242.pdf",
+    "published": "2023-08-01",
+    "source": "openalex",
+    "source_id": "W7112898545",
+    "title": "Application of Volatility-Managed Portfolios in the Context of a Volatility Index",
+    "url": "https://www.mse.ac.in/wp-content/uploads/2023/09/WORKING-PAPER-242.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us; relevance 0.60"
+    ],
+    "region": "us",
+    "relevance": 0.6
+  },
+  "verification": null
+}

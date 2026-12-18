@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…egy improves on a standard full-sample optimization strategy, but the transaction costs associated with high turnover detract considerably from performance.",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "asset-allocation-in-stable-and-unstable-times",
+  "key": "doi:10.3905/joi.2004.434554",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Turbulence, uncertainty, and unstable parameters in financial markets can have severe effects on the risk and return characteristics of investment portfolios. A procedure for identification of multivariate outliers may be used to construct risk parameters and optimal portfolios for both quiet (good) and turbulent (bad) times. Is such a procedure profitable from a practitioner9s point of view? According to a backtesting strategy under the assumption of perfect foresight with regard to the prevailing regime, a regime-switching strategy improves on a standard full-sample optimization strategy, but the transaction costs associated with high turnover detract considerably from performance.",
+    "abstract_license": null,
+    "authors": [
+      "Rob M. M. J. Bauer",
+      "Roul Haerden",
+      "Roderick D. J. Molenaar"
+    ],
+    "categories": [],
+    "cited_by": 25,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/joi.2004.434554",
+    "journal_ref": null,
+    "pdf_url": "https://cris.maastrichtuniversity.nl/en/publications/9cb98fc5-605f-4f2a-860f-e8d59ee2ec3e",
+    "published": "2004-08-31",
+    "source": "openalex",
+    "source_id": "W2108370532",
+    "title": "Asset Allocation in Stable and Unstable Times",
+    "url": "https://doi.org/10.3905/joi.2004.434554",
+    "venue": "The Journal of Investing",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Investing"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.75
+  },
+  "verification": null
+}

@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ication passed all four of its kill criteria. Over the same 2013–2026 holdout, simply holding the S&P 500 index fund (SPY) had a higher Sharpe rati…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…no specification passed all four of its kill criteria. Over the same 2013–2026 holdout, simply holding the S&P 500 index fund (SPY) had a higher Sha…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…no specification passed all four of its kill criteria. Over the same 2013–2026 holdout, simply holding the S&P 500 index fund (SPY) had a higher Sha…",
+      "value": 2013
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…no specification passed all four of its kill criteria. Over the same 2013–2026 holdout, simply holding the S&P 500 index fund (SPY) had a higher Sha…",
+      "value": 13.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ication had never been fitted on, the volatility-scaled version had a Sharpe ratio of 0.78 (t = 5.25) against 0.37 for plain momentum, and it removed most of th…",
+      "value": 0.78
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-pre-registered-test-of-volatility-scaled-momentum-failed-its-own-kil",
+  "key": "doi:10.5281/zenodo.23426306",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The mechanism passed on 45.7 years of survivorship-free factor data. The version a small account could hold, five long positions with costs charged, failed: no specification passed all four of its kill criteria, so no money was committed. Volatility-scaled momentum is a published idea (Barroso & Santa-Clara, 2015): take the classic momentum factor and shrink exposure when its recent volatility is high. Before any return was computed, I wrote down three specifications, the sample splits, a cost model and seven numeric kill criteria. Part A, the mechanism, passed. On 45.7 years of survivorship-free factor data the specification had never been fitted on, the volatility-scaled version had a Sharpe ratio of 0.78 (t = 5.25) against 0.37 for plain momentum, and it removed most of the crash risk in the return distribution. Part B, the version a small account could hold, failed. With five long positions, a minimum price and costs charged, no specification passed all four of its kill criteria. Over the same 2013–2026 holdout, simply holding the S&P 500 index fund (SPY) had a higher Sharpe ratio (1.06) than any of the three specifications (best 0.71). The two specifications that earned high returns would have hit a 10% drawdown limit 11 and 9 times in 13.75 years. Under the pre-registration, that meant no money was committed and the result was to be published.",
+    "abstract_license": null,
+    "authors": [
+      "donttrade"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.23426306",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/23426307/files/donttrade-volatility-scaled-momentum.pdf",
+    "published": "2026-10-16",
+    "source": "openalex",
+    "source_id": "W7225079770",
+    "title": "A pre-registered test of volatility-scaled momentum failed its own kill criteria at five positions",
+    "url": "https://doi.org/10.5281/zenodo.23426306",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.81: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "13 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 36.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.78"
+    ],
+    "region": "us",
+    "relevance": 0.78
+  },
+  "verification": null
+}

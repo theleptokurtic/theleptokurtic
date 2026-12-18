@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…explainability and other constructs, the model offers a practical and scalable approach to fraud detection.",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "xfraudnet-explainable-and-adaptive-deep-temporal-network-for-transacti",
+  "key": "doi:10.3837/tiis.2025.12.010",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The rapid expansion of digital financial services has led to a surge in credit card fraud, necessitating robust, real-time, and interpretable systems for fraud detection. An outline of the XFraudNet prototype, a hybrid deep learning construct, begins with the 1D convolutional neural networks for local pattern recognition, and proceeds to the Bidirectional long short-term memory units for temporal sequencing and an attention mechanism describing the retrieval of pertinent features within a timeline. XFraudNet seeks to close the explainability gap, targeting deep models’ interpretability by SHAP Explainable Artificial Intelligence, and thus, allowing for explainable deep learning within the confines of the law. Employing Bayesian Optimization, hyperparameter fine-tuning is achieved to ensure model generalization on the datasets, which are imbalanced. XFraudNet’s experimental evaluation on multiple datasets reveals an F1-score (99.0%), AUC (99.17%), precision (98.68%), and recall (99.33%), which signifies an unsurpassed performance, thus demonstrating the model’s superiority to other classical machine learning models and contemporary ones like TabNet, detectGNN, and GAT-COBO. Each component’s importance within the architecture has been validated through extensive ablation studies. The model’s explainability, coupled with its lightweight, emphasizes its importance and real-time usage. With the fine-tuning of explainability and other constructs, the model offers a practical and scalable approach to fraud detection.",
+    "abstract_license": null,
+    "authors": [
+      "M I Shabiya",
+      "R. Roopa Chandrika"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.3837/tiis.2025.12.010",
+    "journal_ref": null,
+    "pdf_url": "https://itiis.org/digital-library/manuscript/file/105403/TIIS Vol 19, No 12-10.pdf",
+    "published": "2025-12-31",
+    "source": "openalex",
+    "source_id": "W7117987611",
+    "title": "XFraudNet: Explainable and Adaptive Deep Temporal Network for Transaction Anomaly Detection",
+    "url": "https://doi.org/10.3837/tiis.2025.12.010",
+    "venue": "KSII Transactions on Internet and Information Systems",
+    "venue_lists": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "kci-registered",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: KSII Transactions on Internet and Information Systems"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 1.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

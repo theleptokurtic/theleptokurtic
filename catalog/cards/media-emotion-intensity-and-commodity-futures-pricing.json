@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "carry_term_structure",
+      "sentiment_text"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…dia emotion intensity factor generates an annual premium of 13% after transaction cost. This premium is more pronounced for commodities with low media cover…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "media-emotion-intensity-and-commodity-futures-pricing",
+  "key": "doi:10.1016/j.jcomm.2025.100460",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study investigates the impact of media emotion intensity on commodities futures returns. Emotion intensity measures the proportion of emotional content relative to factual content in media news. The media emotion intensity factor generates an annual premium of 13% after transaction cost. This premium is more pronounced for commodities with low media coverage, high momentum, high basis-momentum, high hedging pressure, and backwardation. Emotion intensity significantly predicts the trading tendencies of both commercial and non-commercial traders and the cross-section of commodity futures returns at both portfolio and individual levels. We also find that media emotion intensity predicts future commodities’ sentiment. Further, other commonly considered risk sources cannot subsume the predictability of the media emotion intensity factor.",
+    "abstract_license": null,
+    "authors": [
+      "Yeguang Chi",
+      "Lina El‐Jahel",
+      "Thanh Vu"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.jcomm.2025.100460",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2405851325000042/pdf",
+    "published": "2025-02-07",
+    "source": "openalex",
+    "source_id": "W4407245841",
+    "title": "Media emotion intensity and commodity futures pricing",
+    "url": "https://doi.org/10.1016/j.jcomm.2025.100460",
+    "venue": "Journal of commodity markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of commodity markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 19.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.48
+  },
+  "verification": null
+}

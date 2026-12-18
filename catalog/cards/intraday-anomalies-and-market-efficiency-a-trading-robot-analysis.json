@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…s. Further, there are no significant differences between sub-periods (2005–2006—“normal”; 2007–2009—“crisis”; 2010–2011—“post-crisis).",
+      "value": 2006
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…s. Further, there are no significant differences between sub-periods (2005–2006—“normal”; 2007–2009—“crisis”; 2010–2011—“post-crisis).",
+      "value": 2005
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…s. Further, there are no significant differences between sub-periods (2005–2006—“normal”; 2007–2009—“crisis”; 2010–2011—“post-crisis).",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ith market efficiency. However, most studies do not take into account transaction costs. Their existence implies that in fact traders might not be able to ma…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "intraday-anomalies-and-market-efficiency-a-trading-robot-analysis",
+  "key": "doi:10.1007/s10614-015-9484-9",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "One of the leading criticisms of the efficient market hypothesis is the presence of so-called “anomalies”, i.e. empirical evidence of abnormal behaviour of asset prices which is inconsistent with market efficiency. However, most studies do not take into account transaction costs. Their existence implies that in fact traders might not be able to make abnormal profits. This paper examines whether or not anomalies such as intraday or time of the day effects give rise to exploitable profit opportunities by replicating the actions of traders. Specifically, the analysis is based on a trading robot which simulates their behaviour, and incorporates variable transaction costs (spreads). The results suggest that trading strategies aimed at exploiting daily patterns do not generate extra profits. Further, there are no significant differences between sub-periods (2005–2006—“normal”; 2007–2009—“crisis”; 2010–2011—“post-crisis).",
+    "abstract_license": null,
+    "authors": [
+      "Guglielmo Maria Caporale",
+      "Luis Alberiko Gil-Alana",
+      "Alex Plastun",
+      "Інна Макаренко"
+    ],
+    "categories": [],
+    "cited_by": 32,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s10614-015-9484-9",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1007/s10614-015-9484-9",
+    "published": "2015-01-15",
+    "source": "openalex",
+    "source_id": "W2127470911",
+    "title": "Intraday Anomalies and Market Efficiency: A Trading Robot Analysis",
+    "url": "https://doi.org/10.1007/s10614-015-9484-9",
+    "venue": "Computational Economics",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Computational Economics"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 19.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

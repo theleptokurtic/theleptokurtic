@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion"
+    ],
+    "instruments": [
+      "Russell"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ell 1000 benchmark and 11.74% versus 9.56% for the Russell 2000, with Sharpe ratios of 0.62 versus 0.53 and 0.51 versus 0.43. The advantage survives volatility-d…",
+      "value": 0.62
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…-trade band raises the Sharpe ratio of every daily rule. At a one-way cost of 2 basis points, monthly inertia earns 12.47% annually versus 10.39% for…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "inertia-or-reversal-cost-aware-optimization-of-growthvalue-rotation-wi",
+  "key": "doi:10.3390/risks14110262",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We examine growth–value rotation across seven ETF triplets using completed signals, next-open execution, matched benchmark dates, and self-financing costs. A Gaussian autoregressive model shows that negative persistence produces more switching than positive persistence of equal magnitude, and a reduced Bellman calculation retains that sign. The model’s implied gains and break-even costs track the realized cross-market results (correlations of 0.84–0.86), explaining why the evidence concentrates in the Russell 1000 and Russell 2000, and its no-trade band raises the Sharpe ratio of every daily rule. At a one-way cost of 2 basis points, monthly inertia earns 12.47% annually versus 10.39% for the Russell 1000 benchmark and 11.74% versus 9.56% for the Russell 2000, with Sharpe ratios of 0.62 versus 0.53 and 0.51 versus 0.43. The advantage survives volatility-dependent cost schedules, but its information ratio implies that decades of data are needed to confirm it. Family-level SPA tests yield p=0.055 and p=0.022; neither survives adjustment across triplets, although a pooled test of the six US overlays gives p=0.027. No monthly strategy has a significant six-factor intercept, and the active overlay is nearly orthogonal to the factors. The evidence supports a conditional historical timing benefit for slow rotation, not optimal timing or factor-unexplained alpha.",
+    "abstract_license": null,
+    "authors": [
+      "Gourav Salotra",
+      "Eugene Pinsky"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/risks14110262",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-9091/14/11/262/pdf",
+    "published": "2026-11-11",
+    "source": "openalex",
+    "source_id": "W7225798862",
+    "title": "Inertia or Reversal? Cost-Aware Optimization of Growth–Value Rotation with Exchange-Traded Funds",
+    "url": "https://doi.org/10.3390/risks14110262",
+    "venue": "Risks",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 0.62 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Risks"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.63"
+    ],
+    "region": "us",
+    "relevance": 0.63
+  },
+  "verification": null
+}

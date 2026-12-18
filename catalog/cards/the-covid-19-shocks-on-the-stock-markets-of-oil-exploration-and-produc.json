@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ploration and production enterprises Using daily data from January 1, 2020 to March 31, 2021, this research explores COVID-19 shocks on the stock market of 15 rep…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ploration and production enterprises Using daily data from January 1, 2020 to March 31, 2021, this research explores COVID-19 shocks on the stock market of 15 rep…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ploration and production enterprises Using daily data from January 1, 2020 to March 31, 2021, this research explores COVID-19 shocks on the stock market of 15 rep…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-covid-19-shocks-on-the-stock-markets-of-oil-exploration-and-produc",
+  "key": "doi:10.1016/j.esr.2021.100696",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Using daily data from January 1, 2020 to March 31, 2021, this research explores COVID-19 shocks on the stock market of 15 representative oil exploration and production enterprises from 7 countries. We measure the COVID-19 epidemic from two levels, government response stringency index and number of confirmed cases, and employ stock prices and stock market returns to reflect the stock market. Our research results confirm that both the government response stringency index and the number of confirmed cases have a significantly negative influence on stock prices. We further find that the negative reaction of the stock market to the government response stringency index is greater than that from confirmed cases. Finally, we conclude that the government response stringency index have a significantly positive effect on stock market returns of oil exploration and production enterprises. Similar findings arise from analyzing specific enterprises. Overall, our conclusions provide some useful information for the decision-making of oil exploration and production enterprises’ investors and policy makers.",
+    "abstract_license": null,
+    "authors": [
+      "Di Chen",
+      "Haiqing Hu",
+      "Chun‐Ping Chang"
+    ],
+    "categories": [],
+    "cited_by": 19,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.esr.2021.100696",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2211467X21000821/pdf",
+    "published": "2021-08-09",
+    "source": "openalex",
+    "source_id": "W3187213832",
+    "title": "The COVID-19 shocks on the stock markets of oil exploration and production enterprises",
+    "url": "https://doi.org/10.1016/j.esr.2021.100696",
+    "venue": "Energy Strategy Reviews",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Energy Strategy Reviews"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.57
+  },
+  "verification": null
+}

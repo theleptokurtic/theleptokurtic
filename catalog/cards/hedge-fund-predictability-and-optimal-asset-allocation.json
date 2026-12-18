@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…und data from the Barclays hedge fund database for the period January 1994 to December 2013. Our extensive set of predictors contains the Fung and Hsieh factors,…",
+      "value": 2013
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…und data from the Barclays hedge fund database for the period January 1994 to December 2013. Our extensive set of predictors contains the Fung and Hsieh factors,…",
+      "value": 1994
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…und data from the Barclays hedge fund database for the period January 1994 to December 2013. Our extensive set of predictors contains the Fung and Hsieh factors,…",
+      "value": 19.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "hedge-fund-predictability-and-optimal-asset-allocation",
+  "key": "title:hedge fund predictability and optimal asset allocation",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The degree of both return and volatility hedge fund predictability is revealed using a regime switching framework. Optimal combinations of regime switching model forecasts allow us to capture the stylized facts of hedge fund returns and construct superior hedge fund return forecasts in the presence of parameter instability and model uncertainty. Our dataset consists of individual hedge fund data from the Barclays hedge fund database for the period January 1994 to December 2013. Our extensive set of predictors contains the Fung and Hsieh factors, factors related to style investing and to investment policies, macro related / business indicators variables and market-oriented factors. The economic value of the proposed predictability models is investigated by studying its effects on asset allocation and active portfolio management.",
+    "abstract_license": null,
+    "authors": [
+      "Ekaterini Panopoulou",
+      "Theologos Pantelidis",
+      "Spyridon D. Vrontos"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2015-01-01",
+    "source": "openalex",
+    "source_id": "W2281719490",
+    "title": "Hedge fund predictability and optimal asset allocation",
+    "url": "https://econpapers.repec.org/RePEc:sek:iacpro:3105383",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "19 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.93
+  },
+  "verification": null
+}

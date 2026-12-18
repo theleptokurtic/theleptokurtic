@@ -1,0 +1,186 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure",
+      "volatility",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…arning models and their backtesting performance. Over a comprehensive 11-year period, the experiment adheres to a strict walk-forward expanding-win…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "VIX constant maturity futures trading strategy: A walk-forward machine learning study This study employs seven advanced machine lear…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "vix-constant-maturity-futures-trading-strategy-a-walk-forward-machine",
+  "key": "doi:10.1371/journal.pone.0302289",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study employs seven advanced machine learning approaches to conduct numerical predictions of the next-day returns of VIX constant-maturity futures (VIX CMFs) using the term structure information derived from VIX CMFs. Based on precise numerical predictions, this study proposes a new Constrained-Mean-Variance Portfolio Optimization (C-MVO) trading strategy and tests it against a benchmark long-short trading strategy to evaluate the profitability of the machine learning numerical predictions. This study applies three unique feature sets, each incrementally incorporating the VIX CMFs' term structure features, to individually examine the predictive ability of the seven machine learning models and their backtesting performance. Over a comprehensive 11-year period, the experiment adheres to a strict walk-forward expanding-window methodology for both training and backtesting. The predictive and backtesting results show that four of the seven machine learning models attain a prediction information ratio greater than 0.02, with an average prediction information ratio of 0.037. This result suggests that the VIX CMFs term structure features have predictive power for the next-day returns of VIX CMFs. Moreover, the average C-MVO information ratio is 0.623, and the long-short strategy information ratio is 0.404. This increase in the information ratio under the C-MVO strategy validates the effectiveness of the machine learning models and the C-MVO strategy.",
+    "abstract_license": null,
+    "authors": [
+      "Sangyuan Wang",
+      "Keran Li",
+      "Yaling Liu",
+      "Yijun Chen",
+      "Xianbo Tang"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.1371/journal.pone.0302289",
+    "journal_ref": null,
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0302289&type=printable",
+    "published": "2024-04-19",
+    "source": "openalex",
+    "source_id": "W4394963629",
+    "title": "VIX constant maturity futures trading strategy: A walk-forward machine learning study",
+    "url": "https://doi.org/10.1371/journal.pone.0302289",
+    "venue": "PLoS ONE",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: PLoS ONE"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 32.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

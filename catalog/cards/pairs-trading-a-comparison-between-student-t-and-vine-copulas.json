@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "pairs-trading-a-comparison-between-student-t-and-vine-copulas",
+  "key": "doi:10.22059/frj.2021.325404.1007200",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Objective: The main purpose of the present research was to compare the performance of pairs trading based on the Vine Copula, Student's t Copula, and Distance approaches. This was done for the first time on the Tehran Stock Exchange (TSE). The main advantage of the Copula approach over other common approaches in pairs trading, such as the Distance approach, is that in this approach it is not necessary for the stock return distribution to follow the Gaussian distribution. Methods: In the Distance approach, for each sample stock, a stock with the same price behavior was selected, the undervalued stock was bought and the rest was sold. In the Copula approach, first, similar stocks were selected using the traditional and geometric approach. Then Copula functions were fitted among stocks. In Vine Copula, different families of Copula were fitted and the best Copula was determined based on the Akaike Information Criterion (AIC). Then, the pairs with the most mean-reverting characteristic was selected and transferred to the trading period, in order to execute appropriate trading positions. Finally, the return, Sharp ratio, Value at Risk (VaR), maximum drawdown of the Distance approach strategies, the Student's t Copula and the Vine Copula, were compared. The performance of the pairs trading strategy was tested according to the downtrend and non-downtrend conditions of the stock market. Results: Both Copula approach strategies produced higher returns and Sharp ratios than the Distance approach and the Tehran Stock Exchange Index (TEDPIX). However, the Distance approach had a lower performance than the TEDPIX. The annual returns of the Vine Copula strategy, Student's t Copula strategy, and Distance approach stood at 194, 171, and 20 percent, respectively. The Sharp ratios of these three strategies were 0.79, 0.70 and -0.04, respectively. Also, the performance of pairs trading strategy in non-downtrend market conditions was better than downtrend market conditions. Conclusion: As expected, due to the many advantages of the Copula approach over the Distance approach, both strategies based on the Copula approach produced higher returns and sharper ratio than the Distance approach. Also, due to the greater flexibility of the Vine Copula in modeling the dependence structure, this Copula could produce a higher return and Sharp ratio than the Student's t Copula.",
+    "abstract_license": null,
+    "authors": [
+      "Maryam Davallou",
+      "A Sadeghzadeh Yazdi"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.22059/frj.2021.325404.1007200",
+    "journal_ref": null,
+    "pdf_url": "https://jfr.ut.ac.ir/article_87753_68db15bcfc09ede30f4f88292935532a.pdf",
+    "published": "2022-05-01",
+    "source": "openalex",
+    "source_id": "W4387930348",
+    "title": "Pairs Trading; A Comparison between Student-t and Vine Copulas",
+    "url": "https://doi.org/10.22059/frj.2021.325404.1007200",
+    "venue": "تحقیقات مالی",
+    "venue_lists": [
+      "doaj"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: تحقیقات مالی"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

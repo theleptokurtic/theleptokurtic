@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…n ETF launch on January 11, 2024. Using daily price data from January 2018 to March 2026 across six assets: BTC-USD, ETH-USD, IBIT, FBTC, GLD, and SPY, we imp…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…n ETF launch on January 11, 2024. Using daily price data from January 2018 to March 2026 across six assets: BTC-USD, ETH-USD, IBIT, FBTC, GLD, and SPY, we imp…",
+      "value": 2018
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…n ETF launch on January 11, 2024. Using daily price data from January 2018 to March 2026 across six assets: BTC-USD, ETH-USD, IBIT, FBTC, GLD, and SPY, we imp…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "time-series-momentum-in-cryptocurrency-markets-a-pre-and-post-spot-bit",
+  "key": "doi:10.5281/zenodo.19671501",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates the effectiveness of Time-Series Momentum (TSMOM) as a quantitative trading strategy in cryptocurrency markets, focusing on the structural shift introduced by the first spot Bitcoin ETF launch on January 11, 2024. Using daily price data from January 2018 to March 2026 across six assets: BTC-USD, ETH-USD, IBIT, FBTC, GLD, and SPY, we implement a volatility-scaled TSMOM strategy with monthly rebalancing consistent with Moskowitz, Ooi, and Pedersen (2012). The TSMOM portfolio generated annualized returns of 18.03% pre-ETF and 28.58% post-ETF, with Sharpe ratio improving from 0.82 to 1.22. A two-sample t-test yields p = 0.5835, indicating no statistically significant difference at the 5% level. Back testing shows TSMOM underperformed Buy-and-Hold by 7.67% in the pre-ETF bull market but outperformed by 20.95% post-ETF. These findings suggest TSMOM adds most value in uncertain, regime-switching conditions following institutional entry through spot ETFs.",
+    "abstract_license": null,
+    "authors": [
+      "B. Monica Jenefer M Pranav Kumar"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.19671501",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/19671502/files/TIME-SERIES%20MOMENTUM%20IN%20CRYPTOCURRENCY%20MARKETS%20A%20PRE%20AND%20POST%20SPOT%20BITCOIN%20ETF%20ANALYSIS.pdf",
+    "published": "2026-04-21",
+    "source": "openalex",
+    "source_id": "W7154955301",
+    "title": "TIME-SERIES MOMENTUM IN CRYPTOCURRENCY MARKETS: A PRE AND POST SPOT BITCOIN ETF ANALYSIS",
+    "url": "https://doi.org/10.5281/zenodo.19671501",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs",
+      "fx",
+      "crypto"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

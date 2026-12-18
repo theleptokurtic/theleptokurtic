@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…h, which relies on volatility forecasts, consistently delivers higher out-of-sample portfolio Sharpe ratios. This finding is robust to random portfolio s…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ng is robust to random portfolio selection, forecasting horizons, and transaction costs. The results demonstrate the continued usefulness of volatility forec…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "indirect-and-direct-forecasting-of-volatility-timing-portfolios",
+  "key": "doi:10.1016/j.econlet.2024.112142",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Recent studies have challenged the usefulness of variance–covariance matrix forecasting for the purpose of minimum-variance portfolio construction, instead advocating for the direct forecasting of realized weights. This study examines the value of this direct approach when dimension reduction is handled in the portfolio construction problem via popular volatility timing strategies. Using empirical data from the 45 largest U.S. stocks, this paper reveals that the traditional indirect approach, which relies on volatility forecasts, consistently delivers higher out-of-sample portfolio Sharpe ratios. This finding is robust to random portfolio selection, forecasting horizons, and transaction costs. The results demonstrate the continued usefulness of volatility forecasting models in portfolio construction.",
+    "abstract_license": null,
+    "authors": [
+      "Xiaodu Xie"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.econlet.2024.112142",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0165176524006268/pdf",
+    "published": "2025-01-01",
+    "source": "openalex",
+    "source_id": "W4405963965",
+    "title": "Indirect and direct forecasting of volatility-timing portfolios",
+    "url": "https://doi.org/10.1016/j.econlet.2024.112142",
+    "venue": "Economics Letters",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Economics Letters (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.96"
+    ],
+    "region": "us",
+    "relevance": 0.96
+  },
+  "verification": null
+}

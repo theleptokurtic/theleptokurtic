@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "trading-before-a-committed-rebalance",
+  "key": "arxiv:2611.25762",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A public forecast of a committed portfolio adjustment changes both the institution's preparation and the inventory that other traders choose to supply. We characterize its effect on institutional expenditure in a Bayesian quantity game with avoidable activation and uniform-price terminal completion. For scalar targets, every refinement weakly lowers cost when participation is fixed. Optional supply can reverse that ranking: costly inventory may expand too rapidly, or helpful inventory may expand too slowly. The second mechanism persists with smooth cost densities, no pre-event impact, equal temporary charges, and participation near one-half. Favorable comparisons nevertheless hold for centered targets and centered Gaussian signals. For portfolios, we give an exact matrix criterion under which information weakly lowers cost relative to no information for every centered target, even with optional basket activation. Outside these comparisons, equal forecast accuracy need not imply equal execution value. We solve the finite-player equilibrium, give a sufficient condition for uniqueness among all Bayesian equilibria, and identify when individual strategic size reverses the continuum comparison. Fixed-prior experiments based on ETF price paths assess the role of observed target shapes. They characterize the model's information comparisons without estimating activation costs or institutional losses.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Khizar Qureshi"
+    ],
+    "categories": [
+      "q-fin.TR",
+      "math.OC",
+      "q-fin.MF"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.25762v2",
+    "published": "2026-11-19",
+    "source": "arxiv",
+    "source_id": "2611.25762v2",
+    "title": "Trading Before a Committed Rebalance",
+    "url": "https://arxiv.org/abs/2611.25762v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -1,0 +1,192 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…rior risk-adjusted performance with a Sharpe ratio of 1.38 during the out-of-sample period (2017-2022), representing a 55% improvement over traditional r…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…formance with a Sharpe ratio of 1.38 during the out-of-sample period (2017-2022), representing a 55% improvement over traditional risk parity strateg…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…formance with a Sharpe ratio of 1.38 during the out-of-sample period (2017-2022), representing a 55% improvement over traditional risk parity strateg…",
+      "value": 2017
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…formance with a Sharpe ratio of 1.38 during the out-of-sample period (2017-2022), representing a 55% improvement over traditional risk parity strateg…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ves: first, it demonstrates superior risk-adjusted performance with a Sharpe ratio of 1.38 during the out-of-sample period (2017-2022), representing a 55% impro…",
+      "value": 1.38
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ment. Robustness checks confirm performance persistence under varying transaction costs, rebalancing frequencies, and alternative risk measures. These findin…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-machine-learning-approach-to-risk-based-asset-allocation-in-portfoli",
+  "key": "doi:10.1038/s41598-025-26337-x",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper introduces a novel machine learning framework for dynamic risk-based asset allocation that addresses fundamental limitations in traditional portfolio optimization methods. The proposed architecture integrates Long Short-Term Memory networks for volatility forecasting with differentiable risk budgeting layers and regime-switching mechanisms, enabling end-to-end training of portfolio weights under adaptive risk constraints. Unlike conventional approaches that rely on static risk budgets and historical covariance estimates, our methodology dynamically adjusts risk targets based on real-time market indicators, including volatility expectations, credit spreads, and yield curve dynamics. The framework achieves three primary research objectives: first, it demonstrates superior risk-adjusted performance with a Sharpe ratio of 1.38 during the out-of-sample period (2017-2022), representing a 55% improvement over traditional risk parity strategies and a 23% enhancement over contemporary deep learning approaches. Second, the architecture maintains computational efficiency through sparse attention mechanisms, scaling linearly with asset count while processing 50-asset portfolios in under 25 milliseconds. Third, the model preserves interpretability via SHAP-based risk attribution, providing transparent insights into allocation decisions across different market regimes. Empirical results reveal particularly strong performance during volatile market conditions, with maximum drawdowns reduced by 41% during stress periods compared to conventional methods. The framework's proactive risk management capabilities were evidenced during the COVID-19 crisis, where it began reducing equity exposure two weeks before the market trough, demonstrating genuine predictive ability rather than reactive adjustment. Robustness checks confirm performance persistence under varying transaction costs, rebalancing frequencies, and alternative risk measures. These findings establish a new paradigm for portfolio optimization that successfully bridges theoretical finance with practical implementation. The framework's ability to navigate complex market environments while maintaining computational efficiency and interpretability suggests readiness for widespread institutional adoption. This research contributes to the evolving literature on differentiable finance while providing portfolio managers with a robust tool for constructing adaptive, risk-aware investment strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Sanjay Agal",
+      "Krishna M Raulji",
+      "Niyati Dhirubhai Odedra"
+    ],
+    "categories": [],
+    "cited_by": 33,
+    "comment": null,
+    "doi": "https://doi.org/10.1038/s41598-025-26337-x",
+    "journal_ref": null,
+    "pdf_url": "https://www.nature.com/articles/s41598-025-26337-x.pdf",
+    "published": "2025-11-26",
+    "source": "openalex",
+    "source_id": "W4416694506",
+    "title": "A machine learning approach to risk based asset allocation in portfolio optimization",
+    "url": "https://doi.org/10.1038/s41598-025-26337-x",
+    "venue": "Scientific Reports",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 3.09: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Scientific Reports"
+      }
+    ],
+    "coverage": 0.833,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "C",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 47.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

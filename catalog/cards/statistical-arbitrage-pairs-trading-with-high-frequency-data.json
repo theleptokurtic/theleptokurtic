@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…trategies to minute-by-minute prices of the S&P 500 constituents from 1998 to 2015. In the back-testing study, the best performing pairs trading approac…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…trategies to minute-by-minute prices of the S&P 500 constituents from 1998 to 2015. In the back-testing study, the best performing pairs trading approac…",
+      "value": 1998
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…trategies to minute-by-minute prices of the S&P 500 constituents from 1998 to 2015. In the back-testing study, the best performing pairs trading approac…",
+      "value": 17.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…and economically significant returns of 50.50% p.a. and an annualized Sharpe ratio of 8.14 after transaction costs. Although most algorithms show declining retu…",
+      "value": 8.14
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…t returns of 50.50% p.a. and an annualized Sharpe ratio of 8.14 after transaction costs. Although most algorithms show declining returns over time, there sti…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "statistical-arbitrage-pairs-trading-with-high-frequency-data",
+  "key": "title:statistical arbitrage pairs trading with high frequency data",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In recent years, more sophisticated techniques for analyzing data and exponential increase in computing power allow high-frequency trading. This paper provides a detailed overview on pairs trading in the context of intraday data and applies different strategies to minute-by-minute prices of the S&P 500 constituents from 1998 to 2015. In the back-testing study, the best performing pairs trading approach produces statistically and economically significant returns of 50.50% p.a. and an annualized Sharpe ratio of 8.14 after transaction costs. Although most algorithms show declining returns over time, there still exist pairs trading strategies with favorable results in the recent past.",
+    "abstract_license": null,
+    "authors": [
+      "Johannes Stübinger",
+      "Jens Bredthauer"
+    ],
+    "categories": [],
+    "cited_by": 25,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://econjournals.com/index.php/ijefi/article/download/5127/pdf",
+    "published": "2017-09-05",
+    "source": "openalex",
+    "source_id": "W2766312157",
+    "title": "Statistical Arbitrage Pairs Trading with High-frequency Data",
+    "url": "https://econjournals.com/index.php/ijefi/article/view/5127",
+    "venue": "International Journal of Economics and Financial Issues",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 33.56: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "17 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Economics and Financial Issues"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 55.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.96"
+    ],
+    "region": "us",
+    "relevance": 0.96
+  },
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "bryandjoufack/intraday-pairs-trading-ml mentions the paper's title",
+        "match": "title",
+        "stars": 2,
+        "url": "https://github.com/bryandjoufack/intraday-pairs-trading-ml"
+      }
+    ],
+    "code_checked": "2026-12-18"
+  }
+}

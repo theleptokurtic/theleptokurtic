@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "asset-allocation-with-hedge-funds-on-the-menu",
+  "key": "doi:10.1080/10920277.2007.10597481",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Hedge funds have become an increasingly important asset class in recent years. This paper discusses the asset allocation decision of an investor who is considering investing in hedge funds. We develop a simple procedure that may help in making this decision when the assets consist of a core equity portfolio, the risk-free asset, and a hedge fund. A regime-switching framework is used to model the joint returns of the hedge fund and the equity market. We use monthly intervals so that the regimes can change only at most once a month. Within each regime the returns on the two risky assets are bivariate lognormal with constant parameters. These parameters are estimated from the empirical data. We show how to determine the optimal allocation of an investor, such as a pension plan, to hedge fund assets. Our procedure is based on the maximization of expected utility, and we use different horizons. We restrict the admissible strategies to buy-andhold strategies, so we do not allow for portfolio balancing. We illustrate the procedure with examples. We find that bias in the hedge fund expected return has an important impact on the results. We note that some hedge fund strategies have substantial left-tail risk to which investors may be very averse. This type of risk aversion is not adequately captured by the standard expected utility model, but it could be added as a constraint.",
+    "abstract_license": null,
+    "authors": [
+      "Phelim P. Boyle",
+      "Sun Siang Liew"
+    ],
+    "categories": [],
+    "cited_by": 10,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/10920277.2007.10597481",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2007-10-01",
+    "source": "openalex",
+    "source_id": "W2046702674",
+    "title": "Asset Allocation with Hedge Funds on the Menu",
+    "url": "https://doi.org/10.1080/10920277.2007.10597481",
+    "venue": "North American Actuarial Journal",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "North American Actuarial Journal (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

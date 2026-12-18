@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-impact-of-covid-19-on-cultural-industries-an-empirical-research-ba",
+  "key": "doi:10.3389/fpubh.2022.806045",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The COVID-19 virus has challenged the development of the cultural industries seriously, so far, however few studies have used empirical methods to analyze the impact of the pandemic on the overall cultural industries. Based on the panel data of listed companies, this paper explores the impact of COVID-19 on cultural industries from the perspective of stock market returns. The empirical results show that the pandemic has a significant negative impact on the stock market returns of cultural industries, but the degrees of impact on various creative sub-sectors are significantly different. The findings also indicate that digitalization can effectively reduce the negative impact of COVID-19 on cultural companies, and the epidemic has bigger negative impacts on small and newly-established cultural companies. Moreover, we find that the stock market returns of cultural industries have an inverted U-shaped relationship with the daily growth in total confirmed cases and in total cases of death caused by COVID-19, indicating that the negative marginal impact of COVID-19 on the cultural industries increases firstly and then gradually decreases. Finally, implications for companies and governments are presented respectively based on the findings.",
+    "abstract_license": null,
+    "authors": [
+      "Rong Zhang",
+      "Hao Ji",
+      "Yu Pang",
+      "Lingling Suo"
+    ],
+    "categories": [],
+    "cited_by": 12,
+    "comment": null,
+    "doi": "https://doi.org/10.3389/fpubh.2022.806045",
+    "journal_ref": null,
+    "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpubh.2022.806045/pdf",
+    "published": "2022-09-16",
+    "source": "openalex",
+    "source_id": "W4296280610",
+    "title": "The impact of COVID-19 on cultural industries: An empirical research based on stock market returns",
+    "url": "https://doi.org/10.3389/fpubh.2022.806045",
+    "venue": "Frontiers in Public Health",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Frontiers in Public Health"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

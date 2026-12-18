@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…G VOLUME: AN APPLIED STUDY OF THE IRAQ STOCK EXCHANGE FOR THE PERIOD (2021–2025) The purpose of this research is to investigate the effect of investo…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…G VOLUME: AN APPLIED STUDY OF THE IRAQ STOCK EXCHANGE FOR THE PERIOD (2021–2025) The purpose of this research is to investigate the effect of investo…",
+      "value": 2021
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…G VOLUME: AN APPLIED STUDY OF THE IRAQ STOCK EXCHANGE FOR THE PERIOD (2021–2025) The purpose of this research is to investigate the effect of investo…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…of the Iraq Stock Exchange, and the annual reports of the Securities Commission. The monthly aggregates were matched to the official annual totals. T…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-impact-of-investor-sentiment-on-stock-returns-and-trading-volume-a",
+  "key": "title:the impact of investor sentiment on stock returns and trading volume an applied study of the iraq stock exchange for the period 20212025",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The purpose of this research is to investigate the effect of investor sentiment on the returns of stocks and trading volume in the Iraqi Stock Exchange and to test if this effect is greater for small-cap stocks. The sentiment index was created monthly with the principal component approach developed by Baker and Wurgler (2006) and based on three market indicators which were used after the effects of oil prices, the geopolitical risk index and the parallel exchange rate were removed from the data. The study was based on 60 observations made during the months ranging from 2021 to 2025, obtained from the annual yearbook, and the annual and monthly reports of the Iraq Stock Exchange, and the annual reports of the Securities Commission. The monthly aggregates were matched to the official annual totals. The following methods were applied: regression with Newey – West standard errors, a vector autoregression (VAR) model, Granger causality tests, and impulse response functions, analysis of small cap and large cap portfolio. The results showed that the investor sentiment had a positive impact on market returns at the 10% significance level, and a positive and significant impact on the return of small-cap stocks relative to the return of large-cap stocks at the 5% significance level. The following return reversal effect and effect of sentiment on subsequent trading volume were not confirmed, however. In contrast, it was discovered that trading volume caused investor sentiment to Granger. On this interpretation, sentiment in the Iraqi market is driven, rather than causes, by trading activity, and that its impact is limited to small companies where most trading is done by individuals.",
+    "abstract_license": null,
+    "authors": [
+      "Mohammed Abdulkareem Ahmed"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://bulletin.ouk.kz/index.php/bulletin/article/download/212/161",
+    "published": "2026-01-20",
+    "source": "openalex",
+    "source_id": "W7225847044",
+    "title": "THE IMPACT OF INVESTOR SENTIMENT ON STOCK RETURNS AND TRADING VOLUME: AN APPLIED STUDY OF THE IRAQ STOCK EXCHANGE FOR THE PERIOD (2021–2025)",
+    "url": "https://bulletin.ouk.kz/index.php/bulletin/article/view/212",
+    "venue": "Kyzylorda Scholarly Review",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Kyzylorda Scholarly Review"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 19.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.69
+  },
+  "verification": null
+}

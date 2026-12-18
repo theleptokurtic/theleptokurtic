@@ -1,0 +1,205 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…onal price discovery becomes systematically exploitable. Conservative capacity estimates indicate deployable capital of 100 to 500 million dollars b…",
+      "value": true
+    },
+    "code_url": {
+      "method": "github-search",
+      "snippet": "README of thamikhethulwazi-maker/Multi-Strat-Portfolio cites 2511.12490",
+      "value": "https://github.com/thamikhethulwazi-maker/Multi-Strat-Portfolio"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "regime_macro",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ocument a high-performing cross-sectional equity factor that achieves out-of-sample Sharpe ratios above 13 through regime-conditional signal activation.…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ing rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmark…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ing rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmark…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ing rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmark…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…g 1,000 randomization trials with p-values below 0.001, and maintains Sharpe ratios above 7 even under 30 percent parameter perturbations. Exposure to standard r…",
+      "value": 7.0
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…latility and a maximum drawdown of minus 11.9 percent. Using rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show pe…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "discovery-of-a-13-sharpe-oos-factor-drift-regimes-unlock-hidden-cross",
+  "key": "arxiv:2511.12490",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We document a high-performing cross-sectional equity factor that achieves out-of-sample Sharpe ratios above 13 through regime-conditional signal activation. The strategy combines value and short-term reversal signals only during stock-specific drift regimes, defined as periods when individual stocks show more than 60 percent positive days in trailing 63-day windows. Under these conditions, the factor delivers annualized returns of 158.6 percent with 12.0 percent volatility and a maximum drawdown of minus 11.9 percent. Using rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmarks on a risk-adjusted basis, produced entirely out-of-sample with frozen parameters. The factor passes extensive robustness tests, including 1,000 randomization trials with p-values below 0.001, and maintains Sharpe ratios above 7 even under 30 percent parameter perturbations. Exposure to standard risk factors is negligible, with total R-squared values below 3 percent. We provide mechanistic evidence that drift regimes reshape market microstructure by amplifying behavioral biases, altering liquidity patterns, and creating conditions where cross-sectional price discovery becomes systematically exploitable. Conservative capacity estimates indicate deployable capital of 100 to 500 million dollars before noticeable performance degradation.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Mainak Singha"
+    ],
+    "categories": [
+      "q-fin.TR",
+      "econ.GN",
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": "This paper presents a regime-conditioned long short equity factor with out-of-sample Sharpe above 13, validated over 20 years with frozen parameters. We include conservative costs, impact modeling, stress tests, and capacity estimates of 100 to 500 million dollars with annualized returns above 70 percent. At 1 billion dollars, the annualized return is 33.6 percent. Feedback is welcome",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2511.12490v1",
+    "published": "2025-11-16",
+    "source": "arxiv",
+    "source_id": "2511.12490v1",
+    "title": "Discovery of a 13-Sharpe OOS Factor: Drift Regimes Unlock Hidden Cross-Sectional Predictability",
+    "url": "https://arxiv.org/abs/2511.12490v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 31.30: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "A",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 70.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of thamikhethulwazi-maker/Multi-Strat-Portfolio cites 2511.12490",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/thamikhethulwazi-maker/Multi-Strat-Portfolio"
+      },
+      {
+        "evidence": "stephenmcmahon83/13-Sharpe mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/stephenmcmahon83/13-Sharpe"
+      },
+      {
+        "evidence": "wangzhe3224/quantpaper-repo mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/wangzhe3224/quantpaper-repo"
+      },
+      {
+        "evidence": "JoshGutierrez56/unicorn-edge-reproduction mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/JoshGutierrez56/unicorn-edge-reproduction"
+      },
+      {
+        "evidence": "dimatolsto/13-Sharpe-replication mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/dimatolsto/13-Sharpe-replication"
+      }
+    ],
+    "code_checked": "2026-12-18"
+  }
+}

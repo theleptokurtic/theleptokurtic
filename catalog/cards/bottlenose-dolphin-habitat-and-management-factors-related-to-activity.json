@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "bottlenose-dolphin-habitat-and-management-factors-related-to-activity",
+  "key": "doi:10.1371/journal.pone.0250687",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "High-resolution non-invasive cetacean tagging systems can be used to investigate the influence of habitat characteristics and management factors on behavior by quantifying activity levels and distance traveled by bottlenose dolphins (Tursiops truncatus and Tursiops aduncus) in accredited zoos and aquariums. Movement Tags (MTags), a bio-logging device, were used to record a suite of kinematic and environmental information outside of formal training sessions as part of a larger study titled \"Towards understanding the welfare of cetaceans in zoos and aquariums\" (colloquially called the Cetacean Welfare Study). The purpose of the present study was to explore if and how habitat characteristics, environmental enrichment programs, and training programs were related to the distance traveled and energy expenditure of dolphins in accredited zoos and aquariums. Bottlenose dolphins in accredited zoos and aquariums wore MTags one day per week for two five-week data collection periods. Overall dynamic body acceleration (ODBA), a proxy for energy expenditure, and average distance traveled per hour (ADT) of 60 dolphins in 31 habitats were examined in relation to demographic, habitat, and management factors. Participating facilities were accredited by the Alliance for Marine Mammal Parks and/or Aquariums and the Association of Zoos & Aquariums. Two factors were found to be related to ADT while six factors were associated with ODBA. The results showed that enrichment programs were strongly related to both ODBA and ADT. Scheduling predictable training session times was also positively associated with ADT. The findings suggested that habitat characteristics had a relatively weak association with ODBA and were not related to ADT. In combination, the results suggested that management practices were more strongly related to activity levels than habitat characteristics.",
+    "abstract_license": null,
+    "authors": [
+      "Lisa K. Lauderdale",
+      "Kenneth Alex Shorter",
+      "Ding Zhang",
+      "Joaquin Gabaldon",
+      "Jill D. Mellen",
+      "Michael T. Walsh",
+      "Douglas Alan Granger",
+      "Lance J. Miller"
+    ],
+    "categories": [],
+    "cited_by": 28,
+    "comment": null,
+    "doi": "https://doi.org/10.1371/journal.pone.0250687",
+    "journal_ref": null,
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0250687&type=printable",
+    "published": "2021-08-30",
+    "source": "openalex",
+    "source_id": "W3197256066",
+    "title": "Bottlenose dolphin habitat and management factors related to activity and distance traveled in zoos and aquariums",
+    "url": "https://doi.org/10.1371/journal.pone.0250687",
+    "venue": "PLoS ONE",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: PLoS ONE"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

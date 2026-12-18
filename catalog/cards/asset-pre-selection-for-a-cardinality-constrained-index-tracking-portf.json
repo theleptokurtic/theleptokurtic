@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…n; with or without a regression constant. We show experimentally that out-of-sample tracking errors decrease according to the inverse of the square root…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "asset-pre-selection-for-a-cardinality-constrained-index-tracking-portf",
+  "key": "arxiv:2503.18609",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Index trackers are important passive investments offering the return and risk of the market encapsulated by the index, the largest US index tracker was valued at $900 billion in early 2026. Using a two-stage approach of asset selection followed by estimation on S&P 500 data, we explore the role of cardinality constraints in determining the effectiveness of the tracker's reproduction of market return and risk. We compare eight pre-selection procedures: forward selection or backward elimination; implemented using ordinary least squares or least absolute deviation regression; with or without a regression constant. We show experimentally that out-of-sample tracking errors decrease according to the inverse of the square root of cardinality and out-of-sample tracking error, transaction volume and return-risk ratios all improve as the cardinality constraint is relaxed. By contrast for enhanced returns, cardinalities of the order 10 to 20 are most effective.",
+    "abstract_license": "CC0",
+    "authors": [
+      "N. Meade",
+      "C. A. Valle",
+      "J. E. Beasley"
+    ],
+    "categories": [
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2503.18609v2",
+    "published": "2025-03-24",
+    "source": "arxiv",
+    "source_id": "2503.18609v2",
+    "title": "Asset pre-selection for a cardinality constrained index tracking portfolio with optional enhancement",
+    "url": "https://arxiv.org/abs/2503.18609v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.66"
+    ],
+    "region": "us",
+    "relevance": 0.66
+  },
+  "verification": null
+}

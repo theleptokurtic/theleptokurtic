@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "technical_indicators",
+      "regime_macro"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…block bootstrap tests confirm statistical significance (p<0.001), the Deflated Sharpe Ratio (0.69) does not reach formal significance after multiple testin…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…liminating look-ahead bias. Backtested on 51 NASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…liminating look-ahead bias. Backtested on 51 NASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…liminating look-ahead bias. Backtested on 51 NASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.53, 1.84]) and outperformed four baseline models. The key…",
+      "value": 1.18
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "Regime-Aware LightGBM for Stock Market Forecasting: A Validated Walk-Forward Framework with Statistical Rigor and Explainable AI Analysis Can mach…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "regime-aware-lightgbm-for-stock-market-forecasting-a-validated-walk-fo",
+  "key": "doi:10.3390/electronics15061334",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Can machine learning generate statistically validated alpha in equity markets while adapting to changing market conditions? This study addresses this question by proposing a regime-aware LightGBM framework conditioned on market regimes detected via a rolling Hidden Markov Model, eliminating look-ahead bias. Backtested on 51 NASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.53, 1.84]) and outperformed four baseline models. The key findings include the following: (i) cross-asset features (Bitcoin as a leading indicator) contribute the most predictive value; (ii) macroeconomic indicators outweigh traditional technical indicators for high-beta stocks; (iii) the model autonomously adapts its decision logic across regimes, shifting from mean reversion in bear markets to risk appetite monitoring in bull markets. While block bootstrap tests confirm statistical significance (p<0.001), the Deflated Sharpe Ratio (0.69) does not reach formal significance after multiple testing correction—an honest finding we report transparently.",
+    "abstract_license": null,
+    "authors": [
+      "Antonio Pagliaro"
+    ],
+    "categories": [],
+    "cited_by": 17,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/electronics15061334",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2079-9292/15/6/1334/pdf",
+    "published": "2026-03-23",
+    "source": "openalex",
+    "source_id": "W7140103998",
+    "title": "Regime-Aware LightGBM for Stock Market Forecasting: A Validated Walk-Forward Framework with Statistical Rigor and Explainable AI Analysis",
+    "url": "https://doi.org/10.3390/electronics15061334",
+    "venue": "Electronics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 3.91: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Electronics"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 65.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "crypto"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.93"
+    ],
+    "region": "us",
+    "relevance": 0.93
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-18"
+  }
+}

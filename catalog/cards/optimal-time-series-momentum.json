@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "sentiment_text",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…. Furthermore, the results also hold for different time horizons, the out-of-sample tests and with short-sale constraints. The outperformance of the opti…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "optimal-time-series-momentum",
+  "key": "title:optimal time series momentum",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We develop a continuous-time asset price model to capture the time series momentum documented recently. The underlying stochastic delay differential system facilitates the analysis of effects of different time horizons used by momentum trading. By studying an optimal asset allocation problem, we find that the performance of time series momentum strategy can be significantly improved by combining with market fundamentals and timing opportunity with respect to market trend and volatility. Furthermore, the results also hold for different time horizons, the out-of-sample tests and with short-sale constraints. The outperformance of the optimal strategy is immune to market states, investor sentiment and market volatility.",
+    "abstract_license": null,
+    "authors": [
+      "Xue-Zhong 'Tony' He",
+      "Keran Li",
+      "Linna Shi"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://www.uts.edu.au/sites/default/files/qfr-archive-03/QFR-rp353.pdf",
+    "published": "2014-01-01",
+    "source": "openalex",
+    "source_id": "W2129653595",
+    "title": "Optimal Time Series Momentum",
+    "url": "https://www.uts.edu.au/sites/default/files/qfr-archive-03/QFR-rp353.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

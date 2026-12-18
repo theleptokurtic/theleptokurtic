@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "sentiment_text",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…day upside and downside volatility measures, following Becker et al. (2008) and Klossner et al. (2012), as a proxy for reversed overreactions to good and bad news, respect…",
+      "value": 2012
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…day upside and downside volatility measures, following Becker et al. (2008) and Klossner et al. (2012), as a proxy for reversed overreactions to good and bad news, respect…",
+      "value": 2008
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…day upside and downside volatility measures, following Becker et al. (2008) and Klossner et al. (2012), as a proxy for reversed overreactions to good and bad news, respect…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "short-term-stock-price-reversals-may-be-reversed",
+  "key": "title:short term stock price reversals may be reversed",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In present study, I explore intraday behavior of stock prices. In particular, I try to shed light on the dynamics of stock price reversals and namely, on the short-term character the latter may possess. For each of the stocks currently making up the Dow Jones Industrial Index, I calculate intraday upside and downside volatility measures, following Becker et al. (2008) and Klossner et al. (2012), as a proxy for reversed overreactions to good and bad news, respectively. I document that for all the stocks in the sample, mean daily returns following the days when a stock's upside volatility measure was higher or equal to its downside volatility measure are higher than following the days when the opposite relationship held, indicating that stock prices display a short-run 'reversals of reversals' behavior following corrected, or reversed, overreactions to news. Furthermore, I construct seven different portfolios built upon the idea of daily adjusting a long position in the stocks that according to 'reversals of reversals' behavior are expected to yield high daily returns, and a short position in the stocks, whose daily returns are expected to be low. All the portfolios yield significantly positive returns, providing an evidence for the practical applicability of the 'reversals of reversals' pattern in stock prices.",
+    "abstract_license": null,
+    "authors": [
+      "Andrey Kudryavtsev"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2205422_code1379010.pdf?abstractid=2205422&mirid=1",
+    "published": "2012-01-01",
+    "source": "openalex",
+    "source_id": "W309798187",
+    "title": "Short-Term Stock Price Reversals May Be Reversed",
+    "url": "https://www.econstor.eu/bitstream/10419/114572/1/738458414.pdf",
+    "venue": "International Journal of Business and Economic Sciences Applied Research",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Business and Economic Sciences Applied Research"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

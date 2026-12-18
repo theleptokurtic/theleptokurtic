@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "factor_investing",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "overnight-intraday-mispricing-of-chinese-energy-stocks-a-view-from-fin",
+  "key": "doi:10.3389/fenrg.2021.807881",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We verify the existence of firm-level “intraday return vs. overnight return” pattern and overnight-intraday effect of nine financial anomalies of Chinese energy industry stocks of the Chinese stock market. Though energy finance has been an independent research area, we also take Chinese A-shares stocks as samples for empirical analysis to avoid the so-called sample selection bias. Specifically, it verifies that the overnight returns are strongly negative and intraday returns are positive for energy industry stocks, which is totally contrary to the American stock markets. In addition, alphas of the zero-cost strategies based on nine classic financial anomalies are almost earned at night for energy industry stocks. Finally, it is risk-related anomalies that occur overnight for energy industry stocks, while both four risk-related anomalies and two firm characteristics related anomalies occur at night for all A-shares stocks. Our empirical findings based on Chinese financial markets enrich the existing research on the mispricing of financial anomaly and shed a new sight on the asset pricing in energy finance.",
+    "abstract_license": null,
+    "authors": [
+      "Min Zhou",
+      "Xiaoqun Liu"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.3389/fenrg.2021.807881",
+    "journal_ref": null,
+    "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.807881/pdf",
+    "published": "2022-02-25",
+    "source": "openalex",
+    "source_id": "W4214609326",
+    "title": "Overnight-Intraday Mispricing of Chinese Energy Stocks: A View from Financial Anomalies",
+    "url": "https://doi.org/10.3389/fenrg.2021.807881",
+    "venue": "Frontiers in Energy Research",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Frontiers in Energy Research"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.39"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.39
+  },
+  "verification": null
+}

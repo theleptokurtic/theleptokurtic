@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "Borrowing Constraints and Transaction Costs Borrowing Constraints and Transactions CostsIn this chapter and the n…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "borrowing-constraints-and-transaction-costs",
+  "key": "doi:10.21034/wp.366",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Borrowing Constraints and Transactions CostsIn this chapter and the next, we will discuss models in which there exist market incompleteness and other market frictions.1 There are several reasons for examining such models. We have already seen that different versions of the representative consumer model have been unable to rationalize such asset pricing anomalies as the equity premium puzzle, the average real risk-free rate puzzle, and the behavior of the term premiums. In a representative agent model, all asset returns are driven by a common stochastic discount factor which suggests that, to some extent, stocks and bonds should tend to move together.2 Yet the empirical evidence appears to be at odds with this requirement. By introducing market incompleteness, borrowing constraints, and other sorts of frictions, this close link can be broken. The first topic we consider in this chapter is analyzing the equilibrium allocations and prices in an economy with idiosyncratic risk. We examine two cases: one in which markets are complete and the other in which borrowing constraints with asymmetric information so that markets are incomplete. Our discussion follows Scheinkman and Weiss [?]. We examine the complete markets case to highlight the role that ex ante heterogeneity plays in the economy. In the borrowing constraint model, idiosyncratic income risk is nondiversifiable because these shocks are not publicly observed. Hence agents have limited opportunities to borrow against future income and cannot totally insure against all types of risks. Using this framework, we characterize the equilibrium in a model with heterogeneous consumers and borrowing constraints.'This chapter was written to be included in the text Dynamic Choice and Asset Markets.with Pamela Labadie, 1994. Academic Press. The material was developed jointly by Pamela Labadie and myself.I have posted this chapter because I believe that the material retains its relevance and originality. If you make use the material in your work, please provide the appropriate citation.2 This point has been explored by Barsky [?]. among others.' Examples of infinite subsets are the set of even numbers {2,4.6....} or a Fibonocci sequence {1,2,3,5,...} in which the (i+1) element equals the sum of elements i and i-1.",
+    "abstract_license": null,
+    "authors": [
+      "Sumru G Altug"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21034/wp.366",
+    "journal_ref": null,
+    "pdf_url": "https://researchdatabase.minneapolisfed.org/downloads/zw12z5328",
+    "published": "1994-01-01",
+    "source": "openalex",
+    "source_id": "W4236324445",
+    "title": "Borrowing Constraints and Transaction Costs",
+    "url": "https://doi.org/10.21034/wp.366",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": null
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 12.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

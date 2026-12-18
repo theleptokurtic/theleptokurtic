@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "technical_indicators"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "enhanced-securities-investment-strategy-using-issasvm-a-hybrid-model-c",
+  "key": "doi:10.1007/s42452-025-07016-y",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Commodity Trading Advisor (CTA) strategies traditionally rely on fixed technical indicators for trend tracking, which often yield significant errors in volatile markets. This study proposes a novel hybrid strategy, ISSA–SVM, that combines Adaptive Moving Average (AMA), Support Vector Machine (SVM), and an Improved Sparrow Search Algorithm (ISSA) to enhance CTA model performance in securities investment. The strategy incorporates three key innovations: (1) an AMA algorithm that dynamically adjusts smoothing coefficients to market conditions, improving response speed and accuracy across different market environments. (2) SVM classification for trend prediction, leveraging its robust nonlinear classification capabilities. (3) a Multi-Strategy Sparrow Search Algorithm that optimizes multiple parameters and strategy combinations while avoiding local optima. Experimental results show that ISSA–SVM outperforms traditional CTA strategies, achieving an annualized return of 18%, a maximum drawdown of 12%, and high F1 scores across multiple market cycles. The strategy delivers stable positive returns with minimal risk exposure, demonstrating its strong market adaptability and superior risk-adjusted returns. During periods of high market volatility, ISSA–SVM performs significantly better, with a higher return-to-risk ratio than conventional models. These results establish ISSA–SVM as an effective enhancement to traditional CTA models, providing valuable insights for securities investment and presenting new opportunities for quantitative trading research.",
+    "abstract_license": null,
+    "authors": [
+      "Wei Ni",
+      "Qingqing Chen",
+      "Xiaochen Guo",
+      "Yanan Liu"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s42452-025-07016-y",
+    "journal_ref": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42452-025-07016-y.pdf",
+    "published": "2025-05-24",
+    "source": "openalex",
+    "source_id": "W4410707863",
+    "title": "Enhanced securities investment strategy using ISSA–SVM: a hybrid model combining adaptive moving average, support vector machine, and multi-strategy sparrow search algorithm for improved trend tracking and risk adjustment",
+    "url": "https://doi.org/10.1007/s42452-025-07016-y",
+    "venue": "Discover Applied Sciences",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Discover Applied Sciences"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "carry_term_structure",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…fixed income, and foreign exchange futures markets. They account for transaction costs and examine the impact of early and late business cycle expansions an…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "practical-applications-of-carry-and-time-series-momentum-a-match-made",
+  "key": "doi:10.3905/jai.23.s2.042",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Practical Applications In Carry and Time-Series Momentum: A Match Made in Heaven, published in the Fall 2020 issue of The Journal of Alternative Investments, authors Marat Molyboga, Junkai Qian, and Chaohua He seek to determine if managers can improve the performance of momentum strategies in the futures markets by combining time-series signals with the sign of the asset’s basis (i.e., the difference between the local spot price and the futures price). Past studies indicate that managers can improve active strategies’ risk-adjusted returns by combining multiple trading signals. Since the basis is a key input for carry trades in the futures markets, it stands to reason that filtering momentum trades on the sign of the basis would improve strategy returns. The authors investigate this hypothesis across commodities, equities, fixed income, and foreign exchange futures markets. They account for transaction costs and examine the impact of early and late business cycle expansions and recessions. Among other interesting results, it turns out that the strategy performs particularly well during recessions. TOPICS:Portfolio construction, performance measurement, statistical methods",
+    "abstract_license": null,
+    "authors": [
+      "Marat Molyboga",
+      "Junkai Qian",
+      "Chaohua He"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jai.23.s2.042",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2021-04-30",
+    "source": "openalex",
+    "source_id": "W3158129662",
+    "title": "Practical Applications of Carry and Time-Series Momentum: A Match Made in Heaven",
+    "url": "https://doi.org/10.3905/jai.23.s2.042",
+    "venue": "The Journal of Alternative Investments",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Alternative Investments"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fx",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

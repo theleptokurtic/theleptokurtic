@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…stock index has been gathered for the period starting from November, 1991 to December, 2007. Daily logarithmic market returns are then calculated from this data…",
+      "value": 2007
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…stock index has been gathered for the period starting from November, 1991 to December, 2007. Daily logarithmic market returns are then calculated from this data…",
+      "value": 1991
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…stock index has been gathered for the period starting from November, 1991 to December, 2007. Daily logarithmic market returns are then calculated from this data…",
+      "value": 16.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "calendar-anomalies-case-of-karachi-stock-exchange",
+  "key": "doi:10.5897/ajbm11.1847",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Calendar anomalies can be defined as any irregularity or consistent pattern that cannot be defined by means of any accepted theory of finance. This study has been conducted to find out holiday effect and half month effect in Karachi Stock Exchange (KSE). Our data for this study has been obtained from KSE 100 index which is a capital weighted index and consists of 100 companies and represent about 86% of the total market capitalization of the Exchange. Index of all listed shares is calculated at the end of trading day at closing prices. Data pertaining to the daily stock index has been gathered for the period starting from November, 1991 to December, 2007. Daily logarithmic market returns are then calculated from this data for testing different calendar effects. Data was further divided into two parts based on change of working days in a week. Our results reveal that the returns in pre-holidays have been found significant than post-holidays. Also, the average returns in the first half of the month are significantly higher than the other half of the month. Thus, we can say that Karachi Stock Market is an inefficient market and has an anomalous behavior towards returns.",
+    "abstract_license": null,
+    "authors": [
+      "Nousheen Zafar"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.5897/ajbm11.1847",
+    "journal_ref": null,
+    "pdf_url": "https://academicjournals.org/journal/AJBM/article-full-text-pdf/5EB897338467",
+    "published": "2012-06-20",
+    "source": "openalex",
+    "source_id": "W2143164189",
+    "title": "Calendar anomalies: Case of Karachi Stock Exchange",
+    "url": "https://doi.org/10.5897/ajbm11.1847",
+    "venue": "AFRICAN JOURNAL OF BUSINESS MANAGEMENT",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "16 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: AFRICAN JOURNAL OF BUSINESS MANAGEMENT"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…ve investor who also processes an auxiliary signal under an attention capacity constraint. Ex ante, price learning and auxiliary attention are valua…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "ex-ante-and-scenario-conditional-value-of-information-in-dynamic-portf",
+  "key": "arxiv:2610.14821",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Portfolio decisions are often made under uncertainty about expected returns, and investors revise their beliefs as new information arrives. Although richer information generally cannot reduce optimized value ex ante, the trading strategy it induces need not improve on the strategy induced by a less informative information structure in every fixed-drift scenario. We introduce scenario-conditional expected utility and value of information to evaluate strategies selected under the investor's current belief. In a finite-horizon Gaussian portfolio choice model, we compare a fixed-belief investor, a price observer, and an attentive investor who also processes an auxiliary signal under an attention capacity constraint. Ex ante, price learning and auxiliary attention are valuable, and the total value of attention increases with capacity. Scenario-conditionally, learning creates a correction benefit by reducing the initial trading-position gap relative to the full-information strategy, but also a fluctuation cost through belief revisions, so the ex ante ranking can reverse. We derive the current-belief distribution of scenario-conditional value and the associated underperformance probability, defined as the probability of negative scenario-conditional value relative to fixed-belief choice. Over sufficiently short horizons, the scenario-conditional value of learning is negative when belief error is small relative to posterior uncertainty. For a given horizon, sufficiently high attention capacity yields a higher scenario-conditional value than any fixed finite-capacity benchmark across all drift scenarios. We also derive sharp convergence rates to full-information performance under Shannon and Tsallis technologies.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Tom Pohlschmidt",
+      "Shihao Zhu"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "math.OC"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2610.14821v1",
+    "published": "2026-10-10",
+    "source": "arxiv",
+    "source_id": "2610.14821v1",
+    "title": "Ex Ante and Scenario-Conditional Value of Information in Dynamic Portfolio Choice",
+    "url": "https://arxiv.org/abs/2610.14821v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 7.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.75
+  },
+  "verification": null
+}

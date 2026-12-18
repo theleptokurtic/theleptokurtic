@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "cross-sectional-asset-pricing-puzzles-an-equilibrium-perspective-y",
+  "key": "title:cross sectional asset pricing puzzles an equilibrium perspective y",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper proposes an intertemporal asset pricing model that resolves the puzzling negative relations between expected stock return and analysts’ forecast dispersion, idiosyncratic volatility, and credit risk. All three effects emerge in a long-run risk economy accommodating a formal cross section of firms characterized by mean-reverting expected dividend growth. Higher cash flow duration firms exhibit higher exposure to economic growth shocks while they are less sensitive to firm-specific news. Such firms command higher risk premiums but exhibit lower dispersion, idiosyncratic volatility, and credit risk. Empirical evidence confirms our model’s predictions. All three effects are tightly related in the data and higher dispersion, idiosyncratic volatility, and credit risk firms display lower exposure to long-run risk.",
+    "abstract_license": null,
+    "authors": [
+      "Doron Avramov",
+      "Scott Cederburg",
+      "Satadru Hore"
+    ],
+    "categories": [],
+    "cited_by": 12,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "http://centerforpbbefr.rutgers.edu/20thFEA/FinancePapers/Session1/Avramov,%20Cederburg,%20and%20Hore.pdf",
+    "published": "2010-01-01",
+    "source": "openalex",
+    "source_id": "W2184081868",
+    "title": "Cross-Sectional Asset Pricing Puzzles: An Equilibrium Perspective y",
+    "url": "http://centerforpbbefr.rutgers.edu/20thFEA/FinancePapers/Session1/Avramov,%20Cederburg,%20and%20Hore.pdf",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": null
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…behavior of 37 agricultural, energy, and metal commodity prices over 1980–2020. Our results indicate that relative to EFs, ENFs are the predominant…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…behavior of 37 agricultural, energy, and metal commodity prices over 1980–2020. Our results indicate that relative to EFs, ENFs are the predominant…",
+      "value": 1980
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…behavior of 37 agricultural, energy, and metal commodity prices over 1980–2020. Our results indicate that relative to EFs, ENFs are the predominant…",
+      "value": 40.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "commodity-market-dynamics-who-s-behind-booms-and-busts",
+  "key": "doi:10.1016/j.bir.2022.09.005",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Existing literature has relied on economic fundamentals (EFs) to determine commodity price booms and busts. This framework has been unable to account for major economic non-fundamentals (ENFs). This study takes a broader view of major ENFs that expands beyond the traditional demand and supply indicators to evaluate the response of commodity price booms and busts at both aggregate and disaggregate levels. To obtain consistent estimates, this study utilizes the advantages of the dynamic fixed-effect within instrumental variable method as an estimator to evaluate the behavior of 37 agricultural, energy, and metal commodity prices over 1980–2020. Our results indicate that relative to EFs, ENFs are the predominant driving force of commodity price booms and bursts at aggregate levels. In the case of EFs, the demand-side stimulates commodity prices, whereas the supply-side tends to depress them; however, the former effect tends to outweigh the latter effect. However, on the ENFs front, the dollar-denominated variable is one of the most powerful factors behind commodity price soars and bursts. Meanwhile, at the disaggregate level, the impact of EFs and ENFs is in tandem with that of the aggregate-level commodities. However, world uncertainty tends to depress the prices of energy and metal commodities. Our analysis implies that global demand and supply generated booms and busts in commodity prices have macroeconomic effects on both exporting and importing economies. Along with that, policymakers may need to consider the role of the rise and fall in the value of the dollar as well as that of the financialization of commodities, which were found to have a significant effect on commodity price booms and busts. Countries thus need to devise policies that may help moderate the negative effects of world uncertainty and geopolitical risk.",
+    "abstract_license": null,
+    "authors": [
+      "Irfanullah Irfanullah",
+      "Javed Iqbal"
+    ],
+    "categories": [],
+    "cited_by": 24,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.bir.2022.09.005",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2214845022000709/pdf",
+    "published": "2022-09-23",
+    "source": "openalex",
+    "source_id": "W4296820112",
+    "title": "Commodity market dynamics: Who's behind booms and busts?",
+    "url": "https://doi.org/10.1016/j.bir.2022.09.005",
+    "venue": "Borsa Istanbul Review",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "poland-70"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "40 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Borsa Istanbul Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

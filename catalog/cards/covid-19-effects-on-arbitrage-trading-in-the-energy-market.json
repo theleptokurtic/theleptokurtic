@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…the United States, are formed. The empirical results suggest that the out-of-sample performances of pair trading declined sharply in the face of COVID-19…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…energy market using daily data covering the period between 1 January 2015 and 5 December 2021. The investigation was achieved by utilizing a parametric pairs-tradi…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…energy market using daily data covering the period between 1 January 2015 and 5 December 2021. The investigation was achieved by utilizing a parametric pairs-tradi…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…energy market using daily data covering the period between 1 January 2015 and 5 December 2021. The investigation was achieved by utilizing a parametric pairs-tradi…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "covid-19-effects-on-arbitrage-trading-in-the-energy-market",
+  "key": "doi:10.3390/en15134584",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates the effects of coronavirus disease 2019 (COVID-19) on the performance of arbitrage trading in the energy market using daily data covering the period between 1 January 2015 and 5 December 2021. The investigation was achieved by utilizing a parametric pairs-trading model, where pairs of energy-related securities, including futures, stocks and ETFs traded in the United States, are formed. The empirical results suggest that the out-of-sample performances of pair trading declined sharply in the face of COVID-19. Dividing the whole data sample into two sub-samples, we found that the strategy performed well before COVID-19 but yielded poor results in the pandemic era. The analysis presented in this paper could serve as a benchmark for arbitrage-based trading models in the energy market during the pandemic.",
+    "abstract_license": null,
+    "authors": [
+      "Li Chen",
+      "Guang Zhang"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/en15134584",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1996-1073/15/13/4584/pdf?version=1655977120",
+    "published": "2022-06-23",
+    "source": "openalex",
+    "source_id": "W4283388889",
+    "title": "COVID-19 Effects on Arbitrage Trading in the Energy Market",
+    "url": "https://doi.org/10.3390/en15134584",
+    "venue": "Energies",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Energies"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs, futures; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

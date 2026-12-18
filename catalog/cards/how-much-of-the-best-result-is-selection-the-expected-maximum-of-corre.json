@@ -1,0 +1,160 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…backtest setting, the best of 100 zero-skill strategies evaluated on three years of daily data has an expected annualized Sharpe ratio of 1.45. In the…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ies evaluated on three years of daily data has an expected annualized Sharpe ratio of 1.45. In the machine-learning setting, reporting the best of 100 configura…",
+      "value": 1.45
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "how-much-of-the-best-result-is-selection-the-expected-maximum-of-corre",
+  "key": "doi:10.5281/zenodo.22902882",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A quantitative researcher who backtests N strategy variants and reports the best, and a machine-learning engineer who tries N hyperparameter configurations and reports the best validation score, make the same statistical error. The maximum of N noisy estimates is biased upward even when no variant is better than any other. We quantify this bias in a form that can be applied directly. The central quantity is e(N) = E max_i≤ N Z_i for independent standard normals. We show that for equicorrelated trials with correlation ρ the expected maximum is exactly √(1-ρ) e(N), and that by the Sudakov–Fernique inequality this value brackets the expected maximum for any correlation structure whose pairwise correlations lie in [ρ_min,ρ_max]. This defines an effective number of independent trials: 100 trials with ρ = 0.3 are worth 34 independent ones. We tabulate e(N) by exact quadrature up to N=10^6 and measure the error of the two approximations in common use. The Bailey–López de Prado formula is accurate to 1% for N≥ 100 but is 8% low at N=2; the Gumbel expansion is uniformly worse. In the backtest setting, the best of 100 zero-skill strategies evaluated on three years of daily data has an expected annualized Sharpe ratio of 1.45. In the machine-learning setting, reporting the best of 100 configurations with true accuracy 0.8 on a 10,000-example validation set inflates accuracy by one percentage point. We give the validation-set size required to bound this inflation, and the family-wise Sharpe threshold that a best-of-N result must clear. Every number is reproduced by the included script.",
+    "abstract_license": null,
+    "authors": [
+      "Shashvat Singham"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.22902882",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/22902883/files/paper4_selection_bias_best_of_n.pdf",
+    "published": "2026-09-22",
+    "source": "openalex",
+    "source_id": "W7214002493",
+    "title": "How Much of the Best Result Is Selection? The Expected Maximum of Correlated Trials, from Backtests to Hyperparameter Search",
+    "url": "https://doi.org/10.5281/zenodo.22902882",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.51: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 17.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.84
+  },
+  "verification": null
+}

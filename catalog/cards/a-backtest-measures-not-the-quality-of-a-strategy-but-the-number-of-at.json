@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…eavy tails. Remedies are not evaluated──out-of-sample testing and the deflated Sharpe ratio are mentioned and not compared. Nothing particular is said──no…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…th no autocorrelation and no heavy tails. Remedies are not evaluated──out-of-sample testing and the deflated Sharpe ratio are mentioned and not compared.…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ualised Sharpe ratio scattered with a standard error of 0.447214 over five years of daily data ── the separator is whether the effective number of att…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-backtest-measures-not-the-quality-of-a-strategy-but-the-number-of-at",
+  "key": "doi:10.5281/zenodo.23014927",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A backtest result is read as a measure of how good a strategy is. But with no skill at all, enough attempts always produce a good figure. How many attempts produce how much is counted here. No new theorem or law is claimed. Scope of this paper (scope note): No new theorem or law is claimed──selection bias under multiple comparison, the estimation error of a Sharpe ratio and the logarithmic growth of an expected maximum are all standard (Bailey et al. 2014, Sharpe 1994). No real strategy is treated──nothing is fitted to a real strategy or to market data; only a strategy with no skill at all is considered. The estimation error is simplified──the standard error of an annualised Sharpe ratio is fixed at the rule of thumb 1/sqrtyears, with no autocorrelation and no heavy tails. Remedies are not evaluated──out-of-sample testing and the deflated Sharpe ratio are mentioned and not compared. Nothing particular is said──no claim is made about any specific fund, product or person. Relation to earlier papers: Paper 317 showed that a significance level is a promise per test and not per study──there the price of multiple comparison was counted on a binary verdict. Here the same price is counted on the maximum of a continuous quantity. A binary verdict is stopped by the words \"not significant\"; a continuous figure is simply reported as a result. What is added is obtaining the best Sharpe ratio for each number of attempts by numerical integration, obtaining the same by random trials and matching to within 0.002191, showing that 49 attempts suffice to pass 1.0, showing the bound sqrt(2ln N) to exceed the true expectation, and placing the separator on whether the effective number of attempts is reported. First, even with no skill the figure scatters──an annualised Sharpe ratio measured over five years of daily data scatters with a standard error of 0.447214 (Section 2). Second, and this is the core. Taking the best of many always yields a good number──with N=1000 attempts, a strategy of no skill gives a best of 1.449610 (Section 2). Third, the number of attempts required is startlingly small──reaching a best above 1.0 takes only 49 (Section 3). Fourth, the growth is only logarithmic──0.688147 at N=10, 1.121425 at N=100 and 1.722490 even at N=10000: a thousandfold in attempts buys a factor of 2.503086 (Section 2). Fifth, two routes to the number agree──numerical integration gives 1.449610 and 4000 random trials give 1.451801, a difference of 0.002191 (Section 3). Sixth, the separator is whether the effective number of attempts is reported──without it, the reported figure cannot be interpreted at all (Section 4). A backtest measures not the quality of a strategy but the number of attempts. Even with no skill at all, an annualised Sharpe ratio over five years of daily data scatters with a standard error of 0.447214──take the best of N such and the expectation is 0.688147 at N=10, 1.449610 at N=1000 and 1.722490 at N=10000. Not one strategy has changed; only the number of attempts has──and reaching a best above 1.0 takes only 49. The growth being logarithmic, a thousandfold in attempts buys a factor of 2.503086, so the figure itself cannot reveal how many were tried. Numerical integration gave 1.449610 and 4000 random trials gave 1.451801, agreeing within 0.002191──two routes were used so that the number has more than one source. The separator is whether the effective number of attempts is reported. Placed among the earlier papers──in Paper 317 the price of multiple comparison landed on a binary verdict; here it lands on a continuous figure, and nothing stops it. To be honest──nothing is fitted to a real strategy or to data, and the estimation error is fixed at a rule of thumb. On the making of this work: The ideas and content of this work stem from the author's own considerations. Assistance from an AI (a large language model) was used for structuring, English translation, and checking the algebra. Any remaining errors or misinterpretations are solely the author's. Feedback and corrections are sincerely appreciated. Keywords: backtest overfitting, Sharpe ratio, multiple comparison, expected maximum, effective number of trials, selection bias. ----- バックテストの成績は、その戦略がどれだけ良いかを示すものとして読まれる。だが実力がまったく無くても、たくさん試せば良い成績が必ず出てくる。何個試せばどれだけ出るのかを数える。新しい定理も法則も主張しない。 本稿の射程(射程注記):新しい定理も法則も主張しない──多重比較による選択の偏り、シャープレシオの推定誤差、最大値の期待値の対数的な増え方は、いずれも既知である(ベイリーほか 2014、シャープ 1994)。実在の戦略を扱わない──実在の戦略にも市場のデータにも当てはめない。実力がまったく無い戦略だけを考える。推定誤差を単純化する──年率シャープレシオの標準誤差は 1/sqrt年数 の目安に固定した。自己相関や裾の厚さは入れていない。防ぐ方法を評価しない──期間外検定やデフレートしたシャープレシオには触れるにとどめ、比べない。個別のことを言わない──特定の運用、商品、人については何も述べない。既刊との関係:論文317 は、有意水準が「一回あたり」の約束であって研究あたりではないことを示した──そこでは多重比較の代償を二値の判定(有意か否か)で数えた。ここでは同じ代償を連続量の最大値で数える。二値なら「有意ではない」と言われて止まるが、連続量はそのまま成績の数字として報告されてしまう。加えたのは、試行数ごとの最良シャープレシオを数値積分で出したこと、同じ値を乱数で出して差 0.002191 で突き合わせたこと、1.0 に届くのに 49 個で足りることを示したこと、上界 sqrt(2ln N) が実測より大きいことを示したこと、分離子を「有効試行回数が報告されているか」に置いたことである。 第一に、実力ゼロでも、成績はばらつく──5 年の日次データで測った年率シャープレシオは、標準誤差 0.447214 でばらつく(第2節)。 第二に、これが本稿の芯である。たくさん試して最良を取れば、必ず良い数字が出る──N=1000 個試せば、実力ゼロでも最良は 1.449610 になる(第2節)。 第三に、要る試行数は、驚くほど少ない──最良が 1.0 を超えるのに要るのは、わずか 49 個である(第3節)。 第四に、増え方は、対数でしかない──N=10 で 0.688147、N=100 で 1.121425、N=10000 でも 1.722490 で、1000 倍試しても 2.503086 倍にしかならない(第2節)。 第五に、二通りの出し方が一致する──数値積分の 1.449610 に対し、乱数 4000 回では 1.451801 で、差は 0.002191 である(第3節)。 第六に、分離子は、有効試行回数が報告されているかである──報告されていなければ、成績の数字は原理的に解釈できない(第4節)。 バックテストの成績は、戦略の質ではなく、試した回数を測っている。実力がまったく無い戦略でも、5 年の日次データで測った年率シャープレシオは標準誤差 0.447214 でばらつく──そこから N 個試して最良を取れば、N=10 で 0.688147、N=1000 で 1.449610、N=10000 で 1.722490 が出る。戦略は一つも変わっていない。変わったのは試した回数だけである──しかも最良が 1.0 を超えるのに要るのは、わずか 49 個である。増え方は対数でしかないので、1000 倍試しても 2.503086 倍にしかならず、成績からは試行数が読めない。数値積分の 1.449610 と乱数 4000 回の 1.451801 は差 0.002191 で一致した──二通りで出したのは、数の出どころを一つにしないためである。分離子は、有効試行回数が報告されているかである。既刊との位置──論文317 では多重比較の代償が二値の判定に出た。ここでは連続量の最大値に出るので、止め方が無い。正直に言えば──実在の戦略にもデータにも当てはめず、推定誤差も目安に固定した。 作成にあたって:本稿の着想と内容は、著者自身の考察に基づくものです。文章の構成整理や英訳、数式の確認には AI(大規模言語モデル)の助力を得ました。最終的な内容の解釈や誤りがあれば、それらはすべて著者の責に帰します。お気づきの点があれば、ご教示いただければ幸いです。 キーワード:バックテストの過適合、シャープレシオ、多重比較、最大値の期待値、有効試行回数、選択の偏り。",
+    "abstract_license": null,
+    "authors": [
+      "Yuuki Yamagishi"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.23014927",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/23014928/files/yamagishi_706_a_backtest_measures_the_number_of_attempts_20260929_en.pdf",
+    "published": "2026-09-28",
+    "source": "openalex",
+    "source_id": "W7214654037",
+    "title": "A Backtest Measures Not the Quality of a Strategy but the Number of Attempts ── Even a strategy with no skill at all shows an annualised Sharpe ratio scattered with a standard error of 0.447214 over five years of daily data ── the separator is whether the effective number of attempts is reported ── [Paper 706]",
+    "url": "https://doi.org/10.5281/zenodo.23014927",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

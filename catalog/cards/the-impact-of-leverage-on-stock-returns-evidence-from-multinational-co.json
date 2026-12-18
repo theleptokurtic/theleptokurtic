@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…from Multinational Corporations Using a panel of UK-listed firms from 1980–2024, this study investigates how internationalisation influences the rela…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…from Multinational Corporations Using a panel of UK-listed firms from 1980–2024, this study investigates how internationalisation influences the rela…",
+      "value": 1980
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…from Multinational Corporations Using a panel of UK-listed firms from 1980–2024, this study investigates how internationalisation influences the rela…",
+      "value": 44.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-impact-of-leverage-on-stock-returns-evidence-from-multinational-co",
+  "key": "doi:10.21203/rs.3.rs-10181533/v1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Using a panel of UK-listed firms from 1980–2024, this study investigates how internationalisation influences the relation between leverage and stock returns. Although multinational firms generally exhibit higher levels of leverage and achieve higher returns compared to domestic firms, leverage itself is consistently associated with lower stock returns. Crucially, this negative effect becomes more pronounced as firms expand their international operations. Evidence using both continuous and binary indicators of multinational activity shows that greater foreign exposure mitigates the adverse effects of high leverage on returns. By employing both cumulative abnormal returns (CARs) and cumulative excess returns (CER) as performance measures, the findings remain robust even after accounting for well-established risk factors. In effect, this study finds that international operations increase the sensitivity of returns to leverage. This has important implications for corporate financing decisions, highlighting the need for multinational firms to carefully manage capital structure choices in the context of their global operations.",
+    "abstract_license": null,
+    "authors": [
+      "Vuong Chu",
+      "Yaz Gűlnur Muradoğlu",
+      "Sheeja Sivaprasad"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-10181533/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-10181533/latest.pdf",
+    "published": "2026-08-26",
+    "source": "openalex",
+    "source_id": "W7204279930",
+    "title": "The Impact of Leverage on Stock Returns: Evidence from Multinational Corporations",
+    "url": "https://doi.org/10.21203/rs.3.rs-10181533/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "44 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.78
+  },
+  "verification": null
+}

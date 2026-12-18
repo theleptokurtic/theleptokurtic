@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "sustainable-leveraged-investing-through-volatility-management",
+  "key": "doi:10.21314/jois.2026.009",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Leveraged market exposure (via exchange-traded funds, derivatives or portfolio leverage) has become increasingly common as investors seek to increase exposure to market risk premiums. However, fixed-leverage strategies are particularly vulnerable to volatility drag and large short-term drawdowns, both of which can substantially impair long-run compounded returns. This paper examines volatilitymanaged leveraged portfolios through a risk-based Kelly framework, in which the conditional Sharpe ratio is assumed to remain approximately stable while volatility varies over time. Under this interpretation, inverse-volatility scaling shares the time-varying functional form of growth-optimal leverage without requiring direct forecasts of expected returns. By reducing exposure during turbulent markets and increasing it in calmer periods, volatility management adjusts leverage systematically in response to observable changes in market risk. Using futures data from nine markets spanning equities, government bonds and commodities, we compare volatility-managed portfolios with constant-leverage benchmarks matched by average exposure. Volatility management does not systematically increase long-run geometric returns, but it generally reduces realized portfolio volatility and the dispersion of long-run geometric-return distributions. The magnitude and statistical significance of the reduction in outcome dispersion vary across markets and specifications. The results remain broadly similar across alternative volatility targets, volatility estimators, transaction-cost assumptions and bootstrap block lengths. These findings suggest that volatility management provides a simple, transparent and implementable leverage-sizing framework that may support more stable and sustainable long-horizon leveraged investing.",
+    "abstract_license": null,
+    "authors": [
+      "Takahiro Imai"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21314/jois.2026.009",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7220687961",
+    "title": "Sustainable leveraged investing through volatility management",
+    "url": "https://doi.org/10.21314/jois.2026.009",
+    "venue": "The Journal of Investment Strategies",
+    "venue_lists": [
+      "cwts-core",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Investment Strategies"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.78
+  },
+  "verification": null
+}

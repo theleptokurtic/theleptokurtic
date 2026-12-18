@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…de oil and natural gas contracts listed on the US market from January 2015 to September 2022. To study the relationship between Brent crude oil, natural gas, and…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…de oil and natural gas contracts listed on the US market from January 2015 to September 2022. To study the relationship between Brent crude oil, natural gas, and…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…de oil and natural gas contracts listed on the US market from January 2015 to September 2022. To study the relationship between Brent crude oil, natural gas, and…",
+      "value": 7.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "dependence-analysis-for-the-energy-sector-based-on-energy-etfs",
+  "key": "doi:10.3390/en16031329",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study investigates the effects of crude oil and natural gas future returns on energy stock portfolios. We consider returns of portfolios of energy companies approximated by energy ETFs and returns of Brent crude oil and natural gas contracts listed on the US market from January 2015 to September 2022. To study the relationship between Brent crude oil, natural gas, and ETFs, we apply Granger causality in mean and variance, Dynamic Conditional Correlation and the tail dependence-focused copula approach. The research hypothesis regarding the dependence between energy ETFs and the underlying energy risk factors—crude oil and natural gas, and therefore, the existence of hedging or diversification opportunities, was verified. Our empirical findings indicate that crude oil has a medium effect on energy ETFs, and for natural gas it is even lower in the analyzed period, so hedging opportunities are weak, but opportunities for diversification arise.",
+    "abstract_license": null,
+    "authors": [
+      "Katarzyna Kuziak",
+      "Joanna Górka"
+    ],
+    "categories": [],
+    "cited_by": 8,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/en16031329",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1996-1073/16/3/1329/pdf?version=1675823357",
+    "published": "2023-01-27",
+    "source": "openalex",
+    "source_id": "W4318464179",
+    "title": "Dependence Analysis for the Energy Sector Based on Energy ETFs",
+    "url": "https://doi.org/10.3390/en16031329",
+    "venue": "Energies",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Energies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.66"
+    ],
+    "region": "us",
+    "relevance": 0.66
+  },
+  "verification": null
+}

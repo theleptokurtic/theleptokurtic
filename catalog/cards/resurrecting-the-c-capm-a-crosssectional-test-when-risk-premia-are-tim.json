@@ -1,0 +1,194 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure",
+      "factor_investing",
+      "microstructure_execution",
+      "regime_macro",
+      "seasonality_calendar",
+      "stat_arb_pairs",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…power of ˆcay for excess stock returns, including both in- sample and out-of-sample tests. 23We demean the scaling variables in all of the empirical inve…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…llen on hard times. The capital asset pricing model (CAPM) of Sharpe (1964) and Lintner (1965) has long been a pillar of academic ﬁnance and early evidence seemed…",
+      "value": 1965
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…llen on hard times. The capital asset pricing model (CAPM) of Sharpe (1964) and Lintner (1965) has long been a pillar of academic ﬁnance and early evidence seemed…",
+      "value": 1964
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…llen on hard times. The capital asset pricing model (CAPM) of Sharpe (1964) and Lintner (1965) has long been a pillar of academic ﬁnance and early evidence seemed…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": {
+    "added": "2026-12-18",
+    "characters_read": 107689,
+    "pages": 59,
+    "source": "open-access copy listed by OpenAlex: https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr93.pdf"
+  },
+  "id": "resurrecting-the-c-capm-a-crosssectional-test-when-risk-premia-are-tim",
+  "key": "doi:10.1086/323282",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper explores the ability of conditional versions of the CAPM and the consumption CAPM—jointly the (C)CAPM—to explain the cross section of average stock returns. Central to our approach is the use of the log consumption–wealth ratio as a conditioning variable. We demonstrate that such conditional models perform far better than unconditional specifications and about as well as the Fama‐French three‐factor model on portfolios sorted by size and book‐to‐market characteristics. The conditional consumption CAPM can account for the difference in returns between low‐book‐to‐market and high‐book‐to‐market portfolios and exhibits little evidence of residual size or book‐to‐market effects.",
+    "abstract_license": null,
+    "authors": [
+      "Martin Lettau",
+      "Sydney C. Ludvigson"
+    ],
+    "categories": [],
+    "cited_by": 1578,
+    "comment": null,
+    "doi": "https://doi.org/10.1086/323282",
+    "journal_ref": null,
+    "pdf_url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr93.pdf",
+    "published": "2001-12-01",
+    "source": "openalex",
+    "source_id": "W3123957507",
+    "title": "Resurrecting the (C)CAPM: A Cross‐Sectional Test When Risk Premia Are Time‐Varying",
+    "url": "https://doi.org/10.1086/323282",
+    "venue": "Journal of Political Economy",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Political Economy"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 17.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

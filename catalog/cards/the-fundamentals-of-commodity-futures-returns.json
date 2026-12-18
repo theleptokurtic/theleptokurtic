@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ive data set on 31 commodity futures and physical inventories between 1971 and 2010. We find no evidence that the positions of participants in futures ma…",
+      "value": 2010
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ive data set on 31 commodity futures and physical inventories between 1971 and 2010. We find no evidence that the positions of participants in futures ma…",
+      "value": 1971
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ive data set on 31 commodity futures and physical inventories between 1971 and 2010. We find no evidence that the positions of participants in futures ma…",
+      "value": 39.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-fundamentals-of-commodity-futures-returns",
+  "key": "doi:10.1093/rof/rfs019",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Commodity futures risk premiums vary across commodities and over time depending on the level of physical inventories. The convenience yield is a decreasing, nonlinear function of inventories. Price measures, such as the futures basis, prior futures returns, prior spot returns, and spot price volatilities reflect the state of inventories and are informative about commodity futures risk premiums. We verify these theoretical predictions using a comprehensive data set on 31 commodity futures and physical inventories between 1971 and 2010. We find no evidence that the positions of participants in futures markets predict risk premiums on commodity futures.",
+    "abstract_license": null,
+    "authors": [
+      "Gary Gorton",
+      "Fumio Hayashi",
+      "K. Geert Rouwenhorst"
+    ],
+    "categories": [],
+    "cited_by": 712,
+    "comment": null,
+    "doi": "https://doi.org/10.1093/rof/rfs019",
+    "journal_ref": null,
+    "pdf_url": "https://papers.nber.org/papers/w13249.pdf",
+    "published": "2012-08-08",
+    "source": "openalex",
+    "source_id": "W2903071091",
+    "title": "The Fundamentals of Commodity Futures Returns",
+    "url": "https://doi.org/10.1093/rof/rfs019",
+    "venue": "European Finance Review",
+    "venue_lists": [
+      "abdc-a-star",
+      "cwts-core",
+      "fnege-1",
+      "poland-140"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "39 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: European Finance Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": {
+    "oa_checked_none": true
+  }
+}

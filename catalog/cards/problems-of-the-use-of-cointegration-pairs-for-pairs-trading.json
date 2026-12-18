@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "problems-of-the-use-of-cointegration-pairs-for-pairs-trading",
+  "key": "doi:10.56243/18294898-2022.2-28",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper describes a pairs trading strategy using cointegration approach. If cointegrated pairs are thought of as such pairs, whose linear combination is a stationary process, that is, a process with stable statistical properties, then any deviation from these characteristics will be transient. If you know that such a deviation has happened, that is, a departure from the long-term equilibrium, you can forecast the direction of stock price movements and execute lucrative trades accordingly. When the difference between stock prices exceeds the prediction, we must sell the overpriced asset and acquire the undervalued one, then close the deals when the price ratio returns to long-term equilibrium. This is one form of statistical arbitrage trading strategy. During the research, it was discovered that cointegration is dependent on a variety of factors, including the time period under consideration, and that this is not the only issue. When more recent data is given more weight, it is suggested that methods for determining cointegration be developed. The importance of setting the conditions for entering and terminating a transaction, as well as the possibility of “disappearing” cointegration are also noted as issues with employing cointegrated pairings for pair trading.",
+    "abstract_license": null,
+    "authors": [
+      "Rinat Vasilovich Faizullin"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.56243/18294898-2022.2-28",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.56243/18294898-2022.2-28",
+    "published": "2022-01-01",
+    "source": "openalex",
+    "source_id": "W4285188300",
+    "title": "PROBLEMS OF THE USE OF COINTEGRATION PAIRS FOR PAIRS TRADING",
+    "url": "https://doi.org/10.56243/18294898-2022.2-28",
+    "venue": "BULLETIN OF HIGH TECHNOLOGY",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: BULLETIN OF HIGH TECHNOLOGY"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

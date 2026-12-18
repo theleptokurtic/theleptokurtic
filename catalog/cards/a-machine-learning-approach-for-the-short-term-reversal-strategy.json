@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-machine-learning-approach-for-the-short-term-reversal-strategy",
+  "key": "doi:10.11648/j.ijdsa.20210706.13",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The short-term reversal effect is a pervasive and persistent phenomenon in worldwide financial markets that has been found to generate abnormal returns not explainable by traditional asset pricing models. In contrast to the linear model employed in most studies on the short-term reversal, this article aims to establish a nonlinear framework to study the reversal anomaly, by using machine learning approaches. Machine learning methods including Random Forest, Adaptive Boosting, Gradient Boosted Decision Trees and extreme Gradient Boosting, are employed to test the profitability of the short-term strategy in the US and Chinese stock markets. Significant outperformances with extremely high Sharpe ratio, moderate kurtosis, and positive skewness are found, showing remarkable classification efficiency of the machine learning models and their applicability to various markets. Further studies reveal that the strategy returns can be weakened with the extension of the holding period. Notably, by comparing the performances of machine learning with our newly developed linear reversal strategy, the nonlinear methods are proved to be capable of providing a diversified model predictability with improved classification accuracy. Our research indicates the significant potential of machine learning in resolving the stock return and feature relationship, which can be helpful for quantitative traders to make profitable investment decisions.",
+    "abstract_license": null,
+    "authors": [
+      "Zheng Tan",
+      "Yan Li",
+      "Chulwoo Han"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.11648/j.ijdsa.20210706.13",
+    "journal_ref": null,
+    "pdf_url": "https://article.sciencepublishinggroup.com/pdf/10.11648.j.ijdsa.20210706.13.pdf",
+    "published": "2021-11-17",
+    "source": "openalex",
+    "source_id": "W3214967759",
+    "title": "A Machine Learning Approach for the Short-term Reversal Strategy",
+    "url": "https://doi.org/10.11648/j.ijdsa.20210706.13",
+    "venue": "International Journal of Data Science and Analysis",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Data Science and Analysis"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us_and_intl; relevance 0.60"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.6
+  },
+  "verification": null
+}

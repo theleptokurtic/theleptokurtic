@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…novel manually cleaned dataset of 155 corporate bond factors spanning 1985 to 2023. We document a factor momentum effect although it is economically mod…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…novel manually cleaned dataset of 155 corporate bond factors spanning 1985 to 2023. We document a factor momentum effect although it is economically mod…",
+      "value": 1985
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…novel manually cleaned dataset of 155 corporate bond factors spanning 1985 to 2023. We document a factor momentum effect although it is economically mod…",
+      "value": 38.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…robust, remaining significant even after accounting for conservative transaction costs. Time series strategies, by contrast, do not survive trading friction…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "corporate-bond-factor-momentum",
+  "key": "doi:10.1016/j.econlet.2026.113281",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Recent studies show that momentum in factor premia, rather than in individual asset returns, drives the momentum anomaly in equity markets. We examine whether factor momentum extends to corporate bonds, using a novel manually cleaned dataset of 155 corporate bond factors spanning 1985 to 2023. We document a factor momentum effect although it is economically modest and sample dependent, with monthly alphas ranging from 10 to 28 basis points. Cross-sectional strategies built on bond-level and within-firm factors are the most robust, remaining significant even after accounting for conservative transaction costs. Time series strategies, by contrast, do not survive trading frictions. Bond-level and within-firm factor momentum are not subsumed by bond or equity price momentum, whereas the reverse holds only for its equity variant. The results of this study (i) extend the factor momentum literature to a market that has so far received little attention, (ii) provide evidence that return continuation is not pervasive across risk factors, and (iii) document that price and factor momentum, although related, originate from different sources of return variation.",
+    "abstract_license": null,
+    "authors": [
+      "Davide Sandretto"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.econlet.2026.113281",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0165176526004775/pdf",
+    "published": "2026-10-06",
+    "source": "openalex",
+    "source_id": "W7220723785",
+    "title": "Corporate bond factor momentum",
+    "url": "https://doi.org/10.1016/j.econlet.2026.113281",
+    "venue": "Economics Letters",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "38 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Economics Letters (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 39.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

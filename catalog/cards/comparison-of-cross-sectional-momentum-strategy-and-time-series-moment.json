@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…tfolios used in the stock investing such as momentum, mean reversion, liquidity and so on. Cross-sectional momentum and Time-series momentum are the…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "mean_reversion"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…perous environment which is simulated by well performed stocks in the 10 years’ period without considering the transaction cost. The result finds th…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…well performed stocks in the 10 years’ period without considering the transaction cost. The result finds that the time-series momentum and cross-sectional m…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "comparison-of-cross-sectional-momentum-strategy-and-time-series-moment",
+  "key": "doi:10.54097/p2fhxd83",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "There are all kinds of quantitative portfolios used in the stock investing such as momentum, mean reversion, liquidity and so on. Cross-sectional momentum and Time-series momentum are the two main method of momentum strategies. They are also the basic methods that were used to construct the portfolio of investing. The essay analyses the difference of the theoretical definition and compares the two methods’ return, sharp ratio, maximum drawdown and some other indicators in a relative stable and prosperous environment which is simulated by well performed stocks in the 10 years’ period without considering the transaction cost. The result finds that the time-series momentum and cross-sectional momentum both generate positive return in the environment that is simulated. Moreover, the time-series momentum even performs better than cross-sectional momentum strategies in the stable and prosperous environment. The essay also points out the limitation of the experiment and presents some useful advice for the investors who want to invest in the stock market.",
+    "abstract_license": null,
+    "authors": [
+      "Wei Chen"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.54097/p2fhxd83",
+    "journal_ref": null,
+    "pdf_url": "https://drpress.org/ojs/index.php/HBEM/article/download/23612/23162",
+    "published": "2024-08-08",
+    "source": "openalex",
+    "source_id": "W4401666972",
+    "title": "Comparison of Cross-sectional Momentum Strategy and Time-Series Momentum Strategy",
+    "url": "http://dx.doi.org/10.54097/p2fhxd83",
+    "venue": "Highlights in Business Economics and Management",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Highlights in Business Economics and Management"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 35.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

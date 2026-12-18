@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…mines the financial performance of ESG and non-ESG portfolios between 2020 and 2024 using monthly data from ten major US exchange-traded funds (ETFs). Le…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…mines the financial performance of ESG and non-ESG portfolios between 2020 and 2024 using monthly data from ten major US exchange-traded funds (ETFs). Le…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…mines the financial performance of ESG and non-ESG portfolios between 2020 and 2024 using monthly data from ten major US exchange-traded funds (ETFs). Le…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "financial-equivalence-of-esg-and-non-esg-portfolios-evidence-from-us-e",
+  "key": "doi:10.57017/jaes.v20.4(90).08",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines the financial performance of ESG and non-ESG portfolios between 2020 and 2024 using monthly data from ten major US exchange-traded funds (ETFs). Leveraging the Capital Asset Pricing Model (CAPM) and Modern Portfolio Theory (MPT), we assess annualized returns, volatility, Sharpe ratios, and maximum drawdowns. The results show that ESG portfolios perform comparably to traditional portfolios in terms of both returns and risk-adjusted efficiency. While the non-ESG portfolio posted slightly higher returns, the difference was statistically insignificant. CAPM estimates revealed betas near unity and no evidence of abnormal returns (alpha), supporting the neutrality hypothesis. These findings suggest that investors can pursue ESG strategies without compromising financial outcomes. From a policy perspective, the results underscore the need for robust ESG disclosure frameworks to support market transparency and efficiency. Copyright© 2025 The Author(s). This article is distributed under the terms of the license CC-BY 4.0., which permits any further distribution in any medium, provided the original work is properly cited. Article’s history: Received 25th of October, 2025; Received in revised form 19th of November, 2025; Accepted 14th of December, 2025; Available online: 30th of December, 2025. Published as article in the Volume XX, Winter, Issue 4(90), December, 2025.",
+    "abstract_license": null,
+    "authors": [
+      "Matúš Panko",
+      "Jakub Sopko",
+      "Leoš Šafár"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.57017/jaes.v20.4(90).08",
+    "journal_ref": null,
+    "pdf_url": "https://ritha.eu/storage/1736/8_jaes_PankoM-et-al.pdf",
+    "published": "2025-12-01",
+    "source": "openalex",
+    "source_id": "W7118122372",
+    "title": "Financial Equivalence of ESG and Non-ESG Portfolios: Evidence from US ETFs Using CAPM and Risk-Adjusted Metrics",
+    "url": "https://doi.org/10.57017/jaes.v20.4(90).08",
+    "venue": "Journal of Applied Economic Sciences (JAES)",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-40"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Applied Economic Sciences (JAES)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

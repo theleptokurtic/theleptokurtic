@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…egimes. Leveraging US Exchange Traded Funds (ETFs) data spanning 2016‐2019 and 2020‐2023, the study assesses the temporal performance of each investment…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…egimes. Leveraging US Exchange Traded Funds (ETFs) data spanning 2016‐2019 and 2020‐2023, the study assesses the temporal performance of each investment…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…egimes. Leveraging US Exchange Traded Funds (ETFs) data spanning 2016‐2019 and 2020‐2023, the study assesses the temporal performance of each investment…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "comparative-optimisation-of-managed-portfolios-across-market-regimes",
+  "key": "doi:10.1155/jama/8261109",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The study contributes a contemporary perspective to the evolving discourse on the relative performance of three managed investing styles: Deep Value, Growth, and Blended portfolios. Deep Value investing focuses on fundamentally strong but undervalued stocks, whereas Growth investing targets companies with high future earnings potential. Blended investing integrates elements of Deep Value and Growth investing styles. The study examines the performance of managed investing styles in optimising portfolios under pre‐pandemic and pandemic financial market regimes. Leveraging US Exchange Traded Funds (ETFs) data spanning 2016‐2019 and 2020‐2023, the study assesses the temporal performance of each investment strategy across five portfolio optimisation frameworks: Equal Risk Contribution, Global Minimum Variance, Minimum Tail Dependence and Most Diversified Portfolio—benchmarked against the Equally Weighted routine. Complementary out‐of‐sample performance indicators on returns, volatility, and wealth distribution are further evaluated. The results show that distinct portfolio management styles and optimisations are suitable for pandemic and pre‐pandemic market conditions. The empirical assessment suggests that Deep Value portfolios outperformed during the pandemic regime, while Growth portfolios dominated performance during the pre‐pandemic regime. The findings highlight the importance of calibrating optimisations with regime‐specific risks in dynamic market contexts for enhanced portfolio resilience and sustainability.",
+    "abstract_license": null,
+    "authors": [
+      "Rhoda Dadzie-Dennis",
+      "Samuel K.-B. Dzidzornu"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1155/jama/8261109",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/jama/8261109",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7168027140",
+    "title": "Comparative Optimisation of Managed Portfolios Across Market Regimes",
+    "url": "https://doi.org/10.1155/jama/8261109",
+    "venue": "Journal of Applied Mathematics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Applied Mathematics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

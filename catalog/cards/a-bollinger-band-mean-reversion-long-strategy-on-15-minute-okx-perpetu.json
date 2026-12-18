@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "technical_indicators",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…s +0.364% with PF 1.73. Five formal statistical tests are reported: a Deflated Sharpe Ratio of 1.000 on the main dataset (deflated for 200 trials), a White…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…Minute OKX Perpetual Futures: Signal Construction, Quality Tiers, and Out-of-Sample Decay This paper investigates a long-only Bollinger-Band mean-reversi…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…c take-profit, position multiplier and leverage caps. On a 10-coin, 5.8-year main dataset the strategy produces 364 trades with a mean return of +…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…with PF 1.73. Five formal statistical tests are reported: a Deflated Sharpe Ratio of 1.000 on the main dataset (deflated for 200 trials), a White Reality Check…",
+      "value": 1.0
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…RSI(14), a 24-hour return floor, KDJ(5,3,3), an ATR ratio band and a slippage gate. A quality score built from breach depth and volume ratio assign…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…deflated for 200 trials), a White Reality Check bootstrap p of 0.000, walk-forward out-of-sample folds, a structural-break test (Welch p = 0.0335), and…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-bollinger-band-mean-reversion-long-strategy-on-15-minute-okx-perpetu",
+  "key": "doi:10.5281/zenodo.24807120",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates a long-only Bollinger-Band mean-reversion strategy on 15-minute candles of OKX USDT-margined perpetual futures. Signals are restricted to six UTC hourly windows and require the price to breach the lower band of a (40, 2) Bollinger Band, the prior bar to close bearish and the current bar to close higher, combined with RSI(14), a 24-hour return floor, KDJ(5,3,3), an ATR ratio band and a slippage gate. A quality score built from breach depth and volume ratio assigns each signal to one of five tiers with tier-specific take-profit, position multiplier and leverage caps. On a 10-coin, 5.8-year main dataset the strategy produces 364 trades with a mean return of +0.346%, a 50.3% win rate, a profit factor of 1.75 and positive returns in 6/6 years; an independent 15-coin, 3-year sample yields +0.364% with PF 1.73. Five formal statistical tests are reported: a Deflated Sharpe Ratio of 1.000 on the main dataset (deflated for 200 trials), a White Reality Check bootstrap p of 0.000, walk-forward out-of-sample folds, a structural-break test (Welch p = 0.0335), and a random-entry Monte Carlo benchmark (p < 0.01). The edge is statistically significant on the main dataset but not on the independent validation set (DSR = 0.783, RC p = 0.403). Critically, the strategy decays after 2026Q3: the trailing 90 days show a mean return of -0.501%, a 14.7% win rate and PF 0.37. We report this failure honestly and discuss likely causes of alpha decay, including a market structure that has shifted toward V-shaped reversals, crowding of technical signals, and the dependence of parameters on historical regimes.",
+    "abstract_license": null,
+    "authors": [
+      "Junhao Liu",
+      "DeepSeek Harness"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.24807120",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/24807121/files/paper_en.pdf",
+    "published": "2026-12-04",
+    "source": "openalex",
+    "source_id": "W7242576962",
+    "title": "A Bollinger-Band Mean-Reversion Long Strategy on 15-Minute OKX Perpetual Futures: Signal Construction, Quality Tiers, and Out-of-Sample Decay",
+    "url": "https://doi.org/10.5281/zenodo.24807120",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.83: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.833,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "C",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 52.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-18"
+  }
+}

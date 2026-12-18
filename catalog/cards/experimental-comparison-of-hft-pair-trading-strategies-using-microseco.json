@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "experimental-comparison-of-hft-pair-trading-strategies-using-microseco",
+  "key": "doi:10.22364/bjmc.2018.6.2.10",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Nowadays, it is not necessary for humans to conduct trade; this task is performed by trading algorithms. The speed of trading is of the most importance, however, there are relatively few aoutademic researches on the increased speed of trading from milliseconds to nanoseconds. In order to address the aforementioned shortcoming, this research measures the differences in the effectiveness of the pairs trading strategies, emerging when microsecond and nanosecond data are included. The effect of the increased speed of data is analysed. We present different pairs trading strategies and one pair selection algorithm, based on the cointegration method. These trading strategies are implemented on five different commodity futures contracts using both microsecond and nanosecond historical data. The effectiveness is measured in accordance with the profit, generated at the end of the trading period. In order to measure the effectiveness of all presented pairs trading strategies, the Sharpe Ratio method was introduced.",
+    "abstract_license": null,
+    "authors": [
+      "Mantas Vaitonis",
+      "Saulius Masteika"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.22364/bjmc.2018.6.2.10",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.22364/bjmc.2018.6.2.10",
+    "published": "2018-01-01",
+    "source": "openalex",
+    "source_id": "W2810776724",
+    "title": "Experimental Comparison of HFT Pair Trading Strategies using Microsecond and Nanosecond Future Commodity Contracts Data",
+    "url": "https://doi.org/10.22364/bjmc.2018.6.2.10",
+    "venue": "Baltic Journal of Modern Computing",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Baltic Journal of Modern Computing"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

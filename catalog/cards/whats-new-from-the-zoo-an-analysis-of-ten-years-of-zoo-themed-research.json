@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "What’s new from the zoo? An analysis of ten years of zoo-themed research output The modern zoo’s roles command empirica…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "whats-new-from-the-zoo-an-analysis-of-ten-years-of-zoo-themed-research",
+  "key": "doi:10.1057/s41599-019-0345-3",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The modern zoo’s roles command empirical enquiry to determine the effectiveness of zoos locally and globally. Ten years ago, published work identified the need for empirical research on a diverse range of species beyond charismatic zoo megafauna. We review zoo-based research published in the decade since this original recommendation. We collectively evaluate zoo-themed research papers from those working in zoos and those external to zoos but studying zoo-housed animals. By systematically searching Web of Science©for zoo-based research and performing inductive content analysis to code year, journal, study animal’s taxonomic classification, and research aims and outputs we evaluate trends in zoo-themed research, contrasted with trends in species holding. Significantly more birds and fish are kept compared to mammals, reptiles and amphibians, but mammals are consistently the primary research focus. Whilst output generally rises, only for birds is a steady increase in publications apparent. Husbandry evaluation is a major aim/output, but papers on pure biology, cognition and health also feature. Most publications lead to “specific advancement of knowledge” including validation of methodologies. We show that: (1) trends in species holdings are unrelated to trends in publication; (2) zoo-themed research makes meaningful contributions to science; (3) zoo researchers should diversify their aim/output categories and chosen study species to close the persisting research gaps that we have identified. Finally, we discuss our findings in the context of evident species biases within research outputs across the broader fields of zoology, conservation and ecology.",
+    "abstract_license": null,
+    "authors": [
+      "Paul E. Rose",
+      "James Edward Brereton",
+      "Lewis J. Rowden",
+      "Ricardo Lemos de Figueiredo",
+      "Lisa M. Riley"
+    ],
+    "categories": [],
+    "cited_by": 106,
+    "comment": null,
+    "doi": "https://doi.org/10.1057/s41599-019-0345-3",
+    "journal_ref": null,
+    "pdf_url": "https://www.nature.com/articles/s41599-019-0345-3.pdf",
+    "published": "2019-10-29",
+    "source": "openalex",
+    "source_id": "W2982431702",
+    "title": "What’s new from the zoo? An analysis of ten years of zoo-themed research output",
+    "url": "https://doi.org/10.1057/s41599-019-0345-3",
+    "venue": "Humanities and Social Sciences Communications",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Humanities and Social Sciences Communications"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.45
+  },
+  "verification": null
+}

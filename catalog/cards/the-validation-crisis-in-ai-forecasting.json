@@ -1,0 +1,160 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…t looked excellent and meant nothing. Applying three such tools — the deflated Sharpe ratio, the probability of backtest overfitting, and a walk-forward re…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…that discipline from quantitative finance, which developed it between 2014 and 2018 because capital was being lost to backtests that looked excellent and…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…that discipline from quantitative finance, which developed it between 2014 and 2018 because capital was being lost to backtests that looked excellent and…",
+      "value": 2014
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…that discipline from quantitative finance, which developed it between 2014 and 2018 because capital was being lost to backtests that looked excellent and…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…deflated Sharpe ratio, the probability of backtest overfitting, and a walk-forward retrodiction protocol — we evaluate the major capability forecasts an…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-validation-crisis-in-ai-forecasting",
+  "key": "doi:10.5281/zenodo.20735996",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Forecasts of when artificial general intelligence will arrive increasingly shape capital allocation, regulation, and where a generation of talent is placed — yet the confidence attached to them exceeds what the methods producing them can support. We argue this gap is structural, not careless: it is the predictable consequence of fitting a model to a measured window and projecting it forward without the validation discipline other quantitative fields learned to require. We import that discipline from quantitative finance, which developed it between 2014 and 2018 because capital was being lost to backtests that looked excellent and meant nothing. Applying three such tools — the deflated Sharpe ratio, the probability of backtest overfitting, and a walk-forward retrodiction protocol — we evaluate the major capability forecasts and introduce the Deflated Capability Forecast (DCF): a method that widens a forecast's stated interval by the amount its underlying methodology warrants, returning a distribution with explicit treatment of the tails in place of a point estimate carrying unearned precision. Across the forecasts where the method could be fully computed, deflation factors cluster between 1.3× and 2.0× — the stated intervals are systematically too narrow. We then turn the method on this work: before computing anything, we preregistered that the deflated Sharpe ratio applied to one landmark forecast would widen its interval by at least 2.3×. It produced 1.285×. We report the failure rather than revise the threshold — the failure lies not in the framework, which computed correctly, but in a prior set by intuition before the deflation it should have been derived from, which is the very error this work exists to identify. A discipline of honest validation is supposed to surface exactly this.",
+    "abstract_license": null,
+    "authors": [
+      "Kacper SAKS"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.20735996",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/20735997/files/validation-crisis-paper.pdf",
+    "published": "2026-06-02",
+    "source": "openalex",
+    "source_id": "W7165023178",
+    "title": "The Validation Crisis in AI Forecasting",
+    "url": "https://doi.org/10.5281/zenodo.20735996",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 25.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.93
+  },
+  "verification": null
+}

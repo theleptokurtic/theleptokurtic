@@ -1,0 +1,162 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…with a focus on its employment impact and economic linkages. Between 2019 and 2024, service employment in Bukhara grew by 24.2%, with significant contri…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…with a focus on its employment impact and economic linkages. Between 2019 and 2024, service employment in Bukhara grew by 24.2%, with significant contri…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…with a focus on its employment impact and economic linkages. Between 2019 and 2024, service employment in Bukhara grew by 24.2%, with significant contri…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-state-of-the-service-sector-in-bukhara-region",
+  "key": "doi:10.31150/ajebm.v8i7.3862",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The service sector plays a pivotal role in fostering employment and inclusive economic growth in developing regions. In Uzbekistan, particularly in the Bukhara region, the service sector is expanding rapidly but exhibits structural disparities and underutilization of potential. Despite policy support, limited empirical research exists on the interrelation between economic indicators and employment within regional service sectors, especially using robust econometric models. This study investigates the current state, regional disparities, and development potential of the service sector in the Bukhara region, with a focus on its employment impact and economic linkages. Between 2019 and 2024, service employment in Bukhara grew by 24.2%, with significant contributions from tourism, ICT, and finance. An econometric model confirmed strong statistical relationships between service employment and regional indicators such as GRP, investment, per capita income, and enterprise count (R² = 0.892). The study provides a data-driven, district-level analysis supported by econometric validation, offering new insights into service sector dynamics and labor market alignment. These findings highlight the need for targeted regional policies, investment incentives, digital transformation, and service cluster formation to reduce imbalances and stimulate inclusive growth in Bukhara’s service economy.",
+    "abstract_license": null,
+    "authors": [
+      "Azimova Khurshida"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.31150/ajebm.v8i7.3862",
+    "journal_ref": null,
+    "pdf_url": "https://globalresearchnetwork.us/index.php/ajebm/article/download/3862/3381",
+    "published": "2025-07-27",
+    "source": "openalex",
+    "source_id": "W4412845267",
+    "title": "The State of The Service Sector in Bukhara Region",
+    "url": "https://doi.org/10.31150/ajebm.v8i7.3862",
+    "venue": "American Journal of Economics and Business Management",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: American Journal of Economics and Business Management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

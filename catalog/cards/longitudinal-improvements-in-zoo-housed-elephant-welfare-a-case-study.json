@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…sed Elephant Welfare: A Case Study at ZSL Whipsnade Zoo Over the last two decades, criticisms were raised regarding the welfare experienced by elephant…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "longitudinal-improvements-in-zoo-housed-elephant-welfare-a-case-study",
+  "key": "doi:10.3390/ani10112029",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Over the last two decades, criticisms were raised regarding the welfare experienced by elephants in European and North American zoos. Concerns regarding the welfare of zoo-housed elephants in the UK and Europe were consolidated in the publication of several key reports, and media interest peaked. Throughout this study we aim to outline the behavioural measures of welfare observed in the current group of Asian elephants (Elephas maximus) at Zoological Society of London (ZSL) Whipsnade Zoo, using key welfare indicators for this species and comparing them to previous published work. Following the instigation of a species-specific research programme, empirical behavioural data were available to quantify any developments in care and welfare. The collection of behavioural information revealed that individuals in our study group engage in low levels of stereotypic behaviour, have formed and maintain strong associations with one another and display a high proportion of engagement in lying rest. We outline that by applying simple, low-cost methods of behavioural data collection and analysis, it is possible to collect evidence that allows us to evaluate individual level welfare. This facilitates the adoption of an evidence-based approach to zoo management as well as demonstrating compliance with updated legislation for this species.",
+    "abstract_license": null,
+    "authors": [
+      "Katherine Finch",
+      "Fiona Sach",
+      "Malcolm Fitzpatrick",
+      "Nic J. Masters",
+      "Lewis J. Rowden"
+    ],
+    "categories": [],
+    "cited_by": 18,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/ani10112029",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2076-2615/10/11/2029/pdf",
+    "published": "2020-11-04",
+    "source": "openalex",
+    "source_id": "W3096702881",
+    "title": "Longitudinal Improvements in Zoo-Housed Elephant Welfare: A Case Study at ZSL Whipsnade Zoo",
+    "url": "https://doi.org/10.3390/ani10112029",
+    "venue": "Animals",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Animals"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.45
+  },
+  "verification": null
+}

@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…vations from 34 publicly traded non-life insurance companies spanning 2014 to 2023, using Feasible Generalized Least Squares and Panel Corrected Standar…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…vations from 34 publicly traded non-life insurance companies spanning 2014 to 2023, using Feasible Generalized Least Squares and Panel Corrected Standar…",
+      "value": 2014
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…vations from 34 publicly traded non-life insurance companies spanning 2014 to 2023, using Feasible Generalized Least Squares and Panel Corrected Standar…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "analyzing-stock-returns-of-non-life-insurance-firms-the-role-of-invest",
+  "key": "doi:10.64204/bp1019-7044/50(1)/a20252",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study analyses the impact of investor attention on the stock returns of non-life insurance firms in Bangladesh, utilizing company-specific and macroeconomic factors as control variables. This study employs 1,360 quarterly observations from 34 publicly traded non-life insurance companies spanning 2014 to 2023, using Feasible Generalized Least Squares and Panel Corrected Standard Errors models to tackle panel data challenges, including heteroscedasticity and cross-sectional dependence. The results indicate that investor attention, quantified through the Google Search Volume Index, substantially affects stock returns. This indicates that observing investor behaviour and public interest can improve investing strategies and market forecasts. Return on assets, net profit margin, and firm age exhibit favorable connections with stock returns, although firm size negatively affects them. Macroeconomic variables, including inflation and GDP growth, correlate negatively with stock returns, whereas the exchange rate demonstrates a favorable influence. This study enhances the literature by integrating investor behavior with fundamental and macroeconomic variables within the insurance industry of an emerging market, providing significant insights for investors and policymakers.",
+    "abstract_license": null,
+    "authors": [
+      "Shaikh Masrick Hasan",
+      "Priya Saha"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.64204/bp1019-7044/50(1)/a20252",
+    "journal_ref": null,
+    "pdf_url": "https://zarss-bibm.s3-ap-southeast-1.amazonaws.com/bibm_journal/archive/pdf_files/72KVzFBNwb4QfbpYBfTuIKh1sQZUVW81WZT4UeDk.pdf",
+    "published": "2025-11-01",
+    "source": "openalex",
+    "source_id": "W4416554754",
+    "title": "Analyzing Stock Returns of Non-Life Insurance Firms: The Role of Investor Attention",
+    "url": "https://doi.org/10.64204/bp1019-7044/50(1)/a20252",
+    "venue": "Bank Parikrama - A Journal of Banking and Finance",
+    "venue_lists": [
+      "abdc-c"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Bank Parikrama - A Journal of Banking and Finance"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

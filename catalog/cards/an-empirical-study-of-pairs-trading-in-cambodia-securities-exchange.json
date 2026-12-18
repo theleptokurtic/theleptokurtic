@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "an-empirical-study-of-pairs-trading-in-cambodia-securities-exchange",
+  "key": "doi:10.62458/jafess.160224.8(1)1-12",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A pair trading strategy of two shares works when there is a co-integration between the two equities. This paper uses the two-step Engle and Granger method to establish whether or not the two stock price series had a long-run relationship. Since the residual term predicted from the sample regression function between the dependent variable, PPSP, and the independent variable, PWSA, is stationary, as indicated by the ADF test, all listed stocks in CSX, a pair of equities, PPSP and PWSA, are co-integrated. During the research period, the price spread increased three times to two standard deviations. At any point, one unit of outperformance stock is short, and one unit of co-integrated ratio is long. Pair trading has an average investment return of 8.0264 percent, outperforming the weighted average return of 1.1651 percent. Keywords: Pair trading; CSX; Co-integration; ADF test",
+    "abstract_license": null,
+    "authors": [
+      "Siphat Lim"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.62458/jafess.160224.8(1)1-12",
+    "journal_ref": null,
+    "pdf_url": "https://drive.usercontent.google.com/u/0/uc?id=1XgMjorGObhubEr76fBhcqxPxesuzDPHf&export=download",
+    "published": "2023-06-01",
+    "source": "openalex",
+    "source_id": "W4391902215",
+    "title": "An Empirical Study of Pairs Trading in Cambodia Securities Exchange",
+    "url": "https://doi.org/10.62458/jafess.160224.8(1)1-12",
+    "venue": "Journal of Accounting Finance Economics and Social Sciences",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Accounting Finance Economics and Social Sciences"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…capital market, using sample of 177 listed Indonesian companies from 2021-2022. This study adopts a multiple linear regression analysis, where the r…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…capital market, using sample of 177 listed Indonesian companies from 2021-2022. This study adopts a multiple linear regression analysis, where the r…",
+      "value": 2021
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…capital market, using sample of 177 listed Indonesian companies from 2021-2022. This study adopts a multiple linear regression analysis, where the r…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "intraday-return-of-winners-vs-losers-indonesian-capital-market-evidenc",
+  "key": "doi:10.33736/ijbs.7630.2024",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The aim of this study is to determine intraday returns in the Indonesian capital market, using sample of 177 listed Indonesian companies from 2021-2022. This study adopts a multiple linear regression analysis, where the return of the last half hour as an endogenous variable consists of winners and losers, the return of the first half hour of trading, the volume of the first half hour, overnight returns, and the USA index futures as an exogenous variable. The originality of this research aims to demonstrate empirical evidence on intraday returns by distinguishing winner & loser stocks and the relationship between the intraday returns of winners and losers with volume, overnight, and US index futures in the emerging market (Indonesia). We find that the first half hour of trading can impact future return. The return of the first thirty minutes is significantly positive on the return of the last thirty minutes for both winner and loser stocks. Further, the volume of the first half hour and the overnight return both positively influences on the last half hour return of the day for loser stocks. This study can offer valuable insights for investment portfolio strategies, especially regarding intraday returns. The findings of this research prove to be a valuable resource for investors when devising investment strategies in the stock market. Additionally, it provides guidance for regulators in establishing rules for stock trading, particularly in transactions involving trading robots.",
+    "abstract_license": null,
+    "authors": [
+      "Masyhuri Hamidi",
+      "Fajri Adrianto",
+      "Nanda Nanda",
+      "Eko Dwi Putra",
+      "Amer Azlan Abdul Jamal"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.33736/ijbs.7630.2024",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.33736/ijbs.7630.2024",
+    "published": "2024-08-18",
+    "source": "openalex",
+    "source_id": "W4401673129",
+    "title": "Intraday Return Of Winners Vs Losers Indonesian Capital Market Evidence",
+    "url": "https://doi.org/10.33736/ijbs.7630.2024",
+    "venue": "International Journal of Business and Society",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Business and Society"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us_and_intl; relevance 0.69"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.69
+  },
+  "verification": null
+}

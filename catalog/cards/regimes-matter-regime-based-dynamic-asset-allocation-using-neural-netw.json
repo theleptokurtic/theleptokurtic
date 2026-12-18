@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…aditional benchmarks. Two empirical backtests—using monthly data from 1990 to 2025 and annual data from 1928 to 2025—show that accounting for regimes en…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…aditional benchmarks. Two empirical backtests—using monthly data from 1990 to 2025 and annual data from 1928 to 2025—show that accounting for regimes en…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…aditional benchmarks. Two empirical backtests—using monthly data from 1990 to 2025 and annual data from 1928 to 2025—show that accounting for regimes en…",
+      "value": 35.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "regimes-matter-regime-based-dynamic-asset-allocation-using-neural-netw",
+  "key": "doi:10.1080/0015198x.2026.2699702",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The Markowitz portfolio framework is widely used to determine static asset weights, while Merton’s dynamic approach allows allocations to adjust with changing market conditions but is mathematically challenging and less practical. We address this gap by applying machine learning to dynamic portfolio optimization in the spirit of Merton, incorporating economic regimes defined by the VIX volatility index. An artificial neural network is trained to learn optimal allocation policies across regime-switching environments and is compared with classical regime-agnostic and theoretical regime-switching Merton strategies. On synthetic data with realistic constraints prohibiting borrowing and short selling, the machine learning strategy outperforms traditional benchmarks. Two empirical backtests—using monthly data from 1990 to 2025 and annual data from 1928 to 2025—show that accounting for regimes enhances performance and robustness.",
+    "abstract_license": null,
+    "authors": [
+      "Uri Carl",
+      "Yaacov Kopeliovich",
+      "Michael Pokojovy",
+      "Kevin Shea"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/0015198x.2026.2699702",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.7240302",
+    "published": "2026-08-18",
+    "source": "openalex",
+    "source_id": "W7202295133",
+    "title": "Regimes Matter: Regime-Based Dynamic Asset Allocation Using Neural Networks",
+    "url": "https://doi.org/10.1080/0015198x.2026.2699702",
+    "venue": "Financial Analysts Journal",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-2",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "35 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Financial Analysts Journal (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 29.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

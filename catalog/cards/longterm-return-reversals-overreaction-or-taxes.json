@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "longterm-return-reversals-overreaction-or-taxes",
+  "key": "doi:10.1111/j.1540-6261.2007.01295.x",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Long‐term reversals in U.S. stock returns are better explained as the rational reactions of investors to locked‐in capital gains than an irrational overreaction to news. Predictors of returns based on the overreaction hypothesis have no power, while those that measure locked‐in capital gains do, completely subsuming past returns measures that are traditionally used to predict long‐term returns. In data from Hong Kong, where investment income is not taxed, reversals are nonexistent, and returns are not forecastable either by traditional measures or by measures based on the capital gains lock‐in hypothesis that successfully predict U.S. returns.",
+    "abstract_license": null,
+    "authors": [
+      "THOMAS J. GEORGE",
+      "Chuan-Yang Hwang"
+    ],
+    "categories": [],
+    "cited_by": 104,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/j.1540-6261.2007.01295.x",
+    "journal_ref": null,
+    "pdf_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1104490",
+    "published": "2007-11-28",
+    "source": "openalex",
+    "source_id": "W2024112545",
+    "title": "Long‐Term Return Reversals: Overreaction or Taxes?",
+    "url": "https://doi.org/10.1111/j.1540-6261.2007.01295.x",
+    "venue": "The Journal of Finance",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Finance"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.42"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…he stocks that were S&P 500 Index constituents during the period from 1993 to 2013, I find that stock returns in opening trading sessions systematically…",
+      "value": 2013
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…he stocks that were S&P 500 Index constituents during the period from 1993 to 2013, I find that stock returns in opening trading sessions systematically…",
+      "value": 1993
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…he stocks that were S&P 500 Index constituents during the period from 1993 to 2013, I find that stock returns in opening trading sessions systematically…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…eld significantly positive returns, even after accounting for trading commissions, providing an evidence for practical applicability of the documented…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "informational-content-of-open-to-close-stock-returns",
+  "key": "doi:10.18267/j.efaj.134",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In the present study, I explore interday correlations between open-to-close and opening stock returns. Employing intraday price data on all the stocks that were S&P 500 Index constituents during the period from 1993 to 2013, I find that stock returns in opening trading sessions systematically tend to be higher following days with relatively low (either negative, or lower than the same day's market) open-to-close returns. Moreover, I explicitly document the tendency of opening stock returns to be reversed (to change their sign) following previous day's open-to-close returns. This kind of price behaviour seems to contradict stock market efficiency, and may be potentially interpreted as stock price 'corrections' following their 'deviations' from the underlying values caused by noise trading during the continuous trading sessions. Based on this finding, for the sampling period, I construct two different daily-adjusted investment portfolios based on the opening trading sessions and involving a long position in the stocks on the days when their opening returns are expected to be high and a short position in the stocks on the days when their opening returns are expected to be low. Both portfolios are found to yield significantly positive returns, even after accounting for trading commissions, providing an evidence for practical applicability of the documented pattern in opening stock prices.",
+    "abstract_license": null,
+    "authors": [
+      "Andrey Kudryavtsev"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.18267/j.efaj.134",
+    "journal_ref": null,
+    "pdf_url": "https://efaj.vse.cz/doi/10.18267/j.efaj.134.pdf",
+    "published": "2015-03-01",
+    "source": "openalex",
+    "source_id": "W2246382422",
+    "title": "Informational Content of Open-to-Close Stock Returns",
+    "url": "https://doi.org/10.18267/j.efaj.134",
+    "venue": "European Financial and Accounting Journal",
+    "venue_lists": [
+      "erih-plus",
+      "jufo-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: European Financial and Accounting Journal"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 36.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

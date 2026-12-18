@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…alised specification. Using monthly delivery-avoidance returns for 15 liquid commodity futures, the models are estimated on rolling ten-year windo…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…emand, but it remains unclear whether recurring patterns yield robust out-of-sample trading profits. Existing research documents return seasonality in co…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…e models are estimated on rolling ten-year windows and evaluated from 2016 to 2024 with transaction costs, an equal-weight long benchmark, and Maximum E…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…e models are estimated on rolling ten-year windows and evaluated from 2016 to 2024 with transaction costs, an equal-weight long benchmark, and Maximum E…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…e models are estimated on rolling ten-year windows and evaluated from 2016 to 2024 with transaction costs, an equal-weight long benchmark, and Maximum E…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…st average full-period profile, with a cumulative return of 16.81%, a Sharpe ratio of 0.191, and a maximum drawdown of -0.414. Classical SSA has the strongest av…",
+      "value": 0.191
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ated on rolling ten-year windows and evaluated from 2016 to 2024 with transaction costs, an equal-weight long benchmark, and Maximum Entropy Bootstrap (MEB)…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "seasonal-trading-in-commodity-futures-evidence-from-regression-and-sin",
+  "key": "arxiv:2609.12227",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Commodity futures are shaped by harvest cycles, weather shocks, storage conditions, and seasonal demand, but it remains unclear whether recurring patterns yield robust out-of-sample trading profits. Existing research documents return seasonality in commodity futures as well as more complex seasonal structure, while leaving less evidence on how alternative seasonal models compare under common implementation constraints. This article compares dummy-variable regression (DVR), Singular Spectrum Analysis (SSA), and robust low-rank SSA (RLSSA) within a unified trading framework, including a volatility-normalised specification. Using monthly delivery-avoidance returns for 15 liquid commodity futures, the models are estimated on rolling ten-year windows and evaluated from 2016 to 2024 with transaction costs, an equal-weight long benchmark, and Maximum Entropy Bootstrap (MEB) assessment. Across 500 MEB paths, the benchmark has the strongest average full-period profile, with a cumulative return of 16.81%, a Sharpe ratio of 0.191, and a maximum drawdown of -0.414. Classical SSA has the strongest average model outcomes, but negative median cumulative returns and deep drawdowns indicate substantial path sensitivity. Volatility normalisation reduces the average DVR short loss but generally weakens SSA-based portfolios. None of the 18 approximate paired MEB Sharpe tests rejects after within-family Holm adjustment. Because MEB preserves each contract's temporal rank ordering, the assessment is conditional on observed timing rather than a timing-randomised seasonal null. The evidence does not establish robust benchmark outperformance and shows that model performance varies materially across market subperiods.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Ralph Kosch",
+      "Robin Forsberg"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": "24 pages, 2 figures, 10 tables",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2609.12227v1",
+    "published": "2026-09-10",
+    "source": "arxiv",
+    "source_id": "2609.12227v1",
+    "title": "Seasonal Trading in Commodity Futures: Evidence from Regression and Singular Spectrum Signals",
+    "url": "https://arxiv.org/abs/2609.12227v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.54: not statistically significant"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 33.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

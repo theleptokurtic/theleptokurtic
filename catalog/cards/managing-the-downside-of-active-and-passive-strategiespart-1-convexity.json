@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "managing-the-downside-of-active-and-passive-strategiespart-1-convexity",
+  "key": "doi:10.3905/jpm.2019.1.112",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this article, the author addresses the question of how to manage a large (or small) portfolio in low interest rate conditions while equity markets bear significant drawdown risk. More generally, he explains how to build an antifragile portfolio that can weather the most extreme market scenarios without affecting long-term performance. He also discusses how active strategies systematically create or increase existing market instabilities. By analyzing in depth market behavior during past speculative bubbles and credit crises, the author aims to address these issues. In this first part of a two-part series, the author describes as faithfully as possible the major mechanisms at stake, avoiding the trap of mapping the complexity of financial markets into a single mathematical model, which would necessarily be wrong at some point. Starting from Minsky’s financial instability hypothesis, he tries to disentangle the complex relation between dynamics and randomness, including the presence of fat tails. TOPICS:Mutual fund performance, passive strategies, portfolio theory Key Findings • Financial crises are, in their vast majority, the result of internal instabilities. Exogenous causes are minor and at best serve as triggers. They can mainly be divided into two kinds: speculative bubbles and credit bubbles. • Artificially antifragile (convex) strategies, such as trend following, portfolio insurance, momentum, and so on, are good for the marginal investor but create instabilities when used by the bulk of the buy-side industry. • It is illusory to predict the date of a bubble burst and to catch either the top of the bubble or the market trough that follows it. However, even a small insight into the probability of a crisis can be highly beneficial for long-term performance and drawdown control.",
+    "abstract_license": null,
+    "authors": [
+      "Raphaël Douady"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jpm.2019.1.112",
+    "journal_ref": null,
+    "pdf_url": "https://hal.science/hal-02488589/document",
+    "published": "2019-09-17",
+    "source": "openalex",
+    "source_id": "W2953616270",
+    "title": "Managing the Downside of Active and Passive Strategies—Part 1: Convexity and Fragilities",
+    "url": "https://doi.org/10.3905/jpm.2019.1.112",
+    "venue": "The Journal of Portfolio Management",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Portfolio Management (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

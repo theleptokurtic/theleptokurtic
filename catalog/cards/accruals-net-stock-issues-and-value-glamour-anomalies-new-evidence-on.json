@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "accruals-net-stock-issues-and-value-glamour-anomalies-new-evidence-on",
+  "key": "title:accruals net stock issues and value glamour anomalies new evidence on their relation",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this paper we investigate the relation of the anomalies on accruals and net stock issues with the value/glamour anomaly. Our findings reveal, that hedge strategies on retained earnings, total accruals, net operating assets (accrual proxies), cash distributions to equity holders (net stock issues proxy), past sales growth, book to market ratio and free cash flow yield (value/glamour proxies) constitute statistical arbitrage opportunities. We also find that the generated abnormal returns from hedge strategies that combine information on retained earnings (and on other accrual proxies) or cash distributions to equity holders and value/glamour proxies are significantly higher than those from each proxy alone. Thus, if one agrees that the notion of statistical arbitrage is incompatible with market efficiency our evidence suggests that the anomalies on accruals and net stock issues capture distinct forms of mispricing with the value glamour anomaly. Alternatively, our evidence suggests the specification of a broader set of risk factors to existing asset pricing models.",
+    "abstract_license": null,
+    "authors": [
+      "Gikas A. Hardouvelis",
+      "George A. Papanastasopoulos",
+      "Dimitrios D. Thomakos",
+      "Tao Wang"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "http://www.rcea.org/RePEc/pdf/wp47_07.pdf",
+    "published": "2007-07-01",
+    "source": "openalex",
+    "source_id": "W1528861917",
+    "title": "Accruals, Net Stock Issues and Value-Glamour Anomalies: New Evidence on their Relation",
+    "url": "http://www.rcea.org/RePEc/pdf/wp47_07.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

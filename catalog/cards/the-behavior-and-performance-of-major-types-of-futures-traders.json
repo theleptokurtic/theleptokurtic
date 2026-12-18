@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [
+      "15 U.S. futures markets"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-behavior-and-performance-of-major-types-of-futures-traders",
+  "key": "doi:10.1002/fut.10056",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article examines the behavior and performance of speculators and hedgers in 15 U.S. futures markets. We find that after controlling for market risk factors, speculators are contrarians, but respond positively to market sentiment. In contrast, hedgers engage in positive feedback trading and trade against market sentiment. We also find that trades of speculators (hedgers) are positively (negatively) correlated with subsequent abnormal returns; however, it does not appear that speculators possess superior forecasting power. Therefore, hedging pressure effects likely explain the negative relation between the performance of speculators and hedgers. The positive feedback trading by hedgers together with their negative performance suggests that hedgers have a destabilizing impact on futures prices. © 2003 Wiley Periodicals, Inc. Jrl Fut Mark 23:1–31, 2003",
+    "abstract_license": null,
+    "authors": [
+      "Chang‐Yun Wang"
+    ],
+    "categories": [],
+    "cited_by": 127,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.10056",
+    "journal_ref": null,
+    "pdf_url": "https://mpra.ub.uni-muenchen.de/36426/1/MPRA_paper_36426.pdf",
+    "published": "2002-11-21",
+    "source": "openalex",
+    "source_id": "W1542328271",
+    "title": "The behavior and performance of major types of futures traders",
+    "url": "https://doi.org/10.1002/fut.10056",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: futures; region us; relevance 0.36"
+    ],
+    "region": "us",
+    "relevance": 0.36
+  },
+  "verification": null
+}

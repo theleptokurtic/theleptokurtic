@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…tion adherence. Computationally, the framework demonstrated practical scalability with inference latencies of 12.4 milliseconds for building contr…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ction. In dynamic portfolio optimization, the methodology delivered a Sharpe ratio of 0.92, representing a 26% improvement over the strongest competing baseline…",
+      "value": 0.92
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-machine-learning-framework-for-uncertainty-aware-predictive-optimiza",
+  "key": "doi:10.1038/s41598-026-69271-2",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This research presents a novel Machine Learning Driven Methodology for Predictive Optimization (ML-DMPO). The framework introduces a theoretically grounded integration of uncertainty-aware predictive analytics with constraint-aware prescriptive optimization through a differentiable joint optimization objective. Unlike traditional decoupled approaches, ML-DMPO propagates predictive uncertainties directly into decision quality assessments. The methodology was validated through dual case studies spanning smart environments and financial systems. In smart building energy management, ML-DMPO achieved 26.9% energy cost reduction while maintaining 98.7% constraint satisfaction. In dynamic portfolio optimization, the methodology delivered a Sharpe ratio of 0.92, representing a 26% improvement over the strongest competing baseline (Robust Optimization at 0.73) and a 61% improvement relative to the S&P 500 index baseline (0.57) with perfect sector concentration adherence. Computationally, the framework demonstrated practical scalability with inference latencies of 12.4 milliseconds for building control and 9.8 milliseconds for portfolio decisions, meeting real-time requirements while maintaining near-linear scaling with problem dimensionality. The warm-start strategy reduced optimization time by 62-70%, and cross-domain transfer learning experiments demonstrated 89-92% of domain-specific performance with only 30-40% of training time when adapting between domains. Statistical significance testing confirmed all performance improvements at p < 0.01 levels, with Model Confidence Set analysis identifying ML-DMPO as belonging to the superior model set for 97% of performance metrics across both domains. The research demonstrates that tight integration of predictive machine learning with prescriptive optimization yields substantial performance improvements over state-of-the-art baselines while maintaining operational constraints and enabling adaptive decision-making in dynamic environments. The framework’s domain-agnostic architecture, validated across two disparate application domains, establishes a new paradigm for developing intelligent decision-support systems that can navigate the complexities of modern cyber-physical and financial ecosystems. The open-source implementation facilitates adoption and further research, contributing to the advancement of data-driven optimization methodologies with practical applicability in high-stakes decision environments.",
+    "abstract_license": null,
+    "authors": [
+      "Sanjay Agal",
+      "Ruchika Katariya"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1038/s41598-026-69271-2",
+    "journal_ref": null,
+    "pdf_url": "https://www.nature.com/articles/s41598-026-69271-2_reference.pdf",
+    "published": "2026-10-03",
+    "source": "openalex",
+    "source_id": "W7218461635",
+    "title": "A machine learning framework for uncertainty aware predictive optimization in smart environment and financial systems",
+    "url": "https://doi.org/10.1038/s41598-026-69271-2",
+    "venue": "Scientific Reports",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 0.92 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Scientific Reports"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 17.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.66"
+    ],
+    "region": "us",
+    "relevance": 0.66
+  },
+  "verification": null
+}

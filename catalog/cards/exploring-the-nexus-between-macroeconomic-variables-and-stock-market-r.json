@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…relationship between MEVs and SMRs using a time series data set from 1994 to 2023. This study used the ARDL bounds testing approach. Results: The resul…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…relationship between MEVs and SMRs using a time series data set from 1994 to 2023. This study used the ARDL bounds testing approach. Results: The resul…",
+      "value": 1994
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…relationship between MEVs and SMRs using a time series data set from 1994 to 2023. This study used the ARDL bounds testing approach. Results: The resul…",
+      "value": 29.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "exploring-the-nexus-between-macroeconomic-variables-and-stock-market-r",
+  "key": "doi:10.3126/jbm.v8i1.72121",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Background: Investors and policymakers must understand how macroeconomic variables (MEVs) affect stock market behavior to maximize portfolios and maintain economic stability. Hence, it is crucial to establish a nexus between MEVs and stock market returns (SMRs). Objectives: This study seeks to assess the effects of MEV on SMRs in the long and short run. Methods: This paper analyzed the cointegrating relationship between MEVs and SMRs using a time series data set from 1994 to 2023. This study used the ARDL bounds testing approach. Results: The results confirm a cointegrating association between MEVs and SMRs in the Nepalese stock market. The error correction (ECT -1) term is significantly negative, suggesting a persistent correlation between the variables. The study also shows that interest rates negatively affect SMRs over time. Real GDP (LRGDP), inflation (LINFR), and exchange rate (LEXR) have negative but statistically insignificant associations with SMRs. However, the money supply (LMS) positively correlates with SMRs. Conclusion: The study’s findings provide practical advice for policymakers. For instance, lower interest rates increase the appeal of stocks by reducing the opportunity costs of holding bank deposits and credit costs. Therefore, policymakers are advised to maintain lower interest rates to cultivate a more appealing investment environment. Furthermore, policymakers should prioritize regulating inflation and preserving a robust foreign exchange rate to boost investors’ SMRs.",
+    "abstract_license": null,
+    "authors": [
+      "Purna Man Shrestha",
+      "Mahesh Rana"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3126/jbm.v8i1.72121",
+    "journal_ref": null,
+    "pdf_url": "https://www.nepjol.info/index.php/jbm/article/download/72121/55162",
+    "published": "2024-12-07",
+    "source": "openalex",
+    "source_id": "W4405138747",
+    "title": "Exploring the Nexus between Macroeconomic Variables and Stock Market Returns in Nepal: An ARDL Bounds Testing Approach",
+    "url": "https://doi.org/10.3126/jbm.v8i1.72121",
+    "venue": "Journal of Business and Management",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "29 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Business and Management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fx"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.84
+  },
+  "verification": null
+}

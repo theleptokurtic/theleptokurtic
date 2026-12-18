@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…sed by the literature: the exact timing of earnings announcements and liquidity costs. Under a wide range of timing and cost assumptions, our results…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…oubt that over our sample period the PEAD was highly profitable after trading costs. An additional incremental investor could have earned hedged‐portfoli…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "postearnings-announcement-drift-bounds-on-profitability-for-the-margin",
+  "key": "doi:10.1111/j.1540-6288.2011.00310.x",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The persistence of the post‐earnings announcement drift (PEAD) leads many to believe that trading barriers prevent investors from eliminating it. We examine two factors that have not been adequately addressed by the literature: the exact timing of earnings announcements and liquidity costs. Under a wide range of timing and cost assumptions, our results leave little doubt that over our sample period the PEAD was highly profitable after trading costs. An additional incremental investor could have earned hedged‐portfolio returns of at least 14% per year after trading costs. Over our sample period, investors did indeed leave money on the table.",
+    "abstract_license": null,
+    "authors": [
+      "Robert H. Battalio",
+      "Richard R. Mendenhall"
+    ],
+    "categories": [],
+    "cited_by": 46,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/j.1540-6288.2011.00310.x",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2011-10-05",
+    "source": "openalex",
+    "source_id": "W2153381244",
+    "title": "Post‐Earnings Announcement Drift: Bounds on Profitability for the Marginal Investor",
+    "url": "https://doi.org/10.1111/j.1540-6288.2011.00310.x",
+    "venue": "Financial Review",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Financial Review (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 24.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.48
+  },
+  "verification": null
+}

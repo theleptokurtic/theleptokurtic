@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…by 204 continuous market/run accounts over 1,568 union sessions from 2020 through 2025. Similarity memory averages the outcomes of 25 precedents selected by…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…by 204 continuous market/run accounts over 1,568 union sessions from 2020 through 2025. Similarity memory averages the outcomes of 25 precedents selected by…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…by 204 continuous market/run accounts over 1,568 union sessions from 2020 through 2025. Similarity memory averages the outcomes of 25 precedents selected by…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…6) and six-year annualized return (11.91%). Similarity memory records Sharpe 0.245 and annualized return 2.99%, below random memory (0.423) and the hist…",
+      "value": 0.245
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "historical-memory-equity-selection-a-comparative-study-of-retrieval-ne",
+  "key": "doi:10.21203/rs.3.rs-11116893/v1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Motivated by recent progress in long-context sequence modelling, this study examines whether modern forecasting methods can support intermediate-horizon equity selection and whether a bounded numerical memory can make their evidence more inspectable. We implement a memory-centered framework in which forecasts are constructed from eligible historical records, their completed 63-session returns, and an explicit aggregation rule; the memory can operate independently or alongside neural predictors. The evaluation compares 16 policies across 103 equities in six markets, represented by 204 continuous market/run accounts over 1,568 union sessions from 2020 through 2025. Similarity memory averages the outcomes of 25 precedents selected by Euclidean distance between standardized, six-session-pooled annual feature windows. Controls include random eligible precedents, an unconditional historical mean, plain nearest neighbours, ridge and neural predictors, momentum, and passive equal weight. Passive equal weight has the highest mean-market Sharpe (0.636) and six-year annualized return (11.91%). Similarity memory records Sharpe 0.245 and annualized return 2.99%, below random memory (0.423) and the historical prior (0.352). All six prespecified memory contrasts are negative, and neither these comparisons nor the two gate-versus-mixture contrasts reject at the 5% level after Holm adjustment. A complete six-fold execution generated more than four million policy predictions; its summaries report full required-forecast coverage and reproduce the primary analysis. The framework makes the retrieval calculation decomposable, but the multi-year evidence does not show that similarity selection improves portfolio performance. JEL Classification: C45 , C52 , C58 , G11 , G17",
+    "abstract_license": null,
+    "authors": [
+      "Rohil Gujarathi",
+      "Sangeeta Oswal",
+      "Vaibhav Goyal",
+      "Anjali S. Yeole"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-11116893/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-11116893/latest.pdf",
+    "published": "2026-09-23",
+    "source": "openalex",
+    "source_id": "W7214062475",
+    "title": "Historical-Memory Equity Selection: A Comparative Study of Retrieval, Neural Prediction, and Adaptive Mixing",
+    "url": "https://doi.org/10.21203/rs.3.rs-11116893/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.55: not statistically significant"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

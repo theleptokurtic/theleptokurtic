@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "regime-switching-asset-allocation-using-a-framework-combing-a-jump-mod",
+  "key": "doi:10.3390/math13172837",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study proposes a novel hybrid framework that integrates a jump model with model predictive control (JM-MPC) for dynamic asset allocation under regime-switching market conditions. The proposed approach leverages the jump model to identify distinct market regimes while incorporating a rolling prediction mechanism to estimate time-varying asset returns and covariance matrices across multiple horizons. These regime-dependent estimates are subsequently used as inputs for an MPC-based optimization process to determine optimal asset allocations. Through comprehensive empirical analysis, we demonstrate that the JM-MPC framework consistently outperforms an equal-weighted portfolio, delivering superior risk-adjusted returns while substantially mitigating portfolio drawdowns during high-volatility periods. Our findings establish the effectiveness of combining regime-switching modeling with model predictive control techniques for robust portfolio management in dynamic financial markets.",
+    "abstract_license": null,
+    "authors": [
+      "Xianglong Li",
+      "Jianjun Chen",
+      "Xiangxing Tao",
+      "Yanting Ji"
+    ],
+    "categories": [],
+    "cited_by": 7,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/math13172837",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-7390/13/17/2837/pdf?version=1756884151",
+    "published": "2025-09-03",
+    "source": "openalex",
+    "source_id": "W4413958137",
+    "title": "Regime-Switching Asset Allocation Using a Framework Combing a Jump Model and Model Predictive Control",
+    "url": "https://doi.org/10.3390/math13172837",
+    "venue": "Mathematics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Mathematics"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.63
+  },
+  "verification": null
+}

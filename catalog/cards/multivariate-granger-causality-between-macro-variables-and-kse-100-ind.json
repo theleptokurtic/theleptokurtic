@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…00 index and monetary variables were extracted for the period January 1992 to November 2015. We transformed the data series into a stationary form by employing t…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…00 index and monetary variables were extracted for the period January 1992 to November 2015. We transformed the data series into a stationary form by employing t…",
+      "value": 1992
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…00 index and monetary variables were extracted for the period January 1992 to November 2015. We transformed the data series into a stationary form by employing t…",
+      "value": 23.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "multivariate-granger-causality-between-macro-variables-and-kse-100-ind",
+  "key": "doi:10.1080/1331677x.2017.1340176",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The pursue of this article is to scrutinise the long-haul relationship between stock returns of the KSE 100 index and monetary indicators such as rate of exchange, inflation, and interest rates. Month-to-month data from the KSE 100 index and monetary variables were extracted for the period January 1992 to November 2015. We transformed the data series into a stationary form by employing the augmented Dickey–Fuller method. The Johansen cointegration approach reinforces the long-haul association between equity prices and monetary indicators, for instance the rate of exchange, inflation, and interest rates. Results of the Granger and Toda and Yamamoto causalities demonstrate the unidirectional causal relationship between interest rate and KSE 100 index; the one-way causation existed from interest rate to equity returns for the KSE100 index. The analysis of the impulse response function concludes that the changes in the KSE 100 index happened due to its own shocks. However, changes in exchange and inflation rates were experienced because of the interest rate. The outcome of variance decomposition demonstrated that most of the changes in the KSE 100 index are because of its own shocks. Thus, it is concluded that the predictability of the equity prices for the KSE 100 heavily relied on exchange rate, inflation, and interest rate variations.",
+    "abstract_license": null,
+    "authors": [
+      "Rizwan Raheem Ahmed",
+      "Jolita Vveinhardt",
+      "Dalia Štreimikienė",
+      "Majid Fayyaz"
+    ],
+    "categories": [],
+    "cited_by": 35,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/1331677x.2017.1340176",
+    "journal_ref": null,
+    "pdf_url": "https://tandfonline.com/doi/pdf/10.1080/1331677X.2017.1340176",
+    "published": "2017-01-01",
+    "source": "openalex",
+    "source_id": "W2735585683",
+    "title": "Multivariate Granger causality between macro variables and KSE 100 index: evidence from Johansen cointegration and Toda & Yamamoto causality",
+    "url": "https://doi.org/10.1080/1331677x.2017.1340176",
+    "venue": "Economic Research-Ekonomska Istraživanja",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "ddh",
+      "erih-plus",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "23 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Economic Research-Ekonomska Istraživanja"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure",
+      "volatility"
+    ],
+    "instruments": [
+      "VIX futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "vix-versus-vxx-a-joint-analytical-framework",
+  "key": "doi:10.1142/s0219024920500338",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We propose a framework for modeling in a consistent manner the VIX index and the VXX, an exchange-traded note written on the VIX. Our study enables to link the properties of VXX to those of the VIX in a tractable way. In particular, we quantify the systematic loss observed empirically for VXX when the VIX futures term-structure is in contango and we derive option prices, implied volatilities and skews of VXX from those of VIX in infinitesimal developments. We also perform a calibration on real data which highlights the flexibility of our model in fitting the futures and the vanilla options market of VIX and VXX. Our framework can be used to model other exchange-traded notes on the VIX as well as any market where exchange-traded notes have been introduced on a reference index, hence providing tools to better anticipate and quantify systematic behavior of an exchange-traded note with respect to the underlying index.",
+    "abstract_license": null,
+    "authors": [
+      "Martino Grasselli",
+      "Lakshithe Wagalath"
+    ],
+    "categories": [],
+    "cited_by": 8,
+    "comment": null,
+    "doi": "https://doi.org/10.1142/s0219024920500338",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.3144526",
+    "published": "2020-08-01",
+    "source": "openalex",
+    "source_id": "W3124020233",
+    "title": "VIX VERSUS VXX: A JOINT ANALYTICAL FRAMEWORK",
+    "url": "https://doi.org/10.1142/s0219024920500338",
+    "venue": "International Journal of Theoretical and Applied Finance",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Theoretical and Applied Finance"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: futures; region us; relevance 0.30"
+    ],
+    "region": "us",
+    "relevance": 0.3
+  },
+  "verification": null
+}

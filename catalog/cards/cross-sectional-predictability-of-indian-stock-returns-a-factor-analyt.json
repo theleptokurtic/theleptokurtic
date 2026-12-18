@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "cross-sectional-predictability-of-indian-stock-returns-a-factor-analyt",
+  "key": "doi:10.12775/cjfa.2025.009",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article's core objective is to analyze how firm characteristics collectively effect the risk-adjusted returns of Indian stocks. It aims to understand the simultaneous explanatory power of multiple variables that have shown to predict the cross-sectional returns in prior studies. We include eight firm characteristics as determinants of expected returns - size, book-to-market equity, reciprocal of share price, volume traded, dividend yield and 3 lagged returns. The data consists of monthly returns and firm characteristics for a sample of listed securities which constitute the National Stock Exchange’s (NSE) NIFTY 100 Index. We use Arbitrage Pricing Theory with Connor and Korajczyk (1988) benchmark factors for risk adjusting returns on individual securities. We conduct Fama-MacBeth regressions to determine the statistical significance of the firm characteristics. We find that lags of size, book to market, dividend yield, and momentum have strong residual pricing power and in-sample predictability of risk adjusted returns. We also find that the intercepts are positive and highly significant. Thus, the average stock in the sample underperforms the risk model by a substantial amount. The results lead us to categorically reject Arbitrage Pricing Model with Connor and Korajczyk factors as a risk model for Indian stock returns.",
+    "abstract_license": null,
+    "authors": [
+      "Sanjay Shanbhag",
+      "Kamran Quddus"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.12775/cjfa.2025.009",
+    "journal_ref": null,
+    "pdf_url": "https://apcz.umk.pl/CJFA/article/download/65815/44768",
+    "published": "2025-09-30",
+    "source": "openalex",
+    "source_id": "W7117568703",
+    "title": "Cross-sectional Predictability of Indian Stock Returns: A Factor Analytical Approach",
+    "url": "https://doi.org/10.12775/cjfa.2025.009",
+    "venue": "Copernican Journal of Finance & Accounting",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "ddh",
+      "doaj",
+      "erih-plus",
+      "poland-20"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Copernican Journal of Finance & Accounting"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.63"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.63
+  },
+  "verification": null
+}

@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "carry_term_structure",
+      "event_driven",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…iew events for 96 Indonesian stocks from 21 quarterly reviews between 2021 and 2026; because not every review changed Indonesian membership, additions an…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…iew events for 96 Indonesian stocks from 21 quarterly reviews between 2021 and 2026; because not every review changed Indonesian membership, additions an…",
+      "value": 2021
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…iew events for 96 Indonesian stocks from 21 quarterly reviews between 2021 and 2026; because not every review changed Indonesian membership, additions an…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "when-index-deletion-carries-news-msci-reviews-free-float-credibility-a",
+  "key": "doi:10.21203/rs.3.rs-11794666/v1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We study 160 MSCI index review events for 96 Indonesian stocks from 21 quarterly reviews between 2021 and 2026; because not every review changed Indonesian membership, additions and deletions each fall on 16 announcement dates. Additions earn a cumulative abnormal return of + 3.8% over days [− 1,+1], significant even when each announcement date counts as one observation (p = 0.023), followed by a reversal of similar size that is not significant at the date level. Deletions lose − 9.4% over [0,+5], but the average hides a break. Before 2026 they lose − 3.8% (12 dates, p < 0.001). From 2026, when MSCI began removing Indonesian stocks for high shareholding concentration and overstated free float, they lose − 15.3%, four times as much. Daily Indonesia Stock Exchange (IDX) data show the passive channel directly: foreign investors sell deleted stocks heavily at the implementation close, but not significantly more in 2026 than before, whether scaled by shares outstanding or by free float. The 2026 deletions sit on four announcement dates, so the smallest attainable date-level p-value is 0.125, against p < 0.001 in event-level tests. We argue that the 2026 deletions are not pure demand shocks but also carry news about governance and Indonesia's market classification, in contrast to the disappearing index effect in the United States. Index-change studies should not pool events across a rule change, and inference should treat the announcement date as the independent unit. JEL: G14, G15, G23, G34",
+    "abstract_license": null,
+    "authors": [
+      "Upayana Wiguna Eka Saputra",
+      "Gede Sedana Wibawa Yasa",
+      "Ida Bagus Gede Dananjaya",
+      "Laily Fauziah",
+      "Muhammad Panji Mahardika",
+      "Muayyad Muayyad"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-11794666/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-11794666/latest.pdf",
+    "published": "2026-11-20",
+    "source": "openalex",
+    "source_id": "W7237254831",
+    "title": "When Index Deletion Carries News: MSCI Reviews, Free-Float Credibility and Price Pressure in Indonesia",
+    "url": "https://doi.org/10.21203/rs.3.rs-11794666/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.42"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.42
+  },
+  "verification": null
+}

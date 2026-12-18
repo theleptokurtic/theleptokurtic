@@ -1,0 +1,163 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…he pre-registration, and a copy of the pre-registration. Source data (Kenneth French Data Library) are not redistributed. Use of AI: the author used Claud…",
+      "value": true
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "does-filter-shape-matter-for-momentum-crashes-pre-registered-evidence",
+  "key": "doi:10.5281/zenodo.23766209",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Preprint and replication package. Momentum signals are linear filters of past returns, yet whether the shape of that filter affects crash risk has, to the author's knowledge, not been tested. This study holds the effective lookback horizon fixed at a mean lag of 137 trading days and varies only the filter's shape, and therefore its frequency response. Monthly cross-sectional momentum strategies are built on 48 US industry portfolios from daily returns, 1929–2026 (1,172 monthly holding periods). The hypotheses, variables and tests were pre-registered before any returns were analysed (AsPredicted #320713, https://aspredicted.org/ip7x9e.pdf). Neither pre-registered hypothesis is supported: a Gaussian low-pass filter does not reduce standardised tail loss relative to the rectangular 12-1 filter or to an exponential filter (Romano-Wolf p = 0.79). Volatility scaling, by contrast, reduces tail loss by 0.32 more than the change of filter shape (95% CI −0.52 to −0.12). Within the class of linear filters, the shape of the signal does not substitute for managing exposure to recent risk. Files: (1) the preprint (PDF); (2) replication_package.zip with the analysis code, data download script, checksums of the source files, all results and run logs, the literature search log, the list of deviations from the pre-registration, and a copy of the pre-registration. Source data (Kenneth French Data Library) are not redistributed. Use of AI: the author used Claude (Anthropic) for search design, analysis code, drafting and language editing, as detailed in the manuscript's declarations. The author reviewed all content and takes full responsibility for it.",
+    "abstract_license": null,
+    "authors": [
+      "Alfredo Merlet"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.23766209",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/23766210/files/Does%20Filter%20Shape%20Matter%20for%20Momentum%20Crashes%20Pre-registered%20Evidence%20from%20US%20In.pdf",
+    "published": "2026-10-29",
+    "source": "openalex",
+    "source_id": "W7224220297",
+    "title": "Does Filter Shape Matter for Momentum Crashes? Pre-registered Evidence from US Industry Portfolios, 1926–2026",
+    "url": "https://doi.org/10.5281/zenodo.23766209",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

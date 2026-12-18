@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures",
+      "Sector ETFs"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…mmetric return transmission hypothesis. Using daily data from January 2010 to March 2025 for four commodity futures (crude oil, gold, copper, natural gas) and…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…mmetric return transmission hypothesis. Using daily data from January 2010 to March 2025 for four commodity futures (crude oil, gold, copper, natural gas) and…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…mmetric return transmission hypothesis. Using daily data from January 2010 to March 2025 for four commodity futures (crude oil, gold, copper, natural gas) and…",
+      "value": 15.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ic portfolio strategy based on rolling asymmetry estimates achieves a Sharpe ratio of 0.619 and a maximum drawdown of -40.6%, compared to 0.643 and -41.9% for a…",
+      "value": 0.619
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "asymmetric-return-transmission-from-commodity-markets-to-equity-sector",
+  "key": "doi:10.19044/esipreprint.5.2026.p468",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates whether positive and negative commodity return shocks generate different mean return responses in equity sectors, the asymmetric return transmission hypothesis. Using daily data from January 2010 to March 2025 for four commodity futures (crude oil, gold, copper, natural gas) and five U.S. equity sector ETFs (energy, materials, financials, industrials, technology), we implement the Hatemi-J (2012) positive-negative shock decomposition within a 13-variable Vector Autoregression estimated at seven lags (VAR(7)), and test the equality of positive and negative shock transmission coefficients via Wald tests. This paper models mean return co-movement exclusively; conditional volatility dynamics are not estimated. The principal finding is that gold asymmetry is the only statistically robust result in the data: the null hypothesis of equal positive and negative gold shock transmission is rejected at the 1% significance level for all five equity sectors, with Wald statistics ranging from 12.75 to 20.48. Positive gold shocks generate positive equity returns (β⁺ = +0.086 to +0.126) while negative gold shocks generate negative returns (β⁻ = -0.061 to -0.096), a pattern consistent with safe-haven rotation dynamics in which gold rallies accompany broad risk-on equity positioning and gold crashes accompany risk-off selling. By contrast, oil asymmetry — while directionally present in the coefficient estimates — is not statistically distinguishable from sampling variation at the 5% level in any sector. Copper asymmetry is statistically significant only for the Technology sector (Wald = 15.80, p < 0.001). Sub-period analysis reveals that oil-energy transmission exhibits sign reversals during COVID-19 and the Ukraine war, though estimates based on 231-251 observations are treated as indicative rather than definitive. A dynamic portfolio strategy based on rolling asymmetry estimates achieves a Sharpe ratio of 0.619 and a maximum drawdown of -40.6%, compared to 0.643 and -41.9% for a static commodity-equity blend. The strategy underperforms the static blend on risk-adjusted return but provides modest drawdown protection; sensitivity analysis across signal thresholds and window specifications confirms the drawdown benefit is consistent, while Sharpe ratio improvements require higher thresholds than the baseline specification.",
+    "abstract_license": null,
+    "authors": [
+      "Naude Shamma Geste"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.19044/esipreprint.5.2026.p468",
+    "journal_ref": null,
+    "pdf_url": "https://eujournal.org/index.php/esj/article/download/21008/20438",
+    "published": "2026-05-10",
+    "source": "openalex",
+    "source_id": "W7161416063",
+    "title": "Asymmetric Return Transmission from Commodity Markets to Equity Sectors: Evidence on Positive and Negative Shock Differentials",
+    "url": "https://doi.org/10.19044/esipreprint.5.2026.p468",
+    "venue": "European Scientific Journal ESJ",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.40: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "15 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: European Scientific Journal ESJ"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 32.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs, futures; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

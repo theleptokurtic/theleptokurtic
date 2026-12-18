@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "A Century of Stock Market Liquidity and Trading Costs I assemble and examine an annual time series of bid…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…urnover), which serve as a proxy for liquidity, predict stock returns 1 year or more ahead and dominate traditional measures such as the dividend…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…lower today than it was early in the 1900's. Finally, I find that the transaction cost measures (spreads and turnover), which serve as a proxy for liquidity…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-century-of-stock-market-liquidity-and-trading-costs",
+  "key": "doi:10.1111/fima.70074",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "I assemble and examine an annual time series of bid–ask spreads on Dow Jones stocks from 1900 to 2000 and average commission rates for trading NYSE stocks since 1925. Spreads are cyclical, especially during periods of market turmoil. The sum of half‐spreads and one‐way commissions, multiplied by annual turnover, estimates the aggregate cost of trading and drives a wedge between gross and net equity returns. This difference explains only a small part of the observed equity premium, though I show that the gross equity premium is perhaps 1% lower today than it was early in the 1900's. Finally, I find that the transaction cost measures (spreads and turnover), which serve as a proxy for liquidity, predict stock returns 1 year or more ahead and dominate traditional measures such as the dividend yield. The evidence suggests aggregate liquidity is a determinant of expected stock market returns.",
+    "abstract_license": null,
+    "authors": [
+      "Charles M. Jones"
+    ],
+    "categories": [],
+    "cited_by": 305,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/fima.70074",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.313681",
+    "published": "2026-10-27",
+    "source": "openalex",
+    "source_id": "W1825609847",
+    "title": "A Century of Stock Market Liquidity and Trading Costs",
+    "url": "https://doi.org/10.1111/fima.70074",
+    "venue": "Financial Management",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-2",
+      "jufo-2",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Financial Management"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 24.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

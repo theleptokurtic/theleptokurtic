@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "oil-market-volatility-managed-portfolios-evidence-from-hedge-fund-hedg",
+  "key": "doi:10.1080/00036846.2025.2540610",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study investigates whether hedge fund managers can benefit from oil market volatility through active management. Using a range of oil market volatility measures, including Oil ETF Volatility Index (OVX), Brent volatility (BRTVOL) and WTI volatility (WTIVOL), we performed univariate portfolio analysis and cross-sectional Fama-MacBeth regressions to assess the relationship between hedge fund returns and exposure to oil volatility. The results showed that hedge funds with better hedging behaviour generate higher future returns, with top hedgers consistently outperforming bottom hedgers across various holding periods. The results are consistent after considering downside volatility risk measures and style level analysis. Additionally, hedge fund managers exhibit a significant oil market volatility timing ability. The results are robust to the use of stock market volatility timing, manager luck and crisis periods. Our findings provide empirical evidence for volatility-managed portfolio theory in the oil market, which contradicts the traditional risk-return trade-off. These findings provide valuable insights for global investors that hedge fund managers are sophisticated in trading oil market volatility.",
+    "abstract_license": null,
+    "authors": [
+      "Tianyi Ma",
+      "Yufei Zheng"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/00036846.2025.2540610",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2025-08-04",
+    "source": "openalex",
+    "source_id": "W4412950134",
+    "title": "Oil market volatility-managed portfolios: evidence from hedge fund hedging and timing skills",
+    "url": "https://doi.org/10.1080/00036846.2025.2540610",
+    "venue": "Applied Economics",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Applied Economics (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

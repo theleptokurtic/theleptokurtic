@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…and Sharia‐compliant gold‐backed cryptocurrencies) from February 16, 2019, to March 19, 2023. It employs Markov regime‐switching to identify market states, dynami…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…and Sharia‐compliant gold‐backed cryptocurrencies) from February 16, 2019, to March 19, 2023. It employs Markov regime‐switching to identify market states, dynami…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…and Sharia‐compliant gold‐backed cryptocurrencies) from February 16, 2019, to March 19, 2023. It employs Markov regime‐switching to identify market states, dynami…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "hedging-islamic-assets-with-the-blockchain-halal-index-a-regimeswitchi",
+  "key": "doi:10.1002/rfe.70021",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines the Blockchain Halal Index (HLC) hedging ability for various Islamic assets (Islamic equities, Sukuks, and Sharia‐compliant gold‐backed cryptocurrencies) from February 16, 2019, to March 19, 2023. It employs Markov regime‐switching to identify market states, dynamic conditional correlation to assess changing relationships, Bayesian time‐varying coefficient VAR for nuanced modeling, and time‐varying hedging analysis to evaluate risk management inferences. Such a combination of methods allows us to capture potential shifts in the relationship between the HLC and Islamic assets across two volatility regimes (high and low). The results demonstrate that, in high volatility, the HLC shows weak positive correlations with Islamic assets, emphasizing some diversification benefits during turbulent periods. In the low‐volatility regime, the HLC is a substantial hedge due to its negative correlations with the Islamic index. The optimal hedge ratios tend to decline, especially around the COVID‐19 outbreak, and the hedging effectiveness varies with time, notably during crisis periods. The findings provide critical insights for Shariah‐compliant investors and portfolio managers in Islamic assets by underlining asset allocation and hedging possibilities to enhance portfolio performance and manage risk during unstable market conditions. In this regard, they can refine diversification strategies across volatility regimes, and ethical investors may consider the HLC as an alternative asset with potential hedging properties. For regulators, the results point to the relevance of supporting the development of such indices to enhance financial stability within Islamic finance.",
+    "abstract_license": null,
+    "authors": [
+      "Yousra Trichilli",
+      "Mustafa Raza Rabbani",
+      "Elie I. Bouri",
+      "Mouna Boujelbène Abbes"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/rfe.70021",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2025-08-25",
+    "source": "openalex",
+    "source_id": "W4413654870",
+    "title": "Hedging Islamic assets with the blockchain halal index: A regime‐switching model",
+    "url": "https://doi.org/10.1002/rfe.70021",
+    "venue": "Review of Financial Economics",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Review of Financial Economics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fx",
+      "crypto"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

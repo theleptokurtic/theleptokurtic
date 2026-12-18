@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "Regime Shifts in Excess Stock Return Predictability: An Out-of-Sample Portfolio Analysis The authors analyze the out-of-sample performance…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ient to yield significant portfolio outperformance, especially before transaction costs and when regimes are taken into account. However, also when regimes a…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "regime-shifts-in-excess-stock-return-predictability-an-out-of-sample-p",
+  "key": "doi:10.3905/jpm.2018.2018.1.077",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The authors analyze the out-of-sample performance of asset allocation decisions based on financial ratio predictability of aggregate stock market returns under linear and regime-switching models. The authors adopt both a statistical perspective to analyze whether models based on valuation ratios can forecast excess equity returns, and an economic approach that turns predictions into portfolio strategies. These consist of a portfolio switching approach, a mean-variance framework, and a long-run dynamic model. The authors find a disconnect between the statistical perspective, whereby the ratios yield a modest forecasting power, and a portfolio approach, by which a moderate predictability is often sufficient to yield significant portfolio outperformance, especially before transaction costs and when regimes are taken into account. However, also when regimes are considered, predictability gives high payoffs only to long horizon, highly risk-averse investors. Moreover, different strategies deliver different performance rankings across predictors. TOPICS:Analysis of individual factors/risk premia, in markets, portfolio theory",
+    "abstract_license": null,
+    "authors": [
+      "Giulia Dal Pra",
+      "Massimo Guidolin",
+      "Manuela Pedio",
+      "Fabiola Vasile"
+    ],
+    "categories": [],
+    "cited_by": 16,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jpm.2018.2018.1.077",
+    "journal_ref": null,
+    "pdf_url": "https://repec.unibocconi.it/baffic/baf/papers/cbafwp1637.pdf",
+    "published": "2018-01-01",
+    "source": "openalex",
+    "source_id": "W2559832737",
+    "title": "Regime Shifts in Excess Stock Return Predictability: An Out-of-Sample Portfolio Analysis",
+    "url": "https://doi.org/10.3905/jpm.2018.2018.1.077",
+    "venue": "The Journal of Portfolio Management",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Portfolio Management (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.87
+  },
+  "verification": null
+}

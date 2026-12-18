@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…arch was conducted on Sri-Kehati index stocks for the period November 2019 to November 2021. Based on passive portfolio strategy research, there are three stocks…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…arch was conducted on Sri-Kehati index stocks for the period November 2019 to November 2021. Based on passive portfolio strategy research, there are three stocks…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…arch was conducted on Sri-Kehati index stocks for the period November 2019 to November 2021. Based on passive portfolio strategy research, there are three stocks…",
+      "value": 2.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "analysis-of-stock-portfolio-performance-using-passive-strategy-and-act",
+  "key": "doi:10.55904/keynesia.v2i2.1116",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study aims to determine and analyze the differences in return and risk performance results of passive and active strategies using the Single Index Model. Then measure the return performance using the Sharpe Index, Treynor, and Jensen's Alpha. This research was conducted on Sri-Kehati index stocks for the period November 2019 to November 2021. Based on passive portfolio strategy research, there are three stocks that form the optimal portfolio, namely BBCA, BBRI, SIDO. While based on active portfolio strategy research, in the first year there were three stocks that formed the optimal portfolio, then in the second year there were seven stocks forming the optimal portfolio, namely BBCA, BBRI, DSNG, INCO, SIDO, SMGR, WIKA. Based on performance measurement using Sharpe, Treynor and Jensen's Alpha indices, the Active Portfolio Strategy is better than the Passive Portfolio Strategy. Meanwhile, based on the difference test using the Mann Whitney U test method, it can be concluded that there is no significant difference in return performance between passive and active portfolio strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Ricki Ricki",
+      "Matrodji H. Mustafa"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.55904/keynesia.v2i2.1116",
+    "journal_ref": null,
+    "pdf_url": "https://jurnal.arkainstitute.co.id/index.php/keynesia/article/download/1116/825",
+    "published": "2023-10-25",
+    "source": "openalex",
+    "source_id": "W4393344026",
+    "title": "Analysis of Stock Portfolio Performance Using Passive Strategy and Active Strategy with Single Index Model",
+    "url": "http://dx.doi.org/10.55904/keynesia.v2i2.1116",
+    "venue": "Keynesia: International Journal of Economy and Business",
+    "venue_lists": [
+      "sinta-s5"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "2 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Keynesia: International Journal of Economy and Business"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

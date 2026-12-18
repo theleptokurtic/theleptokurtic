@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "volatility"
+    ],
+    "instruments": [
+      "CRSP stocks"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…strategy are measured using bid and ask prices reported by CRSP from 1992 to 2021. During this period, the stock market presented an average excess ret…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…strategy are measured using bid and ask prices reported by CRSP from 1992 to 2021. During this period, the stock market presented an average excess ret…",
+      "value": 1992
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…strategy are measured using bid and ask prices reported by CRSP from 1992 to 2021. During this period, the stock market presented an average excess ret…",
+      "value": 29.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…d, the stock market presented an average excess return of 9.19% and a Sharpe ratio of 0.61, and 9.74% of its returns were crashes, which is a better performance…",
+      "value": 0.61
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…onstant Leverage Covering Strategy for Equity Momentum Portfolio with Transaction Costs The Constant Leverage covering strategy for the equity momentum portf…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "constant-leverage-covering-strategy-for-equity-momentum-portfolio-with",
+  "key": "doi:10.3390/ijfs12020055",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The Constant Leverage covering strategy for the equity momentum portfolio (CLvg) developed in this project cannot mask its shortcomings by increasing leverage. It has to successfully forecast and avoid more losses than profits to perform better than the momentum portfolio. This approach is different from other covering strategies available in the literature that focus on increasing the right tail of the momentum returns distribution at a faster rate than they increase the left tail. The CLvg strategy only depends on past information and uses the daily volatility of the loser portfolio to determine episodes of high and low volatility. The daily volatility of the loser portfolio has a stronger relationship with large negative momentum returns than the daily volatility of the momentum portfolio. The daily volatility of the loser portfolio also has a weaker relationship with larger positive monthly returns, and it is more predictable because it has a higher volatility persistence. The negative effects of transaction costs on the CLvg strategy are measured using bid and ask prices reported by CRSP from 1992 to 2021. During this period, the stock market presented an average excess return of 9.19% and a Sharpe ratio of 0.61, and 9.74% of its returns were crashes, which is a better performance than the momentum portfolio. The CLvg adjusted by transaction costs presented excess returns of 16.93% and a Sharpe ratio of 0.84, and only 8.31% of its returns were crashes.",
+    "abstract_license": null,
+    "authors": [
+      "Mario Enrique Negrete"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/ijfs12020055",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-7072/12/2/55/pdf?version=1717663919",
+    "published": "2024-06-06",
+    "source": "openalex",
+    "source_id": "W4399389969",
+    "title": "Constant Leverage Covering Strategy for Equity Momentum Portfolio with Transaction Costs",
+    "url": "http://dx.doi.org/10.3390/ijfs12020055",
+    "venue": "International Journal of Financial Studies",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 3.28: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "29 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Financial Studies"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 61.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-18"
+  }
+}

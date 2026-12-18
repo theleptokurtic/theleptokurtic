@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…equity and technology benchmarks, using monthly returns from January 2000 through December 2024, with particular emphasis on the COVID-19 period and the subsequent p…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…equity and technology benchmarks, using monthly returns from January 2000 through December 2024, with particular emphasis on the COVID-19 period and the subsequent p…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…equity and technology benchmarks, using monthly returns from January 2000 through December 2024, with particular emphasis on the COVID-19 period and the subsequent p…",
+      "value": 24.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "falling-short-in-the-digital-age-evaluating-the-performance-of-data-ce",
+  "key": "doi:10.3390/jrfm18080449",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study evaluates the performance of U.S. data center Exchange-Traded Funds (ETFs) relative to major equity and technology benchmarks, using monthly returns from January 2000 through December 2024, with particular emphasis on the COVID-19 period and the subsequent post-vaccine era. Data center ETFs have not provided better risk-adjusted returns even though they are often advertised as access points to the digital economy. Digital infrastructure demand increased through the pandemic but did not improve the performance of these funds which stayed weak across both traditional and conditional multi-factor asset pricing models. These ETFs struggle with asset selection and market timing proficiency, which leads to relatively poor performance results during volatile market conditions. The downside risks linked to these funds tend to match or exceed the downside risks of broader indices like the S&P 1500 Information Technology Index. Although these investments are based on strong thematic narratives, they do not achieve returns that align with investor expectations.",
+    "abstract_license": null,
+    "authors": [
+      "D.K. Malhotra",
+      "Ivar Kirkhorn",
+      "Frank Ragone"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jrfm18080449",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1911-8074/18/8/449/pdf?version=1755040806",
+    "published": "2025-08-11",
+    "source": "openalex",
+    "source_id": "W4413213074",
+    "title": "Falling Short in the Digital Age: Evaluating the Performance of Data Center ETFs",
+    "url": "https://doi.org/10.3390/jrfm18080449",
+    "venue": "Journal of risk and financial management",
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "24 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of risk and financial management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.78"
+    ],
+    "region": "us",
+    "relevance": 0.78
+  },
+  "verification": null
+}

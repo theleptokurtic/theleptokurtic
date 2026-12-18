@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-cointegration-analysis-of-wine-stock-indexes",
+  "key": "doi:10.22495/rgc7i4c2art1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper analyzes price patterns and long-run relationships for both fine wine and non-fine wine, with the aim to highlight price dynamics and co-movements between series, and to exploit potential diversification benefits. Data are from Liv-Ex 100 Fine Wine for fine wine, the Mediobanca Global Wine Industry Share Price for normal wine, and the MSCI World Index as a proxy of the overall stock market. Engle-Granger and Johansen tests were used to detect whether and to what extent the series co-move in the long run and which one of the variables contributes proactively to such an equilibrium by reacting to disequilibria from the long-run path. The estimates highlight that i) the two wine indexes have a higher Sharpe ratio compared to the general stock market index, revealing wine stocks as a profitable investment per se, and ii) the absence of cointegration among the three series and the existence of possible diversification benefits. In fact, in the long-run price do not move together and, therefore, investors may be better off by including wine stocks into investment portfolios and take advantage of diversification.",
+    "abstract_license": null,
+    "authors": [
+      "Sabina Introvigne",
+      "Emanuele Bacchiocchi",
+      "Daniela Vandone"
+    ],
+    "categories": [],
+    "cited_by": 15,
+    "comment": null,
+    "doi": "https://doi.org/10.22495/rgc7i4c2art1",
+    "journal_ref": null,
+    "pdf_url": "https://www.virtusinterpress.org/spip.php?action=telecharger&arg=8187&hash=d825f8ad9b13a21ad1da061fc394591cf4cc6b03",
+    "published": "2017-12-28",
+    "source": "openalex",
+    "source_id": "W2779910272",
+    "title": "A cointegration analysis of wine stock indexes",
+    "url": "https://doi.org/10.22495/rgc7i4c2art1",
+    "venue": "Risk Governance and Control Financial Markets & Institutions",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "jufo-1",
+      "norway-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Risk Governance and Control Financial Markets & Institutions"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…DERS REPORT CONTAIN USEFUL INFORMATION? The Commodity Futures Trading Commission's Commitments of Traders data are examined. Non-commercial positions…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "does-the-cftc-commitments-of-traders-report-contain-useful-information",
+  "key": "doi:10.22004/ag.econ.18929",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The Commodity Futures Trading Commission's Commitments of Traders data are examined. Non-commercial positions are thought to contain the least amount of measurement error. Although non-commercials comprise a relatively small percent of the tested markets' open interest (10% to 22%), they have the most volatile net positions. The data demonstrates a statistically (positive) negative contemporaneous correlation between net positions held by (non) commercials and market returns. However, traders' net positions do not lead (Granger cause) market returns. In fact, returns lead traders' net positions. Positive returns result in an (increase) decrease in (non) commercials net positions the following week. The findings suggest that prior empirical results, which make assumptions about traders' positions not changing over a reporting interval, may be biased toward reflecting the contemporaneous position-return correlations reported in this research.",
+    "abstract_license": null,
+    "authors": [
+      "Dwight R. Sanders",
+      "Keith Boris"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.22004/ag.econ.18929",
+    "journal_ref": null,
+    "pdf_url": "https://ageconsearch.umn.edu/record/18929/files/cp00sa01.pdf",
+    "published": "2000-01-01",
+    "source": "openalex",
+    "source_id": "W2115155337",
+    "title": "DOES THE CFTC COMMITMENTS OF TRADERS REPORT CONTAIN USEFUL INFORMATION?",
+    "url": "https://ageconsearch.umn.edu/record/18929/files/cp00sa01.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 12.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

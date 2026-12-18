@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…n the developed, emerging and frontier Asian countries for the period 1995 to 2014. The sub-periods including 1997-98 and 2008 to 2011 (crises periods)…",
+      "value": 2014
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…n the developed, emerging and frontier Asian countries for the period 1995 to 2014. The sub-periods including 1997-98 and 2008 to 2011 (crises periods)…",
+      "value": 1995
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…n the developed, emerging and frontier Asian countries for the period 1995 to 2014. The sub-periods including 1997-98 and 2008 to 2011 (crises periods)…",
+      "value": 19.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "cointegration-of-stock-market-returns-a-case-of-asian-countries",
+  "key": "title:cointegration of stock market returns a case of asian countries",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The purpose of this study is to investigate the cointegration of stock market returns within and between the developed, emerging and frontier Asian countries for the period 1995 to 2014. The sub-periods including 1997-98 and 2008 to 2011 (crises periods) and 1995-96, 1999 to 2007, and 2012 to 2014 (tranquil periods) are also investigated. Applying the ARDL cointegration approach, the evidence of significant linkage within and between these Asian countries is obtained, over the long-run. Further, the ECM or the VAR techniques for the short-run dynamics, the short-term causal relationships of stock market returns, between most of the sampled Asian stock markets, are also used. It is also observed that those pairs of countries which do not show the stock market returns cointegration in the periods of tranquil; exhibit cointegration in the periods of financial crises, due to contagion or spillover of asset prices. The outcome of this study would be useful for economists, policy makers and investors to assess the international shocks and improve risk management and increase their portfolio diversification benefits.",
+    "abstract_license": null,
+    "authors": [
+      "Atif Hussain",
+      "Tahir Saeed"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://aerc.edu.pk/wp-content/uploads/2017/02/Paper-641-III-ATIF-HUSSAIN-1.pdf",
+    "published": "2016-01-01",
+    "source": "openalex",
+    "source_id": "W2613637381",
+    "title": "Cointegration of Stock Market Returns: A Case of Asian Countries",
+    "url": "https://EconPapers.repec.org/RePEc:pje:journl:article16winiii",
+    "venue": "Pakistan journal of applied economics",
+    "venue_lists": [
+      "abdc-c",
+      "doaj"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "19 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Pakistan journal of applied economics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

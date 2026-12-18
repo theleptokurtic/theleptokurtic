@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…from Wikipedia pageviews and ProQuest news mentions. Using data from 2000 to 2025 we compare market reaction to disclosures of 24 recognizable discreti…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…from Wikipedia pageviews and ProQuest news mentions. Using data from 2000 to 2025 we compare market reaction to disclosures of 24 recognizable discreti…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…from Wikipedia pageviews and ProQuest news mentions. Using data from 2000 to 2025 we compare market reaction to disclosures of 24 recognizable discreti…",
+      "value": 25.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-buffett-effect",
+  "key": "arxiv:2610.17231",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We study whether stock disclosures by recognizable investors generate abnormal market reactions beyond the reactions produced by comparable but non-recognizable managers. We define the Buffett effect as the incremental abnormal return to a disclosed new position that is attributable to the public recognition of the disclosing investor. We construct a recognition index from Wikipedia pageviews and ProQuest news mentions. Using data from 2000 to 2025 we compare market reaction to disclosures of 24 recognizable discretionary funds with disclosures of 24 matched control funds. New-position disclosures by recognizable managers generate a positive disclosure premium over the filing date and the following trading days, and the premium increases with investor recognition. We construct calendar-time portfolios that mechanically copy each group's disclosed purchases and find that copying the most recognized investors earns a significant alpha that persists for months and does not reverse. The evidence is most consistent with an entangled attention-information channel: investor recognition directs scarce investor attention toward selected disclosures, and the information revealed in those disclosures is then capitalized into prices.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Pawel Robert Smolinski",
+      "Siddharth Saridevi"
+    ],
+    "categories": [
+      "q-fin.ST",
+      "econ.GN",
+      "q-fin.GN"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2610.17231v1",
+    "published": "2026-10-12",
+    "source": "arxiv",
+    "source_id": "2610.17231v1",
+    "title": "The Buffett Effect",
+    "url": "https://arxiv.org/abs/2610.17231v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "25 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.96
+  },
+  "verification": null
+}

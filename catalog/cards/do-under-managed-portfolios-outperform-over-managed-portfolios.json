@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…formance of each portfolio, we used daily observations from September 2000 to September 2006 and applied various rebalancing frequencies using the QuantAnalysis a…",
+      "value": 2006
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…formance of each portfolio, we used daily observations from September 2000 to September 2006 and applied various rebalancing frequencies using the QuantAnalysis a…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…formance of each portfolio, we used daily observations from September 2000 to September 2006 and applied various rebalancing frequencies using the QuantAnalysis a…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "do-under-managed-portfolios-outperform-over-managed-portfolios",
+  "key": "doi:10.19030/jber.v5i4.2538",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "How often should a portfolio be rebalanced? This is the question our study attempts to answer. The Internet stock bubble and its aftermath made portfolio mangers very sensitive to their management styles. Specifically, they had to reassess how often to evaluate a client’s portfolio. This work examines the performance of portfolios that were aggressively managed and compares their risk-adjusted returns with those of portfolios that were managed infrequently. To accomplish this, we change the rebalancing frequency of a well-diversified portfolio and track its performance over time. This study will not only enable us to determine whether the performance of an actively-managed portfolio surpasses the performance of an under-managed or unmanaged portfolio, but it will also allow us to determine the optimal rebalancing period for maximizing risk-adjusted returns. The asset selection and portfolio optimization methodologies applied to the portfolios in this study are identical to maintain consistency and comparability of results. To evaluate the performance of each portfolio, we used daily observations from September 2000 to September 2006 and applied various rebalancing frequencies using the QuantAnalysis application at www.fundsformation.com.",
+    "abstract_license": null,
+    "authors": [
+      "Hamid Z. Ahmadi",
+      "Janna Khoroujik",
+      "Rafiqul Bhuyan"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.19030/jber.v5i4.2538",
+    "journal_ref": null,
+    "pdf_url": "https://clutejournals.com/index.php/JBER/article/download/2538/2584",
+    "published": "2011-02-07",
+    "source": "openalex",
+    "source_id": "W2181253266",
+    "title": "Do Under-Managed Portfolios Outperform Over-Managed Portfolios?",
+    "url": "https://doi.org/10.19030/jber.v5i4.2538",
+    "venue": "Journal of Business & Economics Research (JBER)",
+    "venue_lists": [
+      "abdc-c"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Business & Economics Research (JBER)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.63"
+    ],
+    "region": "us",
+    "relevance": 0.63
+  },
+  "verification": null
+}

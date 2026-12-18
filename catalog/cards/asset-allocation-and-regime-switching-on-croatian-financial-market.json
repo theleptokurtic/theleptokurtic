@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…hing models were estimated using daily data from the period 2 January 2007 to 31 December 2015. The assumption is that the investor is interested in stock and bond…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…hing models were estimated using daily data from the period 2 January 2007 to 31 December 2015. The assumption is that the investor is interested in stock and bond…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…hing models were estimated using daily data from the period 2 January 2007 to 31 December 2015. The assumption is that the investor is interested in stock and bond…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "asset-allocation-and-regime-switching-on-croatian-financial-market",
+  "key": "doi:10.17535/crorr.2016.0014",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "It has been known for quite some time now that financial markets exhibit changes in regimes over time.A majority of the literature tends to support that financial markets undergo regimes of bull and bear markets. This characteristic should be modeled in a proper way as investors are always interested in beating the market: either by achieving better returns than others, or by minimizing their portfolio risks. There exist many mathematical and statistical models that are used as tools to achieve the mentioned goals. Introducing the regime switching methodology in existing models has proven to be facilitate achieving such goals. Therefore, the objective of this study is to utilize the regime switching methodology on the Croatian financial market to ascertain its usefulness for Croatian investors. Multivariate regime switching and non-switching models were estimated using daily data from the period 2 January 2007 to 31 December 2015. The assumption is that the investor is interested in stock and bond markets. The results from the MGARCH and regime switching MGARCH models are then compared in order to give answers as to whether the respective methodology applied to the Croatian market is useful and how it may benefit investors. Most of the results support the presumption of incorporating this particular methodology in financial modeling for the Croatia markets. This is the first research that applies the regime switching MGARCH methodology in Croatia (including the Balkan region), hence we expect that this will be a significant contribution to existing methodologies in literature.",
+    "abstract_license": null,
+    "authors": [
+      "Tihana Škrinjarić",
+      "Boško Šego"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.17535/crorr.2016.0014",
+    "journal_ref": null,
+    "pdf_url": "https://hrcak.srce.hr/file/257098",
+    "published": "2016-12-30",
+    "source": "openalex",
+    "source_id": "W2561240142",
+    "title": "Asset allocation and regime switching on Croatian financial market",
+    "url": "https://doi.org/10.17535/crorr.2016.0014",
+    "venue": "Croatian Operational Research Review",
+    "venue_lists": [
+      "cwts-core",
+      "ddh",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Croatian Operational Research Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.69
+  },
+  "verification": null
+}

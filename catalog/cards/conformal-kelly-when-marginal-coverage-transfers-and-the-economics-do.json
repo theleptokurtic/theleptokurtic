@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…t search over roughly 200 configurations on a single six-year window (2016-2021) of eight US-listed ETFs. All later data was sealed before the search…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…t search over roughly 200 configurations on a single six-year window (2016-2021) of eight US-listed ETFs. All later data was sealed before the search…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…t search over roughly 200 configurations on a single six-year window (2016-2021) of eight US-listed ETFs. All later data was sealed before the search…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "conformal-kelly-when-marginal-coverage-transfers-and-the-economics-do",
+  "key": "doi:10.1145/3858063.3858791",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We size portfolio positions from conformal prediction intervals, reading the interval half-width as the scale in a capped fractional-Kelly rule (Conformal Kelly), and evaluate the rule under a pre-registered protocol. The development record is an autonomous LLM-agent search over roughly 200 configurations on a single six-year window (2016-2021) of eight US-listed ETFs. All later data was sealed before the search, and two final configurations, nine comparison books and the mapping from outcomes to conclusions were registered before unsealing. On the sealed 2022-2024 window, realized coverage was 0.745 against a 0.750 target, but the two configurations' annualised net log growth was 8.5% and 7.0% (28.5% and 25.8% in development), below an unlevered equal-weight book (9.5%), the leveraged passive books (15.6-16.8%) and a registered hindsight four-equity book (10.8%, at a 46% drawdown); both ranked last of eleven entries on Sharpe and Calmar. A post-hoc split, outside the registered protocol, shows the passing coverage averaging 0.592 in 2022 and 0.842 afterwards, with the entire loss in the under-covered year. The split does not show that under-coverage caused the loss: the leverage cap bound on every 2022 trading day, so narrow intervals could not enlarge the book, and a long-equity book in an equity bear market is the simpler account. But the registered acceptance test passed a sixteen-point conditional failure, which motivates, without establishing, conditional coverage as an endpoint for rules that read interval width as a scale. On the development window, a slow per-asset conformal quantile out-grew every locally adaptive alternative tested, but only under a binding leverage cap, and block-bootstrap intervals include zero for 11 of the 13 contrasts we could re-derive.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Robert Jacob Ryan"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "q-fin.RM"
+    ],
+    "cited_by": null,
+    "comment": "31 pages, 9 figures. Extended version of a paper accepted at the 7th ACM International Conference on AI in Finance (ICAIF '26), Milan, Italy, November 14-17, 2026; to appear in the ACM proceedings. v3: title changed to match the conference version; content unchanged from v2",
+    "doi": "10.1145/3858063.3858791",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2608.01494v3",
+    "published": "2026-08-02",
+    "source": "arxiv",
+    "source_id": "2608.01494v3",
+    "title": "Conformal Kelly: When Marginal Coverage Transfers and the Economics Do Not",
+    "url": "https://arxiv.org/abs/2608.01494v3",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 5.0,
+        "reason": "preprint with later publication (10.1145/3858063.3858791)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 3.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

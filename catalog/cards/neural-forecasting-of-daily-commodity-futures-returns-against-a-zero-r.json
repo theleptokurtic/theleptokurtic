@@ -1,0 +1,164 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…s-based block-bootstrap tests and confidence bounds on the panel mean out-of-sample R²; an exact decomposition of R² into squared forecast–return alignme…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…TS, N-HiTS and N-BEATSx on daily returns of 19 commodity futures from 2015 to 2026. No neural model improves significantly on zero, and the upper 95% bo…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…TS, N-HiTS and N-BEATSx on daily returns of 19 commodity futures from 2015 to 2026. No neural model improves significantly on zero, and the upper 95% bo…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…TS, N-HiTS and N-BEATSx on daily returns of 19 commodity futures from 2015 to 2026. No neural model improves significantly on zero, and the upper 95% bo…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…and the certainty-equivalent return of a mean–variance investor after transaction costs. We apply it to N-BEATS, N-HiTS and N-BEATSx on daily returns of 19 c…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "neural-forecasting-of-daily-commodity-futures-returns-against-a-zero-r",
+  "key": "doi:10.21203/rs.3.rs-11447734/v1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Machine-learning forecasts of financial returns are usually judged by whether they beat other models, but in low signal-to-noise settings such comparisons can mislead. We propose an evaluation protocol for neural return forecasts that combines four elements: a zero-return benchmark with loss-based block-bootstrap tests and confidence bounds on the panel mean out-of-sample R²; an exact decomposition of R² into squared forecast–return alignment and an amplitude penalty; calibration that uses only past data; and the certainty-equivalent return of a mean–variance investor after transaction costs. We apply it to N-BEATS, N-HiTS and N-BEATSx on daily returns of 19 commodity futures from 2015 to 2026. No neural model improves significantly on zero, and the upper 95% bound on the mean daily R² is 0.16%. Training one network on all commodities raises the mean R² by 3.32 percentage points relative to separate training, yet almost all of this gain comes from smaller forecasts rather than a detectable improvement in alignment, and past-only calibration reduces it to 0.06 points. Sector-based pooling does no better than random grouping. Several forecasts raise the investor’s certainty-equivalent return over a historical-mean benchmark before costs, but none beats equal-weight buy-and-hold, the gains vanish at one-way costs above about 4 basis points, and the training strategy with the lowest loss is not the one with the highest certainty-equivalent return. Lower forecast loss relative to another model should therefore not be read as evidence of predictability or of economic value.",
+    "abstract_license": null,
+    "authors": [
+      "Navid Goodarzi"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-11447734/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-11447734/latest.pdf",
+    "published": "2026-11-19",
+    "source": "openalex",
+    "source_id": "W7236760714",
+    "title": "Neural Forecasting of Daily Commodity Futures Returns Against a Zero-Return Benchmark",
+    "url": "https://doi.org/10.21203/rs.3.rs-11447734/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 34.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

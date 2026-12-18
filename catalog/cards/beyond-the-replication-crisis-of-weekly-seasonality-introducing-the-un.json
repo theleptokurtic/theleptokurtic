@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "beyond-the-replication-crisis-of-weekly-seasonality-introducing-the-un",
+  "key": "doi:10.1016/j.irfa.2026.105238",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines the replication crisis of stock market anomalies by analyzing whether market uncertainty is associated with conflicting evidence on the weekly seasonality of daily stock returns, commonly referred to as the day-of-the-week effect. It introduces the Uncertainty Structure Hypothesis (USH), which proposes that variations in market uncertainty are related to the occurrence, intensity, and detectability of seasonal return patterns. Using rolling regressions across international stock indices, the findings reveal substantial instability in the day-of-the-week effect and suggest that changes in uncertainty coincide with shifts in weekly return structures. A meta-analysis of prior research further indicates that market uncertainty is associated with heterogeneous evidence on the anomaly. From a meta-analytic perspective, evidence for Wednesday and Friday effects weakens after accounting for market uncertainty, whereas Monday and Tuesday effects remain comparatively robust. Finally, a diagnostic reinforcement-learning approach suggests that incorporating uncertainty and weekday information into AI-based trading models is associated with improved simulated trading performance relative to baseline specifications. Overall, the findings indicate that variations in market uncertainty are systematically associated with day-dependent return patterns and the replicability of seasonal anomalies.",
+    "abstract_license": null,
+    "authors": [
+      "Leonard Grebe"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.irfa.2026.105238",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1057521926001651/pdf",
+    "published": "2026-06-04",
+    "source": "openalex",
+    "source_id": "W4409531108",
+    "title": "Beyond the replication crisis of weekly seasonality: Introducing the uncertainty structure hypothesis",
+    "url": "https://doi.org/10.1016/j.irfa.2026.105238",
+    "venue": "International Review of Financial Analysis",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "International Review of Financial Analysis (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

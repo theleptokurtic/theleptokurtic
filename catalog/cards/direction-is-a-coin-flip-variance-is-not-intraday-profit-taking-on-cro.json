@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…pikes. The best idealized trigger (single-bar volatility climax) is a liquidity illusion that becomes negative under spike-conditional slippage; the…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "volatility",
+      "factor_investing",
+      "allocation_portfolio",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…t) adds only about 0.25 Sharpe and fails multiple-testing correction (Bonferroni p about 0.53). Profit-taking does not lock in mean reversion; it is v…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ivor (a fixed band executed as a resting maker limit) adds only about 0.25 Sharpe and fails multiple-testing correction (Bonferroni p about 0.53). Prof…",
+      "value": 0.25
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…is a liquidity illusion that becomes negative under spike-conditional slippage; the only execution-robust survivor (a fixed band executed as a resti…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "direction-is-a-coin-flip-variance-is-not-intraday-profit-taking-on-cro",
+  "key": "doi:10.5281/zenodo.20840128",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper tests whether intraday profit-taking on a daily-rebalanced, dollar-neutral cross-sectional long-short portfolio of liquid crypto perpetual futures captures mean reversion. Using approximately 696 trading days of hourly data, eight trigger variants at two aggregation levels (the aggregate long-short spread and individual coins), the central result is a null: post-trigger reversion rates remain near 50% across all specifications; the best directional filter reaches only about 53% and disappears under multiple-testing correction. Intraday direction after a profit-taking trigger is approximately a martingale. A P&L decomposition shows that any apparent Sharpe improvement is volatility reduction, not reversion capture: mean return falls, volatility falls more. Sleeve-level scaling dominates per-coin trimming, which can break dollar/beta neutrality during volatility spikes. The best idealized trigger (single-bar volatility climax) is a liquidity illusion that becomes negative under spike-conditional slippage; the only execution-robust survivor (a fixed band executed as a resting maker limit) adds only about 0.25 Sharpe and fails multiple-testing correction (Bonferroni p about 0.53). Profit-taking does not lock in mean reversion; it is volatility timing, and its incremental benefit is not statistically robust. The base-portfolio construction (entry signal, universe, ranking, parameters) is withheld; only the overlay is studied.",
+    "abstract_license": null,
+    "authors": [
+      "Yuichiro Tanaka"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.20840128",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/20840129/files/intraday-profit-take-null.pdf",
+    "published": "2026-06-25",
+    "source": "openalex",
+    "source_id": "W7165919633",
+    "title": "Direction Is a Coin Flip, Variance Is Not: Intraday Profit-Taking on Cross-Sectional Crypto Long-Short Portfolios Is Volatility Timing, Not Reversion Capture",
+    "url": "https://doi.org/10.5281/zenodo.20840128",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 0.25 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 31.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures",
+      "crypto"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.75
+  },
+  "verification": null
+}

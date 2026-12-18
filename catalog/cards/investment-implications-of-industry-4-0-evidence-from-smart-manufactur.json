@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ad-market SP500 tracking portfolio, utilizing daily data from October 2019 to October 2022. By deconstructing the excess returns of these portfolios through one…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ad-market SP500 tracking portfolio, utilizing daily data from October 2019 to October 2022. By deconstructing the excess returns of these portfolios through one…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ad-market SP500 tracking portfolio, utilizing daily data from October 2019 to October 2022. By deconstructing the excess returns of these portfolios through one…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "investment-implications-of-industry-4-0-evidence-from-smart-manufactur",
+  "key": "doi:10.3846/jbem.2026.25512",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The rise of smart manufacturing, driven by digital transformation and Industry 4.0, has introduced new opportunities for investors seeking to diversify their portfolios. Smart manufacturing ETFs offer a unique risk-return profile tailored to the evolving landscape of industrial automation and data-driven processes. This paper explores the comparative risk-adjusted performance of a smart manufacturing ETF, a conventional industrial portfolio, and a broad-market SP500 tracking portfolio, utilizing daily data from October 2019 to October 2022. By deconstructing the excess returns of these portfolios through one-factor, three-factor, and five-factor asset pricing models, we provide insights into the risk exposure and performance drivers of smart manufacturing investments. Results indicate that investing in smart manufacturing, while less performant relative to the other investments, carries less exposure to market risk and can provide important diversification benefits to equity portfolios. Moreover, there is a positive loading for the size factor and a negative loading for the value and profitability factors for the smart manufacturing portfolio during a period of positive premium for all factors except for size. This implies that the consequent payoff in terms of profitability will eventually turn the loading of the profitability factor into positive territory, increasing returns on smart manufacturing investing.",
+    "abstract_license": null,
+    "authors": [
+      "Cristiana Doina Tudor",
+      "Alexandra Lavinia Horobeț",
+      "Zeno Dinca",
+      "Lucian Belaşcu",
+      "Robert Aurelian Sova"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.3846/jbem.2026.25512",
+    "journal_ref": null,
+    "pdf_url": "https://journals.vilniustech.lt/index.php/JBEM/article/download/25512/13311",
+    "published": "2026-02-10",
+    "source": "openalex",
+    "source_id": "W7128507975",
+    "title": "Investment implications of Industry 4.0: evidence from smart manufacturing ETFs",
+    "url": "https://doi.org/10.3846/jbem.2026.25512",
+    "venue": "Journal of Business Economics and Management",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "erih-plus",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Business Economics and Management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

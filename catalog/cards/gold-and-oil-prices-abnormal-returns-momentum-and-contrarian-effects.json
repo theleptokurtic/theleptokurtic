@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ecifically, using daily gold and oil price data over the period 01.01.2009–31.03.2020 the following hypotheses are tested: (H1) there is a time gap between…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ecifically, using daily gold and oil price data over the period 01.01.2009–31.03.2020 the following hypotheses are tested: (H1) there is a time gap between…",
+      "value": 2009
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ecifically, using daily gold and oil price data over the period 01.01.2009–31.03.2020 the following hypotheses are tested: (H1) there is a time gap between…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "gold-and-oil-prices-abnormal-returns-momentum-and-contrarian-effects",
+  "key": "doi:10.1007/s11408-021-00380-w",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper explores price (momentum and contrarian) effects and their timing parameters on the days characterised by abnormal returns and the following ones in two commodity markets. Specifically, using daily gold and oil price data over the period 01.01.2009–31.03.2020 the following hypotheses are tested: (H1) there is a time gap between the detection of an abnormal return day and the end of that day, (H2) there are price effects on the day after abnormal returns occur; (H3) price effects after 1-day abnormal returns have identifiable timing parameters; (H4) the detected timing parameters can be used to “beat the market”. For these purposes average analysis,ttests, CAR and trading simulation approaches are used. The main results can be summarised as follows. Prices tend to move in the direction of abnormal returns till the end of the day when these occur. The presence of abnormal returns can usually be detected before the end of the day by estimating specific timing parameters, and a momentum effect can be detected. On the following day two different price patterns are detected: a momentum effect for oil prices and a contrarian effect for gold prices, respectively. These effects are limited in time, and the corresponding timing parameters are estimated. Trading simulations show that these effects can be exploited to generate abnormal profits with an appropriate calibration of the timing parameters.",
+    "abstract_license": null,
+    "authors": [
+      "Guglielmo Maria Caporale",
+      "Alex Plastun"
+    ],
+    "categories": [],
+    "cited_by": 14,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s11408-021-00380-w",
+    "journal_ref": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11408-021-00380-w.pdf",
+    "published": "2021-04-05",
+    "source": "openalex",
+    "source_id": "W3149462930",
+    "title": "Gold and oil prices: abnormal returns, momentum and contrarian effects",
+    "url": "https://doi.org/10.1007/s11408-021-00380-w",
+    "venue": "Financial markets and portfolio management",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Financial markets and portfolio management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

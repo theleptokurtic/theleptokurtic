@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "Implications of Transaction Costs for the Post–Earnings Announcement Drift This paper examines the effe…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "implications-of-transaction-costs-for-the-postearnings-announcement-dr",
+  "key": "doi:10.1111/j.1475-679x.2008.00290.x",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines the effect of transaction costs on the post–earnings announcement drift (PEAD). Using standard market microstructure features we show that transaction costs constrain the informed trades that are necessary to incorporate earnings information into price. This implies weaker return responses at the time of the earnings announcement and higher subsequent returns drift for firms with higher transaction costs. Consistent with this prediction, we find that earnings response coefficients are lower for firms with higher transaction costs. Using portfolio analyses, we find that the profits of implementing the PEAD trading strategy are significantly reduced by transaction costs. In addition, we show, using a combination of portfolio and regression analyses, that firms with higher transaction costs are the ones that provide the higher abnormal returns for the PEAD strategy. Our results indicate that transaction costs can provide an explanation not only for the persistence but also for the existence of PEAD.",
+    "abstract_license": null,
+    "authors": [
+      "Jeffrey Ng",
+      "Tjomme O. Rusticus",
+      "Rodrigo S. Verdi"
+    ],
+    "categories": [],
+    "cited_by": 254,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/j.1475-679x.2008.00290.x",
+    "journal_ref": null,
+    "pdf_url": "https://ink.library.smu.edu.sg/context/soa_research/article/1877/viewcontent/SSRN_id899902.pdf",
+    "published": "2008-03-28",
+    "source": "openalex",
+    "source_id": "W2031110821",
+    "title": "Implications of Transaction Costs for the Post–Earnings Announcement Drift",
+    "url": "https://doi.org/10.1111/j.1475-679x.2008.00290.x",
+    "venue": "Journal of Accounting Research",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Accounting Research"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

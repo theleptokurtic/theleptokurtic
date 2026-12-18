@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "sentiment_text",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…sured from news without using returns. We construct peer weights from 2018-2022 news for 100 large-cap US traded firms and evaluate their financial r…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…sured from news without using returns. We construct peer weights from 2018-2022 news for 100 large-cap US traded firms and evaluate their financial r…",
+      "value": 2018
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…sured from news without using returns. We construct peer weights from 2018-2022 news for 100 large-cap US traded firms and evaluate their financial r…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "who-are-a-firm-s-economic-peers-mapping-a-latent-information-field-wit",
+  "key": "arxiv:2608.29669",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Identifying a firm's economic peers matters for benchmarking, risk measurement, and understanding return dependence, yet a diversified firm may have no single natural peer. We use language-model representations of corporate news to identify the combination of firms that jointly represents each firm's information environment. Each firm is represented by a distribution of article embeddings, and target-anchored Wasserstein barycentric reconstruction produces a directed map of economic-peer weights. We use this map as the interaction structure in a spatial factor model and ask whether return dependence follows peer relations measured from news without using returns. We construct peer weights from 2018-2022 news for 100 large-cap US traded firms and evaluate their financial relevance in subsequent returns. Relative to a matched model with the Fama-French five factors and momentum, the information field firms' unexpected returns move together after common factor exposures are accounted for. Joint reconstruction contributes substantially more than pairwise Wasserstein proximity or equal weighting of the selected peers, while centroid reconstruction retains most of the gain. Explicit news co-mentions provide complementary information. Language models thus make the interaction structure in spatial asset pricing an object of measurement: economically interpretable peer relations can be constructed from text before their financial relevance is assessed in returns.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Marcus Gawronsky",
+      "Chun-Sung Huang"
+    ],
+    "categories": [
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2608.29669v3",
+    "published": "2026-08-30",
+    "source": "arxiv",
+    "source_id": "2608.29669v3",
+    "title": "Who Are a Firm's Economic Peers? Mapping a Latent Information Field with Language Models",
+    "url": "https://arxiv.org/abs/2608.29669v3",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

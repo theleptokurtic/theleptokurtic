@@ -1,0 +1,163 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…y available at https://doi.org/10.5281/zenodo.20843643 (archived) and https://github.com/AlejandroRodriguezDominguez/order-three-attribution (development); each script is seeded, so every figure is exactly repr…",
+      "value": "https://github.com/AlejandroRodriguezDominguez/order-three-attribution"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-sharp-order-three-obstruction-to-the-aggregation-of-conditional-pric",
+  "key": "arxiv:2606.26835",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We study the squared price-of-risk premium of a portfolio -- an integrated conditional squared Sharpe-ratio functional, not an expected excess return -- and its attribution to causal drivers. Relative to a declared admissible benchmark it decomposes into intervention-stable premium, a signed causal distortion (the confounding wedge), and a nonnegative information loss; the loss is an $L^2$ projection residual, the wedge is not. The decomposition is well posed exactly when the driver filtration is immersed in the price filtration. It need not aggregate across portfolios pooling drivers: we identify an order-three obstruction that is invisible to every singleton and pairwise admissibility screen -- each one- and two-driver sub-book is immersed while the pooled triple reveals a future innovation -- the analogue of Bernstein's pairwise-but-not-mutually-independent triple, and minimal relative to such pairwise diagnostics. We separate its two ingredients, combinatorial masking and anticipative coupling. The failure is one of immersion, not of no-arbitrage. Experiments on synthetic single- and multi-driver panels show the decomposition and its causal correction are estimable, and that a permutation-calibrated screen detects planted order-three leakage with controlled false positives.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Alejandro Rodriguez Dominguez"
+    ],
+    "categories": [
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": "18 pages, 4 Figures, All experiments are synthetic and use no proprietary data. The code reproducing every figure is openly available at https://doi.org/10.5281/zenodo.20843643 (archived) and https://github.com/AlejandroRodriguezDominguez/order-three-attribution (development); each script is seeded, so every figure is exactly reproducible",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2606.26835v1",
+    "published": "2026-06-25",
+    "source": "arxiv",
+    "source_id": "2606.26835v1",
+    "title": "A sharp order-three obstruction to the aggregation of conditional price-of-risk attribution",
+    "url": "https://arxiv.org/abs/2606.26835v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 8.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.78
+  },
+  "verification": null
+}

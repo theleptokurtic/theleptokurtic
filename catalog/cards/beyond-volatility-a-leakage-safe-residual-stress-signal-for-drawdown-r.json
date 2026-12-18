@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "regime_macro"
+    ],
+    "instruments": [
+      "Sector ETFs"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…tress is defined as the cross-sectional root-mean-square magnitude of out-of-sample reconstruction residuals. The PCA mapping is estimated using informat…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "beyond-volatility-a-leakage-safe-residual-stress-signal-for-drawdown-r",
+  "key": "doi:10.3390/risks14070143",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Monitoring equity drawdown risk requires real-time indicators that can be implemented without look-ahead bias and that may add information beyond standard volatility measures. This study develops a leakage-safe residual-stress indicator from cross-sectional PCA reconstruction errors in U.S. sector excess returns. Using daily adjusted prices for SPY and 11 U.S. sector ETFs, sector excess returns are computed relative to SPY, the common component is estimated with principal component analysis (PCA), and residual stress is defined as the cross-sectional root-mean-square magnitude of out-of-sample reconstruction residuals. The PCA mapping is estimated using information available only through t−1, the stress score is computed at t, and high-stress regimes are defined using rolling train-only quantile thresholds shifted forward by one trading day. The results show that realized volatility remains the stronger standalone benchmark in overall early-warning classification performance. Residual stress is therefore not proposed as a replacement for volatility. Instead, it is most useful as a complementary indicator of cross-sectional market dislocation. In the baseline sample, residual-stress spikes cluster around several drawdown-onset episodes, and conditional regime analysis shows that when volatility is low, high residual stress is associated with a higher probability of a drawdown onset within the next H=21 trading days than the low-stress/low-volatility regime. Event-overlap and lead-time diagnostics suggest that residual stress can identify some onset episodes not captured by a simple volatility-threshold rule, although its main incremental value lies in conditional risk stratification rather than systematically earlier triggering. The contribution of the paper is to develop a leakage-safe and interpretable residual-stress diagnostic for conditional drawdown-risk monitoring. The evidence supports a balanced interpretation: residual stress adds state-dependent information beyond standard volatility measures, especially in otherwise low-volatility states, but it does not dominate realized volatility as a standalone predictor.",
+    "abstract_license": null,
+    "authors": [
+      "Ting Liu"
+    ],
+    "categories": [],
+    "cited_by": 14,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/risks14070143",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.3390/risks14070143",
+    "published": "2026-06-28",
+    "source": "openalex",
+    "source_id": "W7133900967",
+    "title": "Beyond Volatility: A Leakage-Safe Residual-Stress Signal for Drawdown Risk Monitoring",
+    "url": "https://doi.org/10.3390/risks14070143",
+    "venue": "Risks",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Risks"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.87"
+    ],
+    "region": "us",
+    "relevance": 0.87
+  },
+  "verification": null
+}

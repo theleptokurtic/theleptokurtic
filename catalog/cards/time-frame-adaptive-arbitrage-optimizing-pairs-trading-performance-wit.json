@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…elded the most effective balance between risk and return, achieving a Sharpe Ratio of 2.371 and a cumulative return of 192.98%. Only 24.1% of the pairs performed…",
+      "value": 2.371
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "time-frame-adaptive-arbitrage-optimizing-pairs-trading-performance-wit",
+  "key": "doi:10.62520/fujece.1737324",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study enhances the classical z-score-based pairs trading strategy by introducing dynamic signal delay mechanisms to develop a time-adaptive approach to statistical arbitrage. Using Apple Inc. (AAPL) as a benchmark, 29 stock pairs from the Dow Jones Industrial Average (DJIA) index were analyzed to assess the impact of execution delays ranging from t+1 to t+5 on trading performance. Positions were opened and closed based on z-score signals derived from daily closing prices, where delayed execution aimed to reduce short-term market noise and optimize trade timing. Empirical results demonstrate that the proposed strategy achieved favorable performance, with 93.8% of the pairs generating positive returns and 89.7% attaining a Sharpe Ratio greater than 1.0. On average, the t+3 delay window yielded the most effective balance between risk and return, achieving a Sharpe Ratio of 2.371 and a cumulative return of 192.98%. Only 24.1% of the pairs performed best under immediate execution (t+0), highlighting the advantages of adaptive timing in arbitrage. Overall, the findings confirm that optimizing trade timing significantly enhances the profitability and stability of arbitrage models. The results provide empirical evidence supporting the potential of time-adaptive execution as a valuable improvement to traditional pairs trading frameworks.",
+    "abstract_license": null,
+    "authors": [
+      "Mustafa KANBER",
+      "Yunus Santur"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.62520/fujece.1737324",
+    "journal_ref": null,
+    "pdf_url": "https://dergipark.org.tr/en/download/article-file/5033962",
+    "published": "2026-02-28",
+    "source": "openalex",
+    "source_id": "W7131852772",
+    "title": "Time Frame Adaptive Arbitrage: Optimizing Pairs Trading Performance with Dynamic Signal Delays",
+    "url": "https://doi.org/10.62520/fujece.1737324",
+    "venue": "Firat University Journal of Experimental and Computational Engineering",
+    "venue_lists": [
+      "doaj",
+      "tr-dizin"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 2.371 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Firat University Journal of Experimental and Computational Engineering"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 12.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.87"
+    ],
+    "region": "us",
+    "relevance": 0.87
+  },
+  "verification": null
+}

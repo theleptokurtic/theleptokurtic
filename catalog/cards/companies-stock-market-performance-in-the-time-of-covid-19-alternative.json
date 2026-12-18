@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ificant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ificant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ificant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "companies-stock-market-performance-in-the-time-of-covid-19-alternative",
+  "key": "doi:10.3390/en15010106",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The paper aims to detect the differences in stock market performance between companies from the alternative energy sector and main stock market sectors in the first and second years of the COVID-19 pandemic. We used Global Industry Classification Standard to analyse eleven main stock market sectors and the alternative energy sector. Based on the one-factor variance analysis—ANOVA, we reveal the statistically significant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies during COVID-19 is sector-specific. Tukey’s Honestly Significant Difference (HSD) test for pairwise comparison indicates that the alternative energy sector shows the most differentiation. Its average rate of return in 2020 is the highest and is significantly different for all eleven stock market sectors, while the top constituents from the conventional energy and financial sectors suffered the most. In 2021, a reverse trend in the stock prices can be observed. Companies from the conventional energy and financial sectors achieved the highest positive average weekly rates of return among all of the analysed stock market sectors, while the alternative energy sector performed significantly worse than the other sectors did. Nevertheless, throughout the entire analyses period of 2020–2021, the companies from the alternative energy sector turned out to be the biggest stock market beneficiaries. This study might imply that the COVID-19 pandemic has not hampered but has instead accelerated growing concerns about the environment and climate change.",
+    "abstract_license": null,
+    "authors": [
+      "Michał Wielechowski",
+      "Katarzyna Czech"
+    ],
+    "categories": [],
+    "cited_by": 19,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/en15010106",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1996-1073/15/1/106/pdf?version=1640332659",
+    "published": "2021-12-23",
+    "source": "openalex",
+    "source_id": "W4200544758",
+    "title": "Companies’ Stock Market Performance in the Time of COVID-19: Alternative Energy vs. Main Stock Market Sectors",
+    "url": "https://doi.org/10.3390/en15010106",
+    "venue": "Energies",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Energies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

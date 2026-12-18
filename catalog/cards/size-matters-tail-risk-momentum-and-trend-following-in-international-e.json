@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "size-matters-tail-risk-momentum-and-trend-following-in-international-e",
+  "key": "doi:10.3905/joi.2017.26.3.053",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The authors investigate the relationship between size and momentum across a wide range of international equity markets. They distinguish between relative momentum, where by assets are ranked according to their performance against each other, and absolute momentum (or trend following), where by assets are categorized according to whether they have recently exhibited positive, nominal return characteristics. They find only limited evidence for the outperformance of relative momentum portfolios. Trend following, however, is observed to be a very effective strategy over the study period, delivering superior risk-adjusted returns across a range of size categories in both developed and emerging markets while not reversing the performance superiority of smaller firms. The authors also find, contrary to popular perception, that it is the mid-cap sector that dominates in emerging markets, and they suggest that this sector should be considered as being equivalent to developed economy small-cap investing. TOPICS:Analysis of individual factors/risk premia, equity portfolio management, global",
+    "abstract_license": null,
+    "authors": [
+      "Andrew Clare",
+      "James Seaton",
+      "Peter N. Smith",
+      "Stephen H. Thomas"
+    ],
+    "categories": [],
+    "cited_by": 7,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/joi.2017.26.3.053",
+    "journal_ref": null,
+    "pdf_url": "https://www.york.ac.uk/media/economics/documents/discussionpapers/2015/1506.pdf",
+    "published": "2017-08-31",
+    "source": "openalex",
+    "source_id": "W3124206280",
+    "title": "Size Matters: Tail Risk, Momentum, and Trend Following in International Equity Portfolios",
+    "url": "https://doi.org/10.3905/joi.2017.26.3.053",
+    "venue": "The Journal of Investing",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Investing"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

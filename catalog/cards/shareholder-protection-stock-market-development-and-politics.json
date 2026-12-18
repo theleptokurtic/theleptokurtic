@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…he model's predictions are tested on panel data for 47 countries over 1993-2002, controlling for country and year effects and endogeneity issues. We…",
+      "value": 2002
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…he model's predictions are tested on panel data for 47 countries over 1993-2002, controlling for country and year effects and endogeneity issues. We…",
+      "value": 1993
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…he model's predictions are tested on panel data for 47 countries over 1993-2002, controlling for country and year effects and endogeneity issues. We…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "shareholder-protection-stock-market-development-and-politics",
+  "key": "doi:10.1162/jeea.2006.4.2-3.315",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper presents a political economy model where there is mutual feedback between investor protection and stock market development. Better investor protection induces companies to issue more equity and thereby leads to a broader stock market. In turn, equity issuance expands the shareholder base and increases support for shareholder protection. This feedback loop can generate multiple equilibria, with investor protection and stock market size being positively correlated across equilibria. The model's predictions are tested on panel data for 47 countries over 1993-2002, controlling for country and year effects and endogeneity issues. We also document international convergence in shareholder protection to best-practice standards, and show that it is correlated with cross-border M&A activity, consistent with the model.",
+    "abstract_license": null,
+    "authors": [
+      "Marco Pagano",
+      "Paolo F. Volpin"
+    ],
+    "categories": [],
+    "cited_by": 116,
+    "comment": null,
+    "doi": "https://doi.org/10.1162/jeea.2006.4.2-3.315",
+    "journal_ref": null,
+    "pdf_url": "https://www.ecgi.global/sites/default/files/working_papers/documents/SSRN-id853005.pdf",
+    "published": "2006-05-01",
+    "source": "openalex",
+    "source_id": "W2166334460",
+    "title": "Shareholder Protection, Stock Market Development, and Politics",
+    "url": "https://doi.org/10.1162/jeea.2006.4.2-3.315",
+    "venue": "Journal of the European Economic Association",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "jufo-3",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of the European Economic Association"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

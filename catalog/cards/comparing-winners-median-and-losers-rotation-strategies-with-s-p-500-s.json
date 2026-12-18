@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Sector ETFs"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…with different frequencies of rebalancing. Using historical data from 2000 to 2024, we show that the proposed median monthly rotation strategy significa…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…with different frequencies of rebalancing. Using historical data from 2000 to 2024, we show that the proposed median monthly rotation strategy significa…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…with different frequencies of rebalancing. Using historical data from 2000 to 2024, we show that the proposed median monthly rotation strategy significa…",
+      "value": 24.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "comparing-winners-median-and-losers-rotation-strategies-with-s-p-500-s",
+  "key": "doi:10.3905/joi.2026.1.382",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article proposes a simple periodic ETF sector rotation strategy for S&P 500. Unlike most ETF rotation strategies, the proposed strategy does not predict economic cycles. The strategy involves periodic ranking of component sectors based on sector ETF returns and reinvesting funds equally into the middle (median) three sector ETFs. We show that for the S&P 500, the proposed “median” ETF rotation strategy with monthly rebalancing is better than focusing on the winners- or the losers-sector ETFs with different frequencies of rebalancing. Using historical data from 2000 to 2024, we show that the proposed median monthly rotation strategy significantly outperforms the other two strategies and passive index investment in terms of total return, volatility, and maximum drawdown. An average investor can easily implement the proposed ETF rotation strategy.",
+    "abstract_license": null,
+    "authors": [
+      "Saiteja Puppala",
+      "Aishwarya Malhotra",
+      "Samya Sinha",
+      "Eugene Pinsky"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/joi.2026.1.382",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2026-02-12",
+    "source": "openalex",
+    "source_id": "W7128814721",
+    "title": "Comparing “Winners,” “Median,” and “Losers” Rotation Strategies with S&P 500 Sector ETFs",
+    "url": "https://doi.org/10.3905/joi.2026.1.382",
+    "venue": "The Journal of Investing",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "24 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Investing"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.99"
+    ],
+    "region": "us",
+    "relevance": 0.99
+  },
+  "verification": null
+}

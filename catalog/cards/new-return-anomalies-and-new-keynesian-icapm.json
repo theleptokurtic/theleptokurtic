@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…del with new-Keynesian factors to explain stock return anomalies from 1972Q1 to 2009Q2. This new model explains the average returns across testing portfol…",
+      "value": 2009
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…del with new-Keynesian factors to explain stock return anomalies from 1972Q1 to 2009Q2. This new model explains the average returns across testing portfol…",
+      "value": 1972
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…del with new-Keynesian factors to explain stock return anomalies from 1972Q1 to 2009Q2. This new model explains the average returns across testing portfol…",
+      "value": 37.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "new-return-anomalies-and-new-keynesian-icapm",
+  "key": "doi:10.1016/j.irfa.2013.04.003",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "I propose a new multi-factor asset pricing model with new-Keynesian factors to explain stock return anomalies from 1972Q1 to 2009Q2. This new model explains the average returns across testing portfolios formed on financial distress, momentum, and standardized unexpected earnings with misspecification-robust statistics. Test portfolios formed on net stock issues and total accruals are also partly explained by new-Keynesian factors. Two monetary policy factors play an important role in explaining these new anomalies. The credit aspect of these new anomalies suggests an economic rationale for the model through capital market imperfections and the credit channel of monetary policy mechanism.",
+    "abstract_license": null,
+    "authors": [
+      "Sungjun Cho"
+    ],
+    "categories": [],
+    "cited_by": 14,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.irfa.2013.04.003",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1057521913000495/pdf",
+    "published": "2013-05-04",
+    "source": "openalex",
+    "source_id": "W3126024396",
+    "title": "New return anomalies and new-Keynesian ICAPM",
+    "url": "https://doi.org/10.1016/j.irfa.2013.04.003",
+    "venue": "International Review of Financial Analysis",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "37 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "International Review of Financial Analysis (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 29.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.63
+  },
+  "verification": null
+}

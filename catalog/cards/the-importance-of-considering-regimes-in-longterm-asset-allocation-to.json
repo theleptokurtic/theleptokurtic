@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-importance-of-considering-regimes-in-longterm-asset-allocation-to",
+  "key": "doi:10.1111/1540-6229.70035",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We investigate the long‐term, regime‐dependent asset allocation of an investor's wealth in a mixed‐asset portfolio that includes publicly traded real estate. We show that augmenting standard VAR models with Markov‐switching features not only improves predictive power for asset returns but also introduces economically meaningful horizon effects in optimal portfolio allocations. As the investment horizon lengthens, optimal portfolio allocations become less sensitive to the prevailing regime. Across initial states, the sensitivity of portfolio allocations to the investment horizon manifests primarily through a gradual reallocation toward risky assets relative to risk‐free assets, particularly at lower levels of risk aversion. Public real estate receives economically meaningful portfolio allocations under these conditions. Out‐of‐sample portfolio tests further show that regime‐switching models deliver higher realized utility and Sharpe ratios than linear and independent and identically distributed benchmarks. Overall, the results highlight the economic value of incorporating regime shifts into long‐term portfolio choice and confirm the continued role of publicly traded real estate in mixed‐asset portfolios.",
+    "abstract_license": null,
+    "authors": [
+      "Massimo Guidolin",
+      "Mingwei Liang",
+      "Milena Petrova"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/1540-6229.70035",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1540-6229.70035",
+    "published": "2026-02-25",
+    "source": "openalex",
+    "source_id": "W7134179574",
+    "title": "The importance of considering regimes in long‐term asset allocation to real estate",
+    "url": "https://doi.org/10.1111/1540-6229.70035",
+    "venue": "Real Estate Economics",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Real Estate Economics (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

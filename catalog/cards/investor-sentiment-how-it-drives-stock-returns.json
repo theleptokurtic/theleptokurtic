@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "investor-sentiment-how-it-drives-stock-returns",
+  "key": "doi:10.11114/aef.v12i1.7528",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "As investors become more involved in financial markets, the “rational person” assumption of traditional finance theory is facing challenges. And the rise of behavioral finance has made investor sentiment the central topic of research. This article seeks to explore how investor sentiment influences stock returns and systematically examine this issue from three different perspectives: firstly, analyze the multidimensional factors that affect investor sentiment, including individual level, stock level, and environmental level; secondly, we will analyze investor sentiment’s impacts on stock returns, including positive and negative effects, short-term and long-term effects, the impact of different market environments and stocks; finally, various methods for measuring investor sentiment are summarized, including directly or indirectly related index indicators, composite index indicators, and media or text data index indicators. Building on the summarized research conclusions, this article highlights directions for future research. The objective is to conduct an in-depth analysis of the long-term impact mechanisms of investor sentiment and to investigate effective methods for utilizing sentiment indicators to enhance the accuracy of market forecasting.",
+    "abstract_license": null,
+    "authors": [
+      "Huanhao Su"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.11114/aef.v12i1.7528",
+    "journal_ref": null,
+    "pdf_url": "https://redfame.com/journal/index.php/aef/article/download/7528/6812",
+    "published": "2025-02-20",
+    "source": "openalex",
+    "source_id": "W4407800030",
+    "title": "Investor Sentiment: How It Drives Stock Returns",
+    "url": "https://doi.org/10.11114/aef.v12i1.7528",
+    "venue": "Applied Economics and Finance",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Applied Economics and Finance"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…regime framework based on the interaction between economic growth and liquidity conditions, with the objective of improving portfolio risk management…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…amics, and financial conditions. Historical backtests over the period 1972–2025 suggest that the framework achieved higher risk-adjusted returns and…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…amics, and financial conditions. Historical backtests over the period 1972–2025 suggest that the framework achieved higher risk-adjusted returns and…",
+      "value": 1972
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…amics, and financial conditions. Historical backtests over the period 1972–2025 suggest that the framework achieved higher risk-adjusted returns and…",
+      "value": 53.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-probabilistic-macroeconomic-regime-framework-for-portfolio-allocatio",
+  "key": "doi:10.5281/zenodo.21628662",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper develops a probabilistic macroeconomic regime framework based on the interaction between economic growth and liquidity conditions, with the objective of improving portfolio risk management across market cycles. The framework identifies four macroeconomic regimes using a rules-based methodology combining labor market indicators, housing activity, credit spreads, yield curve dynamics, and financial conditions. Historical backtests over the period 1972–2025 suggest that the framework achieved higher risk-adjusted returns and substantially lower drawdowns than both the S&P 500 and a traditional 60/40 portfolio. While the framework performs best during endogenous economic downturns and remains subject to the limitations of lagging macroeconomic data and historical relationships, the findings suggest that systematic monitoring of macroeconomic regime transitions can improve long-term asset allocation and downside risk management.",
+    "abstract_license": null,
+    "authors": [
+      "Václav Kotvalt",
+      "Jakub Josef Janík"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.21628662",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/21645580/files/Macroeconomic%20Regimes%20v10.8.pdf",
+    "published": "2026-07-10",
+    "source": "openalex",
+    "source_id": "W7171374614",
+    "title": "A Probabilistic Macroeconomic Regime Framework for Portfolio Allocation and Risk Management",
+    "url": "https://doi.org/10.5281/zenodo.21628662",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "53 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

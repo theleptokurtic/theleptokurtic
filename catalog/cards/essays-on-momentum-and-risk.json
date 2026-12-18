@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "mean_reversion",
+      "volatility",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "essays-on-momentum-and-risk",
+  "key": "title:essays on momentum and risk",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The efficient market hypothesis stipulates that investors are unable to consistently gain risk adjusted returns with the information known to them at the time of the investment. The expected return, conditional on the information set known to investors, is determined from an assumed expected return theory (asset pricing model). However, it has previously been shown that past winners outperform past losers. A trading strategy taking a long position in previous winner stocks and a short in previous loser stocks earn positive statistically and economically significant risk-adjusted returns. These results are confirmed in international markets, but also in different asset classes. A number of alternative asset pricing models explaining momentum returns imply that momentum should be stronger among high uncertainty assets. Many of these alternative asset pricing models build on investor psychology. This premium, with higher momentum returns among high risk stocks has also been empirically documented. This dissertation evaluates some behavioral explanations to momentum returns by their implications. Behavioral explanations often imply that the momentum anomaly is stronger when uncertainty about information is high. Essay one confirms that there is an overreaction to information causing momentum to be high when uncertainty is high. However, when uncertainty is low momentum still exists, now caused by a slow incorporation of new information into asset prices. Contrary to what many behavioral models imply, the results in essay three suggest that uncertainty about information in the portfolio formation period does not cause a stronger momentum anomaly. Stock prices imply a larger under-reaction to positive and relatively reliable information, than to more uncertain information. Based on previous literature, the results in this study suggest that the driver of the return premium in high volatility assets is the general risk level of single stocks, and not uncertainty about portfolio formation period information. Using equity index futures data, essay two links time series momentum profits to volatility states. Time series momentum portfolio returns are driven by assets in a low volatility state. These results support the general finding that momentum is not caused by uncertainty about portfolio formation period information.",
+    "abstract_license": null,
+    "authors": [
+      "John Pettersson"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://helda.helsinki.fi/server/api/core/bitstreams/f1f32888-d604-41a7-9b14-d319c20148c0/content",
+    "published": "2015-07-02",
+    "source": "openalex",
+    "source_id": "W2203909405",
+    "title": "Essays on Momentum and Risk",
+    "url": "http://hdl.handle.net/10138/155628",
+    "venue": "Helda - University of Helsinki Institutional Repository",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

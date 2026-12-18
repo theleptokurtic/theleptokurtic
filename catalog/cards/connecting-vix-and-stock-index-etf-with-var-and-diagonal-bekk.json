@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "connecting-vix-and-stock-index-etf-with-var-and-diagonal-bekk",
+  "key": "doi:10.3390/jrfm11040058",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "As stock market indexes are not tradeable, the importance and trading volume of Exchange-Traded Funds (ETFs) cannot be understated. ETFs track and attempt to replicate the performance of a specific index. Numerous studies have demonstrated a strong relationship between the S&P500 Composite Index and the Volatility Index (VIX), but few empirical studies have focused on the relationship between VIX and ETF returns. The purpose of the paper is to investigate whether VIX returns affect ETF returns by using vector autoregressive (VAR) models to determine whether daily VIX returns with different moving average processes affect ETF returns. The ARCH-LM test shows conditional heteroskedasticity in the estimation of ETF returns, so that the Diagonal BEKK (named after Baba, Engle, Kraft and Kroner) model is used to accommodate multivariate conditional heteroskedasticity in the VAR estimates of ETF returns. Daily data on ETF returns that follow different stock indexes in the USA and Europe are used in the empirical analysis, which is presented for the full data set, as well as for the three sub-periods Before, During, and After the Global Financial Crisis. The estimates show that daily VIX returns have: (1) significant negative effects on European ETF returns in the short run; (2) stronger significant effects on single-market ETF returns than on European ETF returns; and (3) lower impacts on the European ETF returns than on S&P500 returns. For the European markets, the estimates of the mean equations tend to differ between the whole sample period and the sub-periods, but the estimates of the matrices A and B in the Diagonal BEKK model are quite similar for the whole sample period and at least two of the three sub-periods. For the US Markets, the estimates of the mean equations also tend to differ between the whole sample period and the sub-periods, but the estimates of the matrices A and B in the Diagonal BEKK model are very similar for the whole sample period and the three sub-periods.",
+    "abstract_license": null,
+    "authors": [
+      "Chia‐Lin Chang",
+      "Tai-Lin Hsieh",
+      "Michael J. McAleer"
+    ],
+    "categories": [],
+    "cited_by": 19,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jrfm11040058",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1911-8074/11/4/58/pdf?version=1538228514",
+    "published": "2018-09-29",
+    "source": "openalex",
+    "source_id": "W2892638386",
+    "title": "Connecting VIX and Stock Index ETF with VAR and Diagonal BEKK",
+    "url": "http://dx.doi.org/10.3390/jrfm11040058",
+    "venue": "Journal of risk and financial management",
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of risk and financial management"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

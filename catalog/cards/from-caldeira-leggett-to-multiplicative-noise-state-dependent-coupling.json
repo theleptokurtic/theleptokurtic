@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "from-caldeira-leggett-to-multiplicative-noise-state-dependent-coupling",
+  "key": "arxiv:2612.15550",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Financial returns exhibit power-law tails with an exponent near two that has resisted a convincing physical explanation. We ask whether an open-system Langevin framework rooted in Caldeira-Leggett dynamics can reproduce them, and if not, what minimal extension is needed. A three-body model of coupled airline equities driven by empirical market noise is probed in four stages against the target alpha-bar ~ 2.04. A Gaussian equilibrium bath gives Gaussian output, confirming the baseline is consistent. The measured S&P 500 bath is instead non-Gaussian, with kurtosis 16 and a Hill exponent of 2.29, which invalidates the equilibrium reservoir hypothesis. Driving the system with these empirical returns still fails to preserve heavy tails, because the linear response averages roughly thirty independent draws per relaxation time and the bath has finite variance. Only a Levy-stable input would be immune to this averaging and the empirical bath is not stable. Student-t convolutions whose index is provably preserved below nu = 2 demonstrate that this attenuation is estimator bias rather than tail loss. The additive model nevertheless fails to reproduce the airline exponent of 2.04 because even perfect preservation would return only the bath value of 2.29. Making the coupling state-dependent breaks the linear response and lets the output tails run heavier than the bath, and our core finding is that the timescale of the coupling variable decides the efficiency. The slow position coordinate reaches the target only at a coupling more than two orders of magnitude above leverage-regression estimates, while the fast velocity and realized-volatility variables reach it at a coupling roughly twenty times smaller. The shared bath also yields cross-stock co-exceedance ratios of seven to nine at zero direct coupling, above the level seen in the data. All results carry multi-seed uncertainty estimates.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Vaibhav Prakash"
+    ],
+    "categories": [
+      "q-fin.ST",
+      "q-fin.TR",
+      "quant-ph"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.15550v1",
+    "published": "2026-09-02",
+    "source": "arxiv",
+    "source_id": "2612.15550v1",
+    "title": "From Caldeira-Leggett to Multiplicative Noise: State-Dependent Coupling Channels for Heavy-Tailed Financial Returns",
+    "url": "https://arxiv.org/abs/2612.15550v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.54"
+    ],
+    "region": "us",
+    "relevance": 0.54
+  },
+  "verification": null
+}

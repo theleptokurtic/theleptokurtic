@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "seasonality_calendar",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…y used method are discussed. Our main findings are based on data from 2007 to 2018. We observed that well-studied factors such as overnight effects and…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…y used method are discussed. Our main findings are based on data from 2007 to 2018. We observed that well-studied factors such as overnight effects and…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…y used method are discussed. Our main findings are based on data from 2007 to 2018. We observed that well-studied factors such as overnight effects and…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "market-predictability-before-the-closing-bell-rings",
+  "key": "doi:10.3390/risks12110180",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines the predictability of the last 30 min of intraday stock price movements within the US financial market. The analysis encompasses several potential explanatory variables, including returns from each 30 min intraday trading session, overnight returns, the federal reserve fund rate decision days and the subsequent three days, the US dollar index, month effects, weekday effects, and market volatilities. Market-adaptive trading strategies are developed and backtested on the basis of the study’s insights. Unlike the commonly employed multiple linear regression methods with Gaussian errors, this research utilizes a Bayesian linear regression model with Student-t error terms to more accurately capture the heavy tails characteristic of financial returns. A comparative analysis of these two approaches is conducted and the limitations inherent in the traditionally used method are discussed. Our main findings are based on data from 2007 to 2018. We observed that well-studied factors such as overnight effects and intraday momentum have diminished over time. Some other new factors were significant, such as lunchtime returns during boring days and the tug-of-war effect over the days after a federal fund rate change decision. Ultimately, we incorporate findings derived from data spanning 2022 to 2024 to provide a contemporary perspective on the examined components, followed by a discussion of the study’s limitations.",
+    "abstract_license": null,
+    "authors": [
+      "Lu Zhang",
+      "Lei Hua"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/risks12110180",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.3390/risks12110180",
+    "published": "2024-11-13",
+    "source": "openalex",
+    "source_id": "W4404324915",
+    "title": "Market Predictability Before the Closing Bell Rings",
+    "url": "https://doi.org/10.3390/risks12110180",
+    "venue": "Risks",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Risks"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

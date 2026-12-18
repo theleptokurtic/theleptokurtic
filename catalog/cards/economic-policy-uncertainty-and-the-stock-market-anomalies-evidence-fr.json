@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ties to these major economies, we use EPU indices from Baker et al. (2016) for the US and Huang and Luk (2020) for China. Employing quantile regression techniques, we find that EP…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ties to these major economies, we use EPU indices from Baker et al. (2016) for the US and Huang and Luk (2020) for China. Employing quantile regression techniques, we find that EP…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ties to these major economies, we use EPU indices from Baker et al. (2016) for the US and Huang and Luk (2020) for China. Employing quantile regression techniques, we find that EP…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "economic-policy-uncertainty-and-the-stock-market-anomalies-evidence-fr",
+  "key": "doi:10.1016/j.iref.2025.104667",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper studies the impact of US and China Economic Policy Uncertainty (EPU) on stock market anomalies related to firm size, value, profitability, and investment in the Australian stock market. Given Australia's economic ties to these major economies, we use EPU indices from Baker et al. (2016) for the US and Huang and Luk (2020) for China. Employing quantile regression techniques, we find that EPU from both countries has a significant influence on daily anomaly returns, amplifying (suppressing) them in bull (bear) markets. However, portfolio regression analysis reveals that only CHEPU effectively predicts monthly returns anomalies for firm size, value, and investment. The mediation analysis shows that the market excess returns proxying for market risk premium mediates 11 %–34 % of the CHEPU effect, with an average mediated effect of 21 %. By focusing on Australia's exposure to US and Chinese economic policies, this study provides new insights into how the EPU affects stock market anomalies, thereby enhancing our understanding of the factors that drive asset pricing globally.",
+    "abstract_license": null,
+    "authors": [
+      "Anthea Faferko",
+      "Bin Liu",
+      "Sandy Suardi",
+      "Dong Ding"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.iref.2025.104667",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1059056025008305/pdf",
+    "published": "2025-10-10",
+    "source": "openalex",
+    "source_id": "W4415012556",
+    "title": "Economic Policy Uncertainty and the stock market anomalies: Evidence from Australia",
+    "url": "https://doi.org/10.1016/j.iref.2025.104667",
+    "venue": "International Review of Economics & Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "erih-plus",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "International Review of Economics & Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 12.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us_and_intl; relevance 0.72"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.72
+  },
+  "verification": null
+}

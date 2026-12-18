@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…opular US exchange-traded notes (VXX) fails to deliver such realized, out-of-sample benefits under all utility functions and for a range of assumptions o…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ecursive exercises based on an expanding window of data from February 2010 to February 2016, we find evidence that VIX should enter with non-negligible weight mo…",
+      "value": 2016
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ecursive exercises based on an expanding window of data from February 2010 to February 2016, we find evidence that VIX should enter with non-negligible weight mo…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ecursive exercises based on an expanding window of data from February 2010 to February 2016, we find evidence that VIX should enter with non-negligible weight mo…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…urnover implied by VXX does not appear excessive, taking into account transaction costs worsens considerably its performance and even casts doubts as to whet…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…ng-only constraints. In back-testing, recursive exercises based on an expanding window of data from February 2010 to February 2016, we find evidence that VI…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "volatility-as-an-alternative-asset-class-does-it-improve-portfolio-per",
+  "key": "doi:10.3934/qfe.2017.4.334",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We investigate the potential role of Exchange Traded Products (Notes) as vehicles to trade volatility (here proxied by the VIX index) as an asset class in a fully optimizing asset allocation framework, subject to long-only constraints. In back-testing, recursive exercises based on an expanding window of data from February 2010 to February 2016, we find evidence that VIX should enter with non-negligible weight most portfolio strategies and that under many circumstances, long VIX positions may generate positive risk-adjusted performance benefits. However, the volatility positions that can be managed and traded through (one of) the most popular US exchange-traded notes (VXX) fails to deliver such realized, out-of-sample benefits under all utility functions and for a range of assumptions on investors' risk aversion. Even though the turnover implied by VXX does not appear excessive, taking into account transaction costs worsens considerably its performance and even casts doubts as to whether volatility ought to be considered as an alternative asset class altogether. Direct strategies that trade appropriate futures on the VIX improve somewhat realized performance, but not enough to tilt over the balance of our conclusions.",
+    "abstract_license": null,
+    "authors": [
+      "Elvira Caloiero",
+      "Massimo Guidolin"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.3934/qfe.2017.4.334",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.3934/qfe.2017.4.334",
+    "published": "2017-01-01",
+    "source": "openalex",
+    "source_id": "W2773308650",
+    "title": "Volatility as an Alternative Asset Class: Does It Improve Portfolio Performance?",
+    "url": "https://doi.org/10.3934/qfe.2017.4.334",
+    "venue": "Quantitative Finance and Economics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Quantitative Finance and Economics"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 36.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us; relevance 0.93"
+    ],
+    "region": "us",
+    "relevance": 0.93
+  },
+  "verification": null
+}

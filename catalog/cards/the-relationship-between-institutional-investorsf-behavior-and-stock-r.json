@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…rsal trends of Taiwan stock market during the period from January 01, 2001 to May 31, 2004. Our results indicate the existence of short-term momentums as well a…",
+      "value": 2004
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…rsal trends of Taiwan stock market during the period from January 01, 2001 to May 31, 2004. Our results indicate the existence of short-term momentums as well a…",
+      "value": 2001
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…rsal trends of Taiwan stock market during the period from January 01, 2001 to May 31, 2004. Our results indicate the existence of short-term momentums as well a…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-relationship-between-institutional-investorsf-behavior-and-stock-r",
+  "key": "title:the relationship between institutional investorsf behavior and stock returns in taiwan",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In recent years, studies indicate that institutional investors tend to follow positive feedback trading strategies, i.e., to buy previous winners and sell previous losers. In the U.S. stock market, short-term reversal and middle-term momentum phenomena are documented in the literature. This study use daily data to investigate the relationship between institutional investorsf behavior and the momentum/reversal trends of Taiwan stock market during the period from January 01, 2001 to May 31, 2004. Our results indicate the existence of short-term momentums as well as middle-term reversals in Taiwanfs market. We also observe that institutional investors in Taiwan follow positive feedback trading strategies during short-term trading periods but follow negative feedback trading strategies during middle-term trading periods. After controlling institutional investorsf holding shares, this study shows that institutional investorsf behavior is able to explain both short-term momentum and middle-term reversal trends in Taiwan. In conclusion, trading behaviors of institutional investors (especially SITC-Securities Investment Trust Companies) play an important role to stock returns in Taiwan\n\nKey words: momentum, reversal, institutional investor, positive (negative) feedback trading",
+    "abstract_license": null,
+    "authors": [
+      "Che-Peng Lin",
+      "Chao-Hsiang Huang",
+      "Chun-An Li"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2006-06-30",
+    "source": "openalex",
+    "source_id": "W1560099741",
+    "title": "The Relationship between Institutional Investorsf Behavior and Stock Returns in Taiwan",
+    "url": "http://www.jfs.org.tw/index.php/jfs/article/view/2011421/289",
+    "venue": "Zhōngguó cáiwù xuékān",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Zhōngguó cáiwù xuékān"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.54"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.54
+  },
+  "verification": null
+}

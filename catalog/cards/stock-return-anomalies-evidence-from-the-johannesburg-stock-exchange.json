@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…EMH in its strong or semi-strong form, as the information used is all publicly available.",
+      "value": true
+    },
+    "families": [
+      "momentum",
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…s listed on the Johannesburg Stock Exchange, covering the period from 1985 to 2010. Explanatory variables include market capitalization, book-to-market…",
+      "value": 2010
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…s listed on the Johannesburg Stock Exchange, covering the period from 1985 to 2010. Explanatory variables include market capitalization, book-to-market…",
+      "value": 1985
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…s listed on the Johannesburg Stock Exchange, covering the period from 1985 to 2010. Explanatory variables include market capitalization, book-to-market…",
+      "value": 25.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "stock-return-anomalies-evidence-from-the-johannesburg-stock-exchange",
+  "key": "doi:10.1080/10293523.2012.11082542",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates the presence of stock return anomalies for stocks listed on the Johannesburg Stock Exchange, covering the period from 1985 to 2010. Explanatory variables include market capitalization, book-to-market equity ratio, momentum in stock returns, net share issues, yield-to-book equity ratio, accrual of operational assets and growth in total assets. It is demonstrated that the sorted returns approach, compared to either correlation or regression analysis, provides much more detailed information regarding the relationships between explanatory variables and stock returns. We find that the anomalous behaviour of stocks on the JSE is in many respects similar to the behaviour observed by Fama and French on the NYSE, and that anomalous return behaviour is still present after compensating for risk. Different types of anomalous behaviour are present within different stock size categories. This study provides further evidence against accepting the EMH in its strong or semi-strong form, as the information used is all publicly available.",
+    "abstract_license": null,
+    "authors": [
+      "Alwyn Jakobus Hoffman"
+    ],
+    "categories": [],
+    "cited_by": 51,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/10293523.2012.11082542",
+    "journal_ref": null,
+    "pdf_url": "https://www.tandfonline.com/doi/abs/10.1080/10293523.2012.11082542",
+    "published": "2012-01-01",
+    "source": "openalex",
+    "source_id": "W1527896242",
+    "title": "Stock return anomalies: Evidence from the Johannesburg Stock Exchange",
+    "url": "https://doi.org/10.1080/10293523.2012.11082542",
+    "venue": "Investment Analysts Journal",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "dhet",
+      "jufo-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "25 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Investment Analysts Journal"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 30.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.54"
+    ],
+    "region": "us",
+    "relevance": 0.54
+  },
+  "verification": null
+}

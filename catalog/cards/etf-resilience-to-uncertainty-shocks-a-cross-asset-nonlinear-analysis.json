@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "regime_macro"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…), and safe-haven currencies (CHF, JPY). A daily dataset spanning the 2016–2025 period is analyzed using Quantile-on-Quantile Regression (QQR) and Wa…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…), and safe-haven currencies (CHF, JPY). A daily dataset spanning the 2016–2025 period is analyzed using Quantile-on-Quantile Regression (QQR) and Wa…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…), and safe-haven currencies (CHF, JPY). A daily dataset spanning the 2016–2025 period is analyzed using Quantile-on-Quantile Regression (QQR) and Wa…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "etf-resilience-to-uncertainty-shocks-a-cross-asset-nonlinear-analysis",
+  "key": "doi:10.3390/risks13090161",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study investigates the asymmetric responses of AI and ESG Exchange Traded Funds (ETFs) to geopolitical and financial uncertainty, with a focus on resilience across market regimes. The NASDAQ-100 and MSCI ESG Leaders indices are used as proxies for thematic ETFs, and their dynamic interlinkages are examined in relation to volatility indicators (VIX, GPR), alternative assets (Bitcoin, Ethereum, gold, oil, natural gas), and safe-haven currencies (CHF, JPY). A daily dataset spanning the 2016–2025 period is analyzed using Quantile-on-Quantile Regression (QQR) and Wavelet Coherence (WCO), enabling a granular assessment of nonlinear, regime-dependent behaviors across quantiles. Results reveal that ESG ETFs demonstrate stronger downside resilience under extreme uncertainty, maintaining stability even during periods of elevated geopolitical and financial risk. In contrast, AI-themed ETFs tend to outperform under moderate-risk conditions but exhibit greater vulnerability during systemic stress, reflecting differences in asset composition and investor risk perception. The findings contribute to the literature on ETF resilience and cross-asset contagion by highlighting differential behavior patterns under varying uncertainty regimes. Practical implications emerge for investors and policymakers seeking to enhance portfolio robustness through thematic diversification during market turbulence.",
+    "abstract_license": null,
+    "authors": [
+      "Cătălin Gheorghe",
+      "Oana Panazan",
+      "Hind Alnafisah",
+      "Ahmed Jeribi"
+    ],
+    "categories": [],
+    "cited_by": 20,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/risks13090161",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-9091/13/9/161/pdf?version=1755848133",
+    "published": "2025-08-22",
+    "source": "openalex",
+    "source_id": "W4413433552",
+    "title": "ETF Resilience to Uncertainty Shocks: A Cross-Asset Nonlinear Analysis of AI and ESG Strategies",
+    "url": "https://doi.org/10.3390/risks13090161",
+    "venue": "Risks",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Risks"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "fx",
+      "crypto"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…t has analyzed the data of 25 countries for a period of 22 years from 1995 to 2016. The major three tests; regression analysis, co-integration analysis,…",
+      "value": 2016
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…t has analyzed the data of 25 countries for a period of 22 years from 1995 to 2016. The major three tests; regression analysis, co-integration analysis,…",
+      "value": 1995
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…t has analyzed the data of 25 countries for a period of 22 years from 1995 to 2016. The major three tests; regression analysis, co-integration analysis,…",
+      "value": 21.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "impact-of-stock-market-specific-and-macro-economic-variables-on-stock",
+  "key": "doi:10.3126/craiaj.v3i1.27491",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The study was aimed to examine the impact of stock market-specific variables and macro-economic variables on stock return. It has analyzed the data of 25 countries for a period of 22 years from 1995 to 2016. The major three tests; regression analysis, co-integration analysis, and causality have been examined. The results have shown from the evidence of regression analysis and causality that the impact of the stock market-specific and macro-economic variables have been varied as per the different situation and country. Whereas, the impact of stock market-specific and macro-economic variables have been found to be consistent in the long run. Therefore, the conclusion was drawn that in the long run the relationship between stock return and stock market-specific, as well as macro-economic variables can be generalized but in the short run better not to generalize. The findings have shown that stock market-specific variables have better explaining and predicting power than macro-economic variables. In the case of stock market-specific variables, size and stock traded turnover ratio have found equally important to understand the behavior of sock return. In the case of macro-economic variables, GDPGR has found the most important variable followed by money supply, exchange rate, interest rate, trade openness, and inflation rate respectively. Finally, it has been concluded that the behavioral aspects of the investors have been missing. So, the financial theories incorporating the behavioral aspects would explain and predict better rather than economic physiognomy only.",
+    "abstract_license": null,
+    "authors": [
+      "Shiba Prasad Sapkota"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.3126/craiaj.v3i1.27491",
+    "journal_ref": null,
+    "pdf_url": "https://www.nepjol.info/index.php/craiaj/article/download/27491/22745",
+    "published": "2019-12-31",
+    "source": "openalex",
+    "source_id": "W3004073348",
+    "title": "Impact of Stock Market-specific and Macro-economic Variables on Stock Return",
+    "url": "https://doi.org/10.3126/craiaj.v3i1.27491",
+    "venue": "Contemporary Research: An Interdisciplinary Academic Journal",
+    "venue_lists": [
+      "jpps-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "21 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Contemporary Research: An Interdisciplinary Academic Journal"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.57
+  },
+  "verification": null
+}

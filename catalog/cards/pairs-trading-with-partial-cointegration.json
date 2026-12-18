@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data-set of the S&P 500 constituents. We fin…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data-set of the S&P 500 constituents. We fin…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data-set of the S&P 500 constituents. We fin…",
+      "value": 25.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…P 500 constituents. We find annualized returns of more than 12% after transaction costs. These results can only partially be explained by common sources of s…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "pairs-trading-with-partial-cointegration",
+  "key": "doi:10.1080/14697688.2017.1370122",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Partial cointegration is a weakening of cointegration that allows for the ‘cointegrating’ residual to contain a random walk and a mean-reverting component. We derive its representation in state space, provide a maximum likelihood-based estimation routine, and a suitable likelihood ratio test. Then, we explore the use of partial cointegration as a means for identifying promising pairs and for generating buy and sell signals. Specifically, we benchmark partial cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data-set of the S&P 500 constituents. We find annualized returns of more than 12% after transaction costs. These results can only partially be explained by common sources of systematic risk and are well superior to classical distance-based or cointegration-based pairs trading variants on our data-set.",
+    "abstract_license": null,
+    "authors": [
+      "Matthew Clegg",
+      "Christopher Krauß"
+    ],
+    "categories": [],
+    "cited_by": 78,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/14697688.2017.1370122",
+    "journal_ref": null,
+    "pdf_url": "https://www.econstor.eu/bitstream/10419/140632/1/858609614.pdf",
+    "published": "2017-10-05",
+    "source": "openalex",
+    "source_id": "W2394439017",
+    "title": "Pairs trading with partial cointegration",
+    "url": "https://doi.org/10.1080/14697688.2017.1370122",
+    "venue": "Quantitative Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "25 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Quantitative Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 39.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

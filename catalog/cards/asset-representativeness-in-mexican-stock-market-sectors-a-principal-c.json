@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "technical_indicators"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ness in Mexican Stock Market Sectors: A Principal Component Analysis (2020–2024) Our work examines the Mexican capital market with the objective of i…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ness in Mexican Stock Market Sectors: A Principal Component Analysis (2020–2024) Our work examines the Mexican capital market with the objective of i…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ness in Mexican Stock Market Sectors: A Principal Component Analysis (2020–2024) Our work examines the Mexican capital market with the objective of i…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "asset-representativeness-in-mexican-stock-market-sectors-a-principal-c",
+  "key": "doi:10.21919/remef.v21i1.1495",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Our work examines the Mexican capital market with the objective of identifying the key assets within each sector. This is accomplished through a principal component analysis (PCA) applied to time series data. The findings elucidate the assets that predominantly contribute to each sector concerning overall variability and illustrate the associations among them according to their correlation vectors. Ultimately, the linear combinations of each sector, referred to as the principal components, are provided, which serve as indicators of their cyclical behavior. These combinations can be utilized as measures of sector dynamism within the market and, in conjunction with other technical analysis tools, may prove valuable as trading signals and for constructing investment portfolios. These insights will be extended for future research applications.",
+    "abstract_license": null,
+    "authors": [
+      "Josué Alan Cantú Esquivel",
+      "Yorka Veruska Arteaga Nagashiro",
+      "Silvana Teresa Simbrón Arteaga"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21919/remef.v21i1.1495",
+    "journal_ref": null,
+    "pdf_url": "https://www.remef.org.mx/index.php/remef/article/download/1495/1027",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7117139349",
+    "title": "Asset Representativeness in Mexican Stock Market Sectors: A Principal Component Analysis (2020–2024)",
+    "url": "https://doi.org/10.21919/remef.v21i1.1495",
+    "venue": "Revista Mexicana de Economía y Finanzas",
+    "venue_lists": [
+      "doaj",
+      "latindex",
+      "scielo"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Revista Mexicana de Economía y Finanzas"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

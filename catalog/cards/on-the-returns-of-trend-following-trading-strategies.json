@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "trend_following",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500",
+      "500 futures contracts"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…returns between the highest and the lowest volatility state of around 200 basis points per day for crude oil, and of around 150 basis points per day for the S&P…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "on-the-returns-of-trend-following-trading-strategies",
+  "key": "title:on the returns of trend following trading strategies",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Paper [I] tests the success rate of trades and the returns of the Opening Range Breakout (ORB) strategy. A trader that trades on the ORB strategy seeks to identify large intraday price movements and trades only when the price moves beyond some predetermined threshold. We present an ORB strategy based on normally distributed returns to identify such days and find that our ORB trading strategy result in significantly higher returns than zero as well as an increased success rate in relation to a fair game. The characteristics of such an approach over conventional statistical tests is that it involves the joint distribution of low, high, open and close over a given time horizon. Paper [II] measures the returns of a popular day trading strategy, the Opening Range Breakout strategy (ORB), across volatility states. We calculate the average daily returns of the ORB strategy for each volatility state of the underlying asset when applied on long time series of crude oil and S&P 500 futures contracts. We find an average difference in returns between the highest and the lowest volatility state of around 200 basis points per day for crude oil, and of around 150 basis points per day for the S&P 500. This finding suggests that the success in day trading can depend to a large extent on the volatility of the underlying asset. Paper [III] performs empirical analysis on short-term and long-term Commodity Trading Advisor (CTA) strategies regarding their exposures to unanticipated risk shocks. Previous research documents that CTA strategies offer diversification opportunities during equity market crisis situations when evaluated as a group, but do not separate between short-term and long-term CTA strategies. When separating between short-term and long-term CTA strategies, this paper finds that only short-term CTA strategies provide a significant, and consistent, exposure to unanticipated risk shocks while long-term CTA strategies do not. For the purpose of diversifying a portfolio during equity market crisis situations, this result suggests that an investor should allocate to short-term CTA strategies rather than to long-term CTA strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Christian Lundström"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "http://www.usbe.umu.se/digitalAssets/195/195397_ues948.pdf",
+    "published": "2017-03-23",
+    "source": "openalex",
+    "source_id": "W2609339269",
+    "title": "On the Returns of Trend-Following Trading Strategies",
+    "url": "http://www.usbe.umu.se/digitalAssets/195/195397_ues948.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 12.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

@@ -1,0 +1,187 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "sentiment_text",
+      "technical_indicators"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "deep_learning",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "news-sentiment-and-stock-price-ratio-dynamics-implications-for-pairs-t",
+  "key": "doi:10.1007/s43546-026-01454-5",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines the predictive relationship between sentiment extracted from Google News headlines and the log spreads of cointegrated or highly correlated stock pairs, aiming to enhance pairs trading profitability. Pairs trading is an important strategy in quantitative finance due to its market neutral nature, offering opportunities for profit in both bullish and bearish conditions. Despite its popularity, incorporating sentiment analysis into pairs trading strategies remains an underexplored area. Sentiment analysis captures investor emotions and market psychology, which can drive price deviations from fundamental values. Understanding how sentiment influences stock pair log spreads in pairs trading can improve predictive models and enhance trading strategies. Research on sentiment analysis in pairs trading remains limited, and there is little consensus on the temporal effects of sentiment on stock pair log spread movements. Key discussion points include optimal sentiment sampling periods, the lag between sentiment shifts and price responses, and the duration of temporal effects. While prior studies demonstrate the predictive power of LSTM models augmented with sentiment for stock prices, their application to stock pair log spread prediction and pairs trading is largely unexplored. By decoding the emotional drivers behind market movements, sentiment analysis could reveal both the strength and fleeting nature of stock pair correlations, offering a decisive edge for optimizing pairs trading strategies. In this study, six stock pairs from different industries within the S&P500 were selected, and price data and news sentiment were collected via web scraping. Linear regression models assessed sentiment’s explanatory power, followed by the development and testing of novel pairs trading strategies incorporating sentiment-based predictions. An LSTM model was finetuned and trained to predict future stock pair log spread bounds using sentiment and price data. Findings indicate that sentiment’s predictive influence varies by time horizon, peaking within short-term periods (2-4 days). None of the proposed sentiment aware pairs trading strategies consistently outperformed the standard Bollinger bands based approach with respect to average returns, or Sharpe ratio. However, the sentiment-aware “fully-predicted\" strategy generated consistently higher Sortino ratios, and lower maximum draw-downs, implying that the inclusion of averaged news sentiment data can decrease risk in pairs trading strategies. Despite these improvements, the inclusion of sentiment data did not consistently improve the predictive accuracy of the LSTM models. These results suggest that news sentiment contributes to price movements, and its integration into pairs trading deserves further optimization.",
+    "abstract_license": null,
+    "authors": [
+      "William Finnbar Derry Lee",
+      "Frédérik Sinan Bernard",
+      "Wouter van Heeswijk",
+      "Ioana-Florina Coita",
+      "Marcos Roberto Machado"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s43546-026-01454-5",
+    "journal_ref": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s43546-026-01454-5.pdf",
+    "published": "2026-10-06",
+    "source": "openalex",
+    "source_id": "W7220735990",
+    "title": "News sentiment and stock price ratio dynamics: implications for pairs trading strategies",
+    "url": "https://doi.org/10.1007/s43546-026-01454-5",
+    "venue": "SN Business & Economics",
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: SN Business & Economics"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.78"
+    ],
+    "region": "us",
+    "relevance": 0.78
+  },
+  "verification": null
+}

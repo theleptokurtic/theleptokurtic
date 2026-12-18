@@ -1,0 +1,164 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…se price moves are purely random, but because structure is strategic, capacity-constrained, and computationally difficult. Classical information the…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "financial-epiplexity-a-theory-of-learnable-market-structure-under-boun",
+  "key": "doi:10.48550/arxiv.2607.02695",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Financial markets are hard to predict, not because price moves are purely random, but because structure is strategic, capacity-constrained, and computationally difficult. Classical information theory measures uncertainty, dependence, and directed flow through entropy, KL divergence, NMI, and transfer entropy. This paper extends that foundation to ask: how much detected structure can a bounded investor learn and reuse? We introduce financial epiplexity: a time-bounded MDL measure of learnable market structure relative to a filtration, representation, model class, and budget. The alpha-relevant object is not raw complexity, but target-specific net compression gain beyond a benchmark, penalizing the model for its description length. This framing aligns with the P-Q wedge: risk-neutral martingality closes arbitrage under a pricing measure, while epiplexity concerns real-world learnability. We prove equal entropy need not imply equal epiplexity, derive finite-sample thresholds for useful regimes, and formalize representation dependence and compute nonmonotonicity. Using the Kelly-Cover-Barron-Cover correspondence, we bound cumulative excess log-growth, Sharpe ratios, sustainable ICs, and breadth by structural bits per period, treating leverage and survival as capacity constraints. The dynamic theory models alpha decay as the migration of private bits into the market budget, crowding as mutual compressibility, and capacity as bit leakage. Finally, the strategic layer explores budget choice, signal congestion, endogenous computational depth, and Red Queen compute competition.",
+    "abstract_license": null,
+    "authors": [
+      "Miquel Noguer I Alonso"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.48550/arxiv.2607.02695",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2607.02695",
+    "published": "2026-07-02",
+    "source": "openalex",
+    "source_id": "W7167596723",
+    "title": "Financial Epiplexity: A Theory of Learnable Market Structure under Bounded Computation",
+    "url": "https://arxiv.org/abs/2607.02695",
+    "venue": "arXiv",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 7.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

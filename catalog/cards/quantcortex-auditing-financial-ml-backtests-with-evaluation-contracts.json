@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…(Trust-AI-Eval): Can We Trust AI Evaluation? Workshop. Available at: https://github.com/magnaprog/quantcortex",
+      "value": "https://github.com/magnaprog/quantcortex"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…rsen apparent performance and reverse strategy rankings. Cash income, trading costs, and the model seed also influence the comparisons. The rotation stra…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "quantcortex-auditing-financial-ml-backtests-with-evaluation-contracts",
+  "key": "arxiv:2611.39297",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Portfolio backtests turn model decisions into returns through assumptions about trading, cash income, and costs. We examine how these assumptions shape model comparisons while using the same prices and portfolio decisions in each accounting comparison. QuantCortex separates portfolio construction from execution and valuation. Under baseline accounting, new holdings begin earning returns after execution. We study a fund rotation strategy and compare gradient boosting with simple trading rules across sector and country funds. Both studies revisit market histories available during development. Crediting a new allocation with returns from before execution can improve or worsen apparent performance and reverse strategy rankings. Cash income, trading costs, and the model seed also influence the comparisons. The rotation strategy's arithmetic decomposition traces its shortfall in mean return relative to cash to allocation and trading costs that outweigh positive contributions from passive exposure and exposure timing. Resampling consecutive dates together gives pointwise intervals for accounting effects, conditional on each study's models, portfolio decisions, and seeds. Interpreting a model's performance begins with the rules that translate its decisions into holdings and returns.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Jimmy Chan",
+      "Kevin Lee"
+    ],
+    "categories": [
+      "cs.LG",
+      "q-fin.PM",
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": "Accepted at NeurIPS 2026 TAE (Trust-AI-Eval): Can We Trust AI Evaluation? Workshop. Available at: https://github.com/magnaprog/quantcortex",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.39297v1",
+    "published": "2026-11-29",
+    "source": "arxiv",
+    "source_id": "2611.39297v1",
+    "title": "QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks",
+    "url": "https://arxiv.org/abs/2611.39297v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 18.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.9
+  },
+  "verification": null
+}

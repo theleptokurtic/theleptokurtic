@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental",
+      "volatility",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…tocks. Nonetheless, these funds make significant profit net of actual transaction costs, exhibiting an average Fama‐French three‐factor alpha of 2.83% per ye…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "do-mutual-funds-profit-from-the-accruals-anomaly",
+  "key": "doi:10.1111/j.1475-679x.2007.00263.x",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Using data on both fund stockholdings and fund returns, we examine whether actively managed equity mutual funds trade on and profit from the accruals anomaly. We find that few, if any, mutual funds trade on the anomaly. The top 10% of mutual funds that have the highest portfolio weights in low‐accruals stocks have a greater, but still relatively small, exposure to low‐accruals stocks. Nonetheless, these funds make significant profit net of actual transaction costs, exhibiting an average Fama‐French three‐factor alpha of 2.83% per year. We also find that these funds are smaller, less diversified, and exhibit higher fund return volatility and higher fund flow volatility.",
+    "abstract_license": null,
+    "authors": [
+      "Ashiq Ali",
+      "Xuanjuan Chen",
+      "Tong Yao",
+      "Tong Yu"
+    ],
+    "categories": [],
+    "cited_by": 92,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/j.1475-679x.2007.00263.x",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.891662",
+    "published": "2007-12-17",
+    "source": "openalex",
+    "source_id": "W3122163517",
+    "title": "Do Mutual Funds Profit from the Accruals Anomaly?",
+    "url": "https://doi.org/10.1111/j.1475-679x.2007.00263.x",
+    "venue": "Journal of Accounting Research",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Accounting Research"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.9
+  },
+  "verification": null
+}

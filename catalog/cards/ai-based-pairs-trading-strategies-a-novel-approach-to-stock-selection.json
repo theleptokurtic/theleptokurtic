@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "ai-based-pairs-trading-strategies-a-novel-approach-to-stock-selection",
+  "key": "doi:10.17549/gbfr.2024.29.7.1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose: This study aims to explore the optimization of Stock Pairs Trading Strategies' performance using AI techniques, with a focus on accurately evaluating stock similarities and selecting the most suitable pairs. Design/methodology/approach: A variety of AI models, including Autoencoders (AE), Vector Embeddings (VE), Recurrent Neural Networks (RNN), Long Short-Term Memory (LSTM), and Gated Recurrent Units (GRU), are utilized to assess the similarity between stocks, which is crucial in the stock pairs selection process for implementing the Pairs Trading strategy. Findings: The implementation of the Pairs Trading strategy with stock pairs selected through AI models showed higher profitability than conventional methods. Strategies utilizing LSTM models demonstrated the highest performance, achieving an approximate cumulative return of 51.25353%. This indicates that AI models are capable of accurately assessing similarities and establishing effective trading strategies. Research limitations/implications: The study highlights the potential of AI-based stock pair selection methods to enhance Pairs Trading Strategies' performance. This approach surpasses traditional statistical methods by better reflecting the stock market's complexity and dynamism, potentially offering investors more stable and higher returns. Originality/value: The research contributes to the field by demonstrating the effectiveness of AI models in the stock pair selection process, suggesting a novel approach to enhancing Pairs Trading Strategies that could provide valuable insights for investors seeking more sophisticated investment strategies in the financial markets.",
+    "abstract_license": null,
+    "authors": [
+      "Nak Hyun Jung",
+      "Tae Yeon Oh",
+      "Kang Hee Kim"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.17549/gbfr.2024.29.7.1",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.17549/gbfr.2024.29.7.1",
+    "published": "2024-08-31",
+    "source": "openalex",
+    "source_id": "W4402143809",
+    "title": "AI-based Pairs Trading Strategies: A Novel Approach to Stock Selection",
+    "url": "https://doi.org/10.17549/gbfr.2024.29.7.1",
+    "venue": "GLOBAL BUSINESS & FINANCE REVIEW",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "kci-registered",
+      "poland-20",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: GLOBAL BUSINESS & FINANCE REVIEW"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

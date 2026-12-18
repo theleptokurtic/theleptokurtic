@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…wth assets (BMGA). Empirical results for a multi-asset portfolio from 1990–2025 show that the dual-regime framework outperforms classical regime-swit…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…wth assets (BMGA). Empirical results for a multi-asset portfolio from 1990–2025 show that the dual-regime framework outperforms classical regime-swit…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…wth assets (BMGA). Empirical results for a multi-asset portfolio from 1990–2025 show that the dual-regime framework outperforms classical regime-swit…",
+      "value": 35.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "regime-aware-asset-allocation-with-dual-regime-signals-and-regime-depe",
+  "key": "doi:10.3905/jfds.2026.013",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Prior studies in regime-aware asset allocation typically focus on either global marketwide regimes or asset-specific regimes in isolation. However, effective multi-asset allocation requires capturing the interactions and heterogeneity across both marketwide and asset-level dynamics. To address this gap, the authors propose a systems-oriented dual-regime allocation framework with two main contributions. First, it integrates separately estimated global and asset-specific regime signals within a unified allocation framework. Second, it converts interactions between the two regime layers into time-varying, regime-dependent asset universes that adapt to changing markets. The proposed framework consists of three linked components: regime identification, regime forecasting, and regime-dependent portfolio construction. Statistical jump models identify global and asset-specific regimes; XGBoost classifiers forecast next-period regimes; and the joint regime forecasts define two dynamic investable universes: bear market defensive assets (BMDA) and bull market growth assets (BMGA). Empirical results for a multi-asset portfolio from 1990–2025 show that the dual-regime framework outperforms classical regime-switching benchmarks by improving downside resilience and cross-regime diversification through adaptive BMDA/BMGA asset selection.",
+    "abstract_license": null,
+    "authors": [
+      "Yirui Luo",
+      "John M. Mulvey"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jfds.2026.013",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.6933278",
+    "published": "2026-06-25",
+    "source": "openalex",
+    "source_id": "W7166178820",
+    "title": "Regime-Aware Asset Allocation with Dual-Regime Signals and Regime-Dependent Asset Selection",
+    "url": "https://doi.org/10.3905/jfds.2026.013",
+    "venue": "The Journal of Financial Data Science",
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "35 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Financial Data Science"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.69
+  },
+  "verification": null
+}

@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…different markets are combined. We confirm this by bootstrapping and out-of-sample testing. Moreover, we find that these coefficients are universal acro…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…easure the interplay between trends and reversion in detail, based on 30 years of daily futures prices for equity indices, interest rates, currencie…",
+      "value": 30.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "trends-reversion-and-critical-phenomena-in-financial-markets",
+  "key": "doi:10.1016/j.physa.2020.125642",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Financial markets across all asset classes are known to exhibit trends, which have been exploited by traders for decades. However, a closer look at the data reveals that those trends tend to revert when they become too strong. Here, we empirically measure the interplay between trends and reversion in detail, based on 30 years of daily futures prices for equity indices, interest rates, currencies and commodities. We find that trends tend to revert before they become statistically significant. Our key observation is that tomorrow’s expected return follows a cubic polynomial of today’s trend strength. The positive linear term of this polynomial represents trend persistence, while its negative cubic term represents trend reversal. Their precise coefficients determine the critical trend strength, beyond which trends tend to revert. These coefficients are small but statistically highly significant, if decades of data for many different markets are combined. We confirm this by bootstrapping and out-of-sample testing. Moreover, we find that these coefficients are universal across asset classes and have a universal scaling behavior, as the trend’s time horizon runs from a few days to several years. We also measure the rate, at which trends have become less persistent, as markets have become more efficient over the decades. Our empirical results point towards a potential deep analogy between financial markets and critical phenomena. In this analogy, the trend strength plays the role of an order parameter, whose dynamics is described by a Langevin equation. The cubic polynomial is the derivative of a quartic potential, which plays the role of the energy. This supports the conjecture that financial markets can be modeled as statistical–mechanical systems near criticality, whose microscopic constituents are Buy/Sell orders.",
+    "abstract_license": null,
+    "authors": [
+      "Christof Schmidhuber"
+    ],
+    "categories": [],
+    "cited_by": 25,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.physa.2020.125642",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0378437120309407/pdf",
+    "published": "2020-12-11",
+    "source": "openalex",
+    "source_id": "W3034373639",
+    "title": "Trends, reversion, and critical phenomena in financial markets",
+    "url": "https://doi.org/10.1016/j.physa.2020.125642",
+    "venue": "Physica A Statistical Mechanics and its Applications",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "30 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Physica A Statistical Mechanics and its Applications"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 34.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fx"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.84
+  },
+  "verification": null
+}

@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…and becomes significantly negative at longer horizons, especially at 12 months. VAR-based impulse responses are imprecise and sensitive to orthogona…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-impact-of-geopolitical-risks-on-stock-markets",
+  "key": "doi:10.15295/bmij.v14i1.2722",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study investigates how geopolitical risk shocks affect the Turkish stock market using monthly data for 2010:01–2025:11. Geopolitical risk is proxied by the news-based Geopolitical Risk Index (GPR), and BIST-100 monthly returns measure market performance. For robustness, we estimate four alternative models with gradually expanded control sets capturing global risk appetite (VIX), exchange-rate shocks (USD/TRY), commodity shocks (Brent oil and gold), and inflation changes (CPI). The empirical strategy combines dynamic regressions with HAC/Newey–West inference, Jordà (2005) local projections to trace horizon-specific responses, and a VAR(p=1) framework as a consistency check. Dynamic regressions indicate that contemporaneous GPR changes are negative but statistically insignificant, whereas VIX shocks have a large, highly significant negative impact on returns. Local projections show that the adverse effect of geopolitical risk increases with horizon length and becomes significantly negative at longer horizons, especially at 12 months. VAR-based impulse responses are imprecise and sensitive to orthogonalisation and are treated as complementary evidence. Overall, geopolitical risk matters mainly over longer horizons, whereas global risk appetite dominates short-run return dynamics",
+    "abstract_license": null,
+    "authors": [
+      "Ali Özer"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.15295/bmij.v14i1.2722",
+    "journal_ref": null,
+    "pdf_url": "https://www.bmij.org/index.php/1/article/download/2722/2056",
+    "published": "2026-03-25",
+    "source": "openalex",
+    "source_id": "W7140281810",
+    "title": "The impact of geopolitical risks on stock markets",
+    "url": "https://doi.org/10.15295/bmij.v14i1.2722",
+    "venue": "Business And Management Studies An International Journal",
+    "venue_lists": [
+      "cwts-core",
+      "erih-plus",
+      "tr-dizin"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Business And Management Studies An International Journal"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us_and_intl; relevance 0.54"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.54
+  },
+  "verification": null
+}

@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…he competing methods on the US cross-section of stock returns between 1974 and 2020 and show that only small and micro-cap stocks are highly predictable…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…he competing methods on the US cross-section of stock returns between 1974 and 2020 and show that only small and micro-cap stocks are highly predictable…",
+      "value": 1974
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…he competing methods on the US cross-section of stock returns between 1974 and 2020 and show that only small and micro-cap stocks are highly predictable…",
+      "value": 46.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-lasso-and-the-factor-zoo-predicting-expected-returns-in-the-cross",
+  "key": "doi:10.3390/forecast4040053",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We investigate whether Lasso-type linear methods are able to improve the predictive accuracy of OLS in selecting relevant firm characteristics for forecasting the future cross-section of stock returns. Through extensive Monte Carlo simulations, we show that Lasso-type predictions are superior to OLS when type II errors are a concern. The results change if the aim is to minimize type I errors. Finally, we analyze the predictive performance of the competing methods on the US cross-section of stock returns between 1974 and 2020 and show that only small and micro-cap stocks are highly predictable throughout the entire sample.",
+    "abstract_license": null,
+    "authors": [
+      "Marcial Messmer",
+      "Francesco Audrino"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/forecast4040053",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2571-9394/4/4/53/pdf?version=1669384304",
+    "published": "2022-11-25",
+    "source": "openalex",
+    "source_id": "W4310147724",
+    "title": "The Lasso and the Factor Zoo-Predicting Expected Returns in the Cross-Section",
+    "url": "https://doi.org/10.3390/forecast4040053",
+    "venue": "Forecasting",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "46 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Forecasting"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us; relevance 0.48"
+    ],
+    "region": "us",
+    "relevance": 0.48
+  },
+  "verification": null
+}

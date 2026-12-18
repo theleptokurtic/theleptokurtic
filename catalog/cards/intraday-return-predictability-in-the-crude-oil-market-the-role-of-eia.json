@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…iod surrounding their release is often associated with a reduction in liquidity. Substantial economic gains can be made by using efficient intraday p…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "intraday-return-predictability-in-the-crude-oil-market-the-role-of-eia",
+  "key": "doi:10.5547/01956574.44.4.zwen",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We study the impact of the announcements released by the US Energy Information Administration (EIA) on crude oil storage every Wednesday at 10:30 ET (the beginning of the third half-hour interval) on intraday return predictability, that is, intraday momentum. Our results indicate that returns on the third half-hour on EIA announcement days can significantly and positively predict the returns in the last half-hour, whereas, on non-EIA announcement days, only returns in the first half-hour have significant predictability. The dominant source of prediction in the first half-hour return mainly comes from the overnight component. EIA announcements contribute to intraday momentum because they attract more informed traders and because the period surrounding their release is often associated with a reduction in liquidity. Substantial economic gains can be made by using efficient intraday predictors as trading signals.",
+    "abstract_license": null,
+    "authors": [
+      "Zhuzhu Wen",
+      "Ivan Indriawan",
+      "Donald Lien",
+      "Yahua Xu"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.5547/01956574.44.4.zwen",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.3822093",
+    "published": "2023-09-01",
+    "source": "openalex",
+    "source_id": "W4289515728",
+    "title": "Intraday Return Predictability in the Crude Oil Market: The Role of EIA Inventory Announcements",
+    "url": "https://doi.org/10.5547/01956574.44.4.zwen",
+    "venue": "The Energy Journal",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "fnege-2",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Energy Journal (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.36
+  },
+  "verification": null
+}

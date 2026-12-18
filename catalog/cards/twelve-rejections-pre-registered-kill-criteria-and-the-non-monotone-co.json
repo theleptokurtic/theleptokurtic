@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "carry_term_structure",
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…ce-clean data at retail scale. Five were gated on a t-statistic and a deflated Sharpe ratio and carry the paper's statistical weight; the earlier eight wer…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "twelve-rejections-pre-registered-kill-criteria-and-the-non-monotone-co",
+  "key": "doi:10.5281/zenodo.21925897",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Quantitative finance publishes what worked. This paper reports thirteen registered systematic strategy candidates that did not — twelve rejections and one partial — each assessed against kill criteria fixed before the data was examined, on provenance-clean data at retail scale. Five were gated on a t-statistic and a deflated Sharpe ratio and carry the paper's statistical weight; the earlier eight were gated on Sharpe lift and are disclosed to keep the denominator honest rather than to support the argument. The methodological result is what happened when data quality improved: corrections did not move results in a consistent direction. Split adjustment drove post-earnings-announcement drift from t = 0.495 to t = -0.258 (a sign flip), but drove market-residual momentum from t = 1.868 to t = 2.017 — across its pre-registered kill threshold of 2.0. Correcting a separate 2x transaction-cost undercharge then returned it to t = 1.909. For one revision, therefore, a factor appeared to clear the primary significance gate. It was rejected anyway, by a second pre-registered gate — a deflated Sharpe ratio accounting for multiple testing; the recorded verdict at that revision is DEAD_DSR. A single-gate pre-registration would have produced a false positive that survived until the cost bug was found, on a candidate flattered by two defects at once (an uncorrected survivorship-affected universe and an undercharged cost model). We argue that (i) negative results with pre-registered gates are worth publishing, (ii) the common assumption that cleaning data can only reduce apparent edge is false — one counterexample settles it, though how often corrections inflate is unmeasured here — and (iii) pre-registration should specify more than one independent gate, because the gate that catches a marginal result is not reliably the one you expect. Limitations. These are our implementations at our scale; a rejection is evidence about this construction of a factor, not proof the factor is absent from the literature's samples. The equity universe is not point-in-time, so results are survivorship-affected — which makes the rejections conservative but means the single near-miss cannot be read as a near-discovery. Statistics computed before 2026-07-15 predate the cost fix and are marked as such. The denominator counts formally registered experiments only.",
+    "abstract_license": null,
+    "authors": [
+      "Brian Kilgore"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.21925897",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/21925898/files/kilgore_twelve_rejections_2026.pdf",
+    "published": "2026-08-14",
+    "source": "openalex",
+    "source_id": "W7203448540",
+    "title": "Twelve Rejections: Pre-Registered Kill Criteria and the Non-Monotone Cost of Clean Data in Retail-Scale Systematic Trading",
+    "url": "https://doi.org/10.5281/zenodo.21925897",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

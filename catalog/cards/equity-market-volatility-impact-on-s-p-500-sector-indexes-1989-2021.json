@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "EQUITY MARKET VOLATILITY IMPACT ON S&P 500 SECTOR INDEXES, 1989-2021 This paper analyzes the relationship between the Equity Market Volati…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "EQUITY MARKET VOLATILITY IMPACT ON S&P 500 SECTOR INDEXES, 1989-2021 This paper analyzes the relationship between the Equity Market Volati…",
+      "value": 1989
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "EQUITY MARKET VOLATILITY IMPACT ON S&P 500 SECTOR INDEXES, 1989-2021 This paper analyzes the relationship between the Equity Market Volati…",
+      "value": 32.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "equity-market-volatility-impact-on-s-p-500-sector-indexes-1989-2021",
+  "key": "title:equity market volatility impact on s p 500 sector indexes 1989 2021",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper analyzes the relationship between the Equity Market Volatility Index and the nine S&P 500 sectors indexes, as well as investigating which of the 42 category-specific Equity Market Volatility (EMV) trackers has a greater impact on each sector index. To achieve this purpose, ARDL and NARDL models are proposed to measure the sector index response to EMV index. To examine which categories of EMV trackers most influence the dynamics of each sector index, an artificial neural network is employed. Findings suggest that there is a symmetric, negative, and significant impact of the EMV on all sector indexes. Energy, materials, and financials are the sectors most sensitive to changes in EMV. The ANN results demonstrate that EMV Categorical Trackers describe accurately the sector indexes return. Although each sector reacts to different categories, the factors that affect two or more sectors are: commodity markets, financial regulation, exchange rates, and trade policy.",
+    "abstract_license": null,
+    "authors": [
+      "SOSA-CASTRO, Miriam"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://www.usc.es/~economet/reviews/aeid2213.pdf",
+    "published": "2022-01-01",
+    "source": "openalex",
+    "source_id": "W7112923677",
+    "title": "EQUITY MARKET VOLATILITY IMPACT ON S&P 500 SECTOR INDEXES, 1989-2021",
+    "url": "http://www.usc.es/~economet/reviews/aeid2213.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "32 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

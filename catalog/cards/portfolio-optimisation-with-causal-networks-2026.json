@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimation windows from 9 months to 2 years, using DYNOTEA…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimation windows from 9 months to 2 years, using DYNOTEA…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimation windows from 9 months to 2 years, using DYNOTEA…",
+      "value": 17.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "portfolio-optimisation-with-causal-networks-2026",
+  "key": "doi:10.48550/arxiv.2611.39911",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality. Causal discovery algorithms supply this as a directed acyclic graph (DAG), which can be decomposed into a skeleton (which assets are linked) and edge orientations (which assets affect which). This paper asks whether replacing the correlation matrix in hierarchical allocation with a causal graph improves performance, and how much of any improvement comes from the skeleton rather than the orientations. I feed an identical DAG to two classes of allocators: one that uses only the graph's skeleton, and a new family that also uses its edge orientations. Comparing them with each other and with standard Hierarchical Risk Parity (HRP) decomposes the effect of the graph into its two components. I estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimation windows from 9 months to 2 years, using DYNOTEARS and VARLiNGAM for causal discovery. Replacing the correlation matrix with a causal DAG does not improve the Sharpe ratio. Standard HRP outperforms every graph-fed hierarchical allocator at the two shorter windows, while at the two longer windows, that is not the case (though the performance difference is slight). The skeleton lowers performance at every window and the edge orientations offset part or all of this, so the total effect is indistinguishable from zero. The orientations' contribution comes from the DAG's removal of the common market factor: a de-factored covariance built without any graph reproduces it. No Sharpe-ratio comparison is statistically significant after correcting for the search over allocators. A test on mean returns rejects only because of a single allocator, which earns higher returns by taking more risk.",
+    "abstract_license": null,
+    "authors": [
+      "Joshua Muthu"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.48550/arxiv.2611.39911",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.39911",
+    "published": "2026-11-29",
+    "source": "openalex",
+    "source_id": "W7241972514",
+    "title": "Portfolio Optimisation with Causal Networks",
+    "url": "https://arxiv.org/abs/2611.39911",
+    "venue": "arXiv",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "17 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.75"
+    ],
+    "region": "us",
+    "relevance": 0.75
+  },
+  "verification": null
+}

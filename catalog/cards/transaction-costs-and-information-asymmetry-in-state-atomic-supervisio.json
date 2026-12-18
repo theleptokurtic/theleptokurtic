@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…-based regulation, strengthening regulatory independence and resource capacity, and reducing compliance costs. Particular attention is given to the…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "TRANSACTION COSTS AND INFORMATION ASYMMETRY IN STATE ATOMIC SUPERVISION: ECONOMIC AND I…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "transaction-costs-and-information-asymmetry-in-state-atomic-supervisio",
+  "key": "doi:10.47649/vau.26.v81.i2.24",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The article examines the economic, regulatory and organizational foundations of state control and supervision in Kazakhstan. This study analyzes the evolution of the institutional architecture within the newly established regulatory agency. The aim of the study is to comprehensively assess the economic, institutional, and regulatory foundations of state control and supervision in Kazakhstan’s atomic energy sector, analyze the effectiveness of the regulatory authority and the transaction costs incurred by supervised entities, and develop proposals for improving risk-based regulation, strengthening regulatory independence and resource capacity, and reducing compliance costs. Particular attention is given to the implementation mechanisms of state supervision and control in the atomic energy sector, drawing upon an array of inspection statistics and empirical data from nuclear facilities, including the market operator. The study also assesses the transaction cost burden of the national operator. A comparative and contrastive analysis on the quantitative parameters (staffing levels and oversight maintenance budgets) of regulatory authorities in the Republic of Kazakhstan and foreign countries was conducted. The impact of IAEA requirements on the development of the national regulatory framework and the institutional regulatory model has been demonstrated. The scientific novelty of this research lies in the comprehensive assessment of state supervision, positioning it not merely as a strictly legal function, but rather as an economic institution. The author’s primary contribution consists in providing quantitative and qualitative justification of the causality, utilizing comparative international benchmarking, between risk-based regulatory enforcement and the compliance cost trajectories of entities under supervision. Based on the conducted analysis, proposals are formulated to improve the economic efficiency, governance mechanisms and regulatory framework, including the elimination of information asymmetry and the minimization of the risk of opportunistic behavior, strengthening the independence and resource capacity of the regulator, developing a risk-based and preventive approach, digitalizing supervisory activities, and enhancing transparency and public participation.",
+    "abstract_license": null,
+    "authors": [
+      "A.A. Imanbayev",
+      "Daulet Yesmagambetov",
+      "Alessio Tei",
+      "R. Zhangirova"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.47649/vau.26.v81.i2.24",
+    "journal_ref": null,
+    "pdf_url": "https://asu.ejournal.kz/jour/article/download/2873/736",
+    "published": "2026-10-03",
+    "source": "openalex",
+    "source_id": "W7220356222",
+    "title": "TRANSACTION COSTS AND INFORMATION ASYMMETRY IN STATE ATOMIC SUPERVISION: ECONOMIC AND INSTITUTIONAL TRANSFORMATION IN KAZAKHSTAN",
+    "url": "https://doi.org/10.47649/vau.26.v81.i2.24",
+    "venue": "«Вестник Атырауского университета имени Халела Досмухамедова»",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: «Вестник Атырауского университета имени Халела Досмухамедова»"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 21.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.45
+  },
+  "verification": null
+}

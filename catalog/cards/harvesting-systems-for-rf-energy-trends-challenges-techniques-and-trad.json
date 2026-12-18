@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "harvesting-systems-for-rf-energy-trends-challenges-techniques-and-trad",
+  "key": "doi:10.3390/electronics11060959",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The RFEH design challenges can be broadly classified into overall radio frequency direct current (RF-to-DC) power conversion efficiency (PCE), form factor, operational bandwidth (BW), and compactness. A detailed overview of the essential components of an RFEH system is presented in this paper. Various design approaches have been proposed for the realization of compact RFEH circuits that contribute immensely to mm-wave rectenna design. Effective mechanisms for configuring the rectenna modules based on the recommended spectrums for the RFEH system were also outlined. This study featured a conceptual viewpoint on design tradeoffs, which were accompanied by profound EH solutions perspectives for wireless power communications. The work covers some challenges attributed to 5G EH in mm-wave rectenna: from a controlled source of communication signals to distributed ambient EH and system level design. Conversely, the primary targets of this work are to: (I) examine a wide range of ambient RF sources and their performance with various antennae and RF-rectifier layouts; (II) propose unique rectenna design techniques suitable for current trends in wireless technology; (III) explore numerous approaches for enhancing the rectenna or RF-rectifier efficiency in a low-power ambient environment; and (IV) present the findings of a comprehensive review of the exemplary research that has been investigated. These are aimed toward addressing the autonomous system’s energy challenges. Therefore, with the careful management of the reported designs, the rectenna systems described in this study would influence the upcoming advancement of the low-power RFEH module.",
+    "abstract_license": null,
+    "authors": [
+      "Surajo Muhammad",
+      "Jun Jiat Tiang",
+      "Sew Kin Wong",
+      "Ali Hanafiah Rambe",
+      "Ismahayati Adam",
+      "Amor Smida",
+      "Mohamed Ibrahim Waly",
+      "Amjad Iqbal",
+      "Adamu Saidu Abubakar",
+      "Mohd Najib Mohd Yasin"
+    ],
+    "categories": [],
+    "cited_by": 50,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/electronics11060959",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2079-9292/11/6/959/pdf?version=1647843461",
+    "published": "2022-03-20",
+    "source": "openalex",
+    "source_id": "W4220831932",
+    "title": "Harvesting Systems for RF Energy: Trends, Challenges, Techniques, and Tradeoffs",
+    "url": "https://doi.org/10.3390/electronics11060959",
+    "venue": "Electronics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Electronics"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

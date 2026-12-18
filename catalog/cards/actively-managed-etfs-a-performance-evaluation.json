@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…50 U.S. equity actively managed ETFs is examined over the period 1/1/2018 - 31/12/2021. Method/Tools: Standard methodology including single-factor market mo…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…50 U.S. equity actively managed ETFs is examined over the period 1/1/2018 - 31/12/2021. Method/Tools: Standard methodology including single-factor market mo…",
+      "value": 2018
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…50 U.S. equity actively managed ETFs is examined over the period 1/1/2018 - 31/12/2021. Method/Tools: Standard methodology including single-factor market mo…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "actively-managed-etfs-a-performance-evaluation",
+  "key": "doi:10.66674/zmmrw442",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Research Question: The current study examines whether actively managed Exchange Traded Funds (ETFs) in the United States can beat the market. The market timing skills of ETF managers are evaluated too. Motivation: This study has been motivated by the recent increased interest of investors in actively managed ETFs. This interest has been answered by the creators of active ETFs via the launch of several of such products over the last couple of years. As a result, significant money has flown into active ETFs during the last two years, and especially in 2021. Idea: In other words, by examining the latest return data of active ETFs, we try to confirm whether the recent growth in the active ETF market has been driven by material performance records of these funds. Data: The performance of 50 U.S. equity actively managed ETFs is examined over the period 1/1/2018 - 31/12/2021. Method/Tools: Standard methodology including single-factor market model and the Fama-French-Carhart four- and six-factor models is used. Findings: The findings are in line with previous evidence in the literature. Active ETFs fail to achieve any material above market return. In addition, it is shown that the Fama-French-Carhart factors are material in explaining the performance of the examined ETFs. Finally, the managers of active ETFs do not seem to possess any superior market timing skills. Contributions: When it comes to the contribution of this study, we note that we use the most recent data than any other known study in the literature. Moreover, based on methodology found in the literature on traditional mutual funds, we consider several factors in assessing the performance of active ETFs than just the market index, which is frequently the case in similar studies. Finally, market timing skills are assessed via an enhanced set of regression models. All the above enhance our knowledge about the failure of active ETFs to beat the market and to compete their passive peers.",
+    "abstract_license": null,
+    "authors": [
+      "Gerasimos Georgiou Rompotis"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.66674/zmmrw442",
+    "journal_ref": null,
+    "pdf_url": "https://mfa-cmr.com/cmr/article/download/92/85",
+    "published": "2022-12-01",
+    "source": "openalex",
+    "source_id": "W7164923276",
+    "title": "Actively Managed ETFs: A Performance Evaluation",
+    "url": "https://doi.org/10.66674/zmmrw442",
+    "venue": "Capital Markets Review",
+    "venue_lists": [
+      "abdc-c"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Capital Markets Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.66"
+    ],
+    "region": "us",
+    "relevance": 0.66
+  },
+  "verification": null
+}

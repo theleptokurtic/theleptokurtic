@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…the South African developing market conditions. Over the period from 1992 to 2017, shares on the Johannesburg Stock Exchange with lower investment rate…",
+      "value": 2017
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…the South African developing market conditions. Over the period from 1992 to 2017, shares on the Johannesburg Stock Exchange with lower investment rate…",
+      "value": 1992
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…the South African developing market conditions. Over the period from 1992 to 2017, shares on the Johannesburg Stock Exchange with lower investment rate…",
+      "value": 25.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-investment-return-puzzle-on-the-johannesburg-stock-exchange",
+  "key": "doi:10.1080/10293523.2018.1497127",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Firms that invest into positive net present value projects should outperform firms that do not invest. Surprisingly, several studies on United States data have found a negative relationship between capital investment and subsequent shareholder return. There are conflicting explanations for this negative relationship. The present study also confirmed a significant negative relationship between capital investment and subsequent shareholder returns in the South African developing market conditions. Over the period from 1992 to 2017, shares on the Johannesburg Stock Exchange with lower investment rates consistently outperformed shares with higher investment rates, exhibiting similar behaviour to the US. We find that the negative investment return is significantly associated to the firm’s book-to-market value consistent to the rational-based q-theory of investment with real options explanation.",
+    "abstract_license": null,
+    "authors": [
+      "Pravin Semnarayan",
+      "Michael Ward",
+      "Chris Muller"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/10293523.2018.1497127",
+    "journal_ref": null,
+    "pdf_url": "https://repository.up.ac.za/bitstream/2263/66438/1/Semnarayan_Investment_2018.pdf",
+    "published": "2018-07-03",
+    "source": "openalex",
+    "source_id": "W2886857558",
+    "title": "The investment return puzzle on the Johannesburg Stock Exchange",
+    "url": "https://doi.org/10.1080/10293523.2018.1497127",
+    "venue": "Investment Analysts Journal",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "dhet",
+      "jufo-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "25 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Investment Analysts Journal"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.57"
+    ],
+    "region": "us",
+    "relevance": 0.57
+  },
+  "verification": null
+}

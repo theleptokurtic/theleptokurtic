@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ommon factors and scales them by volatility. Using data from December 1985 to December 2022, the authors found that both the industry-relative and residual enhan…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ommon factors and scales them by volatility. Using data from December 1985 to December 2022, the authors found that both the industry-relative and residual enhan…",
+      "value": 1985
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ommon factors and scales them by volatility. Using data from December 1985 to December 2022, the authors found that both the industry-relative and residual enhan…",
+      "value": 37.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…nce. They noted that while any stand-alone STR strategy involves high trading costs and may not be profitable, benefits may be achieved by combining STR…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "practical-applications-of-reversing-the-trend-of-short-term-reversal",
+  "key": "doi:10.3905/pa.2025.pa647",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In Reversing the Trend of Short-Term Reversal, from the April 2024 issue of The Journal of Portfolio Management, authors David Blitz, Bart van der Grient, and Iman Honarvar of Robeco find that although the short-term reversal (STR) premium has mostly disappeared in recent years, it can be revived with certain enhancements. An “industry-relative” strategy counters generic STR’s tendency to go against short-term industry momentum, while a “residual” strategy adjusts stock returns for their exposures to common factors and scales them by volatility. Using data from December 1985 to December 2022, the authors found that both the industry-relative and residual enhancements outperformed the generic strategy in terms of risk-adjusted performance. They noted that while any stand-alone STR strategy involves high trading costs and may not be profitable, benefits may be achieved by combining STR with other short-term factors.",
+    "abstract_license": null,
+    "authors": [
+      "David C. Blitz",
+      "Bart van der Grient",
+      "Iman Honarvar"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/pa.2025.pa647",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2025-02-05",
+    "source": "openalex",
+    "source_id": "W4407173804",
+    "title": "Practical Applications of Reversing the Trend of Short-Term Reversal",
+    "url": "https://doi.org/10.3905/pa.2025.pa647",
+    "venue": "Practical Applications",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "37 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Practical Applications"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 36.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

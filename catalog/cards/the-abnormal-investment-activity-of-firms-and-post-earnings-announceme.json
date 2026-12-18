@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…nder-investment on the magnitude of PEAD. Using KSE-listed firms from 2003 to 2015, we find that the proxy for abnormal investment, measured by using Mc…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…nder-investment on the magnitude of PEAD. Using KSE-listed firms from 2003 to 2015, we find that the proxy for abnormal investment, measured by using Mc…",
+      "value": 2003
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…nder-investment on the magnitude of PEAD. Using KSE-listed firms from 2003 to 2015, we find that the proxy for abnormal investment, measured by using Mc…",
+      "value": 12.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-abnormal-investment-activity-of-firms-and-post-earnings-announceme",
+  "key": "doi:10.31203/aepa.2018.15.2.003",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We examine the relationship between the abnormal investment of firms and post-earnings announcement drift(hereafter, PEAD). Considering that firms’ abnormal investment activity would reflect manager’s inefficient decision making, we suggest that it relates to information uncertainty for firm valuation. Thus, we investigate whether PEAD phenomenon, which is explained by investor’s under-reaction to accounting earnings information, is systematically related to the abnormal investment of firms. Further, given by previous studies that market’s reaction to over-investment and under-investment differs each other, we test the difference in effects of over-investment and under-investment on the magnitude of PEAD. Using KSE-listed firms from 2003 to 2015, we find that the proxy for abnormal investment, measured by using McNichols and Stubben(2008) model is positively related to the magnitude of PEAD on unexpected earnings. Notably, the PEAD occurs only when managers engage abnormal investment activity and also this result is statistically significant for firms with under-investment, not for firms with over-investment. This means that stock prices response is more inefficient for earnings information of firms with under-investment than over-investment, implying that investors do not cope efficiently with information uncertainty due to manager’s under-investment activity. Additionally, provided by previous studies that managers’ abnormal investment activity and earnings management is mostly simultaneous, we test our hypothesis using sub-samples splited into upward- and downward earnings management. The results show that the positive relation between under-investment and PEAD exists for firms with upward earnings management. Our study discriminates from previous literature on PEAD in that we present the empirical evidence on the firms’ internal factor such as manager’s inefficient investment decision making brings about information uncertainty and consequently has a influence on PEAD. Moreover, this study contributes to the literature on the consequences of firms’ abnormal investment, showing that managers’ under-investment is likely to cause the information uncertainty and lead investors to mispricing.",
+    "abstract_license": null,
+    "authors": [
+      "Shin Heejeong",
+      "최수영"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.31203/aepa.2018.15.2.003",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.31203/aepa.2018.15.2.003",
+    "published": "2018-06-30",
+    "source": "openalex",
+    "source_id": "W2941560888",
+    "title": "The Abnormal Investment Activity of Firms and Post-Earnings Announcement Drift",
+    "url": "https://doi.org/10.31203/aepa.2018.15.2.003",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": null
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "12 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.72
+  },
+  "verification": null
+}

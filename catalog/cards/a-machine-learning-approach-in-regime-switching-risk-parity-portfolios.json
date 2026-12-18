@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…e probability of an upcoming recession or a stock market contraction. Out-of-sample tests show the reliability of these predictions, especially for reces…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ions, especially for recessions in the United States, over the period 1973 to 2020. The probability estimates are linked to a dynamic investment overlay…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ions, especially for recessions in the United States, over the period 1973 to 2020. The probability estimates are linked to a dynamic investment overlay…",
+      "value": 1973
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ions, especially for recessions in the United States, over the period 1973 to 2020. The probability estimates are linked to a dynamic investment overlay…",
+      "value": 47.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-machine-learning-approach-in-regime-switching-risk-parity-portfolios",
+  "key": "doi:10.3905/jfds.2021.1.057",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The authors present a machine learning approach to regime-based asset allocation. The framework consists of two primary components: (1) regime modeling and prediction and (2) identifying a regime-based strategy to enhance the performance of a risk parity portfolio. For the former, they apply supervised learning algorithms, including the random forest, based on a large macroeconomic database to estimate the probability of an upcoming recession or a stock market contraction. Out-of-sample tests show the reliability of these predictions, especially for recessions in the United States, over the period 1973 to 2020. The probability estimates are linked to a dynamic investment overlay strategy. The combined approach improves risk-adjusted returns by a substantial amount over nominal risk parity in two-asset and multi-asset test cases, even during rising interest rates in the late 1970s. TOPICS: Big data/machine learning, portfolio construction, performance measurement Key Findings ▪ We examine a regime prediction problem with supervised learning approaches and implement regime-switching risk parity portfolios. ▪ All recession periods after 1973 are captured by the random forest model, and stock market regime predictions lead to better portfolio performance. ▪ Regime-switching models enhance risk parity portfolios, even during a rising interest rate period. Regime-based overlay strategies provide higher risk-adjusted returns in risk parity strategies.",
+    "abstract_license": null,
+    "authors": [
+      "A. Sinem Uysal",
+      "John M. Mulvey"
+    ],
+    "categories": [],
+    "cited_by": 23,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jfds.2021.1.057",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2021-03-17",
+    "source": "openalex",
+    "source_id": "W3138684423",
+    "title": "A Machine Learning Approach in Regime-Switching Risk Parity Portfolios",
+    "url": "https://doi.org/10.3905/jfds.2021.1.057",
+    "venue": "The Journal of Financial Data Science",
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "47 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Financial Data Science"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 34.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

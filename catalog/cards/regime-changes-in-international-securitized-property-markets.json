@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…in international securitized property market returns over the period 1987-2003. The findings indicate that securitized property markets have strong…",
+      "value": 2003
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…in international securitized property market returns over the period 1987-2003. The findings indicate that securitized property markets have strong…",
+      "value": 1987
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…in international securitized property market returns over the period 1987-2003. The findings indicate that securitized property markets have strong…",
+      "value": 16.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "regime-changes-in-international-securitized-property-markets",
+  "key": "doi:10.1080/10835547.2005.12089717",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Executive Summary. This study investigates the existence and nature of return and volatility shifts in international securitized property market returns over the period 1987-2003. The findings indicate that securitized property markets have strong switching behavior in volatility. They are either in a low return-high volatility state or in a high return-low volatility state. In addition, the two regimes are persistent with differences observed in the expected duration and frequency of shifts between the states among markets. The findings have important implications for optimal asset allocation and portfolio performance in international real estate markets.",
+    "abstract_license": null,
+    "authors": [
+      "Kim Hiang Liow",
+      "Haihong Zhu",
+      "David Kim Hin Ho",
+      "Kwame Addae‐Dapaah"
+    ],
+    "categories": [],
+    "cited_by": 16,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/10835547.2005.12089717",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2005-01-01",
+    "source": "openalex",
+    "source_id": "W2345373154",
+    "title": "Regime Changes in International Securitized Property Markets",
+    "url": "https://doi.org/10.1080/10835547.2005.12089717",
+    "venue": "Journal of Real Estate Portfolio Management",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1",
+      "poland-20",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "16 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Real Estate Portfolio Management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

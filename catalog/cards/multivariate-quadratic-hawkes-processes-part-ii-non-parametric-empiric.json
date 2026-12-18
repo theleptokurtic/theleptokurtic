@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "E-mini S&P 500 futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "multivariate-quadratic-hawkes-processes-part-ii-non-parametric-empiric",
+  "key": "arxiv:2509.21244",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This is the second part of our work on Multivariate Quadratic Hawkes (MQHawkes) Processes, devoted to the calibration of the model defined and studied analytically in Aubrun, C., Benzaquen, M., & Bouchaud, J. P., Quantitative Finance, 23(5), 741-758 (2023). We propose a non-parametric calibration method based on the general method of moments applied to a coarse-grained version of the MQHawkes model. This allows us to bypass challenges inherent to tick by tick data. Our main methodological innovation is a multi-step calibration procedure, first focusing on ''self'' feedback kernels, and then progressively including cross-effects. Indeed, while cross-effects are significant and interpretable, they are usually one order of magnitude smaller than self-effects, and must therefore be disentangled from noise with care. For numerical stability, we also restrict to pair interactions and only calibrate bi-variate QHawkes, neglecting higher-order interactions. Our main findings are: (a) While cross-Hawkes feedback effects have been empirically studied previously, cross-Zumbach effects are clearly identified here for the first time. The effect of recent trends of the E-Mini futures contract onto the volatility of other futures contracts is especially strong; (b) We have identified a new type of feedback that couples past realized covariance between two assets and future volatility of these two assets, with the pair E-Mini vs TBOND as a case in point; (c) A cross-leverage effect, whereby the sign of the return of one asset impacts the volatility of another asset, is also clearly identified. The cross-leverage effect between the E-Mini and the residual volatility of single stocks is notable, and surprisingly universal across the universe of stocks that we considered.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Cecilia Aubrun",
+      "Michael Benzaquen",
+      "Jean-Philippe Bouchaud"
+    ],
+    "categories": [
+      "q-fin.TR",
+      "q-fin.GN"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2509.21244v1",
+    "published": "2025-09-25",
+    "source": "arxiv",
+    "source_id": "2509.21244v1",
+    "title": "Multivariate Quadratic Hawkes Processes -- Part II: Non-Parametric Empirical Calibration",
+    "url": "https://arxiv.org/abs/2509.21244v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

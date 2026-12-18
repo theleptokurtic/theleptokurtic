@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-methodological-framework-for-futures-studies-integrating-normative-b",
+  "key": "doi:10.1186/s42162-020-00133-5",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Originally proposed as an alternative to traditional energy planning methodology in the 1970s, backcasting is increasingly applied in futures studies related to sustainability, as it is viewed as a natural step in operationalizing sustainable development. This futures study is concerned with data-driven smart sustainable urbanism as an instance of sustainable urban development—a strategic approach to achieving the long-term goals of urban sustainability. This is at the core of backcasting, which typically defines criteria for a desirable (sustainable) future and builds a set of feasible and logical pathways between the state of the future and the present. This paper reviews, discusses, and justifies the methodological framework applied in the futures study. This aims to analyze, investigate, and develop a novel model for data-driven smart sustainable cities of the future as a form of transformative change towards sustainability. This paper corroborates that the backcasting approach—as applied in the futures study—is well-suited for long-term urban problems and sustainability solutions due to its normative, goal-oriented, and problem-solving character. It also suggests that case study research is the most effective way to underpin and increase the feasibility of future visions. Indeed, the case study approach as a research strategy facilitates the investigation and understanding of the underlying principles in the real-world phenomena involved in the construction of the future vision in the backcasting study. The novelty of this work lies in the integration of a set of principles underlying several normative backcasting approaches with descriptive case study design to devise a framework for strategic urban planning whose core objective is clarifying which city model is desired and working towards that goal. Visionary images of a long-term future based on normative backcasting can spur innovative thinking about and accelerate the movement towards sustainability. The proposed framework serves to help researchers in analyzing, investigating, and developing future models of sustainable urbanism, smart urbanism, and smart sustainable urbanism, as well as to support policymakers and facilitate and guide their actions with respect to transformative changes towards sustainability based on empirical research.",
+    "abstract_license": null,
+    "authors": [
+      "Simon Elias Bibri"
+    ],
+    "categories": [],
+    "cited_by": 74,
+    "comment": null,
+    "doi": "https://doi.org/10.1186/s42162-020-00133-5",
+    "journal_ref": null,
+    "pdf_url": "https://energyinformatics.springeropen.com/track/pdf/10.1186/s42162-020-00133-5",
+    "published": "2020-12-01",
+    "source": "openalex",
+    "source_id": "W3109068030",
+    "title": "A methodological framework for futures studies: integrating normative backcasting approaches and descriptive case study design for strategic data-driven smart sustainable city planning",
+    "url": "https://doi.org/10.1186/s42162-020-00133-5",
+    "venue": "Energy Informatics",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Energy Informatics"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

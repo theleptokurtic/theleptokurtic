@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…trend of the stock market than time series momentum computed as past 12-month excess return, 2) mean-risk strategies generally provide better retur…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "portfolio-rebalancing-based-on-time-series-momentum-and-downside-risk",
+  "key": "doi:10.1093/imaman/dpab037",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "To examine the familiar tradeoff between risk and return in financial investments, we use a rolling two-stage stochastic program to compare mean-risk optimization models with time series momentum strategies. In a backtest of allocating investment between a market index and a risk-free asset, we generate scenarios of future return according to a momentum-based stochastic process model. A new hybrid approach, time series momentum strategy controlling downside risk (TSMDR), frequently dominates traditional approaches by generating trading signals according to a modified momentum measure while setting the risky asset position to control the conditional value-at-risk (CVaR) of return. For insight into the outperformance of TSMDR, we decompose each strategy into two aspects, the trading signal and the asset allocation model that determines the risky asset position. We find that 1) weighted moving average can better capture the trend of the stock market than time series momentum computed as past 12-month excess return, 2) mean-risk strategies generally provide better returns whereas risk parity strategies have less investment risk and 3) controlling CVaR limits the investment risk better than controlling variance does.",
+    "abstract_license": null,
+    "authors": [
+      "Xiaoshi Guo",
+      "Sarah M. Ryan"
+    ],
+    "categories": [],
+    "cited_by": 7,
+    "comment": null,
+    "doi": "https://doi.org/10.1093/imaman/dpab037",
+    "journal_ref": null,
+    "pdf_url": "https://academic.oup.com/imaman/article-pdf/34/2/355/49463630/dpab037.pdf",
+    "published": "2021-11-13",
+    "source": "openalex",
+    "source_id": "W3216519749",
+    "title": "Portfolio rebalancing based on time series momentum and downside risk",
+    "url": "https://doi.org/10.1093/imaman/dpab037",
+    "venue": "IMA Journal of Management Mathematics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: IMA Journal of Management Mathematics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.75
+  },
+  "verification": null
+}

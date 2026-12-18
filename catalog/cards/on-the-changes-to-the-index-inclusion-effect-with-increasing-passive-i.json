@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…the index inclusion effect for additions to the S&P 500 index between 1981 and 2015. The analysis finds that between 1990 and 2015 the average excess ret…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…the index inclusion effect for additions to the S&P 500 index between 1981 and 2015. The analysis finds that between 1990 and 2015 the average excess ret…",
+      "value": 1981
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…the index inclusion effect for additions to the S&P 500 index between 1981 and 2015. The analysis finds that between 1990 and 2015 the average excess ret…",
+      "value": 34.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "on-the-changes-to-the-index-inclusion-effect-with-increasing-passive-i",
+  "key": "title:on the changes to the index inclusion effect with increasing passive investment management",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper provides an empirical analysis of the index inclusion effect for additions to the S&P 500 index between 1981 and 2015. The analysis finds that between 1990 and 2015 the average excess return for additions from the announcement to effective day was 5.64%. The analysis goes further by exploring the average excess returns due to inclusion in each year. The paper then seeks to determine whether the magnitude of the index inclusion effect is affected by the growth in the passive management industry by regressing a number of different measures of passive holdings against the intra-year inclusion effect averages. Based on past theories, more passively linked funds should create a larger shift in the demand curves for the stocks around inclusion, but the results do not yield such conclusions. The index inclusion effect appears to have peaked in the late 1990s while the passive management industry has continued to grow.",
+    "abstract_license": null,
+    "authors": [
+      "Cameron Scari"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://repository.upenn.edu/joseph_wharton_scholars/5",
+    "published": "2016-01-01",
+    "source": "openalex",
+    "source_id": "W2520577151",
+    "title": "On the Changes to the Index Inclusion Effect with Increasing Passive Investment Management",
+    "url": "https://repository.upenn.edu/cgi/viewcontent.cgi?article=1020&context=joseph_wharton_scholars",
+    "venue": "ScholarlyCommons (University of Pennsylvania)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "34 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

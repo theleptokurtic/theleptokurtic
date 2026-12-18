@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ETFs focused on AI-related companies over the period from 1 February 2019 to 29 December 2023, this paper investigates their investment style characteristics throu…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ETFs focused on AI-related companies over the period from 1 February 2019 to 29 December 2023, this paper investigates their investment style characteristics throu…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ETFs focused on AI-related companies over the period from 1 February 2019 to 29 December 2023, this paper investigates their investment style characteristics throu…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-investment-styles-and-performance-of-ai-related-etfs-analyzing-the",
+  "key": "doi:10.3390/fintech4020020",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper studies the performance of ETFs that invest in companies involved in artificial intelligence (AI) technologies, such as firms focused on AI research, development, and applications. Using daily data from 15 American ETFs focused on AI-related companies over the period from 1 February 2019 to 29 December 2023, this paper investigates their investment style characteristics through a returns-based style analysis (RBSA). This study offers detailed insights into the degree of active versus passive management and highlights strategic patterns that may guide investment decisions in AI-themed financial products. We highlight that asset selection drives fund performances more than active management strategies, offering practical insights for investors and policymakers.",
+    "abstract_license": null,
+    "authors": [
+      "Nikoletta Poutachidou",
+      "Alexandros Koulis"
+    ],
+    "categories": [],
+    "cited_by": 10,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/fintech4020020",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2674-1032/4/2/20/pdf?version=1748513039",
+    "published": "2025-05-29",
+    "source": "openalex",
+    "source_id": "W4410863606",
+    "title": "The Investment Styles and Performance of AI-Related ETFs: Analyzing the Impact of Active Management",
+    "url": "https://doi.org/10.3390/fintech4020020",
+    "venue": "FinTech",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj"
+    ],
+    "venue_type": "book series"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs; region us; relevance 0.69"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

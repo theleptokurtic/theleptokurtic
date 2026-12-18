@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…f implementing the PEAD trading strategy are significantly reduced by transaction costs, we demonstrate that profits continue to remain statistically and eco…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "market-efficiency-and-the-post-earnings-announcement-drift",
+  "key": "doi:10.1111/j.1911-3846.2011.01078.x",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We examine whether the post-earnings announcement drift (PEAD) varies cross-sectionally with short-horizon return predictability from order flows, which characterizes the information environment and reflects the extent to which information is efficiently impounded in prices. We first demonstrate that this proxy for market efficiency (developed by Chordia, Roll, and Subrahmanyam 2008) captures the degree of market frictions that limit arbitrage activities. We then present evidence that the inverse of short-horizon return predictability is negatively associated with the PEAD and remains statistically and economically significant after controlling for a wide range of explanatory variables used in prior research. Finally, although we find that profits of implementing the PEAD trading strategy are significantly reduced by transaction costs, we demonstrate that profits continue to remain statistically and economically significant for the less efficient firms that face otherwise higher barriers to arbitrage. Our results indicate that short-horizon return predictability from order flows better explains stock returns after earnings announcements.",
+    "abstract_license": null,
+    "authors": [
+      "Dennis Y. Chung",
+      "Karel Hrazdil"
+    ],
+    "categories": [],
+    "cited_by": 68,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/j.1911-3846.2011.01078.x",
+    "journal_ref": null,
+    "pdf_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1262423",
+    "published": "2011-04-01",
+    "source": "openalex",
+    "source_id": "W2171329278",
+    "title": "Market Efficiency and the Post-Earnings Announcement Drift*",
+    "url": "https://doi.org/10.1111/j.1911-3846.2011.01078.x",
+    "venue": "Contemporary Accounting Research",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Contemporary Accounting Research"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

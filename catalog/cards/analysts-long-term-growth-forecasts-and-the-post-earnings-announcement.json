@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…AD). Design/methodology/approach Using a sample of firm-quarters from 1995 to 2013, the author conducts various regression analyses. Findings The author…",
+      "value": 2013
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…AD). Design/methodology/approach Using a sample of firm-quarters from 1995 to 2013, the author conducts various regression analyses. Findings The author…",
+      "value": 1995
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…AD). Design/methodology/approach Using a sample of firm-quarters from 1995 to 2013, the author conducts various regression analyses. Findings The author…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "analysts-long-term-growth-forecasts-and-the-post-earnings-announcement",
+  "key": "doi:10.1108/cafr-05-2022-0059",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose This study examines the relation between the presence of analysts’ long-term growth (LTG) forecasts and the post-earnings-announcement drift (PEAD). Design/methodology/approach Using a sample of firm-quarters from 1995 to 2013, the author conducts various regression analyses. Findings The author finds that the magnitude of PEAD is significantly smaller for firms with LTG forecasts. The relationship holds after controlling for a wide range of explanatory variables for PEAD returns or for the presence of LTG forecasts. The author further investigates three nonexclusive hypotheses to explain this relationship. First, LTG forecasts may convey incremental value-relevant information that facilitates investors’ processing of short-term earnings information. Second, the presence of LTG forecasts may indicate superiority in analysts’ short-term forecast ability and identify firms with more efficient short-term forecasts. Third, the presence of LTG forecasts may be associated with cross-sectional differences in the persistence of earnings surprises. The author finds that none of these fully accounts for the negative relationship between the presence of LTG forecasts and PEAD returns. Instead, the relationship may be a result of the presence of LTG forecasts capturing some unobservable firm characteristics beyond those identified in prior studies. Originality/value This study contributes to the PEAD literature by identifying a novel analyst-based predictor of the cross-sectional variation in PEAD returns.",
+    "abstract_license": null,
+    "authors": [
+      "Shuoyuan He"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/cafr-05-2022-0059",
+    "journal_ref": null,
+    "pdf_url": "https://www.emerald.com/insight/content/doi/10.1108/CAFR-05-2022-0059/full/pdf?title=analysts-long-term-growth-forecasts-and-the-post-earnings-announcement-drift",
+    "published": "2022-09-16",
+    "source": "openalex",
+    "source_id": "W2586399274",
+    "title": "Analysts’ long-term growth forecasts and the post-earnings-announcement drift",
+    "url": "https://doi.org/10.1108/cafr-05-2022-0059",
+    "venue": "China Accounting and Finance Review",
+    "venue_lists": [
+      "abdc-a",
+      "cwts-core",
+      "doaj"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "China Accounting and Finance Review (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 23.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

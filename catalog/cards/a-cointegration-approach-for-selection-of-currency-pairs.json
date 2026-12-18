@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…/INR, USD/JPY, and USD/NZD during the period starting from October 1, 2010 – October 20, 2020. The research was organized into three parts to determine the possibl…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…/INR, USD/JPY, and USD/NZD during the period starting from October 1, 2010 – October 20, 2020. The research was organized into three parts to determine the possibl…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…/INR, USD/JPY, and USD/NZD during the period starting from October 1, 2010 – October 20, 2020. The research was organized into three parts to determine the possibl…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-cointegration-approach-for-selection-of-currency-pairs",
+  "key": "doi:10.17010/ijf/2021/v15i12/160018",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Pairs trading is a statistical arbitrage strategy based on the construction of mean reversion in prices of securities. While these strategies tend to perform well in equities, their effectiveness and performance in the currency market is yet to be tested, which is generally inefficient and predictable. The purpose of this study was to select the pairs for pairs trading in the forex market of select currencies: EUR/USD, GBP/USD, USD/CAD, USD/INR, USD/JPY, and USD/NZD during the period starting from October 1, 2010 – October 20, 2020. The research was organized into three parts to determine the possible pairs of six currencies over different time periods. First, the closeness of potential pairs of six currencies was established using the distance approach for 10 years, 5 years, and 2 years. After that, the Engle – Granger two-step test for cointegration was applied to examine the validity of the top 10 closest pairs of currencies for pairs trading in the study. Based on the empirical results of the cointegration approach, we found very few good pairs in the forex market in our study. USD_INR/USD_NZD was found to be statistically significant at a 10% level of significance over the 10-year sample period, and the same pair of currencies was also found to be statistically significant over a 5-year sample period, but this pair was not found to be statistically significant in the 2-year sample period; whereas, USD_JPY/USD_NZD was found to be statistically significant in the 2 - year period at a 10% level of significance.",
+    "abstract_license": null,
+    "authors": [
+      "Farhat Akhtar",
+      "Munesh Kumar",
+      "N. S. Malik"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.17010/ijf/2021/v15i12/160018",
+    "journal_ref": null,
+    "pdf_url": "https://www.indianjournaloffinance.co.in/index.php/IJF/article/download/160018/114761",
+    "published": "2021-12-10",
+    "source": "openalex",
+    "source_id": "W4200027609",
+    "title": "A Cointegration Approach for Selection of Currency Pairs",
+    "url": "https://doi.org/10.17010/ijf/2021/v15i12/160018",
+    "venue": "Indian Journal of Finance",
+    "venue_lists": [
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Indian Journal of Finance"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fx"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

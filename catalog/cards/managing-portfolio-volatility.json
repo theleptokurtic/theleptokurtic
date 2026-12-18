@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "managing-portfolio-volatility",
+  "key": "doi:10.3905/jpm.2021.1.207",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The authors revisit asset allocation strategies that aim at actively managing the volatility of multi-asset-class portfolios in response to time-varying volatility forecasts. They use the historical data of 29 major market indexes covering global equities, bonds, currencies, and commodities and apply a common set of exponentially weighted volatility estimates to them. The authors find that active volatility management is beneficial for most of these asset classes and for mixed asset portfolios, leading to more consistent wealth accumulation over time. In cross-validations, they find that fast-moving volatility forecasts seem beneficial because they have better forecasting accuracy and produce economic gains in terms of risk accuracy and performance. The authors also find significant reduction of tail risks for most assets, except for bonds, where the reduction is minor. TOPICS:Portfolio construction, volatility measures, tail risks, performance measurement Key Findings ▪ We find that active volatility management is beneficial for many major asset classes and for mixed asset portfolios, leading to more consistent wealth accumulation over time. ▪ In cross-validations, we find that fast-moving volatility forecasts seem beneficial because they have better forecasting accuracy and produce economic gains in terms of risk accuracy and performance. ▪ We also find significant reduction of tail risks for most assets, except for bonds, where the reduction is minor.",
+    "abstract_license": null,
+    "authors": [
+      "Michael Z. Stamos",
+      "Thomas Zimmerer"
+    ],
+    "categories": [],
+    "cited_by": 10,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jpm.2021.1.207",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2021-01-17",
+    "source": "openalex",
+    "source_id": "W3123813285",
+    "title": "Managing Portfolio Volatility",
+    "url": "https://doi.org/10.3905/jpm.2021.1.207",
+    "venue": "The Journal of Portfolio Management",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Portfolio Management (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fx",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

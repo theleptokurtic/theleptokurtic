@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "managing-the-volatility-risk-of-investment-portfolios-with-minimum-vol",
+  "key": "doi:10.3905/jii.2015.5.4.017",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A newcategory of exchange-traded funds, low-volatility ETFs, aim to use a combination of techniques to reduce risk in a portfolio while at the same time delivering levels of return comparable to the market. Launched in 2011, they have been touted as cleverly managed volatility strategies. This study thoroughly explores their effectiveness and ponders whether they should be construed as long-term managed volatility strategies or as period-specific solutions most effective only during periods of pronounced market turmoil. Examination of them over longer time periods shows that, overall, the long-term efficacy of low-volatility investing doesn’t stand up well to empirical evidence. While a few have managed volatility with various degrees of success, the same cannot be said of the returns delivered, as only two funds have been able to deliver returns that reflect those of the market. Estimating that this mixed performance relates to the fact that the market has yet to give them the opportunity to show their true value during periods of significant volatility, these investment strategies were also tested for 2008, the type of year for which they are seemingly best suited, in that case with strikingly favorable results. TOPICS:Exchange-traded funds and applications, analysis of individual factors/risk premia, volatility measures",
+    "abstract_license": null,
+    "authors": [
+      "Aboubaker Seddik Meziani"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jii.2015.5.4.017",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2014-11-14",
+    "source": "openalex",
+    "source_id": "W2083452119",
+    "title": "Managing the Volatility Risk of Investment Portfolios with Minimum-Volatility ETFs: A Long-Term Approach or a Period-Specific Investment Strategy?",
+    "url": "https://doi.org/10.3905/jii.2015.5.4.017",
+    "venue": "The Journal of Index Investing",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-20"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Index Investing"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.63
+  },
+  "verification": null
+}

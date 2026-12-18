@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "deep-learning-driven-regime-switching-models-for-capturing-structural",
+  "key": "doi:10.55670/fpll.futech.5.2.25",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The mechanism of switching and the identification of structural breakpoints in financial markets across different macro environments have long been core challenges in asset pricing and risk management. Traditional parametric models suffer from insufficient flexibility to capture nonlinear dynamic processes. This study proposes a regime-switching model driven by deep learning. By integrating a bidirectional long short-term memory network with the probabilistic inference framework of the Markov transformation process, a unified optimization framework for structural break identification, market regime classification, and volatility clustering modeling is constructed, in which the attention mechanism dynamically focuses on key historical information to enable mechanism identification. A multi-layer perceptron generates state-dependent GARCH parameters to adaptively capture the characteristics of heterogeneous fluctuations, and adaptive threshold monitoring based on KL divergence enables quantitative identification of structural breaks. Experiments show that the model achieves significant performance advantages over traditional methods in structural break detection, mechanism transition identification, and volatility prediction. The cross-market generalization ability and robustness analysis verify the model's applicability across different asset classes and time horizons. The posterior probability distribution of the model's state output can support asset allocation decisions, and the breakpoint identification mechanism provides quantitative early-warning indicators for regulators. It has important practical value in scenarios such as portfolio management, market timing strategies, and systemic risk prevention.",
+    "abstract_license": null,
+    "authors": [
+      "Junyu Wang"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.55670/fpll.futech.5.2.25",
+    "journal_ref": null,
+    "pdf_url": "https://fupubco.com/futech/article/download/815/321/2265",
+    "published": "2026-05-15",
+    "source": "openalex",
+    "source_id": "W7153310016",
+    "title": "Deep learning-driven regime switching models for capturing structural breaks and volatility clustering in financial time series",
+    "url": "https://doi.org/10.55670/fpll.futech.5.2.25",
+    "venue": "Future Technology",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Future Technology"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…folio, the equal-weight portfolio, and the S&P 500. Code available on https://github.com/fy-yuan/diffusion_dynamic_mv",
+      "value": "https://github.com/fy-yuan/diffusion_dynamic_mv"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "dynamic-data-generation-and-dynamic-portfolio-selection-an-application",
+  "key": "arxiv:2507.09916",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We study dynamic data generation and its application to model-free dynamic portfolio selection. Existing score-based diffusion models are typically designed to learn a static data distribution, whereas dynamic decision problems require generated trajectories that preserve the sequential information structure of the underlying process and support conditional sampling. To address this gap, we develop an adaptive score-based diffusion framework for dynamic data. Given samples from an unknown data-generating model $\\mathbb P$, the framework learns a generative model $\\mathbb Q$ through conditional score matching and generates trajectories sequentially by updating the conditioning information over time. We establish quantitative error bounds between $\\mathbb P$ and $\\mathbb Q$ under the adapted Wasserstein metric $\\mathcal A\\mathcal W_2$, which is tailored to nonanticipative dynamic problems, and show that the same adaptive sampling scheme provides conditional path generators. We then apply this dynamic data generation framework to dynamic mean-variance portfolio selection with limited historical price data. We prove stability of the dynamic mean-variance problem with respect to $\\mathcal A\\mathcal W_2$, thereby translating the generative approximation error into performance control for portfolio policies. Building on these results, we implement a policy-gradient algorithm in the learned generative environment, where adaptively sampled paths serve as training scenarios. A synthetic ARMA experiment shows that the proposed adaptive sampling scheme generates distributions close to the true data-generating process. On real market data, the proposed approach outperforms several benchmarks, including the Markowitz portfolio, the equal-weight portfolio, and the S&P 500.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Ahmad Aghapour",
+      "Erhan Bayraktar",
+      "Fengyi Yuan"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "stat.ML"
+    ],
+    "cited_by": null,
+    "comment": "Code available on https://github.com/fy-yuan/diffusion_dynamic_mv",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2507.09916v4",
+    "published": "2025-07-14",
+    "source": "arxiv",
+    "source_id": "2507.09916v4",
+    "title": "Dynamic data generation and dynamic portfolio selection: an application of a score-based diffusion model",
+    "url": "https://arxiv.org/abs/2507.09916v4",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 8.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "mostly pure_theory; empirical part may be small"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

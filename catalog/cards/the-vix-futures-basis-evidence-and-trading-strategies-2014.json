@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "carry_term_structure",
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500",
+      "VIX futures",
+      "Commodity futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…strategies are highly profitable and robust to transaction costs and out of sample hedge ratio forecasts. Overall, the analysis supports the view that t…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…t have significant forecast power for the change in the spot VIX from 2006 through 2011 but does have forecast power for VIX futures price changes. The study…",
+      "value": 2011
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…t have significant forecast power for the change in the spot VIX from 2006 through 2011 but does have forecast power for VIX futures price changes. The study…",
+      "value": 2006
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…t have significant forecast power for the change in the spot VIX from 2006 through 2011 but does have forecast power for VIX futures price changes. The study…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ate that these trading strategies are highly profitable and robust to transaction costs and out of sample hedge ratio forecasts. Overall, the analysis suppor…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-vix-futures-basis-evidence-and-trading-strategies-2014",
+  "key": "doi:10.3905/jod.2014.2014.1.034",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study demonstrates that the VIX futures basis does not have significant forecast power for the change in the spot VIX from 2006 through 2011 but does have forecast power for VIX futures price changes. The study then demonstrates the profitability of shorting VIX futures contracts when the basis is in contango and buying VIX futures contracts when the basis is in backwardation with the market exposure of these positions hedged with mini-S&P 500 futures positions. The results indicate that these trading strategies are highly profitable and robust to transaction costs and out of sample hedge ratio forecasts. Overall, the analysis supports the view that the VIX futures basis does not accurately reflect the mean-reverting properties of the VIX spot index but rather reflects a risk premium that can be harvested.contango and backwardation reflect risk-neutral expected VIX increases and decreases, respectively, and the steepness of the curve in either case reflects the speed of mean-reversion. The recent empirical evidence on the forecast power of models calibrated to the VIX futures curve indicates satisfactory out of sample forecast power for the one-day ahead VIX futures curve. Research that examines the forecast power of the VIX futures basis for future VIX prices in a regression framework, such as Mixon ( 2007) and Nossman and Wilhelmsson (2009), indicates insignificant forecast power unless the basis is adjusted for a time-varying volatility risk premium. This risk premium owes to the usefulness of long VIX futures positions as hedges for equity positions, which causes the basis to be more upward sloped than rational expectations would dictate. This study examines trading opportunities presented by the VIX futures curve's lack of forecast power for the subsequent VIX change. The study first assesses the forecast power of the VIX futures basis from 2006 through 2011 and finds consistent with previous studies that the basis does not have predictive power for VIX changes. This lack of forecast power suggests that the VIX futures basis forecasts VIX futures returns, which is confirmed.4 This finding is similar to those of Erb and Harvey (2006) and Gorton and Rouwenhorst (2006), who demonstrate more generally that the basis has profound effects on commodity futures index returns. These authors show that when futures markets are in backwardation, investors benefit from buying futures contracts at discounts to spot prices given that backwardated markets are not associated with commodity spot prices falling.5 Likewise, an implication of this finding is that when the curve is",
+    "abstract_license": null,
+    "authors": [
+      "David Peter Simon",
+      "Jim Campasano"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jod.2014.2014.1.034",
+    "journal_ref": null,
+    "pdf_url": "https://www.pm-research.com/samplePMR",
+    "published": "2014-02-13",
+    "source": "openalex",
+    "source_id": "W4206286131",
+    "title": "The VIX Futures Basis:Evidence and Trading Strategies",
+    "url": "https://doi.org/10.3905/jod.2014.2014.1.034",
+    "venue": "The Journal of Derivatives",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Derivatives (ABDC A)"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 35.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

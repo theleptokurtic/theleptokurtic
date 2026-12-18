@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…equities. We find that an implementation of the strategy using highly liquid sector-specific ETFs would have earned 6.6% more than the S&P 500 per…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…earned 6.6% more than the S&P 500 per year during the period December 1998 to December 2020, while experiencing much lower volatility. The performance of the str…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…earned 6.6% more than the S&P 500 per year during the period December 1998 to December 2020, while experiencing much lower volatility. The performance of the str…",
+      "value": 1998
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…earned 6.6% more than the S&P 500 per year during the period December 1998 to December 2020, while experiencing much lower volatility. The performance of the str…",
+      "value": 22.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "sector-rotation-in-times-of-crises",
+  "key": "doi:10.3905/jpm.2022.1.379",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We study a sector rotation strategy that switches among equity sectors and from equities to T-bills based on signals of a high-volatility regime in equities. We find that an implementation of the strategy using highly liquid sector-specific ETFs would have earned 6.6% more than the S&P 500 per year during the period December 1998 to December 2020, while experiencing much lower volatility. The performance of the strategy is especially strong during crisis periods such as the 1998–2002 crash and recession, the 2008–2009 Great Recession, and the COVID-19 recession, with much higher and smoother returns than the S&P 500.",
+    "abstract_license": null,
+    "authors": [
+      "Pratiksha Sharma",
+      "Dhruvi Nishar",
+      "Vedant Kabra",
+      "Peyasha Sehgal",
+      "Debashis Guha",
+      "Larry Pohlman"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jpm.2022.1.379",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2022-06-11",
+    "source": "openalex",
+    "source_id": "W4293083826",
+    "title": "Sector Rotation in Times of Crises",
+    "url": "https://doi.org/10.3905/jpm.2022.1.379",
+    "venue": "The Journal of Portfolio Management",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "22 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Portfolio Management (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 34.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.51"
+    ],
+    "region": "us",
+    "relevance": 0.51
+  },
+  "verification": null
+}

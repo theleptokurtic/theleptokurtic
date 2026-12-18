@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…acks the temporal variations in topical prevalence that occurred from 1969 to 2022, shedding light on the changing popularity of each topic. The bibliom…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…acks the temporal variations in topical prevalence that occurred from 1969 to 2022, shedding light on the changing popularity of each topic. The bibliom…",
+      "value": 1969
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…acks the temporal variations in topical prevalence that occurred from 1969 to 2022, shedding light on the changing popularity of each topic. The bibliom…",
+      "value": 53.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "from-moon-landing-to-metaverse-tracing-the-evolution-of-technological",
+  "key": "doi:10.1016/j.techfore.2023.122381",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Technological Forecasting and Social Change (TFSC) is one of the most prominent journals to focus on the methodologies and practices of technological forecasting and futures studies. This study aims to analyse the topical structure of TFSC and track the most cited articles published in the journal using a combination of a structural topic model (STM) and bibliometric analysis. The STM reveals 18 prominent topics in TFSC, and the topical quality of the STM results is verified based on semantic coherence and topic exclusivity scores as well as an assessment of the correlations among topics. The STM also tracks the temporal variations in topical prevalence that occurred from 1969 to 2022, shedding light on the changing popularity of each topic. The bibliometric analysis presents a decade-by-decade perspective on the most cited articles and the geographical dispersion of authors affiliated with TFSC, thereby providing a truly global perspective on the journal's publishing activity.",
+    "abstract_license": null,
+    "authors": [
+      "Sascha Kraus",
+      "Satish Kumar",
+      "Weng Marc Lim",
+      "Jaspreet Kaur",
+      "Anuj Sharma",
+      "Francesco Schiavone"
+    ],
+    "categories": [],
+    "cited_by": 149,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.techfore.2023.122381",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1016/j.techfore.2023.122381",
+    "published": "2023-02-08",
+    "source": "openalex",
+    "source_id": "W4319457554",
+    "title": "From moon landing to metaverse: Tracing the evolution of Technological Forecasting and Social Change",
+    "url": "https://doi.org/10.1016/j.techfore.2023.122381",
+    "venue": "Technological Forecasting and Social Change",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-2",
+      "jufo-3",
+      "ki-jl-2",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "53 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Technological Forecasting and Social Change (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 29.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

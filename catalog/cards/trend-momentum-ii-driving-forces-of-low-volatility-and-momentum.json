@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "volatility",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "trend-momentum-ii-driving-forces-of-low-volatility-and-momentum",
+  "key": "doi:10.5430/ijfr.v12n3p300",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In discussions and critiques on the validity of the Efficient Market Hypothesis, there are two important research focuses: statistical analyses showing that the basic assumption of statistical independence in price series is violated and empirical findings that show that significant market anomalies exist. In this paper, we combine both viewpoints by analyzing two important mathematical factor anomalies: low volatility and momentum. By applying an explicit trend model, we show that both anomalies require trending. Additionally, we show that the trend model exhibits lognormal trend characteristics. Furthermore, the model allows us to describe how low volatility uses implicitly asymmetric trend characteristics while momentum directly exploits trends. Using Mandelbrot’s model of fractional Brownian Motions, we can finally link statistical analyses (measuring the Hurst exponent and persistence in returns) to the empirically observed momentum factor. Experimentally, the Hurst exponent in itself allows for a momentum strategy, and can be utilized to significantly improve low volatility strategies. In contrast to Mandelbrot’s approach, we offer a non-stationary view that allows us to describe both investment strategies using the trend model.",
+    "abstract_license": null,
+    "authors": [
+      "Wilhelm Berghorn",
+      "Martin T. Schulz",
+      "Markus Vogl",
+      "Sascha Otto"
+    ],
+    "categories": [],
+    "cited_by": 7,
+    "comment": null,
+    "doi": "https://doi.org/10.5430/ijfr.v12n3p300",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciedu.ca/journal/index.php/ijfr/article/download/20073/12342",
+    "published": "2021-01-11",
+    "source": "openalex",
+    "source_id": "W3126819316",
+    "title": "Trend Momentum II: Driving Forces of Low Volatility and Momentum",
+    "url": "https://doi.org/10.5430/ijfr.v12n3p300",
+    "venue": "International Journal of Financial Research",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "poland-20"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Financial Research"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.66
+  },
+  "verification": null
+}

@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [
+      "Sector ETFs"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…their peer exchange-traded funds, SPDR sector ETFs, in the period of 2008 to 2017. Our results do not show considerable evidence that actively managed…",
+      "value": 2017
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…their peer exchange-traded funds, SPDR sector ETFs, in the period of 2008 to 2017. Our results do not show considerable evidence that actively managed…",
+      "value": 2008
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…their peer exchange-traded funds, SPDR sector ETFs, in the period of 2008 to 2017. Our results do not show considerable evidence that actively managed…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "active-vs-passive-the-case-of-sector-equity-funds",
+  "key": "doi:10.61190/fsr.v28i2.3422",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines performance of 95 actively managed U.S. sector equity mutual funds from 29 fund families relative to their peer exchange-traded funds, SPDR sector ETFs, in the period of 2008 to 2017. Our results do not show considerable evidence that actively managed sector mutual funds outperform their passive counterparties. None of the mutual fund portfolios produces a significant positive alpha through factor models or delivers a significant positive alpha against their peer ETFs. When focusing on the nine oldest actively managed Fidelity sector mutual funds, outperformance in the period of 1999–2010, which is reported in literature, appears to fade away during the period of 2011-2017. Alpha analyses of a larger sample of 60 sector mutual funds show similar performance deterioration in the same 19-year period. The results indicate that U.S. sector equity market has become more efficient in the past decade.",
+    "abstract_license": null,
+    "authors": [
+      "Yuhong Fan",
+      "Crystal Yan Lin"
+    ],
+    "categories": [],
+    "cited_by": 14,
+    "comment": null,
+    "doi": "https://doi.org/10.61190/fsr.v28i2.3422",
+    "journal_ref": null,
+    "pdf_url": "https://tme.journals.galib.uga.edu/fsr/article/download/3422/3045",
+    "published": "2020-06-30",
+    "source": "openalex",
+    "source_id": "W4388745615",
+    "title": "Active vs. passive, the case of sector equity funds",
+    "url": "https://doi.org/10.61190/fsr.v28i2.3422",
+    "venue": "Financial Services Review",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Financial Services Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.63"
+    ],
+    "region": "us",
+    "relevance": 0.63
+  },
+  "verification": null
+}

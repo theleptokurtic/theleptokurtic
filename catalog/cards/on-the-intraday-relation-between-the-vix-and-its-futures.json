@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ntraday dynamics of the VIX and VIX futures for the period January 2, 2008 to December 31, 2014. Considering first the results of a Vector Autoregression (VAR) using…",
+      "value": 2014
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ntraday dynamics of the VIX and VIX futures for the period January 2, 2008 to December 31, 2014. Considering first the results of a Vector Autoregression (VAR) using…",
+      "value": 2008
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ntraday dynamics of the VIX and VIX futures for the period January 2, 2008 to December 31, 2014. Considering first the results of a Vector Autoregression (VAR) using…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "on-the-intraday-relation-between-the-vix-and-its-futures",
+  "key": "doi:10.1002/fut.21762",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We study the intraday dynamics of the VIX and VIX futures for the period January 2, 2008 to December 31, 2014. Considering first the results of a Vector Autoregression (VAR) using daily data, we observe that there is some evidence of causality from VIX futures to the VIX. Estimating a VAR using our ultra‐high frequency data, we find strong evidence for bi‐directional Granger causality between the VIX and the VIX futures. Overall, this effect appears to be stronger from VIX futures to the VIX than the other way around. Impulse response functions and variance decompositions confirm the dominance of the VIX futures. Lastly, we show that the causality from the VIX futures to the VIX has been increasing over our sample period, whereas the reverse causality has been decreasing. We observe that the VIX futures have become increasingly more important in the pricing of volatility. We further document that the VIX futures dominate the VIX more on days with negative returns, and on days with high values of the VIX, suggesting that those are the days when investors use VIX futures to hedge their positions rather than trading in the S&P500 index options. © 2015 Wiley Periodicals, Inc. Jrl Fut Mark 36:870–886, 2016",
+    "abstract_license": null,
+    "authors": [
+      "Bart Frijns",
+      "Alireza Tourani‐Rad",
+      "Robert I. Webb"
+    ],
+    "categories": [],
+    "cited_by": 62,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.21762",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/fut.21762",
+    "published": "2015-10-27",
+    "source": "openalex",
+    "source_id": "W2542885274",
+    "title": "On the Intraday Relation Between the VIX and its Futures",
+    "url": "https://doi.org/10.1002/fut.21762",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 17.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

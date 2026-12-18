@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ps between stock market development and economic growth in Nepal over 1994–2025 using annual time-series data and the autoregressive distributed lag…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ps between stock market development and economic growth in Nepal over 1994–2025 using annual time-series data and the autoregressive distributed lag…",
+      "value": 1994
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ps between stock market development and economic growth in Nepal over 1994–2025 using annual time-series data and the autoregressive distributed lag…",
+      "value": 31.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "stock-market-growth-nexus-in-nepal",
+  "key": "doi:10.3126/jbssr.v11i1.99002",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines the long-run and short-run relationships between stock market development and economic growth in Nepal over 1994–2025 using annual time-series data and the autoregressive distributed lag (ARDL) bounds testing approach. The bounds test establishes cointegration among the variables (F = 6.8769). In the long run, inflation is significantly and negatively associated with real gross domestic product (RGDP), whereas the number of listed companies is significantly and positively associated with RGDP; the NEPSE Index, real market capitalization, and real paid-up capital are not statistically significant. In the short-run error correction model, changes in the NEPSE Index and inflation are negatively associated with RGDP growth, while changes in the number of listed companies and real paid-up capital are positively associated with RGDP growth. The error correction coefficient is -0.2788 (p<.001), indicating that approximately 27.9% of disequilibrium is corrected within one year. Overall, the findings indicate that market breadth and macroeconomic stability are more closely associated with Nepal’s economic growth than stock-price performance or market capitalization alone. Policies that broaden productive listings, strengthen the use of equity capital for productive investment, and maintain price stability may therefore improve the contribution of Nepal’s capital market to economic growth.",
+    "abstract_license": null,
+    "authors": [
+      "Khimananda Bhandari"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3126/jbssr.v11i1.99002",
+    "journal_ref": null,
+    "pdf_url": "https://www.nepjol.info/index.php/jbssr/article/download/99002/74888",
+    "published": "2026-08-20",
+    "source": "openalex",
+    "source_id": "W7204271920",
+    "title": "Stock Market-Growth Nexus in Nepal",
+    "url": "https://doi.org/10.3126/jbssr.v11i1.99002",
+    "venue": "Journal of Business and Social Sciences Research",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "31 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Business and Social Sciences Research"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

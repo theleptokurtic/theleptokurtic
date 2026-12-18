@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…from 1910 until today, there were significant improvements of adult (≥10 years) survivorship in both species. For the period from 1960 until today,…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-historical-development-of-zoo-elephant-survivorship",
+  "key": "doi:10.1002/zoo.21733",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In the discussion about zoo elephant husbandry, the report of Clubb et al. (2008, Science 322: 1649) that zoo elephants had a \"compromised survivorship\" compared to certain non-zoo populations is a grave argument, and was possibly one of the triggers of a large variety of investigations into zoo elephant welfare, and changes in zoo elephant management. A side observation of that report was that whereas survivorship in African elephants (Loxodonta africana) improved since 1960, this was not the case in Asian elephants (Elephas maximus). We used historical data (based on the Species360 database) to revisit this aspect, including recent developments since 2008. Assessing the North American and European populations from 1910 until today, there were significant improvements of adult (≥10 years) survivorship in both species. For the period from 1960 until today, survivorship improvement was significant for African elephants and close to a significant improvement in Asian elephants; Asian elephants generally had a higher survivorship than Africans. Juvenile (<10 years) survivorship did not change significantly since 1960 and was higher in African elephants, most likely due to the effect of elephant herpes virus on Asian elephants. Current zoo elephant survivorship is higher than some, and lower than some other non-zoo populations. We discuss that in our view, the shape of the survivorship curve, and its change over time, are more relevant than comparisons with specific populations. Zoo elephant survivorship should be monitored continuously, and the expectation of a continuous trend towards improvement should be met.",
+    "abstract_license": null,
+    "authors": [
+      "Lara Scherer",
+      "Laurie Bingaman Lackey",
+      "Marcus Clauß",
+      "Katrin Gries",
+      "D. A. Hagan",
+      "Arne Lawrenz",
+      "Dennis W. H. Müller",
+      "Marco Roller",
+      "Christian L. Schiffmann",
+      "Ann‐Kathrin Oerke"
+    ],
+    "categories": [],
+    "cited_by": 20,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/zoo.21733",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1002/zoo.21733",
+    "published": "2022-09-08",
+    "source": "openalex",
+    "source_id": "W4294991026",
+    "title": "The historical development of zoo elephant survivorship",
+    "url": "https://doi.org/10.1002/zoo.21733",
+    "venue": "Zoo Biology",
+    "venue_lists": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "medline",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Zoo Biology"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.45
+  },
+  "verification": null
+}

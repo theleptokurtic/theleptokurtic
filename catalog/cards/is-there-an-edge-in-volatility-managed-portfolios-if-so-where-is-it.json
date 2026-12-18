@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "is-there-an-edge-in-volatility-managed-portfolios-if-so-where-is-it",
+  "key": "title:is there an edge in volatility managed portfolios if so where is it",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines whether volatility timing improves the risk-adjusted performance of factor portfolios and which characteristics drive cross-sectional variation in its effectiveness. Using 153 U.S. equity factor portfolios, volatility-managed portfolios are constructed by scaling exposure inversely with lagged realized variance and evaluate performance using Sharpe ratios and alphas. Volatility timing delivers modest improvements: Sharpe gains are small and insignificant, while alphas are more consistently positive. The main economic effect is reduced realized volatility rather than higher returns. The benefits vary across factors, with downside risk and return asymmetry emerging as key drivers. Factors with higher downside volatility, negative skewness, and greater tail risk benefit the most. In contrast, total volatility and volatility persistence have limited explanatory power. Overall, volatility timing improves efficiency by reducing exposure in adverse states, but its benefits are concentrated in factors with pronounced downside risk, highlighting the central role of downside risk in dynamic portfolio management.",
+    "abstract_license": null,
+    "authors": [
+      "Fabian Sannerholm",
+      "Joakim Jogdal"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2026-07-02",
+    "source": "openalex",
+    "source_id": "W7217236635",
+    "title": "Is there an edge in volatility-managed portfolios? If so, where is it?",
+    "url": "https://hdl.handle.net/2077/92279",
+    "venue": "Gothenburg University Publications Electronic Archive (Gothenburg University)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.87"
+    ],
+    "region": "us",
+    "relevance": 0.87
+  },
+  "verification": null
+}

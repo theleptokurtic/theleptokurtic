@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ions Exchange Volatility Index (VIX) using daily data from January 5, 2016, to January 20, 2023. The findings indicate that current expected losses are influenced by…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ions Exchange Volatility Index (VIX) using daily data from January 5, 2016, to January 20, 2023. The findings indicate that current expected losses are influenced by…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ions Exchange Volatility Index (VIX) using daily data from January 5, 2016, to January 20, 2023. The findings indicate that current expected losses are influenced by…",
+      "value": 7.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-short-run-impact-of-investor-expectations-past-volatility-on-curre",
+  "key": "doi:10.1016/j.intfin.2024.102084",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Understanding the risk premium and its impact on current and expected returns is a critical research problem. The present study contributes to the investigation of risk premium decomposition over short-run periods via two key advancements. First, it presents a model that incorporates past uncertainties regarding investors’ trade outcome expectations into current predictions. This model enables a short-run decomposition of the risk premium. Second, the study examines the relationship between past volatility and current expected trading results for the Chicago Board Options Exchange Volatility Index (VIX) using daily data from January 5, 2016, to January 20, 2023. The findings indicate that current expected losses are influenced by the volatility of previously predicted unfavourable trade outcomes, underscoring the relevance of this study to portfolio management decisions. The parameter that captures this impact exhibits significant time variation. This result remains robust across various specifications of a time-varying parameter model with shrinkage. We further validate this robustness by testing different time frequencies, analysing various types of instruments and markets, and employing an alternative risk estimation method. Ultimately, the findings suggest that proactive stabilisation policies must be implemented to enhance the quality, relevance, and availability of information disseminated by financial asset issuers throughout the market.",
+    "abstract_license": null,
+    "authors": [
+      "Bogdan Dima",
+      "Ştefana Maria Dima",
+      "Roxana Ioan"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.intfin.2024.102084",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1042443124001501/pdf",
+    "published": "2024-11-29",
+    "source": "openalex",
+    "source_id": "W4404844620",
+    "title": "The short-run impact of investor expectations’ past volatility on current predictions: The case of VIX",
+    "url": "https://doi.org/10.1016/j.intfin.2024.102084",
+    "venue": "Journal of International Financial Markets Institutions and Money",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of International Financial Markets Institutions and Money (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 17.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

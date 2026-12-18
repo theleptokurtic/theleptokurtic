@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "evolutionary-factor-searching-for-sparse-portfolio-optimization-using",
+  "key": "arxiv:2507.17211",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Sparse portfolio optimization is a fundamental yet challenging problem in quantitative finance. Traditional approaches often use static objectives and thus adapt poorly to dynamic market regimes. In this work, we propose Evolutionary Factor Search, a framework that leverages large language models and evolutionary algorithms to automatically generate and evolve alpha factors for sparse portfolio construction. The framework recasts asset selection as a ranking task guided by the generated factors and uses an evolutionary feedback loop to iteratively refine the factor pool from portfolio performance. To handle the inter-factor redundancy that accumulates during this search, we further introduce a redundancy-aware weight allocation module that combines random-matrix-theory denoising of the factor correlation matrix with regularized quadratic programming, at negligible overhead and without additional tuning. Extensive experiments on four Fama-French benchmarks and three real-market datasets spanning the United States, Hong Kong, and Mainland China equity markets show that the proposed framework outperforms statistical and optimization-based baselines across diverse markets. Ablation studies further validate the importance of prompt composition, factor diversity, and language-model choice. These results highlight language-model-guided evolution as a robust and interpretable paradigm for portfolio optimization under structural constraints.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Jiandong Chen",
+      "Haochen Luo",
+      "Yuan Zhang",
+      "Chen Liu",
+      "Qingfu Zhang"
+    ],
+    "categories": [
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2507.17211v2",
+    "published": "2025-07-23",
+    "source": "arxiv",
+    "source_id": "2507.17211v2",
+    "title": "Evolutionary Factor Searching for Sparse Portfolio Optimization Using Large Language Models",
+    "url": "https://arxiv.org/abs/2507.17211v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.78"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.78
+  },
+  "verification": null
+}

@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "risk-adjusted-performance-of-esg-and-non-esg-etfs-across-market-regime",
+  "key": "doi:10.3390/risks14060135",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The rapid growth of environmental, social, and governance (ESG) investing has intensified the debate regarding whether ESG-oriented investment strategies exhibit performance patterns that differ from those of conventional investments, particularly during periods of market disruption. This study examines the risk-adjusted performance of ESG-oriented and non-ESG exchange-traded funds (ETFs) across market regimes surrounding the COVID-19 shock. The analysis classifies 28 passively managed ETFs into four sustainability-based categories and evaluates their performance using factor-based asset pricing models derived from the Fama–French framework. Additional analyses assess benchmark-relative performance using the S&P 500 and MSCI World indices and consider alternative ETF classifications based on investment mandates. The study estimates regime-specific regressions for the pre-COVID, COVID, and post-COVID periods. The results indicate that performance patterns vary across market regimes and ETF categories. Non-ESG ETFs tend to underperform on a risk-adjusted basis during the pre-COVID period, although this effect disappears thereafter. ESG-oriented ETFs generally exhibit limited evidence of abnormal performance, while factor exposures vary across regimes, reflecting changes in sector composition and macro-financial conditions. The findings suggest that, in addition to ESG orientation, market regimes and sectoral exposures play an important role in explaining differences in ETF performance.",
+    "abstract_license": null,
+    "authors": [
+      "Dacio Villarreal-Samaniego",
+      "Luis Jacob Escobar-Saldívar",
+      "Roberto J. Santillán‐Salgado"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/risks14060135",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-9091/14/6/135/pdf?version=1781272118",
+    "published": "2026-06-12",
+    "source": "openalex",
+    "source_id": "W7164748541",
+    "title": "Risk-Adjusted Performance of ESG and Non-ESG ETFs Across Market Regimes",
+    "url": "https://doi.org/10.3390/risks14060135",
+    "venue": "Risks",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Risks"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.51"
+    ],
+    "region": "us",
+    "relevance": 0.51
+  },
+  "verification": null
+}

@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-active-world-of-passive-investing",
+  "key": "doi:10.1093/rof/rfab021",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We investigate the new reality of exchange-traded funds (ETFs). We show that most ETFs are active investments in form (designed to generate alpha) or function (serve as building blocks of active portfolios). We define a new activeness index to capture these dimensions, finding that the cross-section of ETFs is now increasingly characterized by highly active investment vehicles. Active-in-form ETFs have positive flow-performance sensitivity, charge the highest fees among ETFs, and have high within-portfolio turnover. Active-in-function ETFs have more concentrated holdings, less within-portfolio turnover, but higher turnover in the secondary market. We show how more active ETFs are gaining market share over less active ETFs, leading to competitive fee pressure both within the ETF space and across the investment management industry. We suggest that the growing activeness of ETFs may assuage concerns about ETFs harming price discovery.",
+    "abstract_license": null,
+    "authors": [
+      "David A. Easley",
+      "David Michayluk",
+      "Maureen O’Hara",
+      "Tālis J. Putniņš"
+    ],
+    "categories": [],
+    "cited_by": 106,
+    "comment": null,
+    "doi": "https://doi.org/10.1093/rof/rfab021",
+    "journal_ref": null,
+    "pdf_url": "https://opus.lib.uts.edu.au/bitstream/10453/150979/2/Active%20world%20of%20passive%20investing%20July%202021%20RoF%20Forthcoming2.pdf",
+    "published": "2021-08-05",
+    "source": "openalex",
+    "source_id": "W3190647247",
+    "title": "The Active World of Passive Investing",
+    "url": "https://doi.org/10.1093/rof/rfab021",
+    "venue": "European Finance Review",
+    "venue_lists": [
+      "abdc-a-star",
+      "cwts-core",
+      "fnege-1",
+      "poland-140"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: European Finance Review"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ccumulated Gains and Losses in Stock Returns We studied decades-long (1980 to 2024) historic distributions of accumulated S&P500 returns, from daily ret…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ccumulated Gains and Losses in Stock Returns We studied decades-long (1980 to 2024) historic distributions of accumulated S&P500 returns, from daily ret…",
+      "value": 1980
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ccumulated Gains and Losses in Stock Returns We studied decades-long (1980 to 2024) historic distributions of accumulated S&P500 returns, from daily ret…",
+      "value": 44.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "asymmetry-in-distributions-of-accumulated-gains-and-losses-in-stock-re",
+  "key": "doi:10.3390/economies13060176",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We studied decades-long (1980 to 2024) historic distributions of accumulated S&P500 returns, from daily returns to those over several weeks. The time series of the returns emphasize major upheavals in the markets—Black Monday, Tech Bubble, Financial Crisis, and the COVID pandemic—which are reflected in the tail ends of the distributions. De-trending the overall gain, we concentrated on comparing distributions of gains and losses. Specifically, we compared the tails of the distributions, which are believed to exhibit a power-law behavior and possibly contain outliers. To this end, we determined confidence intervals of the linear fits of the tails of the complementary cumulative distribution functions on a log–log scale and conducted a statistical U-test in order to detect outliers. We also studied probability density functions of the full distributions of the returns with an emphasis on their asymmetry. The key empirical observations are that the mean of de-trended distributions increases near-linearly with the number of days of accumulation while the overall skew is negative—consistent with the heavier tails of losses—and depends little on the number of days of accumulation. At the same time, the variance of the distributions exhibits near-perfect linear dependence on the number of days of accumulation; that is, it remains constant if scaled to the latter. Finally, we discuss the theoretical framework for understanding accumulated returns. Our main conclusion is that the current state of theory, which predicts symmetric or near-symmetric distributions of returns, cannot explain the aggregate of empirical results.",
+    "abstract_license": null,
+    "authors": [
+      "Hamed Farahani",
+      "Rostislav A. Serota"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/economies13060176",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-7099/13/6/176/pdf?version=1750147370",
+    "published": "2025-06-17",
+    "source": "openalex",
+    "source_id": "W4411382445",
+    "title": "Asymmetry in Distributions of Accumulated Gains and Losses in Stock Returns",
+    "url": "https://doi.org/10.3390/economies13060176",
+    "venue": "Economies",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-40",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "44 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Economies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.57"
+    ],
+    "region": "us",
+    "relevance": 0.57
+  },
+  "verification": null
+}

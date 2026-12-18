@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "enhancing-pairs-trading-with-adaptive-pair-rotation-strategies-in-vola",
+  "key": "doi:10.48084/etasr.11314",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Pair trading strategies have long been utilized to capitalize on mispricing between correlated assets. However, traditional approaches often struggle to adapt to dynamic market conditions, resulting in suboptimal outcomes. In today's fast-paced financial markets, there is a growing need for strategies that deliver higher returns in shorter time frames. This paper presents an innovative adaptive pair rotation strategy that enhances financial decision-making through continuous evaluation and dynamic adjustments. The strategy is implemented in two stages: the first involves selecting stock pairs based on return-based correlation and ranking them by cointegration, and, the second applies adaptive methods to dynamically re-rank the pairs. By continuously adapting to market changes, the proposed approach ensures robustness and responsiveness in volatile financial environments. Empirical results demonstrate that this adaptive strategy yields more consistent and superior returns compared to traditional static methods, representing a significant advancement in trading strategies and financial engineering.",
+    "abstract_license": null,
+    "authors": [
+      "Pranjala G. Kolapwar",
+      "Uday V. Kulkarni",
+      "Jaishri M. Waghmare"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.48084/etasr.11314",
+    "journal_ref": null,
+    "pdf_url": "https://etasr.com/index.php/ETASR/article/download/11314/5178",
+    "published": "2025-08-02",
+    "source": "openalex",
+    "source_id": "W4412880256",
+    "title": "Enhancing Pairs Trading with Adaptive Pair Rotation Strategies in Volatile Markets",
+    "url": "https://doi.org/10.48084/etasr.11314",
+    "venue": "Engineering Technology & Applied Science Research",
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "poland-20",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Engineering Technology & Applied Science Research"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

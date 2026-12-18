@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…donesian stock exchange and eight major trading partners from January 2013 to June 2024. The results of the study show that the integration of the Indonesian…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…donesian stock exchange and eight major trading partners from January 2013 to June 2024. The results of the study show that the integration of the Indonesian…",
+      "value": 2013
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…donesian stock exchange and eight major trading partners from January 2013 to June 2024. The results of the study show that the integration of the Indonesian…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "integration-of-the-indonesian-stock-market-with-eight-major-trading-pa",
+  "key": "doi:10.3390/economies12120350",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study investigates the integration of the Indonesian stock market with eight major trading partner countries, namely, China, Japan, the United States, Malaysia, India, Singapore, the Philippines, and South Korea. The analysis of the stock-market integration investigation includes the following two main things: short-term and long-term dynamic relationships within the Vector Autoregressive (VAR) model framework based on the unit root test, multivariate Johansen cointegration, and paired Granger causality test. The VAR model was analyzed using weekly closing index data of the Indonesian stock exchange and eight major trading partners from January 2013 to June 2024. The results of the study show that the integration of the Indonesian stock market with those of its main trading partners in the long term is relatively low. This finding implies that investors from the eight major trading partner countries can diversify their portfolios in international investments via the Indonesian stock market and vice versa. In the short term, these results prove that Indonesia’s stock markets and those of its major trading partners are integrated, excluding China. The Chinese stock market has become segmented and more attractive for Indonesian investors who want to benefit from diversification and vice versa. Furthermore, the Indonesian stock market has two-way causal relationships with the US, Japanese, Indian, and Singaporean stock markets. In addition, the Indonesian stock market has unidirectional reciprocal-lagged relationships with Malaysia and the Philippines. An essential contribution of this study is helping policymakers and, especially, international investors understand the dynamic relationships of the Indonesian stock market with its major trading partners. Furthermore, this study contributes to the development of empirical literature on the comovement of the Indonesian stock market and those of its major trading partners, as well as the stock markets of developing and developed countries.",
+    "abstract_license": null,
+    "authors": [
+      "Endri Endri",
+      "Firman Fauzi",
+      "Maya Syafriana Effendi"
+    ],
+    "categories": [],
+    "cited_by": 38,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/economies12120350",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-7099/12/12/350/pdf?version=1734609769",
+    "published": "2024-12-19",
+    "source": "openalex",
+    "source_id": "W4405571761",
+    "title": "Integration of the Indonesian Stock Market with Eight Major Trading Partners’ Stock Markets",
+    "url": "https://doi.org/10.3390/economies12120350",
+    "venue": "Economies",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-40",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Economies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.42"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.42
+  },
+  "verification": null
+}

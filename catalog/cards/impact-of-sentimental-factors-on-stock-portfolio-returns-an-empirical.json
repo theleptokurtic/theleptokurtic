@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "impact-of-sentimental-factors-on-stock-portfolio-returns-an-empirical",
+  "key": "doi:10.1016/j.heliyon.2024.e30217",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study aims to introduce an integrated model for understanding the influence of various sentimental factors in conjunction with macroeconomic factors on portfolio returns across ten industry sectors within the US market. These sentimental factors are categorized into market-wide, consumer, and individual stock market factors to assess their impact on industry portfolio returns. Employing the Autoregressive Distributed Lag (ARDL) model, the study evaluates the effects of macroeconomic and sentimental factors on stock market portfolio returns. The findings reveal a negative relationship between short-term interest rates and portfolio returns in specific industry sectors like manufacturing, telecom, and wholesale/retail. The study finds a positive relationship between the Hi-tech sector's risk spread and portfolio returns. Market sentimental factors positively influence portfolio returns of durable, non-durable, utility, and other sectors. Individual sentimental factors negatively impact portfolio returns in hi-tech, utility, durable, energy, and other sectors. The stock market-related individual, sentimental factor of the number of IPOs has a positive impact on portfolio returns in the energy sector and a negative impact on portfolio returns in other sectors. Consumer sentimental factors are significant positive determinants for portfolio returns in durable, energy, telecom, health, and other sectors. Discounts on closed-end funds may provide vital fundamental information regarding lower future earnings for stocks in the durable and energy sectors. The study provides valuable insights for investors to optimize their portfolio strategies in response to macroeconomic and sentimental factors within specific industry sectors.",
+    "abstract_license": null,
+    "authors": [
+      "Rajesh Kumar",
+      "K. S. Sujit"
+    ],
+    "categories": [],
+    "cited_by": 8,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.heliyon.2024.e30217",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1016/j.heliyon.2024.e30217",
+    "published": "2024-04-25",
+    "source": "openalex",
+    "source_id": "W4395478370",
+    "title": "Impact of sentimental factors on stock portfolio returns –an empirical analysis",
+    "url": "https://doi.org/10.1016/j.heliyon.2024.e30217",
+    "venue": "Heliyon",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "ki-jl-1",
+      "norway-1",
+      "poland-40",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Heliyon"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.66"
+    ],
+    "region": "us",
+    "relevance": 0.66
+  },
+  "verification": null
+}

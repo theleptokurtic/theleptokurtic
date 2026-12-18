@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "model-of-cunning-agents",
+  "key": "doi:10.1016/j.physa.2021.125987",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A numerical agent-based spin model of financial markets, based on the Potts model from statistical mechanics, with a novel interpretation of the spin variable (as regards financial-market models) is presented. In this model, a value of the spin variable is only the agent's opinion concerning current market situation, which he communicates to his nearest neighbors. Instead, the agent's action (i.e., buying, selling, or staying inactive) is connected with a change of the spin variable. Hence, the agents can be considered as cunning in this model. That is, these agents encourage their neighbors to buy stocks if the agents have an opportunity to sell them, and the agents encourage their neighbors to sell stocks if the agents have a reversed opportunity. Predictions of the model are in good agreement with empirical data from various real-life financial markets. The model reproduces the shape of the usual and absolute-value autocorrelation function of returns as well as the distribution of times between superthreshold losses.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Mateusz Denys"
+    ],
+    "categories": [
+      "q-fin.ST",
+      "physics.comp-ph"
+    ],
+    "cited_by": null,
+    "comment": "20 pages, 10 figures",
+    "doi": "10.1016/j.physa.2021.125987",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2012.08517v1",
+    "published": "2020-12-16",
+    "source": "arxiv",
+    "source_id": "2012.08517v1",
+    "title": "Model of cunning agents",
+    "url": "https://arxiv.org/abs/2012.08517v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 5.0,
+        "reason": "preprint with later publication (10.1016/j.physa.2021.125987)"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.57
+  },
+  "verification": null
+}

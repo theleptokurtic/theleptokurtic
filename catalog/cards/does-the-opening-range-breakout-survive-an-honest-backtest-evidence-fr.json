@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "trend_following",
+      "technical_indicators",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Sector ETFs",
+      "500 stocks"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…e-minute opening-range breakout (ORB) strategy on S&P 500 stocks from 2024 to 2025. Four “judges” decide which stocks may trade: the index must be above…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…e-minute opening-range breakout (ORB) strategy on S&P 500 stocks from 2024 to 2025. Four “judges” decide which stocks may trade: the index must be above…",
+      "value": 2024
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…e-minute opening-range breakout (ORB) strategy on S&P 500 stocks from 2024 to 2025. Four “judges” decide which stocks may trade: the index must be above…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "does-the-opening-range-breakout-survive-an-honest-backtest-evidence-fr",
+  "key": "doi:10.5281/zenodo.23912605",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper tests a five-minute opening-range breakout (ORB) strategy on S&P 500 stocks from 2024 to 2025. Four “judges” decide which stocks may trade: the index must be above its 200-day average, the stock's RSI must show a persistent uptrend, the stock must outperform the index over 60 sessions, and its sector ETF must be at a 20-day high. Every trade uses a stop of 1.5 times the average true range, risks at most 1% of equity, and closes at the end of the day. During development the strategy's reported Sharpe ratio moved from 10.56 to 2.19 without any change to its rules, as implementation errors were found and corrected. The most damaging was a mismatch in price adjustment between intraday and daily data vendors, which created artificial profits on every short trade and single-day windfalls around stock splits. With all pricing errors corrected, the strategy takes 191 trades and loses 7.7%, with a Sharpe ratio of −1.06, over a period in which the S&P 500 rose more than 40%. Short trades, which bet against stocks the judges have just rated as strong, lose $10,556 (p < 0.001); long trades earn a statistically insignificant $2,895. A bootstrap of the trades gives a 3.6% probability of any profit. The paper catalogues thirteen implementation biases and argues that pipeline errors, not overfitting, are the first threat to an intraday backtest.",
+    "abstract_license": null,
+    "authors": [
+      "Riyansh"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.23912605",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/23912606/files/ORB_Backtest_Paper_Riyansh_Vaid.pdf",
+    "published": "2026-11-03",
+    "source": "openalex",
+    "source_id": "W7225203530",
+    "title": "Does the Opening-Range Breakout Survive an Honest Backtest? Evidence from the S&P 500",
+    "url": "https://doi.org/10.5281/zenodo.23912605",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.99"
+    ],
+    "region": "us",
+    "relevance": 0.99
+  },
+  "verification": null
+}

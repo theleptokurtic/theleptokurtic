@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…We define and construct an appropriate data set, taken from the years 1990 to 2010. After controlling for factors connected with the addition to the Ind…",
+      "value": 2010
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…We define and construct an appropriate data set, taken from the years 1990 to 2010. After controlling for factors connected with the addition to the Ind…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…We define and construct an appropriate data set, taken from the years 1990 to 2010. After controlling for factors connected with the addition to the Ind…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-effect-of-corporate-social-responsibility-on-stock-response-to-the",
+  "key": "title:the effect of corporate social responsibility on stock response to the s p 500 index additions",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Using a sample 150 firms that were recently added to the S&P 500 Index, we investigate whether corporate social responsibility ratings alters stock response after addition to the S&P 500 Index. We define and construct an appropriate data set, taken from the years 1990 to 2010. After controlling for factors connected with the addition to the Index, our tests find no relationship between corporate social responsibility and the stock response. We conclude that our empirical analysis does not lend credence to the relevance of CSR in improving stock response to the S&P500 index addition.",
+    "abstract_license": null,
+    "authors": [
+      "W.F. Mountain"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://library2.smu.ca/xmlui/bitstream/01/25242/1/mountain_william_mrp_2013.pdf",
+    "published": "2013-01-01",
+    "source": "openalex",
+    "source_id": "W2220125802",
+    "title": "The Effect of Corporate Social Responsibility on Stock Response to the S&P 500 Index Additions",
+    "url": "http://library2.smu.ca/xmlui/handle/01/25242",
+    "venue": "Saint Mary's University Institutional Repository (Saint Mary's University)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.72"
+    ],
+    "region": "us",
+    "relevance": 0.72
+  },
+  "verification": null
+}

@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "technical_indicators"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…rto the buy-and-hold approach. The model's performance is tested on i 4 years of weekly data, and 6 years of daily data on the Light Sweet Crude fu…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "technical-analysis-based-futures-trading-system",
+  "key": "title:technical analysis based futures trading system",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "f he present thesis attempts to design a technical analysis-based complete trading system which will generate capital gains that are visibly superior to the results that can be achieved through a more passive buy-and-hold strategy. According to the Efficient Market Hypothesis, given the same level of risk, no strategy should be superioror inferiorto the buy-and-hold approach. The model's performance is tested on i 4 years of weekly data, and 6 years of daily data on the Light Sweet Crude futures; 2 years of daily data for the Heating On futures; and, finally, on 2 years of daily data for each of the S&P ,500 and the U.S. T-Bond futures. The results are found to be statistically superior -under a 5% confidence intervalwith respect to the buy-and-hold strategy.",
+    "abstract_license": null,
+    "authors": [
+      "Cerasella Edhazhoerh Aldea"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://summit.sfu.ca/_flysystem/fedora/sfu_migrate/7341/b18702235.pdf",
+    "published": "1997-01-01",
+    "source": "openalex",
+    "source_id": "W1579934192",
+    "title": "Technical analysis-based futures trading system",
+    "url": "https://summit.sfu.ca/_flysystem/fedora/sfu_migrate/7341/b18702235.pdf",
+    "venue": "Summit (Simon Fraser University)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us; relevance 0.69"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

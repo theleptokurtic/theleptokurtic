@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…authors test their model-driven dynamic strategy over the period from 1997 through 2015. They conclude that their model-driven dynamic strategy outperforms a…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…authors test their model-driven dynamic strategy over the period from 1997 through 2015. They conclude that their model-driven dynamic strategy outperforms a…",
+      "value": 1997
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…authors test their model-driven dynamic strategy over the period from 1997 through 2015. They conclude that their model-driven dynamic strategy outperforms a…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "practical-applications-of-dynamic-allocation-or-diversification-a-regi",
+  "key": "doi:10.3905/pa.5.4.266",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Practical Applications Summary In Dynamic Allocation or Diversification: A Regime-Based Approach to Multiple Assets, published in the in the 2017 special multi-asset class issue of The Journal of Portfolio Management, Peter Nystrup, Bo William Hansen, Henrik Olejasz Larsen, Henrik Madsen, and Erik Lindström investigate a dynamic asset-allocation strategy based on increasing exposure to risky assets during periods of low volatility and decreasing exposure to risky assets during periods of high volatility. The signal to change allocation comes from a regime-switching model based on the MSCI World Index. The strategy uses a “hidden Markov model” to detect changes from a regime of high volatility to low volatility and vice versa. The authors test their model-driven dynamic strategy over the period from 1997 through 2015. They conclude that their model-driven dynamic strategy outperforms a benchmark strategy of 60% equities and 40% fixed-income. They further conclude that the optimal implementation of their strategy is to overly it on the benchmark strategy and to apply the dynamic approach to roughly 80% of the total portfolio. Implementing the strategy on 80% of the total portfolio produces the highest Sharpe ratio.",
+    "abstract_license": null,
+    "authors": [
+      "Peter Nystrup",
+      "Bo William Hansen",
+      "Henrik Olejasz Larsen",
+      "Henrik Madsen",
+      "Erik Lindström"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/pa.5.4.266",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2018-02-28",
+    "source": "openalex",
+    "source_id": "W2789045457",
+    "title": "Practical Applications of Dynamic Allocation or Diversification: A Regime-Based Approach to Multiple Assets",
+    "url": "https://doi.org/10.3905/pa.5.4.266",
+    "venue": "Practical Applications",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Practical Applications"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

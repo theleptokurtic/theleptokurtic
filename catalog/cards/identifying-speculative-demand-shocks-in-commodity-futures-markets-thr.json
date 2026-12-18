@@ -1,0 +1,164 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…effects of financial speculation on commodity futures returns, using publicly available data from the US Commodity Futures Trading Commission, aggregated by…",
+      "value": true
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…, using publicly available data from the US Commodity Futures Trading Commission, aggregated by trader groups. We exploit the heteroskedasticity in th…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "identifying-speculative-demand-shocks-in-commodity-futures-markets-thr",
+  "key": "title:identifying speculative demand shocks in commodity futures markets through changes in volatility",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper studies the effects of financial speculation on commodity futures returns, using publicly available data from the US Commodity Futures Trading Commission, aggregated by trader groups. We exploit the heteroskedasticity in the weekly data to identify exogenous variation in speculators' positions. The results suggest that idiosyncratic net long demand shocks of both index investors and hedge funds increase futures returns. They further indicate that these shocks are a relevant driver of returns, especially during periods of high speculative demand volatility. These findings confirm significant price effects of financial investments, complementing existing evidence based on disaggregated and proprietary daily data.",
+    "abstract_license": null,
+    "authors": [
+      "Michael Hachula",
+      "Malte Hendrik Rieth"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://www.diw.de/documents/publikationen/73/diw_01.c.554177.de/dp1646.pdf",
+    "published": "2017-01-01",
+    "source": "openalex",
+    "source_id": "W2598888607",
+    "title": "Identifying Speculative Demand Shocks in Commodity Futures Markets through Changes in Volatility",
+    "url": "https://www.diw.de/documents/publikationen/73/diw_01.c.554177.de/dp1646.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us; relevance 0.57"
+    ],
+    "region": "us",
+    "relevance": 0.57
+  },
+  "verification": null
+}

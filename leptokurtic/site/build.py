@@ -308,6 +308,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         "/notebooks/*\n  Content-Type: application/x-ipynb+json\n  Content-Disposition: attachment\n"
         "/static/*\n  Cache-Control: public, max-age=86400\n"
         "/pagefind/*\n  Cache-Control: public, max-age=3600\n"
+        "/catalog-full.json\n  Access-Control-Allow-Origin: *\n"   # open data: readable by local tools
+        "/catalog.json\n  Access-Control-Allow-Origin: *\n"
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
         f"  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Content-Security-Policy: {CSP}\n"
         "  X-Frame-Options: SAMEORIGIN\n  Cross-Origin-Opener-Policy: same-origin\n"

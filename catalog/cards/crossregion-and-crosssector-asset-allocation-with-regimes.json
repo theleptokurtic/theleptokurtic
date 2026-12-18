@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "crossregion-and-crosssector-asset-allocation-with-regimes",
+  "key": "doi:10.1111/acfi.12017",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Cross‐region and cross‐sector asset allocation decisions are one of the most fundamental issues in international equity portfolio management. Equity returns exhibit higher volatilities and correlations, and lower expected returns, in bear markets compared to bull markets. However, static mean–variance analysis fails to capture this salient feature of equity returns. We accommodate the nonlinearity of returns using a regime switching model across both regions and sectors. The regime‐dependent asset allocation potentially adds value to the traditional static mean–variance allocation. In addition, optimal allocation across sectors provide greater benefits compared to international diversification, which is characterized by higher returns, lower risks, lower correlations with the world market and a higher Sharpe ratio.",
+    "abstract_license": null,
+    "authors": [
+      "Paul Y. Dou",
+      "David R. Gallagher",
+      "David Schneider",
+      "Terry Stirling Walter"
+    ],
+    "categories": [],
+    "cited_by": 26,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/acfi.12017",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.1655525",
+    "published": "2013-03-14",
+    "source": "openalex",
+    "source_id": "W3126049980",
+    "title": "Cross‐region and cross‐sector asset allocation with regimes",
+    "url": "https://doi.org/10.1111/acfi.12017",
+    "venue": "Accounting and Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Accounting and Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

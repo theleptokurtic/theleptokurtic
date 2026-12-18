@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…or. Data were recorded on 66 individuals housed across 18 zoos over a one-year period (n = 8,330 10-min observation sessions). Generalized linear mi…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "factors-shaping-giraffe-behavior-in-u-s-zoos-a-multi-institutional-stu",
+  "key": "doi:10.1371/journal.pone.0324248",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Giraffes are one of the most commonly housed megafauna in zoos. Variation across zoos (e.g., geographic location, housing, and husbandry), may be expected to influence giraffe behavior. However, past studies have typically focused on a small number of zoos, limiting generalizable conclusions. Here, we expand upon a recent report on the behavior patterns of zoo-housed giraffes to evaluate the influence of several factors on giraffe behavior. Data were recorded on 66 individuals housed across 18 zoos over a one-year period (n = 8,330 10-min observation sessions). Generalized linear mixed models were used to analyze influences on the following behaviors: browsing, extractive foraging, other feeding, ruminating, oral stereotypies, inactive, and locomotion. Behaviors were first compared across outdoor and indoor housing conditions, then models were built for each behavior and housing condition to evaluate how multiple factors influenced behavior: organizational (habitat size, herd size, presence of public feeding opportunities); environmental (temperature, weather); temporal (time of day); and individual (age, sex). Behavioral differences between outdoor and indoor conditions were observed but were minimal. Overall, environmental and temporal factors influenced giraffe behavior the most, but all factors significantly influenced at least one behavior. Several findings are relevant for giraffe management. For example, giraffes living at zoos with public feeding opportunities spent less time browsing, more time in other feeding behaviors, and showed a trend of increased inactivity, suggesting these programs may negatively influence giraffe behavior. Oral stereotypies were negatively correlated with the time spent browsing or extractive foraging and temperature. This supports husbandry efforts to increase natural foraging behaviors in giraffes and highlights the need to better understand thermal comfort. The amount of outdoor space available was not associated with the time spent locomoting, countering common assumptions. Overall, these findings can begin to inform management decisions and guide additional investigations to identify specific, evidence-based husbandry recommendations.",
+    "abstract_license": null,
+    "authors": [
+      "Jason D. Wark",
+      "Katherine A. Cronin"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.1371/journal.pone.0324248",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1371/journal.pone.0324248",
+    "published": "2025-05-29",
+    "source": "openalex",
+    "source_id": "W4410852163",
+    "title": "Factors shaping giraffe behavior in U.S. zoos: A multi-institutional study to inform management",
+    "url": "https://doi.org/10.1371/journal.pone.0324248",
+    "venue": "PLoS ONE",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: PLoS ONE"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

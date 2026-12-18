@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-krasnoselskii-mann-proximity-algorithm-for-markowitz-portfolios-with",
+  "key": "arxiv:2409.13608",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Markowitz's criterion aims to balance expected return and risk when optimizing the portfolio. The expected return level is usually fixed according to the risk appetite of an investor, then the risk is minimized at this fixed return level. However, the investor may not know which return level is suitable for her/him and the current financial circumstance. It motivates us to find a novel approach that adaptively optimizes this return level and the portfolio at the same time. It not only relieves the trouble of deciding the return level during an investment but also gets more adaptive to the ever-changing financial market than a subjective return level. In order to solve the new model, we propose an exact, convergent, and efficient Krasnoselskii-Mann Proximity Algorithm based on the proximity operator and Krasnoselskii-Mann momentum technique. Extensive experiments show that the proposed method achieves significant improvements over state-of-the-art methods in portfolio optimization. This finding may contribute a new perspective on the relationship between return and risk in portfolio optimization.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Yizun Lin",
+      "Yongxin He",
+      "Zhao-Rong Lai"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "math.NA",
+      "math.OC"
+    ],
+    "cited_by": null,
+    "comment": "29 pages, 2 figures",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2409.13608v2",
+    "published": "2024-09-20",
+    "source": "arxiv",
+    "source_id": "2409.13608v2",
+    "title": "A Krasnoselskii-Mann Proximity Algorithm for Markowitz Portfolios with Adaptive Expected Return Level",
+    "url": "https://arxiv.org/abs/2409.13608v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

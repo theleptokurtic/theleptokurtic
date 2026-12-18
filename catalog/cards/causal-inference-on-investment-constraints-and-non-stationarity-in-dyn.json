@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "reinforcement_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "causal-inference-on-investment-constraints-and-non-stationarity-in-dyn",
+  "key": "arxiv:2311.04946",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this study, we have developed a dynamic asset allocation investment strategy using reinforcement learning techniques. To begin with, we have addressed the crucial issue of incorporating non-stationarity of financial time series data into reinforcement learning algorithms, which is a significant implementation in the application of reinforcement learning in investment strategies. Our findings highlight the significance of introducing certain variables such as regime change in the environment setting to enhance the prediction accuracy. Furthermore, the application of reinforcement learning in investment strategies provides a remarkable advantage of setting the optimization problem flexibly. This enables the integration of practical constraints faced by investors into the algorithm, resulting in efficient optimization. Our study has categorized the investment strategy formulation conditions into three main categories, including performance measurement indicators, portfolio management rules, and other constraints. We have evaluated the impact of incorporating these conditions into the environment and rewards in a reinforcement learning framework and examined how they influence investment behavior.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Yasuhiro Nakayama",
+      "Tomochika Sawaki"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "cs.AI"
+    ],
+    "cited_by": null,
+    "comment": "8 pages, 6 figures, 11 Tables",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2311.04946v1",
+    "published": "2023-11-08",
+    "source": "arxiv",
+    "source_id": "2311.04946v1",
+    "title": "Causal Inference on Investment Constraints and Non-stationarity in Dynamic Portfolio Optimization through Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2311.04946v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (reinforcement_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

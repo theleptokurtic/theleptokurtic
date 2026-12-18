@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "stat_arb_pairs",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ss checks consider varying trading horizons, the number of pairs, and transaction costs. Results show that both chart based strategies generate significant e…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "performance-of-pairs-trading-strategies-based-on-renko-and-kagi-charts",
+  "key": "doi:10.33138/2957-0506.2025.20.483",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates the profitability and robustness of pairs trading strategies based on non-parametric technical chart constructions—Renko and Kagi—across the U.S. and Chinese equity markets. Within a market-neutral, mean-reversion framework, the study examines strategy performance under varying market regimes, including the Global Financial Crisis (GFC) and the COVID-19 period. Using historical data from indices such as the S&P 500 and the CSI series, pairs are selected via statistical patterns in Renko and Kagi charts. Robustness checks consider varying trading horizons, the number of pairs, and transaction costs. Results show that both chart based strategies generate significant excess returns and exhibit strong Sharpe ratios before costs. While trading frictions reduce profitability, Renko-based strategies remain resilient, especially during crises. The findings highlight that adaptive and non-parametric charting methods can effectively capture transient mispricings and provide viable alternatives for statistical arbitrage in turbulent markets.",
+    "abstract_license": null,
+    "authors": [
+      "Yufei Sun"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.33138/2957-0506.2025.20.483",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.33138/2957-0506.2025.20.483",
+    "published": "2025-01-01",
+    "source": "openalex",
+    "source_id": "W4413990317",
+    "title": "Performance of Pairs Trading Strategies Based on Renko and Kagi Charts",
+    "url": "https://doi.org/10.33138/2957-0506.2025.20.483",
+    "venue": "Working Papers",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Working Papers"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 1.00"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

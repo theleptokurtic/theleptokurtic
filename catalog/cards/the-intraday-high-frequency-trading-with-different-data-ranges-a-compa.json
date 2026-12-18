@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-intraday-high-frequency-trading-with-different-data-ranges-a-compa",
+  "key": "doi:10.47852/bonviewaaes32021325",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "With the High-Frequency Trading process, which is a subclass of algorithmic trading transactions, intraday information has increasing importance. Traditional statistical methods often fall short in capturing the intricate patterns and volatility inherent in such high-frequency data. In contrast, ANN models demonstrate remarkable capability in handling these challenges, and VAR models provide insights into short-term relationships among variables. This study highlights the importance of using both ANN and VAR models for processing these short time intervals. BIST100 index which is the main index of Borsa Istanbul is predicted with two different models in different data ranges with artificial neural network models and vector auto regression models. Both generated ANN models successfully complete the training stages, with extremely high precision, and exhibit exceptionally low error values in their predictions. Although both models are effective, the evidence favors the model evaluated using 5-minute data for both the training and prediction phases of artificial neural network models. However, the relative importance of 15-minute data in explaining the variation of BIST100 is higher. Moreover, the VAR model results indicate that the short-term relationship between variables can be influenced by the range of data and the 15-minute interval data of the variables play a more significant role in explaining the BIST100 index over the longer term. Received: 5 July 2023 | Revised: 18 August 2023 | Accepted: 30 August 2023 Conflicts of Interest The authors declare that they have no conflicts of interest to this work. Data Availability Statement Data available on request from the corresponding author upon reasonable request.",
+    "abstract_license": null,
+    "authors": [
+      "Ayben Koy",
+      "Andaç Batur Çolak"
+    ],
+    "categories": [],
+    "cited_by": 32,
+    "comment": null,
+    "doi": "https://doi.org/10.47852/bonviewaaes32021325",
+    "journal_ref": null,
+    "pdf_url": "https://ojs.bonviewpress.com/index.php/AAES/article/download/1325/615",
+    "published": "2023-08-31",
+    "source": "openalex",
+    "source_id": "W4386277653",
+    "title": "The Intraday High-Frequency Trading with Different Data Ranges: A Comparative Study with Artificial Neural Network and Vector Autoregressive Models",
+    "url": "https://doi.org/10.47852/bonviewaaes32021325",
+    "venue": "Archives of Advanced Engineering Science",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Archives of Advanced Engineering Science"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

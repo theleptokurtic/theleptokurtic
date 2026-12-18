@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…he comovement implications of S&P 500 index inclusion events over the 1997–2020 period. To this end, we test if forward‐looking implied betas impound…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…he comovement implications of S&P 500 index inclusion events over the 1997–2020 period. To this end, we test if forward‐looking implied betas impound…",
+      "value": 1997
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…he comovement implications of S&P 500 index inclusion events over the 1997–2020 period. To this end, we test if forward‐looking implied betas impound…",
+      "value": 23.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-s-p-500-index-inclusion-effect-evidence-from-the-options-market",
+  "key": "doi:10.1002/ijfe.2728",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper employs forward‐looking information from the options market to shed light on the comovement implications of S&P 500 index inclusion events over the 1997–2020 period. To this end, we test if forward‐looking implied betas impound significant pre‐inclusion information that is not embedded in historical betas. The empirical results show that the increase in post‐inclusion implied betas is significantly smaller than the corresponding increase in historical or hybrid betas. In most cases, changes in implied betas show no evidence of excess comovement after S&P 500 index inclusion. Our findings suggest that added stocks experience changes prior to the index addition announcement and this leads to the ‘index inclusion effect’ reported to the literature.",
+    "abstract_license": null,
+    "authors": [
+      "Jerry Coakley",
+      "George Dotsis",
+      "Apostolos Kourtis",
+      "Dimitris Psychoyios"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/ijfe.2728",
+    "journal_ref": null,
+    "pdf_url": "https://ueaeprints.uea.ac.uk/id/eprint/89291/1/Accepted_paper.pdf",
+    "published": "2022-11-02",
+    "source": "openalex",
+    "source_id": "W4308113477",
+    "title": "The S&P 500 index inclusion effect: Evidence from the options market",
+    "url": "https://doi.org/10.1002/ijfe.2728",
+    "venue": "International Journal of Finance & Economics",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "23 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Finance & Economics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities; region us; relevance 0.45"
+    ],
+    "region": "us",
+    "relevance": 0.45
+  },
+  "verification": null
+}

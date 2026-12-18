@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…ation for future advancements in financial AI. We release the code at https://github.com/LeonardoBerti00/TLOB.",
+      "value": "https://github.com/LeonardoBerti00/TLOB"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…g market efficiency. Predictability must be considered in relation to transaction costs, so we experimented with defining trends using an average spread, ref…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "tlob-a-novel-transformer-model-with-dual-attention-for-price-trend-pre",
+  "key": "arxiv:2502.15757",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Price Trend Prediction (PTP) based on Limit Order Book (LOB) data is a fundamental challenge in financial markets. Despite advances in deep learning, existing models fail to generalize across different market conditions and assets. Surprisingly, by adapting a simple MLP-based architecture to LOB, we show that we surpass SoTA performance; thus, challenging the necessity of complex architectures. Unlike past work that shows robustness issues, we propose TLOB, a transformer-based model that uses a dual attention mechanism to capture spatial and temporal dependencies in LOB data. This allows it to adaptively focus on the market microstructure, making it particularly effective for longer-horizon predictions and volatile market conditions. We also introduce a new labeling method that improves on previous ones, removing the horizon bias. We evaluate TLOB's effectiveness across four horizons, using the established FI-2010 benchmark, a NASDAQ and a Bitcoin dataset. TLOB outperforms SoTA methods in every dataset and horizon. Additionally, we empirically show how stock price predictability has declined over time, -6.68 in F1-score, highlighting the growing market efficiency. Predictability must be considered in relation to transaction costs, so we experimented with defining trends using an average spread, reflecting the primary transaction cost. The resulting performance deterioration underscores the complexity of translating trend classification into profitable trading strategies. We argue that our work provides new insights into the evolving landscape of stock price trend prediction and sets a strong foundation for future advancements in financial AI. We release the code at https://github.com/LeonardoBerti00/TLOB.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Leonardo Berti",
+      "Gjergji Kasneci"
+    ],
+    "categories": [
+      "q-fin.ST",
+      "cs.AI",
+      "cs.LG",
+      "q-fin.TR"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2502.15757v3",
+    "published": "2025-02-12",
+    "source": "arxiv",
+    "source_id": "2502.15757v3",
+    "title": "TLOB: A Novel Transformer Model with Dual Attention for Price Trend Prediction with Limit Order Book Data",
+    "url": "https://arxiv.org/abs/2502.15757v3",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 8.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "crypto"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

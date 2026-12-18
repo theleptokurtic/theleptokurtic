@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…e. The standard corrections for selection bias do not admit this: the deflated Sharpe ratio deflates against the expected maximum of N trials of the same l…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…including the two mistakes as regression tests), the simulations, the walk-forward, and the raw per-product histories.",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "ranking-track-records-of-unequal-length-when-the-correction-for-select",
+  "key": "doi:10.5281/zenodo.22833946",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Marketplaces that rank strategies, vaults, funds or models almost always compare candidates whose track records differ in length, often by an order of magnitude. The standard corrections for selection bias do not admit this: the deflated Sharpe ratio deflates against the expected maximum of N trials of the same length, and the length weights used in production shrink a score after ranking rather than its variance before it. What the measurements say. Under a null in which nobody has skill, ranking by the Sharpe ratio hands first place to the shortest track record in 98.8 % of fields, and ranking by a deflated Sharpe score in 99.5 %. As a test the same deflation is conservative, 1.2 % for a nominal 5 %: its defect is not that it over-rejects but that it is used to rank. When one candidate genuinely is better and has a long record, the Sharpe ranking finds it 1.8 % of the time and the deflated score 0.8 %, against 73.8 % for the candidate's own t statistic and 87.2 % for a heteroscedastic empirical-Bayes posterior mean. And where it reverses. On 926 real products with histories of 30 to 1,677 days, the same length-aware rules lose. A short record there predicts the future as well as a long one, with rank correlations of +0.37 to +0.66 in every length bucket. The two regimes are separated by one measurable quantity, the ratio of the cross-sectional spread of true skill to the estimator's sampling variance: about 0.03 in the simulation and 561 to 18,936 in the real universe. The recommendation is therefore a diagnostic rather than an estimator. What can be published honestly: the length beside the score, the ratio above before a rule is chosen, and the set of candidates that cannot be separated from the winner, which in the real data is 20 to 52 of the 60 highest-ranked products. The work is pre-registered: the universe, the rules, the metrics and the ways it could fail were hash-stamped and committed before any outcome data was read. Two of the author's own assumptions did not survive the run and are reported as corrections, and one pre-registered metric failed on its own terms and is reported rather than replaced. The deposit contains the pre-registration, the estimators, the tests (including the two mistakes as regression tests), the simulations, the walk-forward, and the raw per-product histories.",
+    "abstract_license": null,
+    "authors": [
+      "Ilpo Väätäinen"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.22833946",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/22833947/files/hetrank.pdf",
+    "published": "2026-09-18",
+    "source": "openalex",
+    "source_id": "W7213607305",
+    "title": "Ranking track records of unequal length: when the correction for selection bias helps, and when it costs",
+    "url": "https://doi.org/10.5281/zenodo.22833946",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

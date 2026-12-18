@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ge-safe gradient-boosting model fails to outperform raw market prices out-of-sample (AUC 0.9554 vs. 0.9563), candidate taker strategies yield negative re…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…e alpha. This paper investigates market efficiency on Polymarket from 2022 to 2026 across 491,202 standard, cleanly resolved markets constructed from 76…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…e alpha. This paper investigates market efficiency on Polymarket from 2022 to 2026 across 491,202 standard, cleanly resolved markets constructed from 76…",
+      "value": 2022
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…e alpha. This paper investigates market efficiency on Polymarket from 2022 to 2026 across 491,202 standard, cleanly resolved markets constructed from 76…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "how-efficient-are-prediction-markets-evidence-from-766-million-polymar",
+  "key": "arxiv:2612.15568",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Prediction-market prices are widely interpreted as implied probabilities of real-world events. However, venue-wide statistical accuracy neither implies that prices are informationally unbeatable nor that observed mispricings constitute tradable alpha. This paper investigates market efficiency on Polymarket from 2022 to 2026 across 491,202 standard, cleanly resolved markets constructed from 766,412,707 on-chain trades and 1,233 historical order-book series. We evaluate efficiency across a three-tier hierarchy: calibration, incremental prediction, and tradable execution. We report four principal findings. First, while aggregate prices show substantial forecasting skill (Brier Skill Score 0.54-0.73), calibration errors concentrate in thin contracts: seven days before close, Expected Calibration Error in the lowest-volume quartile is triple that of the highest (>3 pp vs. <1 pp), with 86% of this gap surviving freshness controls. Second, apparent calibration improvement near close is an artifact of administrative countdown clocks; re-anchoring to outcome-independent information clocks reveals flat or reversing profiles. Third, a prominent count-weighted reverse favourite-longshot bias (-12.3 pp gap in 0.90-0.95 favourites) completely reverses under volume weighting (+6.3 pp), showing the anomaly is confined to economically negligible markets (median sports favourite volume: $37). Fourth, a leakage-safe gradient-boosting model fails to outperform raw market prices out-of-sample (AUC 0.9554 vs. 0.9563), candidate taker strategies yield negative returns (-14% to -53%) after fees and spreads, and passive maker profits collapse above a $15 capital cap. We conclude that Polymarket is highly efficient where capital is committed, while apparent statistical anomalies reside where credible execution is impossible.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Stylianos Kampakis",
+      "Jiaqi Sun",
+      "Nikan Firoozye"
+    ],
+    "categories": [
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.15568v1",
+    "published": "2026-09-07",
+    "source": "arxiv",
+    "source_id": "2612.15568v1",
+    "title": "How Efficient Are Prediction Markets? Evidence from 766 Million Polymarket Trades",
+    "url": "https://arxiv.org/abs/2612.15568v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 13.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

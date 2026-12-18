@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure",
+      "volatility",
+      "sentiment_text"
+    ],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "vix-futures-as-a-market-timing-indicator",
+  "key": "doi:10.3390/jrfm12030113",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Our work relates to the literature supporting that the VIX also mirrors investor sentiment and, thus, contains useful information regarding future S&P500 returns. The objective of this empirical analysis is to verify if the shape of the volatility futures term structure has signaling effects regarding future equity price movements, as several investors believe. Our findings generally support the hypothesis that the VIX term structure can be employed as a contrarian market timing indicator. The empirical analysis of this study has important practical implications for financial market practitioners, as it shows that they can use the VIX futures term structure not only as a proxy of market expectations on forward volatility, but also as a stock market timing tool.",
+    "abstract_license": null,
+    "authors": [
+      "Athanasios P. Fassas",
+      "Nikolas L. Hourvouliades"
+    ],
+    "categories": [],
+    "cited_by": 17,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jrfm12030113",
+    "journal_ref": null,
+    "pdf_url": "http://dx.doi.org/10.3390/jrfm12030113",
+    "published": "2019-07-01",
+    "source": "openalex",
+    "source_id": "W2897985725",
+    "title": "VIX Futures as a Market Timing Indicator",
+    "url": "http://dx.doi.org/10.3390/jrfm12030113",
+    "venue": "Journal of risk and financial management",
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of risk and financial management"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

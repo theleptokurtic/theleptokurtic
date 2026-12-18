@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "profitability-of-capm-momentum-strategies-in-the-us-stock-market",
+  "key": "doi:10.33736/ijbs.545.2017",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper provides a historical review of the performance of the risk-adjusted momentum strategies when buying and selling stocks according to the alpha estimates of the CAPM and Fama–French regressions. Our sample covers over 60 million US daily firm-return observations. High Sharpe ratios are obtained under our risk-adjusted strategies. It is also found that stock market crashes have no apparent impact on our momentum profits. Keywords: Momentum Strategies; Sharpe Ratio; Fama-French Model; CAPM Model.",
+    "abstract_license": null,
+    "authors": [
+      "Terence Tai‐Leung Chong",
+      "Qing He",
+      "Hugo Tak-Sang Ip",
+      "Jonathan T. Siu"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.33736/ijbs.545.2017",
+    "journal_ref": null,
+    "pdf_url": "https://publisher.unimas.my/ojs/index.php/IJBS/article/download/545/488",
+    "published": "2017-11-24",
+    "source": "openalex",
+    "source_id": "W2743627043",
+    "title": "PROFITABILITY OF CAPM MOMENTUM STRATEGIES IN THE US STOCK MARKET",
+    "url": "https://doi.org/10.33736/ijbs.545.2017",
+    "venue": "International Journal of Business and Society",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Business and Society"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us; relevance 0.72"
+    ],
+    "region": "us",
+    "relevance": 0.72
+  },
+  "verification": null
+}

@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…rcent of long–short gross returns over the sample period from January 2006 to December 2017. After adjustment for these shorting costs, long–short arbitrage prof…",
+      "value": 2017
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…rcent of long–short gross returns over the sample period from January 2006 to December 2017. After adjustment for these shorting costs, long–short arbitrage prof…",
+      "value": 2006
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…rcent of long–short gross returns over the sample period from January 2006 to December 2017. After adjustment for these shorting costs, long–short arbitrage prof…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…portion of shorting costs is also substantial. If other trade‐related transaction costs are considered, long–short arbitrage profits would be reduced further…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "shorting-costs-and-profitability-of-longshort-strategies",
+  "key": "doi:10.1111/acfi.12953",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We examine how the profitability of long–short arbitrage strategies based on anomalies is affected after adjustment for two shorting costs: implicit cost due to unavailability of stocks in the short‐leg to sell short and loan fees actually paid to stock lenders. The combined shorting cost amounts to almost 40 percent of long–short gross returns over the sample period from January 2006 to December 2017. After adjustment for these shorting costs, long–short arbitrage profits are thus reduced by almost 40 percent. Even after adjustment for risk, the proportion of shorting costs is also substantial. If other trade‐related transaction costs are considered, long–short arbitrage profits would be reduced further. Our results provide explicit evidence that casts doubt on the profitability of long‐short arbitrage strategies based on anomalies.",
+    "abstract_license": null,
+    "authors": [
+      "Dongcheol Kim",
+      "Byeung-Joo Lee"
+    ],
+    "categories": [],
+    "cited_by": 16,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/acfi.12953",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.3519706",
+    "published": "2022-05-15",
+    "source": "openalex",
+    "source_id": "W4280537690",
+    "title": "Shorting costs and profitability of long–short strategies",
+    "url": "https://doi.org/10.1111/acfi.12953",
+    "venue": "Accounting and Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Accounting and Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 33.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

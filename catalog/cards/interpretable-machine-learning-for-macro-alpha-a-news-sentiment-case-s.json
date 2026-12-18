@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…ges (including references), 1 figure, 1 table. Code available at \\url{https://github.com/yukepenn/macro-news-sentiment-trading}. Keywords: Macro Sentiment, News Sentiment, Algorithmic Trading, GDE…",
+      "value": "https://github.com/yukepenn/macro-news-sentiment-trading"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "llm",
+      "classical_ml",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…or EUR/USD, USD/JPY, and 10-year U.S. Treasury futures (ZN). Rigorous out-of-sample (OOS) backtesting (5-fold expanding-window cross-validation, OOS peri…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…backtesting (5-fold expanding-window cross-validation, OOS period: c. 2017-April 2025) demonstrates exceptional, cost-adjusted performance for the XGBoost…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…backtesting (5-fold expanding-window cross-validation, OOS period: c. 2017-April 2025) demonstrates exceptional, cost-adjusted performance for the XGBoost…",
+      "value": 2017
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…backtesting (5-fold expanding-window cross-validation, OOS period: c. 2017-April 2025) demonstrates exceptional, cost-adjusted performance for the XGBoost…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "interpretable-machine-learning-for-macro-alpha-a-news-sentiment-case-s",
+  "key": "arxiv:2505.16136",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study introduces an interpretable machine learning (ML) framework to extract macroeconomic alpha from global news sentiment. We process the Global Database of Events, Language, and Tone (GDELT) Project's worldwide news feed using FinBERT -- a Bidirectional Encoder Representations from Transformers (BERT) based model pretrained on finance-specific language -- to construct daily sentiment indices incorporating mean tone, dispersion, and event impact. These indices drive an XGBoost classifier, benchmarked against logistic regression, to predict next-day returns for EUR/USD, USD/JPY, and 10-year U.S. Treasury futures (ZN). Rigorous out-of-sample (OOS) backtesting (5-fold expanding-window cross-validation, OOS period: c. 2017-April 2025) demonstrates exceptional, cost-adjusted performance for the XGBoost strategy: Sharpe ratios achieve 5.87 (EUR/USD), 4.65 (USD/JPY), and 4.65 (Treasuries), with respective compound annual growth rates (CAGRs) exceeding 50% in Foreign Exchange (FX) and 22% in bonds. Shapley Additive Explanations (SHAP) affirm that sentiment dispersion and article impact are key predictive features. Our findings establish that integrating domain-specific Natural Language Processing (NLP) with interpretable ML offers a potent and explainable source of macro alpha.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Yuke Zhang"
+    ],
+    "categories": [
+      "q-fin.CP",
+      "cs.AI",
+      "cs.LG",
+      "q-fin.TR"
+    ],
+    "cited_by": null,
+    "comment": "18 pages (including references), 1 figure, 1 table. Code available at \\url{https://github.com/yukepenn/macro-news-sentiment-trading}. Keywords: Macro Sentiment, News Sentiment, Algorithmic Trading, GDELT, FinBERT, NLP, Alternative Data, Foreign Exchange, Treasury Futures, Quantitative Finance, Machine Learning, SHAP, Interpretability",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2505.16136v1",
+    "published": "2025-05-22",
+    "source": "arxiv",
+    "source_id": "2505.16136v1",
+    "title": "Interpretable Machine Learning for Macro Alpha: A News Sentiment Case Study",
+    "url": "https://arxiv.org/abs/2505.16136v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning, llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures",
+      "fx",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

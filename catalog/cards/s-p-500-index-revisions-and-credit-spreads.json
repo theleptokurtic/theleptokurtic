@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…egration except during the financial crisis. Furthermore, CDS trading liquidity does not improve after S&P 500 Index inclusion.",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…estigate the impact of S&P 500 Index revisions on credit spreads from 2001 to 2014. Additions have a significant negative impact on credit default swap…",
+      "value": 2014
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…estigate the impact of S&P 500 Index revisions on credit spreads from 2001 to 2014. Additions have a significant negative impact on credit default swap…",
+      "value": 2001
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…estigate the impact of S&P 500 Index revisions on credit spreads from 2001 to 2014. Additions have a significant negative impact on credit default swap…",
+      "value": 13.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "s-p-500-index-revisions-and-credit-spreads",
+  "key": "doi:10.1016/j.rfe.2017.12.001",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We investigate the impact of S&P 500 Index revisions on credit spreads from 2001 to 2014. Additions have a significant negative impact on credit default swap (CDS) spreads both during the financial crisis period and for speculative grade firms, but deletions show no significant CDS spread changes. After excluding the effect of market integration between the stock and CDS markets, we find that S&P 500 Index inclusion conveys no unique information beyond that due to market integration except during the financial crisis. Furthermore, CDS trading liquidity does not improve after S&P 500 Index inclusion.",
+    "abstract_license": null,
+    "authors": [
+      "Lindsay Baran",
+      "Ying Li",
+      "Chang Liu",
+      "Zilong Liu",
+      "Xiaoling Pu"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.rfe.2017.12.001",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2018-04-24",
+    "source": "openalex",
+    "source_id": "W2774833640",
+    "title": "S&P 500 Index revisions and credit spreads",
+    "url": "https://doi.org/10.1016/j.rfe.2017.12.001",
+    "venue": "Review of Financial Economics",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "13 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Review of Financial Economics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 25.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities; region us; relevance 0.30"
+    ],
+    "region": "us",
+    "relevance": 0.3
+  },
+  "verification": null
+}

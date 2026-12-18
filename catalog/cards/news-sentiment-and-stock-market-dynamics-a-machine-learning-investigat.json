@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [
+      "llm",
+      "classical_ml",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "news-sentiment-and-stock-market-dynamics-a-machine-learning-investigat",
+  "key": "doi:10.3390/jrfm18080412",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The study relies on an extensive dataset (≈1.86 million news headlines) to investigate the heterogeneity and predictive power of explicit sentiment signals (TextBlob, VADER, and FinBERT) and implied sentiment (VIX) for stock market trends. We find that news content predominantly consists of objective or neutral information, with only a small portion carrying subjective or emotive weight. There is a structural market bias toward upswings (bullish market states). Market behavior appears anticipatory rather than reactive: forward-looking implied sentiment captures a substantial share (≈45–50%) of the variation in stock returns. By contrast, sentiment scores, even when disaggregated into firm- and non-firm-specific subscores, lack robust predictive power. However, weekend and holiday sentiment contains modest yet valuable market signals. Algorithm-wise, Gradient Boosting Machine (GBM) stands out in both classification (bullish vs. bearish) and regression tasks. Neither FinBERT news sentiment, historical returns, nor implied volatility offer a consistently exploitable edge over market efficiency. Thus, our findings lend empirical support to both the weak-form and semi-strong forms of the Efficient Market Hypothesis. In the realm of exploitable trading strategies, markets remain an enigma against systematic alpha.",
+    "abstract_license": null,
+    "authors": [
+      "Milivoje Davidović",
+      "Jacqueline McCleary"
+    ],
+    "categories": [],
+    "cited_by": 39,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jrfm18080412",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1911-8074/18/8/412/pdf?version=1753499557",
+    "published": "2025-07-26",
+    "source": "openalex",
+    "source_id": "W4412693451",
+    "title": "News Sentiment and Stock Market Dynamics: A Machine Learning Investigation",
+    "url": "https://doi.org/10.3390/jrfm18080412",
+    "venue": "Journal of risk and financial management",
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of risk and financial management"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.78"
+    ],
+    "region": "us",
+    "relevance": 0.78
+  },
+  "verification": null
+}

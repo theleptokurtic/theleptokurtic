@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-fund-of-hedge-funds-under-regime-switching",
+  "key": "doi:10.3905/jai.2013.15.4.008",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article investigates the use of a regime-switching model of returns for the asset allocation decision of a fund of hedge funds. In each time period, returns follow a multi-variate normal distribution from one of two possible regimes, corresponding to periods of “normal” and “distressed” markets. The prevailing regime in any given period is determined by the value of a two-state Markov chain. The case where serial correlation is absent and returns in different time periods are i.i.d. Gaussian mixture variables is also considered. The models are tested on empirical data and compared to a benchmark, assuming i.i.d. normally distributed returns. The results show that in a mean–variance framework, the use of regime switching can improve risk and performance measures. The importance of the sensitivity of optimal portfolio weights to the estimate of the probability of the distressed regime is discussed, and methods for calculating sensitivities are presented and illustrated on market data. TOPICS:Real assets/alternative investments/private equity, portfolio construction, statistical methods, financial crises and financial market history",
+    "abstract_license": null,
+    "authors": [
+      "David A. Saunders",
+      "Luis Seco",
+      "Christofer Vogt",
+      "Rudi Zagst"
+    ],
+    "categories": [],
+    "cited_by": 10,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jai.2013.15.4.008",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2013-03-31",
+    "source": "openalex",
+    "source_id": "W2135245340",
+    "title": "A Fund of Hedge Funds Under Regime Switching",
+    "url": "https://doi.org/10.3905/jai.2013.15.4.008",
+    "venue": "The Journal of Alternative Investments",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Alternative Investments"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.81
+  },
+  "verification": null
+}

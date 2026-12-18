@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "stat_arb_pairs",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ce divergence: while the equity pair (600036.SS–000001.SS) achieved a Sharpe ratio of 1.103 and a total return of 28.98%, the Treasury yield pair (TNX–TYX) yield…",
+      "value": 1.103
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "dynamic-cointegration-in-pairs-trading-evidence-from-treasury-and-equi",
+  "key": "doi:10.21203/rs.3.rs-7871070/v1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper presents a comprehensive empirical study on pairs trading strategies using a dynamic cointegration framework applied to both U.S. Treasury yield curves and Chinese equity markets. Unlike traditional static approaches, we introduce a rolling-window cointegration analysis to monitor the temporal stability of statistical relationships, coupled with an adaptive backtesting system that incorporates Kalman and particle filters for dynamic parameter estimation. Our methodology rigorously tests the Engle-Granger and Johansen cointegration procedures, estimates mean reversion parameters via the Ornstein-Uhlenbeck process, and optimizes trading thresholds using a grid-search mechanism. Key innovations include the integration of time-varying parameter stability analysis, real-time structural break detection, and a multi-asset comparative performance evaluation. Empirical results reveal a stark performance divergence: while the equity pair (600036.SS–000001.SS) achieved a Sharpe ratio of 1.103 and a total return of 28.98%, the Treasury yield pair (TNX–TYX) yielded a negative Sharpe ratio of -0.767, underscoring the critical role of asset class selection and regime adaptability. The study concludes that static cointegration models are insufficient in modern markets, advocating instead for dynamic, regime-aware frameworks to enhance the robustness and profitability of statistical arbitrage strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Bin Zhou"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-7871070/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-7871070/latest.pdf",
+    "published": "2025-11-17",
+    "source": "openalex",
+    "source_id": "W4416302566",
+    "title": "Dynamic Cointegration in Pairs Trading: Evidence from Treasury and Equity Markets",
+    "url": "https://doi.org/10.21203/rs.3.rs-7871070/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 1.103 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 8.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 1.00"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

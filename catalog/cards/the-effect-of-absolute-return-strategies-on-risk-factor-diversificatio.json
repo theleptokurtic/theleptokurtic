@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…n of absolute return strategies. Using closing prices from January 1, 2000 – June 30, 2018, this paper back-tested two multi-asset class portfolios, one compose…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…n of absolute return strategies. Using closing prices from January 1, 2000 – June 30, 2018, this paper back-tested two multi-asset class portfolios, one compose…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…n of absolute return strategies. Using closing prices from January 1, 2000 – June 30, 2018, this paper back-tested two multi-asset class portfolios, one compose…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-effect-of-absolute-return-strategies-on-risk-factor-diversificatio",
+  "key": "doi:10.21511/imfi.20(3).2023.08",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Absolute return strategies attempt to generate positive returns that are uncorrelated with equity or bond markets and can be used to increase diversification and performance within multi-asset class portfolios. The current paper compared diversification and portfolio performance between traditional multi-asset class portfolios and multi-asset class portfolios with the addition of absolute return strategies. Using closing prices from January 1, 2000 – June 30, 2018, this paper back-tested two multi-asset class portfolios, one composed of equities, fixed income securities, and real return strategies, and the other portfolio composed of the same asset classes but with the addition of absolute return strategies. In particular, the absolute return strategies that this paper added were equity market neutral strategies, managed futures, and global macro strategies. Results indicated that the use of absolute return strategies improved diversification by increasing the portfolio’s effective number of bets (ENB) and enhanced risk adjusted returns as measured by improved Sharpe ratios, Treynor ratios, Jensen’s Alphas, and Sortino ratios. In addition, results showed that the benefits of adding absolute return strategies accrued throughout a full market cycle, which included declines and advances. These results support previous research on the individual absolute return strategies and demonstrate that the portfolio performance and investor wealth can be improved with the addition of these absolute return strategies to multi-asset class portfolios.",
+    "abstract_license": null,
+    "authors": [
+      "Richard Cloutier",
+      "Alan C. Mikkelson"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.21511/imfi.20(3).2023.08",
+    "journal_ref": null,
+    "pdf_url": "https://www.businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/18575/IMFI_2023_03_Cloutier.pdf",
+    "published": "2023-08-03",
+    "source": "openalex",
+    "source_id": "W4385552343",
+    "title": "The effect of absolute return strategies on risk-factor diversification and portfolio performance",
+    "url": "https://doi.org/10.21511/imfi.20(3).2023.08",
+    "venue": "Investment Management and Financial Innovations",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Investment Management and Financial Innovations"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.72
+  },
+  "verification": null
+}

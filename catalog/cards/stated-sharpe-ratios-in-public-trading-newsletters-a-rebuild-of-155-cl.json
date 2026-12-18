@@ -1,0 +1,162 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…n Public Trading Newsletters: A Rebuild of 155 Claims with a One-Time Holdout Trading newsletters often publish backtests with a Sharpe ratio attac…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ank correlation between the stated figure and the net Sharpe in the 1.6-year holdout was -0.11 (interval -0.27 to 0.05). Ideas stated at 1.5 or hi…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…her kept a median of 0.32 of their figure and earned a median holdout Sharpe of 0.49, against 0.84 for ideas stated below 1.5. Our own pre-holdout measure…",
+      "value": 0.49
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "stated-sharpe-ratios-in-public-trading-newsletters-a-rebuild-of-155-cl",
+  "key": "doi:10.5281/zenodo.24385640",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Trading newsletters often publish backtests with a Sharpe ratio attached. We collected 599 testable trading ideas from free and paid posts on one newsletter platform, rebuilt each one under a single test kit (next-bar execution by default, asset-class costs, survivorship-free stock data), and kept the period from 1 April 2025 sealed until all selection rules were frozen. For 155 ideas the source stated a Sharpe ratio we could compare against. Our rebuild of the idea as described reached a median of 0.65 times the stated figure (bootstrap 95% interval 0.58 to 0.76). Only 21% matched or beat their stated number. Stated Sharpe ratios did not rank the ideas by later performance: the rank correlation between the stated figure and the net Sharpe in the 1.6-year holdout was -0.11 (interval -0.27 to 0.05). Ideas stated at 1.5 or higher kept a median of 0.32 of their figure and earned a median holdout Sharpe of 0.49, against 0.84 for ideas stated below 1.5. Our own pre-holdout measurement ranked the holdout better (rank correlation 0.28). A pre-registered selection rule built portfolios that lost less of their pre-holdout Sharpe than a naive top-Sharpe pick, but after removing market beta it did not beat the naive pick in four of five comparisons. The holdout is short and fell in a strong equity market, so the portfolio comparison is weak evidence either way.",
+    "abstract_license": null,
+    "authors": [
+      "Photon Research"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.24385640",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/24385641/files/paper.pdf",
+    "published": "2026-11-20",
+    "source": "openalex",
+    "source_id": "W7237004025",
+    "title": "Stated Sharpe Ratios in Public Trading Newsletters: A Rebuild of 155 Claims with a One-Time Holdout",
+    "url": "https://doi.org/10.5281/zenodo.24385640",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 1.20: not statistically significant"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 18.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.78
+  },
+  "verification": null
+}

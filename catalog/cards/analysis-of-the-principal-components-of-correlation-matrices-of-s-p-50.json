@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…e participation distributes over a larger number of assets, while the 2017-2018 interval contributes to the dynamics without appearing as an isolated…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…e participation distributes over a larger number of assets, while the 2017-2018 interval contributes to the dynamics without appearing as an isolated…",
+      "value": 2017
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…e participation distributes over a larger number of assets, while the 2017-2018 interval contributes to the dynamics without appearing as an isolated…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "analysis-of-the-principal-components-of-correlation-matrices-of-s-p-50",
+  "key": "arxiv:2608.26128",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This thesis analyzes the collective dynamics of the S&P 500 from an econophysics perspective, treating the financial market as a complex system. Using daily logarithmic returns of 430 companies, time-dependent Pearson correlation matrices are constructed over sliding windows and their spectral structure is studied through the leading eigenvalues and eigenvectors. Market States (MS) are identified by applying k-Means clustering to several spectral quantities: the largest eigenvalue (interpreted as the State of the Market), the squared entries of the dominant eigenvector (read as a relative participation of each stock), and truncated matrix reconstructions C^l built from the l largest eigenpairs and normalized to retain a correlation-matrix interpretation. The stability of the resulting clusters is assessed, transition matrices and their stationary vectors are computed, and the inverse participation ratio is used to quantify how participation spreads across assets. The COVID-19 episode emerges as an atypical state in the full correlation matrices; reconstructing it requires more than one principal component, and the C^2 and C^3 constructions reproduce it, particularly for window length q=40 and k=5. During crisis periods the relative participation distributes over a larger number of assets, while the 2017-2018 interval contributes to the dynamics without appearing as an isolated regime. The analysis is descriptive rather than predictive, and provides conceptual and methodological tools relevant to portfolio design and trading strategies, with natural extensions to other international exchanges.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Javier Gómez Morales"
+    ],
+    "categories": [
+      "q-fin.ST",
+      "cond-mat.stat-mech"
+    ],
+    "cited_by": null,
+    "comment": "72 pages, 40 figures, 9 tables. Undergraduate (Licenciatura) thesis, Facultad de Ciencias, UNAM, 2026. Original Spanish version in the UNAM thesis repository (TESIUNAM, record 0881908)",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2608.26128v1",
+    "published": "2026-06-23",
+    "source": "arxiv",
+    "source_id": "2608.26128v1",
+    "title": "Analysis of the Principal Components of Correlation Matrices of S&P 500 Financial Data from an Econophysics Perspective",
+    "url": "https://arxiv.org/abs/2608.26128v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

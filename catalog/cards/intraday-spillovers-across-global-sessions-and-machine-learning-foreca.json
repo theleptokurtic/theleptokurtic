@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "sentiment_text",
+      "regime_macro",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "Nasdaq",
+      "E-mini S&P 500 futures"
+    ],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…t mean squared error by 14.6% (Clark–West p = 0.002 ), and raises the out-of-sample R 2 from 0.245 to 0.356. The best tree ensemble (CatBoost, R 2 = 0.40…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…) price range in E-mini NASDAQ-100 futures. Using 30-minute bars from 2009–2025 (4021 trading days), we construct 12 pre-open predictors covering ses…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…) price range in E-mini NASDAQ-100 futures. Using 30-minute bars from 2009–2025 (4021 trading days), we construct 12 pre-open predictors covering ses…",
+      "value": 2009
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…) price range in E-mini NASDAQ-100 futures. Using 30-minute bars from 2009–2025 (4021 trading days), we construct 12 pre-open predictors covering ses…",
+      "value": 16.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…in points. Session information improves on the HAR benchmark in every walk-forward fold, lowers test mean squared error by 14.6% (Clark–West p = 0.002 )…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "intraday-spillovers-across-global-sessions-and-machine-learning-foreca",
+  "key": "doi:10.1016/j.finr.2026.100192",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Global equity markets function as connected intraday systems, yet most forecasting models treat time as continuous and overlook session boundaries. We propose a session-based framework that encodes Asian, London, and overnight-to-open activity as discrete inputs for forecasting the New York morning (09:30–11:00 ET) price range in E-mini NASDAQ-100 futures. Using 30-minute bars from 2009–2025 (4021 trading days), we construct 12 pre-open predictors covering session ranges and directions, the opening gap, volatility persistence, calendar effects, and scheduled macroeconomic news. Two HAR benchmarks use volatility persistence only; HAR-X and 16 linear, tree-based, and LSTM models use all predictors. Models are evaluated on a chronological split (training 2009–2021, testing 2022–2025) and in five expanding-window folds. Because the average morning range rose from 17 points in 2009 to 213 in 2025, models are estimated on the range scaled by its trailing 22-day mean, with forecasts evaluated in points. Session information improves on the HAR benchmark in every walk-forward fold, lowers test mean squared error by 14.6% (Clark–West p = 0.002 ), and raises the out-of-sample R 2 from 0.245 to 0.356. The best tree ensemble (CatBoost, R 2 = 0.403 ) and the LSTM ( R 2 = 0.352 ) are not significantly more accurate than session-augmented linear models, and the London session range is the top predictor in 15 of the 17 models using session information. The midpoint of the overnight gap is reached by 11:00 ET on 70.26% of days; this rate declines monotonically with gap size. Economically structured features, rather than model complexity, drive forecast accuracy.",
+    "abstract_license": null,
+    "authors": [
+      "Ammar N. Sodikov",
+      "João Victor Neves Loose",
+      "Wouter van Heeswijk",
+      "Marcos Roberto Machado"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.finr.2026.100192",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S3050700626001027/pdf",
+    "published": "2026-10-30",
+    "source": "openalex",
+    "source_id": "W7224773568",
+    "title": "Intraday spillovers across global sessions and machine-learning forecasts of U.S. equity index futures ranges",
+    "url": "https://doi.org/10.1016/j.finr.2026.100192",
+    "venue": "Finance Research Open",
+    "venue_lists": [
+      "cwts-core",
+      "doaj"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "16 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Finance Research Open"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 32.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.72"
+    ],
+    "region": "us",
+    "relevance": 0.72
+  },
+  "verification": null
+}

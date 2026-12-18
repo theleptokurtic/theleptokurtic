@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "factor_investing"
+    ],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "daily-market-news-sentiment-and-stock-prices",
+  "key": "doi:10.1080/00036846.2018.1564115",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In recent years there has been a tremendous growth in readily available news related to traded assets in international financial markets. This financial news is now available through real-time online sources such as Internet news and social media sources. The increase in the availability of financial news and investor’s ease of access to it has a potentially significant impact on market stock price movement as these news items are swiftly transformed into investors sentiment which in turn drives prices. In this study, we use the Thomson Reuters News Analytics (TRNA) data set to construct a series of daily sentiment scores for Dow Jones Industrial Average (DJIA) stock index constituents. We use these daily DJIA market sentiment scores to study the influence of financial news sentiment scores on the stock returns of these constituents using a multi-factor model. We augment the Fama–French three-factor model with the day’s sentiment score along with lagged scores to evaluate the additional effects of financial news sentiment on stock prices in the context of this model using Ordinary Least Square (OLS) and Quantile Regression (QR) to analyse the effect around the tail of the return distribution. We also conduct the analysis using the seven-day simple moving average (SMA) of the scores to account for news released on non-trading days. Our results suggest that even when market factors are taken into account, sentiment scores have a significant effect on Dow Jones constituent returns and that lagged daily sentiment scores are often significant, suggesting that information compounded in these scores is not immediately reflected in security prices and related return series. The results also indicate that the SMA measure does not have a significant effect on the returns. The analysis using Quantile Regression provides evidence that the news has more impact on left tail compared to the right tail of the returns.",
+    "abstract_license": null,
+    "authors": [
+      "David Edmund Allen",
+      "Michael J. McAleer",
+      "Abhay Kumar Singh"
+    ],
+    "categories": [],
+    "cited_by": 108,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/00036846.2018.1564115",
+    "journal_ref": null,
+    "pdf_url": "https://eprints.ucm.es/id/eprint/33044/1/1511.pdf",
+    "published": "2019-02-14",
+    "source": "openalex",
+    "source_id": "W2112262445",
+    "title": "Daily market news sentiment and stock prices",
+    "url": "https://doi.org/10.1080/00036846.2018.1564115",
+    "venue": "Applied Economics",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Applied Economics (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

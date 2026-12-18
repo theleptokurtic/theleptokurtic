@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…blood variables and fecal hormone metabolites were developed and are freely available in an iOS application called ZooPhysioTrak. The results suggested tha…",
+      "value": true
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…m cetaceans at 43 accredited zoos and aquariums in seven countries in 2018 and 2019. This overview presents a summary of findings from the initial resear…",
+      "value": 2019
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…m cetaceans at 43 accredited zoos and aquariums in seven countries in 2018 and 2019. This overview presents a summary of findings from the initial resear…",
+      "value": 2018
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…m cetaceans at 43 accredited zoos and aquariums in seven countries in 2018 and 2019. This overview presents a summary of findings from the initial resear…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "towards-understanding-the-welfare-of-cetaceans-in-accredited-zoos-and",
+  "key": "doi:10.1371/journal.pone.0255506",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Cetaceans are long-lived, social species that are valued as ambassadors inspiring the public to engage in conservation action. Under professional care, they are critical partners with the scientific community to understanding the biology, behavior, physiology, health, and welfare requirements of this taxonomic group. The Cetacean Welfare Study was a highly collaborative research effort among zoos and aquariums accredited by the Alliance for Marine Mammal Parks and Aquariums and/or the Association of Zoos & Aquariums that provided important empirical and comparative information on the care and management of cetaceans. The goal was to identify factors that were related to the welfare of bottlenose dolphins and to develop reference intervals and values for common and novel indicators of health and welfare for common bottlenose dolphins (Tursiops truncatus), Indo-Pacific bottlenose dolphins (Tursiops aduncus), beluga whales (Delphinapterus leucas), and Pacific white-sided dolphins (Lagenorhynchus obliquidens). Data were collected from cetaceans at 43 accredited zoos and aquariums in seven countries in 2018 and 2019. This overview presents a summary of findings from the initial research articles that resulted from the study titled \"Towards understanding the welfare of cetaceans in zoos and aquariums.\" With multiple related objectives, animal-based metrics were used to advance frameworks of clinical care and target key conditions that were associated with good welfare of cetaceans in zoo and aquarium environments. As a result of this collaboration, species-specific reference intervals and values for blood variables and fecal hormone metabolites were developed and are freely available in an iOS application called ZooPhysioTrak. The results suggested that environmental enrichment programs and social management factors were more strongly related to behaviors likely indicative of positive welfare than habitat characteristics for common and Indo-Pacific bottlenose dolphins. These findings can be widely applied to optimize care and future science-based welfare practice.",
+    "abstract_license": null,
+    "authors": [
+      "Lisa K. Lauderdale",
+      "Jill D. Mellen",
+      "Michael T. Walsh",
+      "Douglas Alan Granger",
+      "Lance J. Miller"
+    ],
+    "categories": [],
+    "cited_by": 32,
+    "comment": null,
+    "doi": "https://doi.org/10.1371/journal.pone.0255506",
+    "journal_ref": null,
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0255506&type=printable",
+    "published": "2021-08-30",
+    "source": "openalex",
+    "source_id": "W3196323780",
+    "title": "Towards understanding the welfare of cetaceans in accredited zoos and aquariums",
+    "url": "https://doi.org/10.1371/journal.pone.0255506",
+    "venue": "PLoS ONE",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: PLoS ONE"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 13.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

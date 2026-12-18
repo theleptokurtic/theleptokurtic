@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "mixed-methods-case-study-of-bus-operator-work-preferences-at-the-chica",
+  "key": "doi:10.1177/03611981261416873",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Transit agencies in the U.S. have faced significant challenges in recruiting and retaining bus operators, both before and after the COVID-19 pandemic. Bus driving often involves working long hours and performing physically demanding tasks involved with operating a large commercial vehicle, while constantly interacting with the public. The physically and mentally demanding nature of the job, coupled with increased personal safety concerns, further exacerbates retention issues. Additionally, a restrictive working environment and a lack of scheduling flexibility, coupled with competitive opportunities in ride-hailing and delivery services, contribute to high turnover rates. Existing research has not sufficiently addressed the role of work scheduling in affecting bus operators’ quality of life and retention rates. In this study, we conducted focus group studies with 213 Chicago Transit Authority bus drivers and analyzed their stated preferences about work schedule characteristics, combining this analysis with revealed preference data on duty selection to gain comprehensive insights into shift desirability. Overall, drivers’ top priorities include getting enough pay hours, reducing the incidence of split shifts, having sufficient recovery time built into the schedule, avoiding relief points outside of garages, and getting weekends off. Relief points, often called reliefs, are the points where operators start or end their shifts. These findings are translated into a series of scheduling recommendations to improve bus operators’ quality of life. Specifically, the recommendations focus on increasing the use of 4-day work weeks and rostering to allow for greater consistency, more days off, and longer duties for operators.",
+    "abstract_license": null,
+    "authors": [
+      "Amelia Baum",
+      "Jackie Johnston",
+      "John P. Attanucci",
+      "Haris N. Koutsopoulos"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1177/03611981261416873",
+    "journal_ref": null,
+    "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/03611981261416873",
+    "published": "2026-03-24",
+    "source": "openalex",
+    "source_id": "W7140161284",
+    "title": "Mixed Methods Case Study of Bus Operator Work Preferences at the Chicago Transit Authority",
+    "url": "https://doi.org/10.1177/03611981261416873",
+    "venue": "Transportation Research Record Journal of the Transportation Research Board",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Transportation Research Record Journal of the Transportation Research Board"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.3
+  },
+  "verification": null
+}

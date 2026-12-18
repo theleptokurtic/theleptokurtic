@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…eeder dataset. It includes managed futures hedge funds for the period 1990 to 2003. The database includes defunct funds and funds that ceased to operate…",
+      "value": 2003
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…eeder dataset. It includes managed futures hedge funds for the period 1990 to 2003. The database includes defunct funds and funds that ceased to operate…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…eeder dataset. It includes managed futures hedge funds for the period 1990 to 2003. The database includes defunct funds and funds that ceased to operate…",
+      "value": 13.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "testing-the-effects-of-the-volatility-of-a-gaussian-distribution-month",
+  "key": "title:testing the effects of the volatility of a gaussian distribution monthly returns of commodity futures contracts of a hedge fund portfolio",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this article, we test the effects of the volatility of Gaussian distribution monthly returns of commodity futures contracts of a hedge fund portfolio. We test a linear Gaussian state space model and the Kalman filter ARMA(2,4) model of the natural logarithmic monthly market returns of the of the commodity futures contracts. The purpose of this article is to estimate expectations that arise from the interaction of arbitrageurs and noise traders. An arbitrageur buying or selling an asset has to be cautious and limited about his investment positions. Noise traders could become more pessimistic or more bullish, so the arbitrageur has to take into consideration a risk for a further rise or fall of the commodity futures prices. This fact motivates us to use state space model that will reveal to us the final one – step ahead values of the signal and state vector. This one – step – ahead signal and state prediction is very important for the arbitrageurs to craft their investment strategy concerning holding, buying or selling commodity futures. The state space model is composed from the observation and the state equation. It is analyzed by using the Kalman recursive algorithm filter to calculate finite sample forecasts for Gaussian ARMA models. The sample is provided from Data Feeder dataset. It includes managed futures hedge funds for the period 1990 to 2003. The database includes defunct funds and funds that ceased to operate and, therefore, is free from survivorship bias, selection and backfill bias.",
+    "abstract_license": null,
+    "authors": [
+      "Michel Zaki Guirguis"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3822230",
+    "published": "2021-04-08",
+    "source": "openalex",
+    "source_id": "W3182073797",
+    "title": "Testing the Effects of the Volatility of a Gaussian Distribution Monthly Returns of Commodity Futures Contracts of a Hedge Fund Portfolio",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3822230",
+    "venue": "SSRN Electronic Journal",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "13 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us; relevance 0.96"
+    ],
+    "region": "us",
+    "relevance": 0.96
+  },
+  "verification": null
+}

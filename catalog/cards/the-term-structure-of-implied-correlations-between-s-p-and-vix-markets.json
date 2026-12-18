@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…hin the limits of the availability of quotes in the dataset and their liquidity. Using the calibrated parameters, we are able to quantify the leverag…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure",
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-term-structure-of-implied-correlations-between-s-p-and-vix-markets",
+  "key": "doi:10.3934/fmf.2025005",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We develop a joint model for the S&P500 and the VIX indices with the aim of extracting forward looking information on the correlation between the two markets. We achieve this by building the model on time changed Lévy processes, deriving closed analytical expressions for relevant quantities directly from the joint characteristic function, and exploiting the market quotes of options on both indices. We perform a piecewise joint calibration to the option prices to ensure the highest level of precision within the limits of the availability of quotes in the dataset and their liquidity. Using the calibrated parameters, we are able to quantify the leverage effect along the term structure of the VIX options and corresponding VIX futures. We illustrate the model using market data on S&P500 options and both futures and options on the VIX.",
+    "abstract_license": null,
+    "authors": [
+      "Laura Ballotta",
+      "Ernst Eberlein",
+      "Grégory Rayée"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.3934/fmf.2025005",
+    "journal_ref": null,
+    "pdf_url": "https://www.aimsciences.org/data/article/export-pdf?id=67d7bd7a2b0ae97dd29ce83d",
+    "published": "2025-01-01",
+    "source": "openalex",
+    "source_id": "W4408512187",
+    "title": "The term structure of implied correlations between S&P and VIX markets",
+    "url": "https://doi.org/10.3934/fmf.2025005",
+    "venue": "Frontiers of Mathematical Finance",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Frontiers of Mathematical Finance"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 11.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities, futures; region us; relevance 0.60"
+    ],
+    "region": "us",
+    "relevance": 0.6
+  },
+  "verification": null
+}

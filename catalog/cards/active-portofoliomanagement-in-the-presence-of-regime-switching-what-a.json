@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…arkets and ordinary index tracking strategies under bull markets. The out-of-sample experiments strengthen the performance of active strategies that dist…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "active-portofoliomanagement-in-the-presence-of-regime-switching-what-a",
+  "key": "title:active portofoliomanagement in the presence of regime switching what are the benefits of defensive asset allocation strategies if the investor faces bear markets",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Abstract. This paper studies the asset allocation decision in the presence of regime switch-ing in stock market returns. The analysis is based on two stock indices: DJI 30 and OMX 30. The two-step optimization procedure employed points towards the usage of defensive asset allocation strategies under bear markets and ordinary index tracking strategies under bull markets. The out-of-sample experiments strengthen the performance of active strategies that distinguish between different regimes. Moreover, the Sharpe ratios of portfolios based on such strategies are higher than the ones of ordinary index tracking based portfolios. 1.",
+    "abstract_license": null,
+    "authors": [
+      "Klaus Grobys"
+    ],
+    "categories": [],
+    "cited_by": 12,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2012-01-01",
+    "source": "openalex",
+    "source_id": "W1502475318",
+    "title": "Active PortofolioManagement in the Presence of Regime Switching: What Are the Benefits of Defensive Asset Allocation Strategies If the Investor Faces Bear Markets?",
+    "url": "http://rfb.ase.ro/articole/articol2.pdf",
+    "venue": "The Review of Finance and Banking",
+    "venue_lists": [
+      "cwts-core",
+      "norway-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Review of Finance and Banking"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.9
+  },
+  "verification": null
+}

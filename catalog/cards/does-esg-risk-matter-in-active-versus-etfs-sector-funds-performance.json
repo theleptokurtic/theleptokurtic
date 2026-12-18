@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [
+      "Sector ETFs"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…sector funds and their corresponding sector ETFs' performance between 2015 and 2023. Findings We show that empirical results mainly depend on sectors, st…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…sector funds and their corresponding sector ETFs' performance between 2015 and 2023. Findings We show that empirical results mainly depend on sectors, st…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…sector funds and their corresponding sector ETFs' performance between 2015 and 2023. Findings We show that empirical results mainly depend on sectors, st…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "does-esg-risk-matter-in-active-versus-etfs-sector-funds-performance",
+  "key": "doi:10.1108/sfr-10-2025-0039",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose This study highlights the impact of environmental, social and governance (ESG) risk levels on the performance of sector-focused mutual funds compared to their corresponding sector Exchange-Traded Funds (ETFs) and examines the differences in the impact of ESG risk levels within sector funds. Design/methodology/approach Using six-factor model, we conduct a comparative analysis of active sector funds and their corresponding sector ETFs' performance between 2015 and 2023. Findings We show that empirical results mainly depend on sectors, study period and sustainability strategy. We find that active sector funds fail to beat sector ETFs in general, except for health care and materials sectors. However, our findings reveal that doing better than its sector in sustainability may positively affect active sector funds' performance compared to the corresponding ETFs, especially after the pandemic crisis crash. Originality/value We contribute to the literature on sustainable fund performance by combining the analysis of active versus passive asset management with ESG risk levels. Hence, this study highlights the impact of ESG risk levels on the performance of sector-focused mutual funds compared to their corresponding sector ETF and examines the differences in the impact of ESG risk levels within sector funds.",
+    "abstract_license": null,
+    "authors": [
+      "Manel Kammoun",
+      "Habiba Mrissa Bouden"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/sfr-10-2025-0039",
+    "journal_ref": null,
+    "pdf_url": "https://www.emerald.com/sfr/article-pdf/1/2/121/11289082/sfr-10-2025-0039en.pdf",
+    "published": "2026-03-09",
+    "source": "openalex",
+    "source_id": "W7134064310",
+    "title": "Does ESG risk matter in active versus ETFs sector funds' performance?",
+    "url": "https://doi.org/10.1108/sfr-10-2025-0039",
+    "venue": "Sustainable Finance Review",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Sustainable Finance Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

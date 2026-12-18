@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…he most common distance and cointegration methods on US equities from 1990 to 2020 including the Covid-19 crisis. The strategy overall fails to outperfo…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…he most common distance and cointegration methods on US equities from 1990 to 2020 including the Covid-19 crisis. The strategy overall fails to outperfo…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…he most common distance and cointegration methods on US equities from 1990 to 2020 including the Covid-19 crisis. The strategy overall fails to outperfo…",
+      "value": 30.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "gold-standard-pairs-trading-rules-are-they-valid",
+  "key": "arxiv:2010.01157",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Pairs trading is a strategy based on exploiting mean reversion in prices of securities. It has been shown to generate significant excess returns, but its profitability has dropped significantly in recent periods. We employ the most common distance and cointegration methods on US equities from 1990 to 2020 including the Covid-19 crisis. The strategy overall fails to outperform the market benchmark even with hyperparameter tuning, but it performs very strongly during bear markets. Furthermore, we demonstrate that market factors have a strong relationship with the optimal parametrization for the strategy, and adjustments are appropriate for modern market conditions.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Miroslav Fil"
+    ],
+    "categories": [
+      "q-fin.TR",
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2010.01157v1",
+    "published": "2020-10-02",
+    "source": "arxiv",
+    "source_id": "2010.01157v1",
+    "title": "Gold Standard Pairs Trading Rules: Are They Valid?",
+    "url": "https://arxiv.org/abs/2010.01157v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "30 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.90"
+    ],
+    "region": "us",
+    "relevance": 0.9
+  },
+  "verification": null
+}

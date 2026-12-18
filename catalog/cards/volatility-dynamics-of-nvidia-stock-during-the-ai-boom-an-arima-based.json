@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "factor_investing",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "volatility-dynamics-of-nvidia-stock-during-the-ai-boom-an-arima-based",
+  "key": "doi:10.54254/2754-1169/2026.bj32054",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper uses a model of price fluctuations and anomalies detection based on a time-series fashion to examine the price behavior of the NVIDIA (NVDA) stock within the context of the recent AI-based market boom. The 20192025 functions are the weekly closing prices, which are converted to weekly log returns, and an ARIMA model is determined using an estimated training sample, aiming to overfit linear dependence in the returns. Residual values are normalized to standardized values, whereby the abnormal weeks are determined using a z-score. In order to measure regime level differences, we divide the sample by January 1, 2023, which is generally agreed upon as a point of inflection in the trend of price variability, related market sentiment, and compare pre- and post-cutoff statistics on price variability-related statistics. The findings reveal that ARIMA may be used to give a base characterization of characteristics of returns, but the performance of the forecast reduces as market moves come to a sudden change, which is in line with the evidence of the existence of non-linear shocks and structural changes. Anomaly detection using residuals identifies a few outlier weeks that are consistent with increased uncertainty and blistering repricing. The sensitivity analysis of the alternative thresholds argues that the frequencies of shock change in their direction but remain constant in magnitude, which validates the strength of the anomaly identification process. Generally speaking, this work shows that using ARIMA modelling and simple statistical detection rules is an interpretable tool that can be used to detect instances of abnormal price changes in technology shares in times of fast narrative-driven repricing, hence it can be used in real-time risk detection in the technology markets.",
+    "abstract_license": null,
+    "authors": [
+      "Fengjiang He"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.54254/2754-1169/2026.bj32054",
+    "journal_ref": null,
+    "pdf_url": "https://aemps.ewapub.com/article/view/32054.pdf",
+    "published": "2026-03-09",
+    "source": "openalex",
+    "source_id": "W7134249743",
+    "title": "Volatility Dynamics of NVIDIA Stock During the AI Boom: An ARIMA-Based Anomaly Detection Approach",
+    "url": "https://doi.org/10.54254/2754-1169/2026.bj32054",
+    "venue": "Advances in Economics Management and Political Sciences",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Advances in Economics Management and Political Sciences"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

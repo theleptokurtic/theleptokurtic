@@ -1,0 +1,187 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "trend_following",
+      "carry_term_structure",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "risk-premia-asymmetric-tail-risks-and-excess-returns",
+  "key": "doi:10.1080/14697688.2016.1183035",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We present extensive evidence that \"Risk Premium\" is strongly correlated with tail-risk skewness, but very little with volatility. We introduce a new, intuitive definition of skewness, and elicit a linear relationship between the Sharpe ratio of various risk premium strategies (Equity, Fama-French, FX Carry, short vol, bonds, credit) and their negative skewness. We find a clear exception to this rule: Trend Following (and perhaps the Fama-French \"High minus Low\"), that has positive skewness and positive excess return, suggesting that some strategies are not risk premia, but genuine market anomalies. Based on our results, we propose an objective criterion to assess the quality of a risk premium portfolio.",
+    "abstract_license": null,
+    "authors": [
+      "Yves Lempérière",
+      "Cyril Deremble",
+      "Trung-Tu Nguyen",
+      "Philip Seager",
+      "Marc Potters",
+      "Jean‐Philippe Bouchaud"
+    ],
+    "categories": [],
+    "cited_by": 101,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/14697688.2016.1183035",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1080/14697688.2016.1183035",
+    "published": "2016-06-21",
+    "source": "openalex",
+    "source_id": "W3122199719",
+    "title": "Risk premia: asymmetric tail risks and excess returns",
+    "url": "https://doi.org/10.1080/14697688.2016.1183035",
+    "venue": "Quantitative Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Quantitative Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fx",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

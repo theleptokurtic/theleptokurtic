@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…an expanding-window walk-forward procedure yields p=0.0005 across 27 out-of-sample evaluations from 2012 to 2025. The result is robust to calendar align…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…S. Treasury ETFs spanning the full maturity spectrum, using data from 2007 to 2025. At each semi-annual rebalancing date, ETFs are ranked by prior-perio…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…S. Treasury ETFs spanning the full maturity spectrum, using data from 2007 to 2025. At each semi-annual rebalancing date, ETFs are ranked by prior-perio…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…S. Treasury ETFs spanning the full maturity spectrum, using data from 2007 to 2025. At each semi-annual rebalancing date, ETFs are ranked by prior-perio…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…luation endpoint, lookback window, and execution timing, and survives transaction costs by a wide margin. The strategy requires no interest rate forecasts, n…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…atistical significance (p=0.031 and p=0.014), and an expanding-window walk-forward procedure yields p=0.0005 across 27 out-of-sample evaluations from 20…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "duration-rotation-in-u-s-treasury-fixed-income-etfs-evidence-for-a-med",
+  "key": "doi:10.3390/fintech5020029",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We examine a simple duration-rotation strategy applied to six U.S. Treasury ETFs spanning the full maturity spectrum, using data from 2007 to 2025. At each semi-annual rebalancing date, ETFs are ranked by prior-period return and divided into three equal groups—Winners, Median, and Losers. Contrary to conventional momentum logic, the middle group consistently outperforms. The Median strategy grows USD 100 to USD 199.90 by end-2025, a CAGR of 3.79% against 2.17% for the passive benchmark, with a higher Sharpe ratio (0.606 vs. 0.494) and a shallower maximum drawdown (−11.6% vs. −14.4%). Newey–West HAC and Lo (2002) tests confirm statistical significance (p=0.031 and p=0.014), and an expanding-window walk-forward procedure yields p=0.0005 across 27 out-of-sample evaluations from 2012 to 2025. The result is robust to calendar alignment, evaluation endpoint, lookback window, and execution timing, and survives transaction costs by a wide margin. The strategy requires no interest rate forecasts, no proprietary data, and is implementable with standard ETF brokerage access.",
+    "abstract_license": null,
+    "authors": [
+      "Aishwarya Malhotra",
+      "Saiteja Puppala",
+      "Eugene Pinsky"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/fintech5020029",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2674-1032/5/2/29/pdf?version=1775555998",
+    "published": "2026-04-07",
+    "source": "openalex",
+    "source_id": "W7151543094",
+    "title": "Duration Rotation in U.S. Treasury Fixed-Income ETFs: Evidence for a “Median” Strategy",
+    "url": "https://doi.org/10.3390/fintech5020029",
+    "venue": "FinTech",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj"
+    ],
+    "venue_type": "book series"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 38.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

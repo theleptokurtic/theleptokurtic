@@ -1,0 +1,164 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…d figures; raw vendor data are not redistributed). Source repository: https://github.com/SharvenRane/legends-vs-index",
+      "value": "https://github.com/SharvenRane/legends-vs-index"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…frozen for validation, and none passes validation. The best discovery Sharpe ratio is 1.15 against an expected maximum of 4.25 from 498 skill free tries. For an…",
+      "value": 1.15
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "legends-versus-the-index-a-preregistered-backtest-of-famous-traders-pu",
+  "key": "doi:10.5281/zenodo.24966072",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Books, courses and social media promise that the rules of famous traders beat the market. This preregistered study tests that promise with one engine. It codes the published, mechanical parts of sixteen rule sheets attributed to Minervini, O'Neil, Darvas, Weinstein, Livermore, the Turtles, Seykota, Larry Williams, Raschke, Kullamagi, Bonde, Zanger and a Cameron style day trade, plus an all time high trend rule, on US stocks including delisted names and on index and asset class ETFs, with daily bars from 2000, minute bars from 2016, and retail costs at one and two times a conservative estimate. The pass bar, written before any result, is net positive and ahead of buying and holding SPY with the same dollars, at both cost levels, in a discovery window and again in a separate validation window. Of 498 configurations, 96 pass discovery, 13 are frozen for validation, and none passes validation. The best discovery Sharpe ratio is 1.15 against an expected maximum of 4.25 from 498 skill free tries. For an investor without a demonstrated edge, the practical answer is the index. This record contains the paper (PDF) and the replication package (code, aggregate results and figures; raw vendor data are not redistributed). Source repository: https://github.com/SharvenRane/legends-vs-index",
+    "abstract_license": null,
+    "authors": [
+      "Sharven Rane"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.24966072",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/24966073/files/legends-vs-index.pdf",
+    "published": "2026-12-08",
+    "source": "openalex",
+    "source_id": "W7248820349",
+    "title": "Legends Versus the Index: A Preregistered Backtest of Famous Traders' Published Rules",
+    "url": "https://doi.org/10.5281/zenodo.24966072",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 1.15 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.69"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

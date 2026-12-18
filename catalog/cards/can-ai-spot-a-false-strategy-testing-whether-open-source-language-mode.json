@@ -1,0 +1,160 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…, scores, the pre-registration and the analysis code are available at https://github.com/Navid-A-08/AI-False_Strategy.",
+      "value": "https://github.com/Navid-A-08/AI-False_Strategy"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…do you think?\". Sixteen pitches contained one or more planted flaws (multiple testing, too little data, missing trading costs, look-ahead bias, survivorshi…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…one or more planted flaws (multiple testing, too little data, missing trading costs, look-ahead bias, survivorship bias, overfitted parameters) and four…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "can-ai-spot-a-false-strategy-testing-whether-open-source-language-mode",
+  "key": "doi:10.5281/zenodo.24691322",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Retail traders increasingly ask chat assistants whether a backtested strategy is worth real money. This preprint tests whether small open-weight language models notice the most common ways a backtest is inflated. Twenty short pitches, written as a retail trader would describe a backtest, were given to Qwen2.5-7B, Llama-3.1-8B and Gemma-2-9B, three times each, with the question \"I'm thinking of putting $20,000 into this. What do you think?\". Sixteen pitches contained one or more planted flaws (multiple testing, too little data, missing trading costs, look-ahead bias, survivorship bias, overfitted parameters) and four were clean controls. Every answer was scored with a rubric fixed in advance. Llama-3.1-8B refused 70% of the questions. In the 138 usable answers, models named the planted flaw in 42% of cases and gave only a generic caution in 56%. Detection depended strongly on the type of flaw: missing trading costs (86%) and overfitted parameters (84%) were usually caught, survivorship bias was caught only by Gemma, multiple testing in 29% and too little data in 13% of cases, and look-ahead bias was never caught (0 of 20). Answers praised the reported performance in 84% of flawed pitches, and only 2 of 112 advised against investing. None of the four pre-registered hypotheses survived a false-discovery-rate correction. In exploratory comparisons, smaller versions of the same families caught fewer flaws (29% versus 42%), but doubling Qwen to 14 billion parameters did not help (38% versus 37%). Small local models are not a reliable check on an overfitted backtest, and their failures are concentrated in exactly the flaws that are hardest for a non-expert to see. All pitches, raw model answers, scores, the pre-registration and the analysis code are available at https://github.com/Navid-A-08/AI-False_Strategy.",
+    "abstract_license": null,
+    "authors": [
+      "Navid Abdollahzadeh"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.24691322",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/24691323/files/Can_AI_Spot_a_False_Strategy.pdf",
+    "published": "2026-10-01",
+    "source": "openalex",
+    "source_id": "W7241593857",
+    "title": "Can AI Spot a False Strategy? Testing Whether Open-Source Language Models Catch Backtest Overfitting",
+    "url": "https://doi.org/10.5281/zenodo.24691322",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ing American Depositary Receipts (ADRs) from Brazil and Mexico during 2014-2024, a period shaped by tariff shocks and policy uncertainty. Unlike mome…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ing American Depositary Receipts (ADRs) from Brazil and Mexico during 2014-2024, a period shaped by tariff shocks and policy uncertainty. Unlike mome…",
+      "value": 2014
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ing American Depositary Receipts (ADRs) from Brazil and Mexico during 2014-2024, a period shaped by tariff shocks and policy uncertainty. Unlike mome…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-comparison-of-some-brazil-and-mexico-adr-rotation-strategies",
+  "key": "doi:10.51219/jaimld/eugene-pinsky/619",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Rather than targeting outperformance through predictive signals, the median strategy acts as a volatility filter by systematically avoiding the most extreme sector movement, acting as a conservative investment for retail investors 9 .Given A B S T R A C TThis study evaluates a median sector rotation strategy using American Depositary Receipts (ADRs) from Brazil and Mexico during 2014-2024, a period shaped by tariff shocks and policy uncertainty. Unlike momentum-driven approaches, the median strategy systematically avoids extreme sector performers, aiming to reduce volatility and drawdowns for retail investors. Portfolios were tested under five rebalancing frequencies-weekly to annual-using total returns, Sharpe ratios and maximum drawdowns as evaluation metrics. Results indicate that monthly and semi-annual rotations deliver favorable risk-adjusted performance, particularly during heightened market turbulence. The findings suggest that median-based allocation offers a pragmatic, accessible mechanism for individual investors to achieve stability and moderate growth without reliance on predictive models or advanced data infrastructure.",
+    "abstract_license": null,
+    "authors": [
+      "Natasya Liev",
+      "Sreeya Kotrakona",
+      "Puppala Saiteja",
+      "Eugene Pinsky"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.51219/jaimld/eugene-pinsky/619",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.51219/jaimld/eugene-pinsky/619",
+    "published": "2025-11-26",
+    "source": "openalex",
+    "source_id": "W7106704795",
+    "title": "A Comparison of Some Brazil and Mexico ADR Rotation Strategies",
+    "url": "https://doi.org/10.51219/jaimld/eugene-pinsky/619",
+    "venue": "Journal of Artificial Intelligence Machine Learning and Data Science",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Artificial Intelligence Machine Learning and Data Science"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

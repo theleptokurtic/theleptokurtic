@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "climate-change-stock-return-volatility-nexus-in-advanced-economies-the",
+  "key": "doi:10.1108/jes-08-2023-0419",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose Given the systemic nature of climate change, there are many interdependencies between its primary components and feedback loops, emphasising the need to simultaneously consider the stock market implications of physical and transitional climate-related risks. More importantly, carbon emissions are expected to be reduced through various transition pathways. However, transitional climate risks have been validated as capable of predicting stock market behaviour, hence the motivation for the role of technology shocks. Design/methodology/approach We use a GARCH-MIDAS model to examine the relationship between climate change and stock return volatility since it enables data analysis at various frequencies within the same framework. We employ a novel dataset to track technology shocks, and the study spans decades of data from 1880 to 2018. Findings We find that the relationship between climate change and stock return volatility is episodic and varies with different degrees of intensity of high-temperature anomalies and technology shocks. Our results suggest that policy actions should include investing in climate technologies to reduce greenhouse gas emissions and encouraging investment in eco-friendly assets. Originality/value There has been little or no consideration for the probable complementary effects of physical and transition climate-related risks on stock markets. Hence, the novelty in the context of this study is the hypothesis that transitional risks, if explored from the point of view of technological innovations, can moderate the stock market’s vulnerability to physical climate risks.",
+    "abstract_license": null,
+    "authors": [
+      "Dinci Jessica Penzin",
+      "Kazeem O. Isah",
+      "Afees Adebare Salisu"
+    ],
+    "categories": [],
+    "cited_by": 19,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/jes-08-2023-0419",
+    "journal_ref": null,
+    "pdf_url": "https://repository.up.ac.za/bitstream/2263/96751/1/Penzin_Climate_2025.pdf",
+    "published": "2024-05-23",
+    "source": "openalex",
+    "source_id": "W4398202568",
+    "title": "Climate change-stock return volatility nexus in advanced economies: the role of technology shocks",
+    "url": "https://doi.org/10.1108/jes-08-2023-0419",
+    "venue": "Journal of Economic Studies",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Economic Studies"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.69
+  },
+  "verification": null
+}

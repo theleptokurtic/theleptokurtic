@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "carry_term_structure",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ment in risk-adjusted returns. Our analysis, which uses data spanning 20 years, highlights the potential benefits of achieving strategy-level divers…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "strategy-diversification-combining-momentum-and-carry-strategies-withi",
+  "key": "doi:10.1057/jdhf.2013.16",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Hedge funds, such as managed futures, typically use two different types of trading strategies: technical and macro/fundamental. In this article, we evaluate the impact of combining the two strategies, and focus on, in particular, two common foreign exchange trading strategies: momentum and carry. We find evidence that combining the strategies offers a significant improvement in risk-adjusted returns. Our analysis, which uses data spanning 20 years, highlights the potential benefits of achieving strategy-level diversification.",
+    "abstract_license": null,
+    "authors": [
+      "Francis Olszweski",
+      "Guofu Zhou"
+    ],
+    "categories": [],
+    "cited_by": 12,
+    "comment": null,
+    "doi": "https://doi.org/10.1057/jdhf.2013.16",
+    "journal_ref": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1057/jdhf.2013.16.pdf",
+    "published": "2013-11-01",
+    "source": "openalex",
+    "source_id": "W2109103974",
+    "title": "Strategy diversification: Combining momentum and carry strategies within a foreign exchange portfolio",
+    "url": "https://doi.org/10.1057/jdhf.2013.16",
+    "venue": "Journal of Derivatives & Hedge Funds",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Derivatives & Hedge Funds"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures",
+      "fx"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.93
+  },
+  "verification": null
+}

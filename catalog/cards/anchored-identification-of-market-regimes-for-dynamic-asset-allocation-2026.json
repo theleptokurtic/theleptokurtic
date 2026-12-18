@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…f these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…f these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models…",
+      "value": 1971
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…f these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models…",
+      "value": 55.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ied to the Student-$t$ hidden Markov model produced annualized sample Sharpe ratios of 1.19 under anchored identification, 0.98 under Hungarian matching, and 0.8…",
+      "value": 1.19
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "anchored-identification-of-market-regimes-for-dynamic-asset-allocation-2026",
+  "key": "doi:10.48550/arxiv.2611.41189",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "A portfolio manager who allocates assets depending on market regimes needs the regimes to retain their economic meaning when the underlying model is re-estimated. We develop a semi-supervised procedure that uses economic templates and fourteen historical months selected as clear examples of crisis, inflation, expansion, or fragile market conditions to guide the identification of these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models and hidden Markov models, with Hungarian matching and constrained expectation-maximization as benchmarks. From January 1990 through April 2026, the same three-asset allocation rule applied to the Student-$t$ hidden Markov model produced annualized sample Sharpe ratios of 1.19 under anchored identification, 0.98 under Hungarian matching, and 0.83 under constrained EM. The anchored strategy compounded at 9.16\\% per year with a maximum drawdown of 17.08\\%, compared with 7.01\\% growth and a 33.15\\% drawdown for equal weighting of the same three assets. Buy-and-hold US equities earned more, at 11.07\\% per year, and experienced a maximum drawdown of 50.95\\%.",
+    "abstract_license": null,
+    "authors": [
+      "A. Allain",
+      "Florian Kogelbauer"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.48550/arxiv.2611.41189",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.41189",
+    "published": "2026-11-30",
+    "source": "openalex",
+    "source_id": "W7241978902",
+    "title": "Anchored Identification of Market Regimes for Dynamic Asset Allocation",
+    "url": "https://arxiv.org/abs/2611.41189",
+    "venue": "arXiv",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 8.83: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "55 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "C",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 47.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

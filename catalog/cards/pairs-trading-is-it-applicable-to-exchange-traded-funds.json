@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…perform better during bear market conditions. Considering the highly liquid trading environment of the strategy, our findings raise a call for a…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…is of a portfolio of 45 pairs is considered for the period of January 2007 to January 2021, which covers the period of a full market cycle of adjacent bull and…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…is of a portfolio of 45 pairs is considered for the period of January 2007 to January 2021, which covers the period of a full market cycle of adjacent bull and…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…is of a portfolio of 45 pairs is considered for the period of January 2007 to January 2021, which covers the period of a full market cycle of adjacent bull and…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…neral market. We find an average annual return of 15% with an average Sharpe ratio of 1.43 after considering the transaction costs; we observe that this perform…",
+      "value": 1.43
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…urn of 15% with an average Sharpe ratio of 1.43 after considering the transaction costs; we observe that this performance does not vary significantly with a…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "pairs-trading-is-it-applicable-to-exchange-traded-funds",
+  "key": "doi:10.1016/j.bir.2021.08.001",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Among the various statistical trading strategies, pairs trading has been widely employed as a market neutral strategy owing to its simple approach and ease of application. In this context, we develop a cointegration-based pairs trading framework with a set of pre-conditions for pair eligibility and apply it to different asset classes. The performance analysis of a portfolio of 45 pairs is considered for the period of January 2007 to January 2021, which covers the period of a full market cycle of adjacent bull and bear periods; it is studied and benchmarked against the S&P500 index, which is considered as a proxy for the general market. We find an average annual return of 15% with an average Sharpe ratio of 1.43 after considering the transaction costs; we observe that this performance does not vary significantly with a change in the transaction cost levels and does not pass below the risk-free return levels with changing market conditions. Further, the strategy is observed to perform better during bear market conditions. Considering the highly liquid trading environment of the strategy, our findings raise a call for a discussion on the semi-strong form market efficiency.",
+    "abstract_license": null,
+    "authors": [
+      "Ekin Tokat",
+      "Ahmet Cevdet Hayrullahoğlu"
+    ],
+    "categories": [],
+    "cited_by": 14,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.bir.2021.08.001",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2214845021000880/pdf",
+    "published": "2021-08-21",
+    "source": "openalex",
+    "source_id": "W3195107988",
+    "title": "Pairs trading: is it applicable to exchange-traded funds?",
+    "url": "https://doi.org/10.1016/j.bir.2021.08.001",
+    "venue": "Borsa Istanbul Review",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "poland-70"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 5.35: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Borsa Istanbul Review"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 60.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities, etfs; region us; relevance 0.60"
+    ],
+    "region": "us",
+    "relevance": 0.6
+  },
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "EzgiAktasb/Statistical-Arbitrage-Pairs-Trading-on-Borsa-Istanbul mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/EzgiAktasb/Statistical-Arbitrage-Pairs-Trading-on-Borsa-Istanbul"
+      }
+    ],
+    "code_checked": "2026-12-18"
+  }
+}

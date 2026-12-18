@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…mposite Index stocks, all the three strategies with both one-week and one-month periods generate negative returns. Secondly, with non-reinvesting, fo…",
+      "value": 0.08
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "evaluating-investment-performance-the-p-index-and-empirical-efficient",
+  "key": "arxiv:2510.11074",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The empirical results have shown that firstly, with one-week holding period and reinvesting, for SSE Composite Index stocks, the highest p-ratio investment strategy produces the largest annualized rate of return; and for NYSE Composite Index stocks, all the three strategies with both one-week and one-month periods generate negative returns. Secondly, with non-reinvesting, for SSE Composite Index stocks, the highest p-ratio strategy with one-week holding period yields the largest annualized rate of return; and for NYSE Composite stocks, the one-week EEF strategy produces a medium annualized return. Thirdly, under the one-week EEF investment strategy, for NYSE Composite Index stocks, the right frontier yields a higher annualized return, but for SSE Composite Index stocks, the left frontier (stocks on the empirical efficient frontier) yields a higher annualized return than the right frontier. Fourthly, for NYSE Composite Index stocks, there is a positive linear relationship between monthly return and the p-index, but no such relationship is evident for SSE Composite Index stocks. Fifthly, for NYSE Composite Index stocks, the traditional five-factor model performs poorly, and adding the p-index as a sixth factor provides incremental information.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Jing Li",
+      "Bowei Guo",
+      "Xinqi Xie",
+      "Kuo-Ping Chang"
+    ],
+    "categories": [
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2510.11074v1",
+    "published": "2025-10-13",
+    "source": "arxiv",
+    "source_id": "2510.11074v1",
+    "title": "Evaluating Investment Performance: The p-index and Empirical Efficient Frontier",
+    "url": "https://arxiv.org/abs/2510.11074v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "0.08 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.63"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.63
+  },
+  "verification": null
+}

@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "operational-flexibility-and-market-valuation-of-earnings",
+  "key": "doi:10.1002/(sici)1097-0266(199908)20:8<749::aid-smj53>3.0.co;2-l",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines the association between the stock returns and accounting earnings of firms that have different levels of operational flexibility. Operational flexibility is a firm’s ability to respond profitably to environmental fluctuations by shifting factors of production within a multinational network of subsidiaries. The geographic breadth and depth of a firm’s multinational network are used as indicators of operational flexibility. We find a significantly greater coefficient relating stock returns and accounting earnings for multinational firms that operate in many countries, but limit their concentration in any one foreign country, than for other multinational firms or domestic firms. This coefficient is significantly smaller for multinational firms whose foreign subsidiaries are highly concentrated in a few countries. When all multinational firms are pooled together, we find their earnings-returns association does not differ from that of domestic firms. Copyright © 1999 John Wiley & Sons, Ltd.",
+    "abstract_license": null,
+    "authors": [
+      "Charles Tang",
+      "Surinder Tikoo"
+    ],
+    "categories": [],
+    "cited_by": 162,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/(sici)1097-0266(199908)20:8<749::aid-smj53>3.0.co;2-l",
+    "journal_ref": null,
+    "pdf_url": "https://digitalcommons.pace.edu/context/lubinfaculty_workingpapers/article/1011/viewcontent/wp184.pdf",
+    "published": "1999-08-01",
+    "source": "openalex",
+    "source_id": "W2023453605",
+    "title": "Operational flexibility and market valuation of earnings",
+    "url": "https://doi.org/10.1002/(sici)1097-0266(199908)20:8<749::aid-smj53>3.0.co;2-l",
+    "venue": "Strategic Management Journal",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Strategic Management Journal"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

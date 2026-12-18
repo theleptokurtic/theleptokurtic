@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "margin-call-risk-and-leverage-constraints-exploring-investment-horizon",
+  "key": "doi:10.1108/jdqs-09-2024-0038",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose In futures markets, margin trading not only relaxes leverage constraints but also entails the risk of margin calls. Therefore, existing studies provide inconsistent evidence on low-risk anomalies, raising challenges in understanding leverage constraints in futures markets. This study aims to address this gap by focusing on margin call risk. Through bootstrap simulations with historical datasets, we find that margin call risk increases with longer investment horizons regardless of the initial margin, maintenance margin or individual futures volatilities. We also find that investors generally prefer higher leverage but adjust it in response to margin call risks across all futures sectors, leading them to opt for lower leverage for longer holding periods. Thus, while low-risk anomalies demonstrate statistical significance over longer investment horizons, their significance decreases for shorter investment horizons, such as less than six months. Our findings suggest that investors with sufficiently short holding periods are less likely to face leverage constraints in futures markets, especially the commodity, currency and bond futures markets.",
+    "abstract_license": null,
+    "authors": [
+      "Yonghwan Jo",
+      "Dain Jung"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/jdqs-09-2024-0038",
+    "journal_ref": null,
+    "pdf_url": "https://www.emerald.com/jdqs/article-pdf/33/1/2/9690496/jdqs-09-2024-0038.pdf",
+    "published": "2025-01-27",
+    "source": "openalex",
+    "source_id": "W4406799002",
+    "title": "Margin call risk and leverage constraints: exploring investment horizons and low-risk anomalies in futures markets",
+    "url": "https://doi.org/10.1108/jdqs-09-2024-0038",
+    "venue": "Journal of Derivatives and Quantitative Studies 선물연구",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "kci-registered"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Derivatives and Quantitative Studies 선물연구"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures",
+      "fx",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…r once linear Ridge regularization is no longer boundary-constrained. Out-of-sample factor tests find weak cross-seed stability, negligible correlation w…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…stable economic factors across fifteen public daily futures markets (2007-2026) using purged rolling splits, matched directly supervised controls, a…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…stable economic factors across fifteen public daily futures markets (2007-2026) using purged rolling splits, matched directly supervised controls, a…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…stable economic factors across fifteen public daily futures markets (2007-2026) using purged rolling splits, matched directly supervised controls, a…",
+      "value": 19.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "when-does-hindsight-supervision-help-commodity-futures-forecasting-evi-2026",
+  "key": "doi:10.48550/arxiv.2612.14486",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Training a neural forecaster with a hindsight teacher applies learning using privileged information to time series. During training, an iterative solver refines a sparse latent code from realized future targets while an amortized encoder predicts that code from history alone; at issue time, only the causal encoder and decoder run. We evaluate whether this improves deployed commodity futures forecasts or recovers stable economic factors across fifteen public daily futures markets (2007-2026) using purged rolling splits, matched directly supervised controls, and held-out factor diagnostics. On copper, WTI crude oil, and gold, giving the compact teacher realized targets cuts in-sample reconstruction RMSE by roughly 70%. At deployment, however, those gains vanish. Matched direct supervision beats the teacher in nearly all historical cells, no-change persistence beats both neural models across historical and 2026 periods, and zeroing the predicted code lowers error in most cells. Model rankings also reverse between joint-channel and channel-independent patch baselines and disappear once linear Ridge regularization is no longer boundary-constrained. Out-of-sample factor tests find weak cross-seed stability, negligible correlation with crude inventory changes, and perturbation sign flips across refits. Across twelve transfer markets and a larger dual-LSTM, raw teacher edges disappear under amplitude calibration or validation shrinkage, while persistence remains undefeated on protected 2026 outcomes against a pooled redesign and Chronos-Bolt-Tiny. A synthetic experiment reconciles these results: hindsight supervision helps in a pure bottleneck at higher predictability, but fails at commodity-like signal levels or when a parallel history branch absorbs predictable variance.",
+    "abstract_license": null,
+    "authors": [
+      "Abhijit Gupta"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.48550/arxiv.2612.14486",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.14486",
+    "published": "2026-12-09",
+    "source": "openalex",
+    "source_id": "W7250141668",
+    "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+    "url": "https://arxiv.org/abs/2612.14486",
+    "venue": "arXiv",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "19 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 24.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

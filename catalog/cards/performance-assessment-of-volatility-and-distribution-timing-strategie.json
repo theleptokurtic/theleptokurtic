@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…such literature see Poon and Granger (2003, 2005), Hansen and Lunde (2005), Becker and Clements (2008), Copeland (1999) or Fleming et al. (2001). However, we will follow t…",
+      "value": 2008
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…such literature see Poon and Granger (2003, 2005), Hansen and Lunde (2005), Becker and Clements (2008), Copeland (1999) or Fleming et al. (2001). However, we will follow t…",
+      "value": 2005
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…such literature see Poon and Granger (2003, 2005), Hansen and Lunde (2005), Becker and Clements (2008), Copeland (1999) or Fleming et al. (2001). However, we will follow t…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "performance-assessment-of-volatility-and-distribution-timing-strategie",
+  "key": "title:performance assessment of volatility and distribution timing strategies",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "As it si well known, an investor is more or less risk averse according to the economic and political circumstances. For instance, nowadays we are in a period in which even the most adventurous investor has had to reduce his optimistic expectations. Given that, it seems reasonable to model the risk aversion parameter so that it changes over time, in order to take into account the variability in agents' expectations. Thus, we aim to continue our study on the time-varying optimal protfolio context. According to the previous lines, there are some studies in financial literature that refer to time-varying risk aversion. For instance, Kim (2014) proposes a consistent indicator of conditional risk aversion in consumption-based CAMP. Other studies have differed widely in their estimates of time-varying risk aversion, such as Dionne (2014), who aim to extend the concept of orders of conditional risk aversion to orders of conditional dependent risk aversion. However, our motivation is in the line of the framework proposed by Cotter and Hanly (2010), which is based on estimating the risk aversion parameter as a derivation of the CRRA (This term refers to the changes in relative risk aversion, which is a way to express the risk aversion attitude of an investor through his utility function). Thus, we will estimate the risk aversion parameter through the conditional mean and variance. To bring out the last purpose, we will model these conditional moment through several GARCH schemes, such as the GARCH in mean (GARCH-M). Otherwise, creating an optimal portfolio is based on estimating its future risk and expected return as accurately as possible, based on a variety of inputs. The problem is how to estimate the last parameters. What goes into forecasting an optimal asset allocation has a big impact on what comes out. This often ends in quite inaccurate optimal allocations and may lead to counter-productive portfolio decisions. Given the above, we will try to answer the question: How best to forecast future portfolio weights?. To answer the question and to make a good forecasting of the future volatility and covariance matrix. A wide rnage of literature exists dealing with modelling and forecasting volatility. Most of this literature examines the relative performance of tompeting forecast in a generic statistical setting. For a broad overview of such literature see Poon and Granger (2003, 2005), Hansen and Lunde (2005), Becker and Clements (2008), Copeland (1999) or Fleming et al. (2001). However, we will follow the research line proposed by Clements and Silvennoinen (2013). According to these authors, we could forecast the covariance matrix through a recursive procedure based on the average of the time-varying covariance matrix calculated using the GARCH schemes. Finally, I would like to thank the opportunity to advance in this project following the line of the research team directed by the proposed teacher (Antonio Días Pérez). I consider the above a key element in my personal and professional development as a researcher.",
+    "abstract_license": null,
+    "authors": [
+      "Carlos Esparcia Sanchís"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://ruidera.uclm.es/server/api/core/bitstreams/fe655980-f19f-4dc4-8f9f-5d3469057e5e/content",
+    "published": "2020-01-01",
+    "source": "openalex",
+    "source_id": "W3120773871",
+    "title": "Performance assessment of volatility and distribution timing strategies",
+    "url": "http://hdl.handle.net/10578/26941",
+    "venue": "RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

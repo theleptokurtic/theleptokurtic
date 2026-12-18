@@ -1,0 +1,202 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…on is absent in our sample. Industry classification is retrieved from Kenneth French’s website at http://mba.tuck.dartmouth.edu/pages/faculty/ ken.french/…",
+      "value": true
+    },
+    "families": [
+      "factor_investing",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "500 stocks"
+    ],
+    "methods": [
+      "deep_learning",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…increase unexpectedly, using data for S&P 500 companies from January 2010 to June 2018. To capture unexpected increases in climate change concerns, we const…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…increase unexpectedly, using data for S&P 500 companies from January 2010 to June 2018. To capture unexpected increases in climate change concerns, we const…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…increase unexpectedly, using data for S&P 500 companies from January 2010 to June 2018. To capture unexpected increases in climate change concerns, we const…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": {
+    "added": "2026-12-18",
+    "characters_read": 124438,
+    "pages": 27,
+    "source": "open-access copy listed by OpenAlex: https://biblio.ugent.be/publication/01GP0JMT6Y5X3CMKBEGN69SWXQ/file/01HNA8B1R6T1VRJWSREHB3VECW.pdf"
+  },
+  "id": "climate-change-concerns-and-the-performance-of-green-vs-brown-stocks",
+  "key": "doi:10.1287/mnsc.2022.4636",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We empirically test the prediction of Pástor et al. (2021) that green firms outperform brown firms when concerns about climate change increase unexpectedly, using data for S&P 500 companies from January 2010 to June 2018. To capture unexpected increases in climate change concerns, we construct a daily Media Climate Change Concerns index using news about climate change published by major U.S. newspapers and newswires. We find that on days with an unexpected increase in climate change concerns, the green firms’ stock prices tend to increase, whereas brown firms’ prices decrease. Furthermore, using topic modeling, we conclude that this effect holds for concerns about both transition and physical climate change risk. Finally, we decompose returns into cash flow and discount rate news components and find that an unexpected increase in climate change concerns is associated with an increase (decrease) in the discount rate of brown (green) firms. This paper was accepted by George Serafeim, Special Section of Management Science on Business and Climate Change. Funding: This work was supported by the National Bank of Belgium, Research Foundation Flanders (FWO), Institut de Valorisation des Données (IVADO), the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2022-03767], and Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung [Grants 179281, 191730]. Supplemental Material: The data files and online appendix are available at https://doi.org/10.1287/mnsc.2022.4636 .",
+    "abstract_license": null,
+    "authors": [
+      "David Ardia",
+      "Keven Bluteau",
+      "Kris Boudt",
+      "Koen Inghelbrecht"
+    ],
+    "categories": [],
+    "cited_by": 898,
+    "comment": null,
+    "doi": "https://doi.org/10.1287/mnsc.2022.4636",
+    "journal_ref": null,
+    "pdf_url": "https://biblio.ugent.be/publication/01GP0JMT6Y5X3CMKBEGN69SWXQ/file/01HNA8B1R6T1VRJWSREHB3VECW.pdf",
+    "published": "2022-12-16",
+    "source": "openalex",
+    "source_id": "W4312118455",
+    "title": "Climate Change Concerns and the Performance of Green vs. Brown Stocks",
+    "url": "https://doi.org/10.1287/mnsc.2022.4636",
+    "venue": "Management Science",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Management Science"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 8.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.54"
+    ],
+    "region": "us",
+    "relevance": 0.54
+  },
+  "verification": null
+}

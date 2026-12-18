@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Sector ETFs"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…for the European and U.S. markets. We analyze monthly data from March 2003 to March 2023 to evaluate performance. Our investigation covers several critical as…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…for the European and U.S. markets. We analyze monthly data from March 2003 to March 2023 to evaluate performance. Our investigation covers several critical as…",
+      "value": 2003
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…for the European and U.S. markets. We analyze monthly data from March 2003 to March 2023 to evaluate performance. Our investigation covers several critical as…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "application-of-sector-rotation-in-active-portfolio-management-for-us-a",
+  "key": "doi:10.12955/peb.v4.389",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The paper deals with active portfolio management through sector rotation. Focusing on European and American markets, it introduces the reader to the intricacies of sector rotation in active investing using a carefully selected investment strategy. We aim to propose and validate an investment approach that combines monetary policy changes with momentum. We construct our investment portfolios by constructing sector-specific exchange-traded funds (ETFs) for the European and U.S. markets. We analyze monthly data from March 2003 to March 2023 to evaluate performance. Our investigation covers several critical aspects, such as market efficiency, active vs. passive investing, a comparison between active and passive investment approaches and Bottom-Up vs. Top-Down approaches. We explore the merits of these contrasting strategies in active investing. To guide our investment decisions, we closely monitor interest rate changes. Specifically, we track adjustments made by the European Central Bank (ECB) for European markets and the Federal Reserve (FED) for U.S. markets. These serve as monetary easing and tightening indicators, respectively, reflecting expansionary and restrictive policies. Our sector ETFs are strategically selected based on these interest rate changes, either cyclically or defensively. Subsequently, we evaluate the performance of our portfolios using momentum strategies. Notably, our proposed strategy effectively reduces market risk in the E.U. and U.S. markets. Our portfolios surpass the benchmark STOXX600 across all metrics in the European markets. However, in the U.S. markets, the benchmark S&P500 exceeds the performance of all our portfolios.",
+    "abstract_license": null,
+    "authors": [
+      "Vladimír Valach",
+      "Filip Paciga",
+      "Mária Bohdalová"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.12955/peb.v4.389",
+    "journal_ref": null,
+    "pdf_url": "https://ojs.cbuic.cz/index.php/peb/article/download/389/677",
+    "published": "2024-12-20",
+    "source": "openalex",
+    "source_id": "W4405637440",
+    "title": "APPLICATION OF SECTOR ROTATION IN ACTIVE PORTFOLIO MANAGEMENT FOR US AND EU STOCK MARKETS",
+    "url": "https://doi.org/10.12955/peb.v4.389",
+    "venue": "Proceedings of CBU in Economics and Business",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Proceedings of CBU in Economics and Business"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

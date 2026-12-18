@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "maximum-drawdown-recovery-and-momentum",
+  "key": "doi:10.3390/jrfm14110542",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We empirically test predictability on asset price using stock selection rules based on maximum drawdown and its consecutive recovery. In various equity markets, monthly momentum- and weekly contrarian-style portfolios constructed from these alternative selection criteria are superior not only in forecasting directions of asset prices but also in capturing cross-sectional return differentials. In monthly periods, the alternative portfolios ranked by maximum drawdown measures exhibit outperformance over other alternative momentum portfolios including traditional cumulative return-based momentum portfolios. In weekly time scales, recovery-related stock selection rules are the best ranking criteria for detecting mean-reversion. For the alternative portfolios and their ranking baskets, improved risk profiles in various reward-risk measures also imply more consistent prediction on the direction of assets in future. Moreover, turnover rates of these momentum/contrarian portfolios are also reduced with respect to the benchmark portfolios. In the Carhart four-factor analysis, higher factor-neutral intercepts for the alternative strategies are another evidence for the robust prediction by the alternative stock selection rules.",
+    "abstract_license": null,
+    "authors": [
+      "Jaehyung Choi"
+    ],
+    "categories": [],
+    "cited_by": 29,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jrfm14110542",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1911-8074/14/11/542/pdf?version=1636597972",
+    "published": "2021-11-11",
+    "source": "openalex",
+    "source_id": "W3121492904",
+    "title": "Maximum Drawdown, Recovery, and Momentum",
+    "url": "https://doi.org/10.3390/jrfm14110542",
+    "venue": "Journal of risk and financial management",
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of risk and financial management"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.75
+  },
+  "verification": null
+}

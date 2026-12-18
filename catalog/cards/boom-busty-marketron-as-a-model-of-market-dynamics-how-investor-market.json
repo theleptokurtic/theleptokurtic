@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…market further away from equilibrium. Calibrated to the S&P 500 from 1996 to 2024 by simulated moments, the model reproduces the stylised facts of retu…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…market further away from equilibrium. Calibrated to the S&P 500 from 1996 to 2024 by simulated moments, the model reproduces the stylised facts of retu…",
+      "value": 1996
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…market further away from equilibrium. Calibrated to the S&P 500 from 1996 to 2024 by simulated moments, the model reproduces the stylised facts of retu…",
+      "value": 28.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "boom-busty-marketron-as-a-model-of-market-dynamics-how-investor-market",
+  "key": "arxiv:2611.01185",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We introduce the Boom-Busty Marketron, a model of a multi-asset market in which the demand of a single collective investor moves prices and itself depends on market performance. This creates an investor-market reflexive loop in the spirit of Soros's theory. The market state is stationary without being at equilibrium: a non-equilibrium steady state (NESS), with broken detailed balance and a probability current circulating between mispricing, demand and volatility. While stochastic volatility with the leverage effect already breaks detailed balance and makes the market dynamics irreversible, the investor-market loop pushes the market further away from equilibrium. Calibrated to the S&P 500 from 1996 to 2024 by simulated moments, the model reproduces the stylised facts of returns together with quantitative metrics of the market, including cross-sectional ones, and its return and cycle statistics stay stationary for a century and a half on the 1996--2010 inputs. Its central emergent behaviour is a boom-bust cycle, whose frequency meets the S&P's within one-sigma ranges. The model also produces a default rate of the order of that of investment-grade issuers, prices inside Fisher Black's factor of two of value, the dumb-money effect of Frazzini and Lamont, and a measurable arrow of time. Standard long-short factors built from its cross section rotate through the cycle, and so do its industry groups along the defensive axis.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Igor Halperin"
+    ],
+    "categories": [
+      "q-fin.ST",
+      "nlin.AO",
+      "q-fin.GN"
+    ],
+    "cited_by": null,
+    "comment": "Extended the model by adding name-specific persistent excess growths and recalibrating to single-name momentum and reversal signals. 100 pages, 39 figures, 42 tables",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.01185v2",
+    "published": "2026-10-31",
+    "source": "arxiv",
+    "source_id": "2611.01185v2",
+    "title": "Boom-Busty Marketron as a Model of Market Dynamics: How Investor-Market Reflexivity Amplifies Non-Equilibrium",
+    "url": "https://arxiv.org/abs/2611.01185v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "28 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 22.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.90"
+    ],
+    "region": "us",
+    "relevance": 0.9
+  },
+  "verification": null
+}

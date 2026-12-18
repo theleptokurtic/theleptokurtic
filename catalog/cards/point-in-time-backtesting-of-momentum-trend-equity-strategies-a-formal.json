@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "regime_macro"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…ally near-redundant parameter for this strategy class. The associated PBO value of =0.9351 co-occurs with this near-degeneracy under the CSCV m…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…s. We complement these contributions with an 18-year empirical study (2008–2025) on the NASDAQ-100 with reconstructed point-in-time index constituenc…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…s. We complement these contributions with an 18-year empirical study (2008–2025) on the NASDAQ-100 with reconstructed point-in-time index constituenc…",
+      "value": 2008
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…s. We complement these contributions with an 18-year empirical study (2008–2025) on the NASDAQ-100 with reconstructed point-in-time index constituenc…",
+      "value": 17.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "point-in-time-backtesting-of-momentum-trend-equity-strategies-a-formal",
+  "key": "doi:10.3390/math14122182",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Systematic trend-following strategies applied to equity markets are widely studied, yet most reported performance statistics are non-reproducible in live trading. This paper makes three contributions. First, we introduce a formal taxonomy of look-ahead bias organised around point-in-time correctness: a strategy is point-in-time correct if, for every decision time t, its information set lies in the natural filtration Ft. Three bias classes—universe-membership contamination, price-data forward leakage, and stop-exit sequencing violations—are characterised as filtration breaches. Second, we formalise the average true range (ATR) trailing stop as a stochastic recurrence and codify its monotonic non-decreasing ratcheting property (Lemma 1), providing a structural per-trade loss bound. Third, we exhibit a closed-form construction (Theorem 1) of two return sequences with identical Sharpe ratios but arbitrarily divergent maximum consecutive negative-year runs, establishing investor-experience metrics as independent optimisation objectives. We complement these contributions with an 18-year empirical study (2008–2025) on the NASDAQ-100 with reconstructed point-in-time index constituency (Class I compliant) and measured residual Class II exposure, applying combinatorially symmetric cross-validation (CSCV) to a 14-configuration ATR-multiplier grid. The grid exhibits a stop-multiplier-insensitive, CAGR-flat region across k∈[3.5,7.0] (CAGR 10.28–10.39%, net of Dutch progressive tax) and a uniform maximum consecutive negative-year run of 1 across all 14 configurations. The correlation-matrix eigenvalue spectrum of the grid is dominated by a single mode (λ1=13.91 of 14), yielding an effective independent-test count of Meff=1.09. This near-degeneracy persists in a parallel grid with the regime classifier disabled, establishing the ATR multiplier as a structurally near-redundant parameter for this strategy class. The associated PBO value of =0.9351 co-occurs with this near-degeneracy under the CSCV maximum-selection rule. The plateau-level performance survives Bonferroni correction for both M=14 and Meff. The combined evidence supports a region-based interpretation of robust strategy parameters rather than single-point optimisation.",
+    "abstract_license": null,
+    "authors": [
+      "Xavier Fonseca"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/math14122182",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-7390/14/12/2182/pdf?version=1781709746",
+    "published": "2026-06-17",
+    "source": "openalex",
+    "source_id": "W7164999578",
+    "title": "Point-in-Time Backtesting of Momentum-Trend Equity Strategies: A Formal Bias Taxonomy, ATR Trailing Stop Analysis, and Investor-Experience Metrics",
+    "url": "https://doi.org/10.3390/math14122182",
+    "venue": "Mathematics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "17 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Mathematics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 28.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

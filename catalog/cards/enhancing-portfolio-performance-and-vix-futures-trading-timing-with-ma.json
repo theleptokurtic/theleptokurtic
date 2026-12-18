@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…at invested in these three assets, in a weekly basis from 23 December 2005 to 14 August 2020. Our results suggest that the use of MS and MS-GARCH models and VIX f…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…at invested in these three assets, in a weekly basis from 23 December 2005 to 14 August 2020. Our results suggest that the use of MS and MS-GARCH models and VIX f…",
+      "value": 2005
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…at invested in these three assets, in a weekly basis from 23 December 2005 to 14 August 2020. Our results suggest that the use of MS and MS-GARCH models and VIX f…",
+      "value": 15.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "enhancing-portfolio-performance-and-vix-futures-trading-timing-with-ma",
+  "key": "doi:10.3390/math9020185",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In the present paper, we test the use of Markov-Switching (MS) models with time-fixed or Generalized Autoregressive Conditional Heteroskedasticity (GARCH) variances. This, to enhance the performance of a U.S. dollar-based portfolio that invest in the S&P 500 (SP500) stock index, the 3-month U.S. Treasury-bill (T-BILL) or the 1-month volatility index (VIX) futures. For the investment algorithm, we propose the use of two and three-regime, Gaussian and t-Student, MS and MS-GARCH models. This is done to forecast the probability of high volatility episodes in the SP500 and to determine the investment level in each asset. To test the algorithm, we simulated 8 portfolios that invested in these three assets, in a weekly basis from 23 December 2005 to 14 August 2020. Our results suggest that the use of MS and MS-GARCH models and VIX futures leads the simulated portfolio to outperform a buy and hold strategy in the SP500. Also, we found that this result holds only in high and extreme volatility periods. As a recommendation for practitioners, we found that our investment algorithm must be used only by institutional investors, given the impact of stock trading fees.",
+    "abstract_license": null,
+    "authors": [
+      "Oscar Valdemar De la Torre-Torres",
+      "Francisco Venegas-Martínez",
+      "Ma Isabel Martínez-Torre-Enciso"
+    ],
+    "categories": [],
+    "cited_by": 14,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/math9020185",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2227-7390/9/2/185/pdf?version=1611312514",
+    "published": "2021-01-18",
+    "source": "openalex",
+    "source_id": "W3122031436",
+    "title": "Enhancing Portfolio Performance and VIX Futures Trading Timing with Markov-Switching GARCH Models",
+    "url": "https://doi.org/10.3390/math9020185",
+    "venue": "Mathematics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "15 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Mathematics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.51"
+    ],
+    "region": "us",
+    "relevance": 0.51
+  },
+  "verification": null
+}

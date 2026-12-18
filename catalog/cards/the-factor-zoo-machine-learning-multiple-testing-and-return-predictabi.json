@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…ypotheses on overlapping datasets) and multiple testing (the expected false discovery rate when many hypotheses are tested without adjustment). The typical…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-factor-zoo-machine-learning-multiple-testing-and-return-predictabi",
+  "key": "title:the factor zoo machine learning multiple testing and return predictability",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The asset pricing ‘factor zoo’—the proliferation of hundreds of purportedly significant stock return predictors published in academic finance journals—has created a credibility crisis for empirical asset pricing. Harvey, Liu, and Zhu (2016) in the Review of Financial Studies documented that over 300 factors had been published by 2014, raising serious concerns about data snooping (the inflation of apparent statistical significance from testing many hypotheses on overlapping datasets) and multiple testing (the expected false discovery rate when many hypotheses are tested without adjustment). The typical t-statistic threshold of 2.0 used to claim statistical significance is woefully inadequate when hundreds of factors are tested: at t > 2.0, 5% of true null hypotheses are rejected by chance, and with 300 factors this implies 15 spurious ‘discoveries.’ McLean and Pontiff (2016) document that published factor returns decay substantially after publication—suggesting many factors are overfit in-sample. This paper reviews the factor proliferation problem, multiple testing corrections, machine learning approaches to factor discovery, and the standards required for claiming valid return predictability.",
+    "abstract_license": null,
+    "authors": [
+      "Mengqi He"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://jaems-journal.com/index.php/JAEMS/article/view/57",
+    "published": "2026-06-01",
+    "source": "openalex",
+    "source_id": "W7219934186",
+    "title": "The Factor Zoo: Machine Learning, Multiple Testing, and Return Predictability",
+    "url": "https://jaems-journal.com/index.php/JAEMS/article/view/57",
+    "venue": "Journal of Advances in Economics and Management Science",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Advances in Economics and Management Science"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.81
+  },
+  "verification": null
+}

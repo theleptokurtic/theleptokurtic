@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…nsions. 12 pages, 7 figures, 6 tables. Code and data are available at https://github.com/sohomiitb/News_Impact_Forecasting",
+      "value": "https://github.com/sohomiitb/News_Impact_Forecasting"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…nal to a standard set of price-based features and check, under strict out-of-sample rules, whether next-day return forecasts improve. Sentiment is zero w…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels Does news sentiment help predic…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "does-news-sentiment-add-to-return-forecasts-a-leakage-controlled-walk",
+  "key": "arxiv:2611.40394",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Does news sentiment help predict stock returns? This paper tests a simple idea on market data: add a causal headline-sentiment signal to a standard set of price-based features and check, under strict out-of-sample rules, whether next-day return forecasts improve. Sentiment is zero when there is no news and otherwise carried forward with exponential decay after a one-day publication lag, so it never uses future information. Using 4,843 headlines and daily prices for NVIDIA (NVDA) and JPMorgan Chase (JPM), every threshold, scaler and hyperparameter is fitted on training data only, and models are evaluated on expanding walk-forward windows against a random-walk forecast, a historical mean, AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence on the pooled sample, and adding sentiment changes mean squared error by less than 0.6% in either direction (all p-values above 0.6). The only significant gain over the random walk is for NVDA with linear models, concentrated in the 2020 market crash. A long/short rule on the ridge forecasts earns a large return for NVDA over a short, unusual period but loses money for JPM. On a three-class market-impact label, a majority-class rule reaches 74% accuracy but only 0.33 balanced accuracy, showing why accuracy alone is misleading. The pipeline is short, fully reproducible, and ends with concrete extensions.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Sohom Mandal"
+    ],
+    "categories": [
+      "q-fin.TR",
+      "q-fin.RM"
+    ],
+    "cited_by": null,
+    "comment": "12 pages, 7 figures, 6 tables. Code and data are available at https://github.com/sohomiitb/News_Impact_Forecasting",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.40394v1",
+    "published": "2026-11-30",
+    "source": "arxiv",
+    "source_id": "2611.40394v1",
+    "title": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
+    "url": "https://arxiv.org/abs/2611.40394v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 23.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

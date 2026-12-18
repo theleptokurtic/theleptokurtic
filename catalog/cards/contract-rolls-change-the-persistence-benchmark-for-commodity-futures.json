@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…s, MCS/rank-reversal tests, and portfolio Sharpe analysis. Code/data: https://github.com/abhijitmjj/contract-rolls-futures",
+      "value": "https://github.com/abhijitmjj/contract-rolls-futures"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [
+      "deep_learning",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…asting models across six model families under both a fixed multi-year holdout and an eight-year expanding-window protocol spanning 2016 through 202…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…lti-year holdout and an eight-year expanding-window protocol spanning 2016 through 2023. The suite spans persistence, autoregressive ridge, an ex-ante mechan…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…lti-year holdout and an eight-year expanding-window protocol spanning 2016 through 2023. The suite spans persistence, autoregressive ridge, an ex-ante mechan…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…lti-year holdout and an eight-year expanding-window protocol spanning 2016 through 2023. The suite spans persistence, autoregressive ridge, an ex-ante mechan…",
+      "value": 7.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "contract-rolls-change-the-persistence-benchmark-for-commodity-futures",
+  "key": "arxiv:2612.04031",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "When a futures forecasting study evaluates models on an unadjusted continuous quote series, forecast horizons that cross a contract roll compare prices from two different delivery months. This paper examines how rollover conventions alter accuracy comparisons against no-change persistence, reverse model rankings, and distort backtested economic value across seventeen commodity futures markets. We establish three exact analytical results: a mean squared error decomposition that separates roll-jump capture from underlying price predictability, an equivalence and leakage characterization across four strictly causal rollover conventions, and a necessary and sufficient condition for strict ranking reversal. Empirically, we evaluate eight forecasting models across six model families under both a fixed multi-year holdout and an eight-year expanding-window protocol spanning 2016 through 2023. The suite spans persistence, autoregressive ridge, an ex-ante mechanical roll rule, pooled term-structure ridge, random Fourier kernel regressions, and residual neural networks. On unadjusted active quotes, every curve-aware model and the zero-parameter roll rule beat persistence by roughly 1.5 to 2.4 percent in geometric root-mean-square error, pass Holm-adjusted Clark-West and Diebold-Mariano tests, and eject persistence from the 95 percent Model Confidence Set. Switching to fixed origin contracts, causal Panama additive series, or causal ratio series overturns these findings. Persistence ranks first across all three roll-free conventions, over half of pairwise model rankings invert, and roll-jump alignment accounts for roughly 170 to 212 percent of apparent active-quote squared-error gains while degrading roll-free accuracy. In volatility-targeted portfolios holding identical positions, active-quote Sharpe ratios approaching 3.0 collapse to near zero once scored on actual roll-free returns.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Abhijit Gupta"
+    ],
+    "categories": [
+      "cs.CE",
+      "econ.EM",
+      "q-fin.ST",
+      "stat.AP"
+    ],
+    "cited_by": null,
+    "comment": "25 pages, 6 figures, 8 tables, 34 references. v2: expands study to 4 causal rollover conventions, 8 models, 2016-2023 rolling evaluation, 3 econometric propositions, MCS/rank-reversal tests, and portfolio Sharpe analysis. Code/data: https://github.com/abhijitmjj/contract-rolls-futures",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.04031v2",
+    "published": "2026-12-02",
+    "source": "arxiv",
+    "source_id": "2612.04031v2",
+    "title": "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts: Target Conventions, Model Rankings, and Economic Value",
+    "url": "https://arxiv.org/abs/2612.04031v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

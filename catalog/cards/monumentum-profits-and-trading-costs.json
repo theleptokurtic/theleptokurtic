@@ -1,0 +1,164 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…ative measures of transaction costs. In order to estimate measures of liquidity, trading cost estimates are adjusted to a set of predetermined firm-s…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…mpact are considered. Using French enterprises quoted over the period 1995- 2004, momentum strategy is applied for various formation (6 and 12 months)…",
+      "value": 2004
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…mpact are considered. Using French enterprises quoted over the period 1995- 2004, momentum strategy is applied for various formation (6 and 12 months)…",
+      "value": 1995
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…mpact are considered. Using French enterprises quoted over the period 1995- 2004, momentum strategy is applied for various formation (6 and 12 months)…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…rategy is evaluated after taking into account alternative measures of transaction costs. In order to estimate measures of liquidity, trading cost estimates a…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "monumentum-profits-and-trading-costs",
+  "key": "title:monumentum profits and trading costs",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates whether momentum strategies remain profitable, when the trading costs, including price impact are considered. Using French enterprises quoted over the period 1995- 2004, momentum strategy is applied for various formation (6 and 12 months) and holding (1, 3, 6, 9, 12 months) periods. Performance of momentum strategy is evaluated after taking into account alternative measures of transaction costs. In order to estimate measures of liquidity, trading cost estimates are adjusted to a set of predetermined firm-specific variables. Two approaches were followed to estimate the returns of the momentum strategy, net of the trading costs. First we compared the returns of the winner minus loser portfolio to the respective transaction cost estimates. Second, we estimate the abnormal returns of Fama and French three factors model [6]. We find that the returns associated with relative strength investing strategies exceed three measures of trading costs: effective spread, price impact measures of Breen et al. [2] and Glosten et al. [9] cost models. For proportional trading costs (quoted spread and effective spread), the estimated abnormal return imply that proportional spreads do not eliminate the statistically significance of momentum profits. For non proportional trading costs (price impact models), the performance of the trading strategy declines with portfolio size. We estimate the abnormal returns for different levels of initial investment. For Breen et al. specification, we find that for the major break even fund sizes momentum strategies perform better post price impact. For Glosten et al. specification, we find that abnormal return remains positive for all levels of initial investment.",
+    "abstract_license": null,
+    "authors": [
+      "Mouna Boujelbène Abbes",
+      "Younés Boujelbène",
+      "Abdelfettah Bouri"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://www.ekonomie-management.cz/download/1331826672_768b/07_abbes.pdf",
+    "published": "2008-01-01",
+    "source": "openalex",
+    "source_id": "W3029955748",
+    "title": "Monumentum profits and trading costs",
+    "url": "http://hdl.handle.net/11025/17231",
+    "venue": "Digital Library (University of West Bohemia)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 25.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

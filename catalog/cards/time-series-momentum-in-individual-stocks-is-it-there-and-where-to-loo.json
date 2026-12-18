@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…2.25 million monthly returns on over 20,000 US individual stocks from 1986 to 2017, we find that TSMOM profits are more prominent among stocks and durin…",
+      "value": 2017
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…2.25 million monthly returns on over 20,000 US individual stocks from 1986 to 2017, we find that TSMOM profits are more prominent among stocks and durin…",
+      "value": 1986
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…2.25 million monthly returns on over 20,000 US individual stocks from 1986 to 2017, we find that TSMOM profits are more prominent among stocks and durin…",
+      "value": 31.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "time-series-momentum-in-individual-stocks-is-it-there-and-where-to-loo",
+  "key": "doi:10.1080/00036846.2021.1983151",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Time series momentum (TSMOM), which is found in various asset classes, offers investors several practical advantages over traditional cross-sectional momentum. However, recent studies raise questions about its general existence and urge researchers to extensively search for optimal combinations in time horizon, asset characteristics, and market conditions in which TSMOM may be profitable. With a comprehensive study covering 2.25 million monthly returns on over 20,000 US individual stocks from 1986 to 2017, we find that TSMOM profits are more prominent among stocks and during market states characterized by inferior information dissemination.",
+    "abstract_license": null,
+    "authors": [
+      "Jiali Fang",
+      "Wei Hao",
+      "Udomsak Wongchoti"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/00036846.2021.1983151",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2021-12-01",
+    "source": "openalex",
+    "source_id": "W3217475691",
+    "title": "Time-series momentum in individual stocks: is it there and where to look?",
+    "url": "https://doi.org/10.1080/00036846.2021.1983151",
+    "venue": "Applied Economics",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "31 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Applied Economics (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 29.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.54"
+    ],
+    "region": "us",
+    "relevance": 0.54
+  },
+  "verification": null
+}

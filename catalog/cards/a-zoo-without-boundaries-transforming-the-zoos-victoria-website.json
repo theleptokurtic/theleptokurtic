@@ -1,0 +1,164 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-zoo-without-boundaries-transforming-the-zoos-victoria-website",
+  "key": "title:a zoo without boundaries transforming the zoos victoria website",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In conjunction with the Zoological Parks and Gardens Board of Victoria, our team developed a set of recommendations to renovate the Zoos Victoria webpage. We identified the online needs of key website stakeholders through the use of social science methods and benchmarked these findings against existing zoo and aquaria websites. After data collection and analysis, our team created a document which details short and long-term enhancements for the website and website evaluation tools to gauge the redesign's success.",
+    "abstract_license": null,
+    "authors": [
+      "Christina Marie Watson",
+      "Jeffrey M. Savard",
+      "Jennifer Morgan Schelly"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://digitalcommons.wpi.edu/cgi/viewcontent.cgi?article=4620&context=iqp-all",
+    "published": "2002-01-01",
+    "source": "openalex",
+    "source_id": "W3027098451",
+    "title": "A zoo without boundaries -- transforming the Zoos Victoria website.",
+    "url": "https://digitalcommons.wpi.edu/iqp-all/3621",
+    "venue": "Digital WPI",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…traday Market-Wide Ups/Downs and Returns Using stock market data over 16 years for Chinese stock markets and over 3 years for U.S. stock markets, th…",
+      "value": 16.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "intraday-market-wide-ups-downs-and-returns",
+  "key": "doi:10.3724/sp.j.1383.101003",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Using stock market data over 16 years for Chinese stock markets and over 3 years for U.S. stock markets, this study explores the explanatory power of early intraday market-wide up and down movements to the subsequent intraday returns within the same trading day. As compared to the closing of the previous trading day, we introduce two intraday market-wide up/down indicators in terms of the index return and the proportional difference in the numbers of stocks moving upwards to downwards at each minute. A time series analysis shows an economically and statistically significant positive relation between the intraday indicators and the subsequent intraday returns of the market indices. Intraday trading strategies that exploit this intraday relationship lead to monthly returns of 4.1% in the Chinese market and 2.8% in the U.S. market. In addition, the strategies are more profitable in markets with high activity of individual investors (i.e., high trading value, low trading volume per transaction, small-cap, high B/M ratio, low institutional ownership, low price, and high number of shareholders). The results indicate that simple intraday market-wide up/down movements in the earlier trading affect the sentiment of retail investors, resulting in market movements in the same direction within the trading day.",
+    "abstract_license": null,
+    "authors": [
+      "Wei Zhang",
+      "Shen Lin",
+      "Yongjie Zhang"
+    ],
+    "categories": [],
+    "cited_by": 13,
+    "comment": null,
+    "doi": "https://doi.org/10.3724/sp.j.1383.101003",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2096232019300083/pdf",
+    "published": "2016-10-24",
+    "source": "openalex",
+    "source_id": "W2533757296",
+    "title": "Intraday Market-Wide Ups/Downs and Returns",
+    "url": "https://doi.org/10.3724/sp.j.1383.101003",
+    "venue": "Journal of Management Science and Engineering",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "poland-20",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "16 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Management Science and Engineering"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.66"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.66
+  },
+  "verification": null
+}

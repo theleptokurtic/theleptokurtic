@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…data. Then the factors mentioned above are cross-validated using the Holdout verification form to generate the training set and test of the suppor…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "analysis-of-capital-flow-in-commodity-futures-market-based-on-svm",
+  "key": "doi:10.5539/ijef.v10n8p28",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Commodity futures are futures contracts based on the physical commodities. Unlike commodity stocks, which must be “bought first and then sold”, commodity futures can also be “sold first and then bought”. Therefore, it is not possible to directly use the formula of capital flow in the stock market to characterize the capital flow in futures contracts. In this paper, the principal component analysis method is used to construct the principal component factors based on the K-line basic market data and one based on the K-line index data. Then the factors mentioned above are cross-validated using the Holdout verification form to generate the training set and test of the support vector machine. Then, this paper applies genetic algorithm to optimize the penalty parameters and kernel functions of SVM, and obtains the parameters with the highest accuracy of classification and prediction of capital flow. Finally, this paper uses the traversal algorithm to find the time window with the highest accuracy of the SVM classification to predict the capital flow. The research results of this paper show that the SVM-based classification of capital flow in commodity futures market is highly accurate.",
+    "abstract_license": null,
+    "authors": [
+      "Zi-ang Lin",
+      "Shaozhen Chen",
+      "Hongtao Liang",
+      "Hong Zhang"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.5539/ijef.v10n8p28",
+    "journal_ref": null,
+    "pdf_url": "https://www.ccsenet.org/journal/index.php/ijef/article/download/75136/42154",
+    "published": "2018-06-27",
+    "source": "openalex",
+    "source_id": "W2809868081",
+    "title": "Analysis of Capital Flow in Commodity Futures Market Based on SVM",
+    "url": "https://doi.org/10.5539/ijef.v10n8p28",
+    "venue": "International Journal of Economics and Finance",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Economics and Finance"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

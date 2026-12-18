@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "trading-vix-on-volatility-forecasts-another-volatility-puzzle",
+  "key": "doi:10.1002/for.3257",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study evaluates the economic usefulness of stock market implied volatility forecasts, based on their ability to improve the short-run trading decision-making process. The current literature aligns the forecast horizon with the frequency of the trading decision in order to evaluate different forecasting frameworks. By contrast, the premise of our paper is that these should not be necessarily related, but rather the evaluation should be based on the actual needs of the end-user. Thus, we evaluate whether the multiple days ahead stock market volatility forecasts vis-à-vis the 1-day ahead forecasts can improve the 1-day ahead trading profits from VIX and the S&P500 futures. Our results suggest that indeed the 1-day ahead trading profits are significantly improved when the trading decisions are based on longer-term volatility forecasts. More specifically, the highest trading gains are obtained when using the 22-days-ahead forecasts. The results hold true for both VIX and S&P500 futures day-ahead trading. Although there is no theoretical background regarding the fact that forecasting and trading horizons should not be aligned, we strongly motivate this potential issue, both from the statistical and financial point of views.",
+    "abstract_license": null,
+    "authors": [
+      "Stavros Antonios Degiannakis",
+      "Panagiotis Delis",
+      "George N. Filis",
+      "George Giannopoulos"
+    ],
+    "categories": [],
+    "cited_by": 9,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/for.3257",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.52903/wp2025336",
+    "published": "2025-02-15",
+    "source": "openalex",
+    "source_id": "W4407336319",
+    "title": "Trading VIX on Volatility Forecasts: Another Volatility Puzzle?",
+    "url": "https://doi.org/10.1002/for.3257",
+    "venue": "Journal of Forecasting",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Forecasting (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities, futures; region us; relevance 0.30"
+    ],
+    "region": "us",
+    "relevance": 0.3
+  },
+  "verification": null
+}

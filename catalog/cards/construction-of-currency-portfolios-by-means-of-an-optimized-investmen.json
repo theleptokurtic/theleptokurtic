@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "trend_following"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…are calibrated for eight currency pairs, over a period of four years (2006–2009), by comparing the performance of three global search derivative-free…",
+      "value": 2009
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…are calibrated for eight currency pairs, over a period of four years (2006–2009), by comparing the performance of three global search derivative-free…",
+      "value": 2006
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…are calibrated for eight currency pairs, over a period of four years (2006–2009), by comparing the performance of three global search derivative-free…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "construction-of-currency-portfolios-by-means-of-an-optimized-investmen",
+  "key": "doi:10.1016/j.orp.2018.01.001",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This work focuses on the development of a technical breakout trading strategy based on the Donchian Channel approach, aiming to the construction of profitable portfolios. In this direction, the Modified Renko Bars (MRBs) were developed first; that proved to be a useful trading tool that responses more accurately than the normal candle sticks to the nature and characteristics of the FOREX market. Subsequently, the parameters of the trading strategy (or system) are calibrated for eight currency pairs, over a period of four years (2006–2009), by comparing the performance of three global search derivative-free optimization algorithms. Then, the returns of the developed system are tested for the next seven years (2010–2016) for each pair and two types of portfolios are constructed; an equal weighted one and a portfolio based on the Kelly criterion. The ultimate objective of this paper is to create currency portfolios based on a novel optimized trading strategy, which could beat constantly the main investors’ benchmarks (i.e. S&P500, Barclay CTA Index).",
+    "abstract_license": null,
+    "authors": [
+      "Spyros K. Chandrinos",
+      "Nikos D. Lagaros"
+    ],
+    "categories": [],
+    "cited_by": 33,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.orp.2018.01.001",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1016/j.orp.2018.01.001",
+    "published": "2018-01-01",
+    "source": "openalex",
+    "source_id": "W2781612198",
+    "title": "Construction of currency portfolios by means of an optimized investment strategy",
+    "url": "https://doi.org/10.1016/j.orp.2018.01.001",
+    "venue": "Operations Research Perspectives",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-100"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Operations Research Perspectives"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fx"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.75"
+    ],
+    "region": "us",
+    "relevance": 0.75
+  },
+  "verification": null
+}

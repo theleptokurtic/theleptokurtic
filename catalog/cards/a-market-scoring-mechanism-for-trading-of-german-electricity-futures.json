@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…oal and emissions. We test the systematic model on data from November 2010 to December 2019 for several strategies. The model outperforms a basic short sale mode…",
+      "value": 2019
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…oal and emissions. We test the systematic model on data from November 2010 to December 2019 for several strategies. The model outperforms a basic short sale mode…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…oal and emissions. We test the systematic model on data from November 2010 to December 2019 for several strategies. The model outperforms a basic short sale mode…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-market-scoring-mechanism-for-trading-of-german-electricity-futures",
+  "key": "doi:10.21314/jem.2021.006",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We present a novel systematic commodity trading model utilizing a time series momentum strategy. The main innovation is a scoring mechanism to generate buy and sell signals, including determining the position size. The model is applied to the German electricity futures market and its price drivers: the momentum and volatility of the German front quarter, the Argus/McCloskey’s Coal Price Index (API 2) coal and emissions. We test the systematic model on data from November 2010 to December 2019 for several strategies. The model outperforms a basic short sale model. The application of the model yields improved risk-adjusted returns. This paper provides, to the best of our knowledge, the first description of a systematic trading approach to German electricity futures.",
+    "abstract_license": null,
+    "authors": [
+      "Tarjei Kristiansen"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21314/jem.2021.006",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.7709758",
+    "published": "2021-01-01",
+    "source": "openalex",
+    "source_id": "W3216386246",
+    "title": "A market scoring mechanism for trading of German electricity futures",
+    "url": "https://doi.org/10.21314/jem.2021.006",
+    "venue": "The Journal of Energy Markets",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Energy Markets"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.81
+  },
+  "verification": null
+}

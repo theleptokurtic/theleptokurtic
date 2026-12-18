@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental",
+      "event_driven"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…). These results proved to be robust across subperiods, including the 1998–2002 period, which spanned extreme market fluctuations. The results proved…",
+      "value": 2002
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…). These results proved to be robust across subperiods, including the 1998–2002 period, which spanned extreme market fluctuations. The results proved…",
+      "value": 1998
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…). These results proved to be robust across subperiods, including the 1998–2002 period, which spanned extreme market fluctuations. The results proved…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "post-earnings-announcement-drift-the-role-of-revenue-surprises",
+  "key": "doi:10.2469/faj.v62.n2.4081",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The study reported here consisted of estimating earnings and sales (or revenue) surprises either with historical time-series data or with analyst forecasts. Post-earnings-announcement drift was found to be stronger when the revenue surprise was in the same direction as the earnings surprise. This result proved to be robust to various controls, including the proportions of stock held by institutional investors, arbitrage risk, and turnover (prior 60-month average trading volume). This finding is consistent with prior evidence that earnings surprises have a more persistent effect on future earnings growth when they consist of higher revenue surprises than when they consist of lower expense surprises. The study we report shows that the magnitude of post-earnings-announcement drift in security returns after the announcement of earnings depends on the magnitude of contemporaneous revenue surprises. When the two signals for a company confirm each other, drift is larger. Drift is stronger when the revenue surprise is in the same direction as the earnings surprise quite probably because revenue surprises identify companies for which earnings surprises should have a more persistent effect on future earnings growth. This result held even after we controlled for the sophistication of investors (as indicated by the proportion of shares held by institutions), arbitrage risk (based on the correlation of the company returns with S&P 500 Index returns), and turnover (prior 60–month average trading volume). These results proved to be robust across subperiods, including the 1998–2002 period, which spanned extreme market fluctuations. The results proved to be robust also for three different subsamples of data—a large subsample of companies that had historical earnings and revenue data in the Compustat quarterly database, a subsample of companies for which at least two analysts provided earnings forecasts and historical revenue data were used, and a much smaller subsample of companies for which at least one analyst forecasted revenues as well as earnings. In all three cases, a portfolio of companies with extreme earnings surprises and extreme revenue surprises in the same direction earned significantly higher abnormal returns in the quarter after the preliminary earnings announcement. These higher abnormal returns were most pronounced when we used analyst forecasts of both earnings and revenues to estimate the surprises. The difference between analyst forecasts of earnings and the actual earnings reported by I/B/E/S provided a better measure of earnings surprise than the difference between time-series estimates of earnings surprise garnered from Compustat data. Naturally, the improvement in performance when we used a trading strategy based on revenue surprises as well as earnings surprises came at a minor cost; the portfolio of companies with extreme earnings and revenue surprises in the same direction comprised a smaller number of companies than the portfolio of companies with extreme earnings surprises alone. The portfolio of extreme revenue+earnings surprises nevertheless contained a sufficient number of companies for adequate portfolio diversification. Investors and other market participants can use the evidence in this study to improve trading strategies that use earnings surprise as a signal. Revenue surprises can be useful as an additional signal to determine future earnings growth. Similarly, analysts can use revenue surprises when forecasting future earnings. The results also indicate that analysts should carefully examine the sources of earnings surprises to forecast future earnings growth. Fundamental analysis should take into account the differential effects of revenue and expense surprises on the persistence of future earnings growth. In particular, earnings growth driven by revenue growth has a stronger effect on future earnings levels than does earnings growth stemming from expense reduction. Finally, research into the reasons and implications of post-earnings-announcement drift should take into account the differential drift implications of revenue and expense surprises.",
+    "abstract_license": null,
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Joshua Livnat"
+    ],
+    "categories": [],
+    "cited_by": 120,
+    "comment": null,
+    "doi": "https://doi.org/10.2469/faj.v62.n2.4081",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2006-03-01",
+    "source": "openalex",
+    "source_id": "W1981445632",
+    "title": "Post-Earnings-Announcement Drift: The Role of Revenue Surprises",
+    "url": "https://doi.org/10.2469/faj.v62.n2.4081",
+    "venue": "Financial Analysts Journal",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-2",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Financial Analysts Journal (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 12.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.90"
+    ],
+    "region": "us",
+    "relevance": 0.9
+  },
+  "verification": null
+}

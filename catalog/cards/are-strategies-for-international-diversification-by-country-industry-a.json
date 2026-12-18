@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…and multivariate cointegration analysis. Over the full sample period (1994- 2008), our results suggest that the three strategies of international dive…",
+      "value": 2008
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…and multivariate cointegration analysis. Over the full sample period (1994- 2008), our results suggest that the three strategies of international dive…",
+      "value": 1994
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…and multivariate cointegration analysis. Over the full sample period (1994- 2008), our results suggest that the three strategies of international dive…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "are-strategies-for-international-diversification-by-country-industry-a",
+  "key": "doi:10.35944/jofrp.2021.10.1.011",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this study, we examine whether international portfolio diversification still matters despite an increase in the cross-country correlations of assets returns. More specifically, we explain why an increase in global return correlations does not necessarily imply a reduction in the benefits of international portfolio diversification. We also propose to compare empirically two traditional strategies of international diversification (by country and industry) in addition to a new strategy (by region) using two different methodological approaches, namely the mean variance spanning and multivariate cointegration analysis. Over the full sample period (1994- 2008), our results suggest that the three strategies of international diversification remain effective despite the secular increase in the cross-country return correlations. When we divide the sample into two different sub-periods (1994-2000 and 2000-2008), the findings indicate that the strategy based on regional diversification proved to be a new competing strategy during the second period in comparison to the other two traditional strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Rachid Ghilal",
+      "Ahmed Marhfor",
+      "Bouchra M’Zali",
+      "Jean-Jacques Lilti"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.35944/jofrp.2021.10.1.011",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.35944/jofrp.2021.10.1.011",
+    "published": "2021-01-01",
+    "source": "openalex",
+    "source_id": "W3204165329",
+    "title": "Are Strategies for International Diversification by Country, Industry and Region Equivalent?",
+    "url": "https://doi.org/10.35944/jofrp.2021.10.1.011",
+    "venue": "ACRN Journal of Finance and Risk Perspectives",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "poland-20",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: ACRN Journal of Finance and Risk Perspectives"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

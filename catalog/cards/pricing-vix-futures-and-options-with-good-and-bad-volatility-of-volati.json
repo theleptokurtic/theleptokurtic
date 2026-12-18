@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "VIX futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…variance and the classic Heston‐Nandi GARCH model, both in sample and out of sample. Our study confirms that the decomposition of realized variance into…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "pricing-vix-futures-and-options-with-good-and-bad-volatility-of-volati",
+  "key": "doi:10.1002/fut.22545",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article studies the pricing of VIX futures and options by directly modeling the dynamics of VIX, based on realized semivariances computed from high‐frequency data of VIX. We derive the closed‐form pricing formula for both the VIX futures and options. The empirical results show that the new model provides superior pricing performance compared with the model based on conventional unsigned realized variance and the classic Heston‐Nandi GARCH model, both in sample and out of sample. Our study confirms that the decomposition of realized variance into upside and downside components helps to improve the pricing performance for VIX futures and options.",
+    "abstract_license": null,
+    "authors": [
+      "Zhiyu Guo",
+      "Zhuo Huang",
+      "Chen Tong"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.22545",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2024-08-19",
+    "source": "openalex",
+    "source_id": "W4401708488",
+    "title": "Pricing VIX Futures and Options With Good and Bad Volatility of Volatility",
+    "url": "https://doi.org/10.1002/fut.22545",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 17.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us; relevance 0.69"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

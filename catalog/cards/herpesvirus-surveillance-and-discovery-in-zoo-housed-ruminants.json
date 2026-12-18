@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "herpesvirus-surveillance-and-discovery-in-zoo-housed-ruminants",
+  "key": "doi:10.1371/journal.pone.0246162",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Gammaherpesvirus infections are ubiquitous in captive and free-ranging ruminants and are associated with a variety of clinical diseases ranging from subclinical or mild inflammatory syndromes to fatal diseases such as malignant catarrhal fever. Gammaherpesvirus infections have been fully characterized in only a few ruminant species, and the overall diversity, host range, and biologic effects of most are not known. This study investigated the presence and host distribution of gammaherpesviruses in ruminant species at two facilities, the San Diego Zoo and San Diego Zoo Safari Park. We tested antemortem (blood, nasal or oropharyngeal swabs) or postmortem (internal organs) samples from 715 healthy or diseased ruminants representing 96 species and subspecies, using a consensus-based herpesvirus PCR for a segment of the DNA polymerase (DPOL) gene. Among the 715 animals tested, 161 (22.5%) were PCR and sequencing positive for herpesvirus, while only 11 (6.83%) of the PCR positive animals showed clinical signs of malignant catarrhal fever. Forty-four DPOL genotypes were identified of which only 10 have been reported in GenBank. The data describe viral diversity within species and individuals, identify host ranges of potential new viruses, and address the proclivity and consequences of interspecies transmission during management practices in zoological parks. The discovery of new viruses with wide host ranges and presence of co-infection within individual animals also suggest that the evolutionary processes influencing Gammaherpesvirus diversity are more complex than previously recognized.",
+    "abstract_license": null,
+    "authors": [
+      "Teagen G. Partin",
+      "Mark D. Schrenzel",
+      "Joséphine M. Braun",
+      "Carmel Witte",
+      "Steven V. Kubiski",
+      "Justin Lee",
+      "Bruce A. Rideout"
+    ],
+    "categories": [],
+    "cited_by": 17,
+    "comment": null,
+    "doi": "https://doi.org/10.1371/journal.pone.0246162",
+    "journal_ref": null,
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0246162&type=printable",
+    "published": "2021-01-28",
+    "source": "openalex",
+    "source_id": "W3122865641",
+    "title": "Herpesvirus surveillance and discovery in zoo-housed ruminants",
+    "url": "https://doi.org/10.1371/journal.pone.0246162",
+    "venue": "PLoS ONE",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: PLoS ONE"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

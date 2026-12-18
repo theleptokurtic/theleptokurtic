@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "multi-asset-portfolio-returns-a-markov-switching-copula-based-approach",
+  "key": "title:multi asset portfolio returns a markov switching copula based approach",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The motivation for undertaking this paper stems from doubt thatwhether investors should keep the same strategy on the portfolio over periods ofmarket regime shift. This paper investigates portfolio risk structure for multi-asset allocation issue using a Markov Switching copula-based approach. With thismethod we focus on returns in the different regime to improve the performance ofportfolios. We conduct a Markov Switching with high dimension copula in order tomeasure a dependency of the variables, thus the model is flexible and can capturethe economic behaviour change over time. The conditional Value at Risk is takeninto account in the economic change and we employ Bayesian estimation methodto estimate parameters of the model.",
+    "abstract_license": null,
+    "authors": [
+      "Kongliang Zhu",
+      "Woraphon Yamaka",
+      "Songsak Sriboonchitta"
+    ],
+    "categories": [],
+    "cited_by": 13,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://thaijmath.com/index.php/thaijmath/article/download/572/568",
+    "published": "2016-11-25",
+    "source": "openalex",
+    "source_id": "W2557712804",
+    "title": "Multi-Asset Portfolio Returns: A Markov Switching Copula-Based Approach",
+    "url": "https://thaijmath.com/index.php/thaijmath/article/view/572",
+    "venue": "Thai Journal of Mathematics",
+    "venue_lists": [
+      "dongbi-c",
+      "jufo-1",
+      "poland-20",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Thai Journal of Mathematics"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

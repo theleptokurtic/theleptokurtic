@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "timeseries-momentum-in-china-s-commodity-futures-market",
+  "key": "doi:10.1002/fut.22053",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines the time‐series momentum in China's commodity futures market. We find that a time‐series momentum strategy outperforms classical passive long and cross‐sectional momentum strategies in terms of the Sharpe ratio, risk‐adjusted excess returns, and cumulative returns. The time‐series momentum strategy with a 1‐month look‐back period and a 1‐month holding period exhibits the best performance. We observe clear time‐series momentum patterns and find that the time‐series momentum strategy is effective in the Chinese commodity futures market. However, the momentum lasts for less time in China than in the United States because China's futures market seems to have a greater number of speculative investors.",
+    "abstract_license": null,
+    "authors": [
+      "Hyuna Ham",
+      "Hoon Cho",
+      "Hyeongjun Kim",
+      "Doojin Ryu"
+    ],
+    "categories": [],
+    "cited_by": 41,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.22053",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.3311479",
+    "published": "2019-09-09",
+    "source": "openalex",
+    "source_id": "W2972940529",
+    "title": "Time‐series momentum in China's commodity futures market",
+    "url": "https://doi.org/10.1002/fut.22053",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: futures; region us_and_intl; relevance 0.48"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.48
+  },
+  "verification": null
+}

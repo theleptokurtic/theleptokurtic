@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…. These CDS momentum and cross-market effects are stronger among more liquid, informationally rich CDS contracts whose CDS spreads move in anticip…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "cds-momentum-slow-moving-credit-ratings-and-cross-market-spillovers",
+  "key": "doi:10.1093/rapstu/raaa025",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper highlights the adverse consequences of sluggish credit rating updates in creating information efficiency distortions and investment anomalies. We first document significant credit default swap (CDS) return momentum yielding 7.1% per year. We further show that cross-market momentum strategies based on information in past CDS performance generates an alpha of 10.3% per year in stocks and 7.3% per year in bonds. These CDS momentum and cross-market effects are stronger among more liquid, informationally rich CDS contracts whose CDS spreads move in anticipation of important, yet slow-moving, credit rating changes. (JEL G12, G14) Received February 19, 2020; editorial decision July 10, 2020 by Editor Jeffrey Pontiff. Authors have furnished an Internet Appendix, which is available on the Oxford University Press Web site next to the link to the final published paper online.",
+    "abstract_license": null,
+    "authors": [
+      "Jongsub Lee",
+      "Andy Naranjo",
+      "Stace Sirmans"
+    ],
+    "categories": [],
+    "cited_by": 51,
+    "comment": null,
+    "doi": "https://doi.org/10.1093/rapstu/raaa025",
+    "journal_ref": null,
+    "pdf_url": "https://academic.oup.com/raps/article-pdf/11/2/352/38067271/raaa025.pdf",
+    "published": "2021-02-01",
+    "source": "openalex",
+    "source_id": "W3128027387",
+    "title": "CDS Momentum: Slow-Moving Credit Ratings and Cross-Market Spillovers",
+    "url": "https://doi.org/10.1093/rapstu/raaa025",
+    "venue": "The Review of Asset Pricing Studies",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Review of Asset Pricing Studies"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 11.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.48
+  },
+  "verification": null
+}

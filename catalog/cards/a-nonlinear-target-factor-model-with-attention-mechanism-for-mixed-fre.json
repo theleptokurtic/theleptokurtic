@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…rterly U.S. macroeconomic targets drawn from 48 monthly and quarterly FRED series, it remains competitive with established benchmarks. By averag…",
+      "value": true
+    },
+    "families": [
+      "factor_investing",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-nonlinear-target-factor-model-with-attention-mechanism-for-mixed-fre",
+  "key": "arxiv:2601.16274",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We propose the Mixed-Panels-Transformer Encoder (MPTE), a framework for estimating factor models in panels with mixed frequencies and nonlinear signals. Classical factor models rely on linear signal extraction and homogeneous sampling frequencies, limiting their use when variables arrive at different frequencies. MPTE instead uses Transformer-style attention to construct context-aware signals, replacing fixed linear combinations with adaptive reweighting. We extend principal component analysis to accommodate general temporal and cross-sectional attention operators, so the model learns to aggregate information across frequencies without manual alignment. Under linear activations, we establish consistency and asymptotic normality of factor and loading estimators, show that the framework nests classical factor models as a special case, and obtain efficiency gains through transfer learning across auxiliary panels. A Transformer architecture handles the nonlinear case, which we assess through simulations and an empirical application. In simulations, MPTE outperforms linear benchmarks under nonlinear designs. On 13 quarterly U.S. macroeconomic targets drawn from 48 monthly and quarterly FRED series, it remains competitive with established benchmarks. By averaging learned attention across variables and time, we recover target-specific variable importance and lag relevance, and ablations quantify the contribution of each model component.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Alessio Brini",
+      "Ekaterina Seregina"
+    ],
+    "categories": [
+      "econ.EM",
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2601.16274v2",
+    "published": "2026-01-22",
+    "source": "arxiv",
+    "source_id": "2601.16274v2",
+    "title": "A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data",
+    "url": "https://arxiv.org/abs/2601.16274v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.54
+  },
+  "verification": null
+}

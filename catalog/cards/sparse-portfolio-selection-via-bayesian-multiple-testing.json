@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "Sparse Portfolio selection via Bayesian Multiple testing We presented Bayesian portfolio selection strategy, via the $k$ facto…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…, and S&P 500 index as the benchmark for thirteen years from the year 2006 to 2018. We showed the out-sample risk and return performance of the four dif…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…, and S&P 500 index as the benchmark for thirteen years from the year 2006 to 2018. We showed the out-sample risk and return performance of the four dif…",
+      "value": 2006
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…, and S&P 500 index as the benchmark for thirteen years from the year 2006 to 2018. We showed the out-sample risk and return performance of the four dif…",
+      "value": 12.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "sparse-portfolio-selection-via-bayesian-multiple-testing",
+  "key": "doi:10.1007/s13571-020-00240-z",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We presented Bayesian portfolio selection strategy, via the $k$ factor asset pricing model. If the market is information efficient, the proposed strategy will mimic the market; otherwise, the strategy will outperform the market. The strategy depends on the selection of a portfolio via Bayesian multiple testing methodologies. We present the \"discrete-mixture prior\" model and the \"hierarchical Bayes model with horseshoe prior.\" We define the Oracle set and prove that asymptotically the Bayes rule attains the risk of Bayes Oracle up to $O(1)$. Our proposed Bayes Oracle test guarantees statistical power by providing the upper bound of the type-II error. Simulation study indicates that the proposed Bayes oracle test is suitable for the efficient market with few stocks inefficiently priced. However, as the model becomes dense, i.e., the market is highly inefficient, one should not use the Bayes oracle test. The statistical power of the Bayes Oracle portfolio is uniformly better for the $k$-factor model ($k>1$) than the one factor CAPM. We present the empirical study, where we considered the 500 constituent stocks of S&P 500 from the New York Stock Exchange (NYSE), and S&P 500 index as the benchmark for thirteen years from the year 2006 to 2018. We showed the out-sample risk and return performance of the four different portfolio selection strategies and compared with the S&P 500 index as the benchmark market index. Empirical results indicate that it is possible to propose a strategy which can outperform the market.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Sourish Das",
+      "Rituparna Sen"
+    ],
+    "categories": [
+      "q-fin.MF",
+      "q-fin.PM",
+      "q-fin.ST",
+      "stat.AP"
+    ],
+    "cited_by": null,
+    "comment": "23 pages, 8 figures, 9 tables",
+    "doi": "10.1007/s13571-020-00240-z",
+    "journal_ref": "2020 Sankhya B, 83(2), 585 - 617",
+    "pdf_url": "https://arxiv.org/pdf/1705.01407v4",
+    "published": "2017-04-17",
+    "source": "arxiv",
+    "source_id": "1705.01407v4",
+    "title": "Sparse Portfolio selection via Bayesian Multiple testing",
+    "url": "https://arxiv.org/abs/1705.01407v4",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "12 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 5.0,
+        "reason": "preprint with later publication (2020 Sankhya B, 83(2), 585 - 617)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.78"
+    ],
+    "region": "us",
+    "relevance": 0.78
+  },
+  "verification": null
+}

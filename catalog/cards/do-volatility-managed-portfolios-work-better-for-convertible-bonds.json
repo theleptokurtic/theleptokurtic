@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…, and substantially reduce tail risk over their unmanaged equivalents out of sample and including transaction costs. The strategies exploit the mispricin…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ail risk over their unmanaged equivalents out of sample and including transaction costs. The strategies exploit the mispricing of long-term options that resu…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "do-volatility-managed-portfolios-work-better-for-convertible-bonds",
+  "key": "doi:10.3905/jfi.2026.1.227",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We extend the literature on volatility-managed portfolios to convertible bonds. Our volatility-managed convertible bond strategies take less risk when volatility is high, entail economic utility gains of up to 53%, increase Sharpe ratios and returns, and substantially reduce tail risk over their unmanaged equivalents out of sample and including transaction costs. The strategies exploit the mispricing of long-term options that results from the overextrapolation of short-term realized volatility. Their outperformance is concentrated in high-sentiment periods, during which they reduce exposure to sentiment-induced low market prices of risk and produce significant alphas and higher Sharpe ratios. As convertible bonds outperform equities in high-sentiment periods, they provide a valuable supplement to conventional portfolios. Combining volatility-managing with Markowitz’s optimal portfolio allocation out of sample expands the mean–variance frontier. An E-GARCH model enhances economic performance for volatility-managed convertible bond strategies compared to standard volatility-forecasting models.",
+    "abstract_license": null,
+    "authors": [
+      "Mirco Rubin",
+      "Paul Schweigl"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jfi.2026.1.227",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.4592894",
+    "published": "2026-02-28",
+    "source": "openalex",
+    "source_id": "W7132852032",
+    "title": "Do Volatility-Managed Portfolios Work Better for Convertible Bonds?",
+    "url": "https://doi.org/10.3905/jfi.2026.1.227",
+    "venue": "The Journal of Fixed Income",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Fixed Income (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.75
+  },
+  "verification": null
+}

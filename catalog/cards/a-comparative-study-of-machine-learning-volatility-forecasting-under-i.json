@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…and multiple-comparison control through the model confidence set, the deflated Sharpe ratio and a seed-robustness protocol. Statistical loss and economic u…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…apability. Estimation equivalence is enforced by purged and embargoed walk-forward splits, a fixed hyperparameter search space, an equal and disclosed t…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-comparative-study-of-machine-learning-volatility-forecasting-under-i",
+  "key": "doi:10.23977/jaip.2026.090206",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Machine learning forecasts of equity volatility are routinely reported to outperform econometric benchmarks, yet the reported margin confounds two distinct sources: the information a model is allowed to see and the freedom a researcher retains while estimating it. This paper develops a comparison framework built on two constraints and one reconciliation rule. Information set equivalence is enforced by an availability-time audit of every feature, by isolating all preprocessing inside the training window, and by a two-by-two factorial design in which benchmark and machine learning models are estimated on both a basic and an extended information set; a decomposition identity then separates the information effect, the algorithm effect and their interaction, with the interaction read as complementarity rather than capability. Estimation equivalence is enforced by purged and embargoed walk-forward splits, a fixed hyperparameter search space, an equal and disclosed tuning budget, and multiple-comparison control through the model confidence set, the deflated Sharpe ratio and a seed-robustness protocol. Statistical loss and economic utility are then mapped onto a common plane, and disagreement between the two layers is not averaged away but traced back through an ordered diagnostic sequence covering information mismatch, preprocessing leakage, tuning overfitting, test-set reuse and regime dependence. A divergence that survives the audit is treated as evidence of an applicability boundary. The framework converts a ranking exercise into conditional, attributable and reproducible claims, and it yields a compact audit form that can be embedded in the governance of forecasting systems.",
+    "abstract_license": null,
+    "authors": [
+      "Sitong Diao"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.23977/jaip.2026.090206",
+    "journal_ref": null,
+    "pdf_url": "https://www.clausiuspress.com/assets/default/article/2026/11/27/article_1795834007.pdf",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7240560539",
+    "title": "A Comparative Study of Machine Learning Volatility Forecasting under Information Set Equivalence and Dual Evaluation",
+    "url": "https://doi.org/10.23977/jaip.2026.090206",
+    "venue": "Journal of Artificial Intelligence Practice",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Artificial Intelligence Practice"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

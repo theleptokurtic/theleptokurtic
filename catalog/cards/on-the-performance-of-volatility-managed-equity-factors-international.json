@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "value_fundamental"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…nside) volatility-managed equity factors before and after considering transaction costs in 45 international equity markets. My results suggest that volatilit…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "on-the-performance-of-volatility-managed-equity-factors-international",
+  "key": "doi:10.1016/j.jempfin.2024.101560",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "I study the performance of nine (downside) volatility-managed equity factors before and after considering transaction costs in 45 international equity markets. My results suggest that volatility management is most promising for market, value, profitability, and especially momentum portfolios. The performance of volatility-managed market and value portfolios can be further enhanced by applying downside volatility as a scaling factor. Nevertheless, only the managed market and momentum strategies are partially robust to transaction cost suggesting that the persistence of abnormal returns can largely be explained by the associated transaction costs. Cross-country analysis suggests that the slow trading hypothesis is partially able to explain cross-country performance differences of volatility-managed value and momentum portfolios. Finally, performance decomposition analysis reveals additional suggestive evidence in support of the slow trading hypothesis. • Volatility management is not a panacea for improving global equity factor strategies. • Market, value, profitability and momentum factors profit from volatility management. • Downside volatility management further enhances market and value factor performance. • Transaction costs largely erode the benefits of volatility management. • Slow trading partially explains varying global benefits of value and momentum factors.",
+    "abstract_license": null,
+    "authors": [
+      "Patrick Schwarz"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.jempfin.2024.101560",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S092753982400094X/pdf",
+    "published": "2024-11-17",
+    "source": "openalex",
+    "source_id": "W4404464879",
+    "title": "On the performance of volatility-managed equity factors — International and further evidence",
+    "url": "https://doi.org/10.1016/j.jempfin.2024.101560",
+    "venue": "Journal of Empirical Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-2",
+      "jufo-2",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Empirical Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 19.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

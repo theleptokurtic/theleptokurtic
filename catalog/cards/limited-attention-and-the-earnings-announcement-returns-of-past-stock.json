@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…stock market winners We document that stocks with the strongest prior 12-month returns experience a significant average market-adjusted return of 1.…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "limited-attention-and-the-earnings-announcement-returns-of-past-stock",
+  "key": "doi:10.1007/s11142-009-9104-9",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We document that stocks with the strongest prior 12-month returns experience a significant average market-adjusted return of 1.58% during the five trading days before their earnings announcements and a significant average market-adjusted return of −1.86% in the five trading days afterward. These returns remain significant even after accounting for transactions costs. We empirically test a limited attention explanation for these anomalous returns—that stocks with sharp run-ups tend to attract individual investors’ attention and investment dollars, particularly before their earnings announcements. Our analysis suggests that the trading decisions of individual investors are at least partly responsible for the return pattern that we observe.",
+    "abstract_license": null,
+    "authors": [
+      "David Aboody",
+      "Reuven Lehavy",
+      "Brett Trueman"
+    ],
+    "categories": [],
+    "cited_by": 170,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s11142-009-9104-9",
+    "journal_ref": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11142-009-9104-9.pdf",
+    "published": "2009-05-23",
+    "source": "openalex",
+    "source_id": "W3124301092",
+    "title": "Limited attention and the earnings announcement returns of past stock market winners",
+    "url": "https://doi.org/10.1007/s11142-009-9104-9",
+    "venue": "Review of Accounting Studies",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Review of Accounting Studies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "momentums-hidden-sensitivity-to-thestarting-day",
+  "key": "doi:10.3905/joi.2014.23.2.114",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this article, the authors show that the profitability of time-series momentum strategies on commodity futures across their entire history is strongly sensitive to the starting day. When using daily returns with 252-day formation periods and 21-day holding periods, the Sharpe ratio depends on whether one starts on the first day, the second day, and so on, until the 21st day. This sensitivity is higher for shorter trading periods. The same results also hold in simulations of independent and identically lognormally distributed returns, showing that this is not just an empirical pattern but a fundamental issue with momentum strategies. Portfolio managers should be aware of this latent risk: Starting trading the same strategy on the same underlying but one day later could, even after many decades, turn a successful strategy into an unsuccessful one. TOPICS:Commodities, futures and forward contracts, performance measurement",
+    "abstract_license": null,
+    "authors": [
+      "Philip Z. Maymin",
+      "Zakhar G. Maymin",
+      "Gregg S. Fisher"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/joi.2014.23.2.114",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2014-05-31",
+    "source": "openalex",
+    "source_id": "W3123800498",
+    "title": "Momentum’s Hidden Sensitivity to theStarting Day",
+    "url": "https://doi.org/10.3905/joi.2014.23.2.114",
+    "venue": "The Journal of Investing",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Investing"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.9
+  },
+  "verification": null
+}

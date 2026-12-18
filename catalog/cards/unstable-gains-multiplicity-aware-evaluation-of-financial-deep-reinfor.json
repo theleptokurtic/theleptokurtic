@@ -1,0 +1,182 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "reinforcement_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…can receive markedly different levels of diagnostic support under the Deflated Sharpe Ratio, demonstrating that the evidential value of an exceptional back…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "unstable-gains-multiplicity-aware-evaluation-of-financial-deep-reinfor",
+  "key": "doi:10.1016/j.jfds.2026.100205",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article examines the reliability of deep reinforcement learning (DRL) in financial decision-making under stochastic optimization. While DRL has become increasingly popular in algorithmic trading and portfolio management, empirical studies frequently rely on single-run backtests and unadjusted algorithm comparisons. We show that such practices can generate a false impression of stable economic outperformance. Across equity trading and cryptocurrency portfolio allocation experiments, we reproduce established DRL architectures under fixed hyperparameters across multiple independent training runs. We show that Sharpe ratios vary substantially across random seeds and that apparent outperformance often disappears under multi-run, multiplicity-aware evaluation. Relative comparisons between algorithms that appear economically meaningful in raw leaderboards frequently lose statistical significance after permutation testing and family-wise error correction. In high-volatility cryptocurrency markets, similarly large Sharpe ratios can receive markedly different levels of diagnostic support under the Deflated Sharpe Ratio, demonstrating that the evidential value of an exceptional backtest depends not only on its magnitude but also on its rarity relative to the distribution of outcomes across stochastic training runs. We argue that when trading policies are produced by non-convex stochastic optimization, performance should be treated as a random variable over learned policies rather than as a deterministic function of the data. We provide a prescriptive framework for evaluating DRL-based financial models based on multi-run assessment, uncertainty quantification, and explicit control for multiplicity. Our findings suggest that without multiplicity-aware evaluation and stability analysis, reported improvements in financial DRL may reflect stochastic optimization and model-selection procedures rather than robust improvements in economic performance.",
+    "abstract_license": null,
+    "authors": [
+      "Przemysław Grądzki"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.jfds.2026.100205",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2405918826000309/pdf",
+    "published": "2026-08-19",
+    "source": "openalex",
+    "source_id": "W7203779554",
+    "title": "Unstable Gains: Multiplicity-Aware Evaluation of Financial Deep Reinforcement Learning",
+    "url": "https://doi.org/10.1016/j.jfds.2026.100205",
+    "venue": "The Journal of Finance and Data Science",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Finance and Data Science"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (reinforcement_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 4.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fx",
+      "crypto"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

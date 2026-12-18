@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-rehabilitation-of-glidepath-investing",
+  "key": "title:the rehabilitation of glidepath investing",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this paper we examine the proposition of de-risking through life and the guidance offered by TDFs in the decumulation phase following retirement. Using both Monte Carlo methods along with actual historical experience we investigate the withdrawal experience associated with Glidepath Investing in the US since 1925 for conventional bond-equity portfolios. We find two very powerful and practical conclusions. First, that smoothing the returns on individual assets by simple absolute momentum or trend following techniques is a potent tool to enhance withdrawal rates, often by as much as 50% per annum. And, perhaps of even greater social relevance is that it removes the ‘left-tail’ of unfortunate withdrawal rate experiences, that is, the bad luck of a poor sequence of returns early in decumulation. We show that diversifying assets over time by switching between a risky asset and cash in a systematic way is potentially more important for the retirement income experience than diversifying one’s portfolio across a range of risky asset classes. In particular the willingness to tactically de-risk and re-risk allows the investor to stay exposed to equities in selective calendar fashion for far longer with reduced potential for painful drawdowns and raised potential for higher withdrawal rates. Second, and very importantly, we also show that Glidepath Investing is indeed a very sensible strategy within a few years of the target date. This finding provides succour to enthusiasts for target date investing in the face of the growing hostility in the literature",
+    "abstract_license": null,
+    "authors": [
+      "Andrew Clare",
+      "James Seaton",
+      "Peter N. Smith",
+      "Stephen H. Thomas"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://www.york.ac.uk/media/economics/documents/discussionpapers/2019/1917.pdf",
+    "published": "2019-01-01",
+    "source": "openalex",
+    "source_id": "W3125416825",
+    "title": "The Rehabilitation of Glidepath Investing",
+    "url": "https://www.york.ac.uk/media/economics/documents/discussionpapers/2019/1917.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us; relevance 0.36"
+    ],
+    "region": "us",
+    "relevance": 0.36
+  },
+  "verification": null
+}

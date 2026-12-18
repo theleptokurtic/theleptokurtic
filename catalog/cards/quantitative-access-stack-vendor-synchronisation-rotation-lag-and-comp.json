@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "quantitative-access-stack-vendor-synchronisation-rotation-lag-and-comp",
+  "key": "doi:10.5281/zenodo.20323292",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper identifies two structural mechanisms driving the quantitative access gap between institutional asset managers and financial advisors- mechanisms absent from the existing alpha decay literature. The first is Vendor Synchronisation Decay (VSD): when independent quant desks share upstream data infrastructure, a vendor methodology update shifts their signals simultaneously regardless of strategic differentiation. Crowding metrics will not detect this because position overlap is zero. The covariance spike is real. The source is the data layer, not the strategy layer. The second is the Structural Rotation Lag: institutional quant desks operate a fast execution cycle (rebalancing every few business days) and a slower model update cycle (refreshing factor architecture roughly every six months). Financial advisors- defined here as independent practitioners consuming packaged institutional signal outputs rather than generating their own- have neither cycle. The downstream products they rely on carry an architectural lag of six to twelve months estimated from intermediation chain analysis. If confirmed, advisors are not merely behind institutional positioning. They are systematically buying what institutions are selling. To map where these mechanisms create exploitable gaps, this paper introduces the Quantitative Access Stack (QAS): a four-layer diagnostic framework covering Data Access and Aggregation, Factor Construction and Structuring, Signal Generation and Validation, and Adaptive Feedback and Decay Management. Each layer carries an explicit Consequence of Absence- the specific portfolio risk that materialises when that capability is missing. A product gap analysis across ten platforms confirms no advisor-native product addresses all four layers in an integrated workflow. A companion paper will test the VSD and rotation lag hypotheses empirically and develop the platform architecture required to close the gap.",
+    "abstract_license": null,
+    "authors": [
+      "Akchiya George Stephen"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.20323292",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/20323293/files/Quant%20Research_QAS%20Framework%20Paper%201_Submission_May2026.pdf",
+    "published": "2026-05-21",
+    "source": "openalex",
+    "source_id": "W7162023901",
+    "title": "Quantitative Access Stack: Vendor Synchronisation, Rotation Lag, and Compounding Information Asymmetry",
+    "url": "https://doi.org/10.5281/zenodo.20323292",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.78
+  },
+  "verification": null
+}

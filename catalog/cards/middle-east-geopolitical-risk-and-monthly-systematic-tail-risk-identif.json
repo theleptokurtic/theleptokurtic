@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "volatility",
+      "sentiment_text"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…sion of GPR variables does not yield a consistent statistical gain in out-of-sample predictive performance. Monthly dynamic risk control compresses risk…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…Y), commodity market volatility, and strategy-state variables. In the 2022-2025 main sample, the Market-risk benchmark Logistic model records an Area…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…Y), commodity market volatility, and strategy-state variables. In the 2022-2025 main sample, the Market-risk benchmark Logistic model records an Area…",
+      "value": 2022
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…Y), commodity market volatility, and strategy-state variables. In the 2022-2025 main sample, the Market-risk benchmark Logistic model records an Area…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…asis points (bp)-cost drawdown narrows from -17.17% to -10.16%. After transaction costs based on actual turnover are included, however, absolute-return gains…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "middle-east-geopolitical-risk-and-monthly-systematic-tail-risk-identif",
+  "key": "title:middle east geopolitical risk and monthly systematic tail risk identification for time series momentum in chinese commodity futures",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Fluctuations in Middle East Geopolitical Risk (ME-GPR), a regional application of Geopolitical Risk (GPR), rarely remain confined to political news. They permeate commodity futures markets through oil supply expectations, shipping security, global risk-off sentiment, and dollar-based financial conditions. Leveraging 42 continuous contracts of Chinese commodity futures, this paper constructs two Time Series Momentum (TSMOM) strategies with $J=60$ and $J=250$, and derives ME-GPR, Middle East and North Africa Geopolitical Risk (MENA-GPR), change terms, and a positive ‘Shock’ variable from the Caldara-Iacoviello country-level GPR data. Here, ‘Shock’ denotes an upward month-to-month risk-change indicator rather than a separately identified event shock. The analysis does not target extreme single-day tail loss events. Instead, it identifies whether the strategy enters a systematic tail risk state over the following month; the model draws on risk information observable in the previous month to assess the next-month high-risk state. The empirical evaluation is conducted strictly at a monthly frequency. Empirical diagnostics indicate that the monthly Logistic scoring architecture retains non-trivial predictive utility for isolating systematic tail states. The more stable predictive content, however, comes from market-risk benchmark variables, including the CBOE Volatility Index (VIX), the CBOE Crude Oil Volatility Index (OVX), Brent, the U.S. Dollar Index (DXY), commodity market volatility, and strategy-state variables. In the 2022-2025 main sample, the Market-risk benchmark Logistic model records an Area Under the Curve (AUC) of 0.701; in the 2021-2025 robustness sample, the AUC is 0.730. The inclusion of GPR variables does not yield a consistent statistical gain in out-of-sample predictive performance. Monthly dynamic risk control compresses risk exposure and maximum drawdown: in the main sample, the gross maximum drawdown narrows from -15.01% to -9.47%, and the 5 basis points (bp)-cost drawdown narrows from -17.17% to -10.16%. After transaction costs based on actual turnover are included, however, absolute-return gains remain weakly robust. Consequently, the architecture is better interpreted as a risk-budgeting tool than as an alpha-generating strategy.",
+    "abstract_license": null,
+    "authors": [
+      "Zihan Ye"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://seriesofconference.com/index.php/SCJ/article/download/244/215",
+    "published": "2026-06-22",
+    "source": "openalex",
+    "source_id": "W7220327503",
+    "title": "Middle East Geopolitical Risk and Monthly Systematic Tail Risk Identification for Time Series Momentum in Chinese Commodity Futures",
+    "url": "https://seriesofconference.com/index.php/SCJ/article/view/244",
+    "venue": "CPS Digital Library - Series of Conferences",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: CPS Digital Library - Series of Conferences"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: futures; region us_and_intl; relevance 1.00"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental",
+      "event_driven",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "investor-sentiment-post-earnings-announcement-drift-and-accruals",
+  "key": "doi:10.33423/jabe.v21i8.2590",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We examine whether stock price reactions to earnings surprises and accruals vary systematically with investor sentiment. Using quarterly drift tests and monthly trading strategy tests, we find that holding good news firms (and low accrual firms) following pessimistic sentiment periods earns higher abnormal returns than holding good news firms (and low accrual firms) following optimistic sentiment periods. We also document that abnormal returns in the short-window around earnings announcements for good news firms are higher during periods of low sentiment. Overall, our results indicate that investor sentiment influences the source of excess returns from accounting-based trading strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Joshua Livnat",
+      "Christine Petrovits"
+    ],
+    "categories": [],
+    "cited_by": 61,
+    "comment": null,
+    "doi": "https://doi.org/10.33423/jabe.v21i8.2590",
+    "journal_ref": null,
+    "pdf_url": "https://articlegateway.com/index.php/JABE/article/download/2590/2460",
+    "published": "2019-12-30",
+    "source": "openalex",
+    "source_id": "W4238541122",
+    "title": "Investor Sentiment, Post-Earnings Announcement Drift, and Accruals",
+    "url": "https://doi.org/10.33423/jabe.v21i8.2590",
+    "venue": "Journal of Applied Business and Economics",
+    "venue_lists": [
+      "abdc-c",
+      "cwts-core",
+      "norway-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Applied Business and Economics"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

@@ -1,0 +1,185 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…bserved across global financial markets, regardless of differences in liquidity, regulation, or market structure, and might fail to uncover deeper, m…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "factor_investing",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "beyond-stylised-facts-hybrid-detection-of-data-anomalies-in-the-zimbab",
+  "key": "doi:10.33119/erfin.2026.11.1.2",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Stylised facts are universal, but anomalies may be market-specific. Therefore, this study examines anomalies on the Zimbabwe Stock Exchange (ZSE) to reveal structural or behavioural features unique to frontier markets. Stylised facts are widely observed across global financial markets, regardless of differences in liquidity, regulation, or market structure, and might fail to uncover deeper, market-specific irregularities that may reflect the unique structural and behavioural dynamics of a frontier market. This unexpected similarity suggests that stylised facts alone cannot fully explain frontier markets' return behaviour, exemplified by the ZSE, motivating a deeper search for additional empirical patterns and anomalies. We develop a hybrid anomaly-detection pipeline integrating: Principal Component Analysis (PCA) for denoising and dimensionality reduction, Isolation Forest for point-level deviations, and Recurrent Neural Network (RNN)-based models for contextual anomalies. Hidden Markov Models for collective anomalies and regime transitions. The framework operates sequentially rather than as isolated models, ensuring coherent anomaly classification. The detected anomalies align with major macroeconomic and policy events in Zimbabwe. The hybrid pipeline provides broader anomaly coverage than individual models. The framework shows clearer detection of structural and temporal anomalies which are not evident in standard stylised facts analysis, although recall remains low across models. Findings reveal structural and behavioural patterns embedded in ZSE returns. Results support applications in market surveillance and risk assessment.",
+    "abstract_license": null,
+    "authors": [
+      "Godfrey Mtunzi",
+      "Caston Sigauke",
+      "Edson Mbedzi",
+      "Noble Malungiza"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.33119/erfin.2026.11.1.2",
+    "journal_ref": null,
+    "pdf_url": "https://www.erfin.org/journal/index.php/erfin/article/download/230/83",
+    "published": "2026-05-29",
+    "source": "openalex",
+    "source_id": "W7215689268",
+    "title": "Beyond Stylised Facts: Hybrid Detection of Data Anomalies in the Zimbabwe Stock Market Returns",
+    "url": "https://doi.org/10.33119/erfin.2026.11.1.2",
+    "venue": "Econometric Research in Finance",
+    "venue_lists": [
+      "cwts-core",
+      "ddh",
+      "doaj",
+      "norway-1",
+      "poland-20"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Econometric Research in Finance"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 1.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

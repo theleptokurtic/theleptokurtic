@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "451 U.S. stocks"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…ion stability under perturbations in edge costs. We further develop a rolling-window estimation error bound that characterizes the trade-off between sampling erro…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "dependency-network-based-portfolio-design-a-theoretical-and-empirical",
+  "key": "arxiv:2507.20039",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines whether pairwise Generalized Forecast Error Variance Decomposition (GFEVD) provides additional information for equity portfolio selection beyond contemporaneous Pearson correlation. We establish the conditions under which pairwise GFEVD and absolute innovation correlation produce equivalent Minimum Spanning Trees (MSTs), and derive sufficient conditions for network and stock selection stability under perturbations in edge costs. We further develop a rolling-window estimation error bound that characterizes the trade-off between sampling error and time variation in dependence relationships. Using 451 U.S. stocks and 293 weekly formation dates, we compare GFEVD networks with absolute and signed Pearson networks under common portfolio construction and trading rules. Although the estimated MSTs change across all 876 adjacent-week comparisons, the selected five-stock sets remain unchanged in 194 cases. Under the primary specification, GFEVD achieves higher final wealth than absolute Pearson but lower final wealth than signed Pearson under both weighting methods. The intersection-union test fails to establish a consistent investment advantage ($p = 0.6649$). The empirical results are sensitive to the estimation window, portfolio size, and network construction rule, and remain subject to the ex-post stock universe and retrospective evaluation design. Our findings distinguish the additional dependence information captured by GFEVD from its transmission into network structure, stock selection, and realized portfolio performance.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Zihan Lin",
+      "Haojie Liu",
+      "Randall R. Rojas"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "econ.EM",
+      "q-fin.ST",
+      "stat.ML"
+    ],
+    "cited_by": null,
+    "comment": "79 pages, 9 figures. Substantially revised version with an updated theoretical framework, redesigned empirical methodology, expanded robustness analysis, and revised conclusions",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2507.20039v2",
+    "published": "2025-07-26",
+    "source": "arxiv",
+    "source_id": "2507.20039v2",
+    "title": "Dependency Network-Based Portfolio Design: A Theoretical and Empirical Assessment of Pairwise GFEVD",
+    "url": "https://arxiv.org/abs/2507.20039v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.66"
+    ],
+    "region": "us",
+    "relevance": 0.66
+  },
+  "verification": null
+}

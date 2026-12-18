@@ -1,0 +1,162 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…date all four theorems to high precision. Reproducible code and data: https://github.com/fabien-pierret/dcqe-postselection-ai (DOI: 10.5281/zenodo.24591062).",
+      "value": "https://github.com/fabien-pierret/dcqe-postselection-ai"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…tum Overfitting Amplification Theorem and Heavy-Tail Quantum-Adjusted Deflated Sharpe Ratio (Q-DSR) Quantum search and amplitude amplification algorithms (…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ting Amplification. Under the complete null hypothesis H_0 (zero true out-of-sample signal), we establish four rigorous theorems: (1) Universal Sub-Weibu…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-quantum-overfitting-amplification-theorem-and-heavy-tail-quantum-a",
+  "key": "doi:10.5281/zenodo.24591339",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Quantum search and amplitude amplification algorithms (Grover, 1996; Durr & Hoyer, 1996; Brassard et al., 2002) provide an optimal quadratic query speedup over unstructured classical search, scanning M_quant(C) = floor((kappa * C)^2) candidate hypotheses with only C coherent oracle evaluations. While celebrated in combinatorial optimization and quantum machine learning (QML), we prove that applying quadratic quantum search to model selection, hyperparameter tuning, or trading-strategy backtesting on a fixed finite historical sample induces a sharp, previously unformalized statistical pathology: Quantum Overfitting Amplification. Under the complete null hypothesis H_0 (zero true out-of-sample signal), we establish four rigorous theorems: (1) Universal Sub-Weibull Amplification Law: for any null score distribution with sub-Weibull right tail -ln F_bar(t) ~ c * t^alpha (alpha > 0), fixing the oracle query budget C leaves expected out-of-sample performance identically zero while amplifying the expected in-sample false discovery by the universal asymptotic factor 2^(1/alpha) -- strictly independent of the algorithm's constant kappa -- yielding sqrt(2) ~= 1.414x for Gaussian tails (alpha = 2) and 2.000x for Laplace tails (alpha = 1); (2) Polynomial Heavy-Tail Explosion: in the Frechet maximum domain of attraction F_bar(t) ~ c_nu * t^(-nu) (nu > 1, e.g., Student-t financial or genomic statistics), the constant factor breaks down into an unbounded polynomial explosion scaling as kappa^(2/nu) * C^(1/nu), reaching 11.76x at C = 1,000 for Student-t_3; (3) Collapse of C-Indexed Multiple Testing and Exact Q-DSR_nu: any multiple-testing procedure (Bonferroni, Sidak, or Bailey-Lopez de Prado's Deflated Sharpe Ratio) calibrated on the quantum query count C suffers asymptotic collapse FPR(C) -> 1, and Gaussian quantum corrections still fail at 100% FPR on heavy tails. We derive the exact closed-form heavy-tail Quantum-Adjusted Deflated Sharpe Ratio Q-DSR_nu(x; C) = [F_{t_nu}(x)]^{M_eff^quant}, proving exact control FPR = alpha under independence and conservative control FPR <= alpha under non-negative correlation via Slepian's inequality while demonstrating why naive participation-ratio discounting fails (56.9% FPR); (4) Landauer Thermodynamic Reconciliation: extracting and resetting the winning index register incurs a minimal Landauer dissipation Q_min^quant(C) ~ 2 * k_B * T * ln(C), exactly twice the minimal classical selection dissipation at equal query budget C. Exact unitary statevector Grover simulations (q <= 12) and large-scale extreme-value benchmarks (R = 4,000 replicates, C in [10, 1,000]) validate all four theorems to high precision. Reproducible code and data: https://github.com/fabien-pierret/dcqe-postselection-ai (DOI: 10.5281/zenodo.24591062).",
+    "abstract_license": null,
+    "authors": [
+      "Fabien Pierret"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.24591339",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/24591340/files/Article_1_PRX_Quantum.pdf",
+    "published": "2026-11-27",
+    "source": "openalex",
+    "source_id": "W7240256727",
+    "title": "The Quantum Overfitting Amplification Theorem and Heavy-Tail Quantum-Adjusted Deflated Sharpe Ratio (Q-DSR)",
+    "url": "https://doi.org/10.5281/zenodo.24591339",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 24.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

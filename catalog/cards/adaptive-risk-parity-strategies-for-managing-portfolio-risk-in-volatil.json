@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "adaptive-risk-parity-strategies-for-managing-portfolio-risk-in-volatil",
+  "key": "doi:10.54097/zdzf0652",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper presents a novel model for Adaptive Risk Parity Portfolio Construction, designed to dynamically adjust portfolio weights based on changing market conditions and economic regimes. Traditional portfolio strategies, such as Modern Portfolio Theory (MPT), often rely on static assumptions that can lead to suboptimal performance in volatile markets. In contrast, the adaptive risk parity approach aims to equalize risk contributions across asset classes while responding to fluctuations in economic indicators, such as GDP growth and inflation rates. By employing techniques such as Markov switching models and machine learning for regime identification, the proposed model allows for real-time adjustments to asset allocations. The back-testing results demonstrate that the adaptive risk parity portfolio outperforms static risk parity and traditional mean-variance optimized portfolios in terms of risk-adjusted returns and drawdown management. This research contributes to the field of portfolio management by providing a framework that enhances resilience and adaptability in investment strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Yuji Chen",
+      "Yu Lu",
+      "Geyi Lin"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.54097/zdzf0652",
+    "journal_ref": null,
+    "pdf_url": "https://drpress.org/ojs/index.php/mmaa/article/download/26089/25590",
+    "published": "2024-09-30",
+    "source": "openalex",
+    "source_id": "W4403041744",
+    "title": "Adaptive Risk Parity Strategies for Managing Portfolio Risk in Volatile Markets",
+    "url": "https://doi.org/10.54097/zdzf0652",
+    "venue": "Mathematical Modeling and Algorithm Application",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Mathematical Modeling and Algorithm Application"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

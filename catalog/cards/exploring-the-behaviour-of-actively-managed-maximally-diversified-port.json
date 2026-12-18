@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "exploring-the-behaviour-of-actively-managed-maximally-diversified-port",
+  "key": "doi:10.1080/10800379.2020.12097362",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Maximising returns is often the goal of asset management, but in the current (2020) low-interest investment environment, plagued by political, trade and economic uncertainty, managing portfolio risk also plays a significant role. Maximally diversified (MD) portfolios are assembled with an emphasis on risk management, not return outperformance. This approach can yield considerable benefits for risk- averse investors. While some work has been done applying this technique to passive portfolios, little to none has been undertaken on active portfolios, restricted by tracking errors (TEs) and evaluated relative to a benchmark. For the first time, actively managed maximum diversification portfolios are scrutinised over time. In booming markets, actively managed MD portfolios generate significant outperformance, but during recessionary periods, no significant benefits emerge. Returns and Sharpe ratios are weak and volatilities high (albeit lower than other strategies). As TE increases, actively managed MD portfolio weights become less confined and adjust ever closer to the overall (unconstrained) MD portfolio weights. Fewer benefits are realised as TEs increase for actively managed MD portfolios compared with the unconstrained alternative.",
+    "abstract_license": null,
+    "authors": [
+      "Liesel Theron",
+      "Gary Wayne Van Vuuren"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/10800379.2020.12097362",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2020-08-01",
+    "source": "openalex",
+    "source_id": "W3111085686",
+    "title": "Exploring the Behaviour of Actively Managed, Maximally Diversified Portfolios",
+    "url": "https://doi.org/10.1080/10800379.2020.12097362",
+    "venue": "Studies in Economics and Econometrics",
+    "venue_lists": [
+      "abdc-b",
+      "dhet",
+      "poland-20",
+      "russia-white-list-4"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Studies in Economics and Econometrics"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

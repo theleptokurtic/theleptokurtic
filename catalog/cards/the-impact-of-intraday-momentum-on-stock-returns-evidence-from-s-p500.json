@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-impact-of-intraday-momentum-on-stock-returns-evidence-from-s-p500",
+  "key": "doi:10.15240/tul/001/2021-4-008",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper analyzes the statistical impact of COVID-19 on the S&P500 and the CSI300 intraday momentum. This study employs an empirical method, that is, the intraday momentum method used in this research. Also, the predictability of timing conditional strategies is also used here to predict the intraday momentum of stock returns. In addition, this study aims to estimate and forecast the coefficients in the stock market pandemic crisis through a robust standard error approach. The empirical findings indicate that the intraday market behavior an unusual balanced; the volatility and trading volume imbalance and the return trends are losing overwhelmingly. The consequence is that the first half-hour return will forecast the last half-hour return of the S&P500, but during the pandemic shock, the last half-hour of both stock markets will not have a significant impact on intraday momentum. Additionally, market timing strategy analysis is a significant factor in the stock market because it shows the perfect trading time, decides investment opportunities and which stocks will perform well on this day. Besides, we also found that when the volatility and volume of the S&P500 are both at a high level, the first half-hour has been a positive impact, while at the low level, the CSI300 has a negative impact on the last half-hour. In addition, this shows that the optimistic effect and positive outlook of the stockholders for the S&P500 is in the first half-hours after weekend on Monday morning because market open during the weekend holiday, and the mentality of every stockholder’s indicate the positive impression of the stock market.",
+    "abstract_license": null,
+    "authors": [
+      "Saddam Hossain",
+      "Beáta Gavurová",
+      "Xianghui Yuan",
+      "Morshadul Hasan",
+      "Judit Oláh"
+    ],
+    "categories": [],
+    "cited_by": 8,
+    "comment": null,
+    "doi": "https://doi.org/10.15240/tul/001/2021-4-008",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.15240/tul/001/2021-4-008",
+    "published": "2021-12-01",
+    "source": "openalex",
+    "source_id": "W4200303559",
+    "title": "THE IMPACT OF INTRADAY MOMENTUM ON STOCK RETURNS: EVIDENCE FROM S&P500 AND CSI300",
+    "url": "https://doi.org/10.15240/tul/001/2021-4-008",
+    "venue": "E+M Ekonomie a Management",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: E+M Ekonomie a Management"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.51"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.51
+  },
+  "verification": null
+}

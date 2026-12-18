@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-impact-of-market-factors-and-news-sentiments-on-silver-futures-etf",
+  "key": "doi:10.47260/jafb/1222",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study constructs a multi-factor capital asset pricing model (CAPM) to analyze systematic risk and other influential risk factors in the silver futures exchange-traded funds (silver futures ETFs) market and then provides an analysis of precious metals investments as a reference. Specifically, the volatility index (VIX) and the real estate investment trusts (REITs) are used as influences of silver futures on political and economic factors. In addition, we use text mining to capture news events on the network into a Boolean matrix, which transforms unstructured data into structured data. Further, the term frequency (TF) and inverse document frequency (IDF) algorithm are applied to calculate the most important keywords on the market and measure them in the model after a sentimental evaluation. The empirical results show that the silver futures ETFs market is indeed affected by market news, providing investors in this market with a reference. JEL classification numbers: C10, C13, G00, G10. Keywords: Silver futures ETFs, Volatility index; Real estate investment trusts, Text mining, Inverse document frequency.",
+    "abstract_license": null,
+    "authors": [
+      "Yu-Min Lian",
+      "Jian-Chi Yang",
+      "Ko-Liang Kuo"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.47260/jafb/1222",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.47260/jafb/1222",
+    "published": "2022-01-31",
+    "source": "openalex",
+    "source_id": "W4210769985",
+    "title": "The Impact of Market Factors and News Sentiments on Silver Futures ETFs",
+    "url": "https://doi.org/10.47260/jafb/1222",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": null
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs, futures; region us; relevance 0.57"
+    ],
+    "region": "us",
+    "relevance": 0.57
+  },
+  "verification": null
+}

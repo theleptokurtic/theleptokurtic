@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…n context. With weekly historical data of these stocks from 1 January 1980, we estimated and simulated (from 7 January 2000, to 7 February 2022) three portfolios that used M-S views in each sto…",
+      "value": 2000
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…n context. With weekly historical data of these stocks from 1 January 1980, we estimated and simulated (from 7 January 2000, to 7 February 2022) three portfolios that used M-S views in each sto…",
+      "value": 1980
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…n context. With weekly historical data of these stocks from 1 January 1980, we estimated and simulated (from 7 January 2000, to 7 February 2022) three portfolios that used M-S views in each sto…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "using-markov-switching-models-in-us-stocks-optimal-portfolio-selection",
+  "key": "doi:10.3390/math10081296",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this study, we tested the benefit of using Markov-Switching (M-S) models to forecast the views of the 26 most traded stocks in the US in a Black–Litterman (B–L) optimal selection context. With weekly historical data of these stocks from 1 January 1980, we estimated and simulated (from 7 January 2000, to 7 February 2022) three portfolios that used M-S views in each stock and blended them with the market equilibrium views in a B–L context. Our position was that the B–L optimal portfolios could generate alpha (extra return) against a buy-and-hold and an actively managed portfolio with sample portfolio parameters (à la Markowitz, SampP). Our results suggest that the outperformance of the B–L managed portfolios holds only in the short term. In the long-term, the performance of the B–L portfolios, the SampP, and the market portfolio are statistically equal in terms of returns or their mean–variance efficiency in an ex-ante or ex-post analysis.",
+    "abstract_license": null,
+    "authors": [
+      "Oscar Valdemar De la Torre-Torres",
+      "Evaristo Galeana Figueroa",
+      "María de la Cruz del Río‐Rama",
+      "José Álvarez‐García"
+    ],
+    "categories": [],
+    "cited_by": 8,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/math10081296",
+    "journal_ref": null,
+    "pdf_url": "https://dx.doi.org/10.3390/math10081296",
+    "published": "2022-04-13",
+    "source": "openalex",
+    "source_id": "W4224090230",
+    "title": "Using Markov-Switching Models in US Stocks Optimal Portfolio Selection in a Black–Litterman Context (Part 1)",
+    "url": "https://dx.doi.org/10.3390/math10081296",
+    "venue": "Mathematics",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Mathematics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

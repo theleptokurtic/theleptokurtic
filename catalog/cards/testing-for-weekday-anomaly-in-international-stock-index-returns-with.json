@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…o examine weekday anomaly in 18 international stock exchanges between 1990 and 2003. Weekday return anomaly is found with OLS method in two and with MAD…",
+      "value": 2003
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…o examine weekday anomaly in 18 international stock exchanges between 1990 and 2003. Weekday return anomaly is found with OLS method in two and with MAD…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…o examine weekday anomaly in 18 international stock exchanges between 1990 and 2003. Weekday return anomaly is found with OLS method in two and with MAD…",
+      "value": 13.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "testing-for-weekday-anomaly-in-international-stock-index-returns-with",
+  "key": "doi:10.1080/174465405004617252",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Minimum Absolute Deviation (MAD) estimation method is used to examine weekday anomaly in 18 international stock exchanges between 1990 and 2003. Weekday return anomaly is found with OLS method in two and with MAD method in eight stock exchanges. Empirical test distributions of F-type test for OLS and MAD estimators with Laplace errors were derived with simulations.",
+    "abstract_license": null,
+    "authors": [
+      "Mikael Lindén",
+      "Mika Louhelainen"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/174465405004617252",
+    "journal_ref": null,
+    "pdf_url": "https://erepo.uef.fi/bitstreams/655428cd-c12e-4785-8017-8d5ccf7b5e95/download",
+    "published": "2006-05-01",
+    "source": "openalex",
+    "source_id": "W2057282816",
+    "title": "Testing for weekday anomaly in international stock index returns with non-normal errors",
+    "url": "https://doi.org/10.1080/174465405004617252",
+    "venue": "Applied Financial Economics Letters",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "13 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Applied Financial Economics Letters"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "volatility",
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ver. We reimplement Trading-R1 on US large-capitalisation stocks over 2015-2026 and vary one choice at a time while holding the predictor fixed, meas…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ver. We reimplement Trading-R1 on US large-capitalisation stocks over 2015-2026 and vary one choice at a time while holding the predictor fixed, meas…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ver. We reimplement Trading-R1 on US large-capitalisation stocks over 2015-2026 and vary one choice at a time while holding the predictor fixed, meas…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "evaluation-choices-account-for-the-reported-edge-of-an-llm-trading-pip-2026",
+  "key": "doi:10.48550/arxiv.2612.17389",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Language-model trading pipelines report information coefficients and Sharpe ratios that rest on three rarely varied evaluation choices: the label the signal is scored against, the protocol that aggregates the scores, and the universe of stocks they are computed over. We reimplement Trading-R1 on US large-capitalisation stocks over 2015-2026 and vary one choice at a time while holding the predictor fixed, measuring each on the rule-based signals we can re-score. The smoothed label accounts for +0.202 points of the momentum baseline's information coefficient, a paired 95% interval of [+0.165, +0.238] on identical rows. What remains has a pooled interval of [-0.007, +0.134], wide enough to contain all but two of the nine re-scored arms, a ladder running from a one-feature linear model to a distilled reasoning model. A point-in-time cross-section costs 0.99 of Sharpe ratio, and 0.66 in the sub-period where 97.8% of index members have price data, so the effect is not an artifact of missing names. Under all three corrections and an execution treatment that respects when each earnings announcement became public, no signal we can re-score is significant two-sided; the strongest, post-earnings drift, reaches a one-sided bootstrap p of 0.029. An unmodified distribution-free exposure controller on the same return streams is indifferent to every correction, but is not established to beat volatility targeting: the archetype-weighted pin-error difference is [-5.1%, +10.0%], and at matched exposure its drawdown advantage sits at the 0.9th percentile of its own resampling distribution. Its adaptive threshold is nonetheless necessary, at [-79.0%, -37.7%]. A momentum feature carries about eleven times more information about the dispersion of returns than about their direction, each against its own permutation null, which is why the two layers behave so differently.",
+    "abstract_license": null,
+    "authors": [
+      "Minhan Cho",
+      "Jiwoong Kim",
+      "Bongho Tae",
+      "Gwanghyeon Kim"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.48550/arxiv.2612.17389",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.17389",
+    "published": "2026-09-15",
+    "source": "openalex",
+    "source_id": "W7251523714",
+    "title": "Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline",
+    "url": "https://arxiv.org/abs/2612.17389",
+    "venue": "arXiv",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

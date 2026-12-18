@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "portfolio-optimization-for-real-data-approaches-and-challenges",
+  "key": "doi:10.18523/2617-70808202546-55",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Portfolio optimization continues to be a dynamic field within finance, integrating new theories and technologies to better meet investor needs. As financial markets evolve, so too will the methodologies used to optimize portfolios, making it an area ripe for ongoing research and innovation. Classical Markowitz approach is based on the mean-variance optimization, which quantifies the tradeoff between risk (variance) and return (expected return). This approach had some limitations. It assumes investors are rational, markets are efficient, and asset returns are normally distributed. As a response to the some limitations of Markowitz theory minimum-VaR approach was appeared. This theory recognizes some assymetry, that investors are more concerned about potential losses than gains and incorporates downside risk measures like Value-at-Risk. Despite advancements of the classical Markowitz theory and minimum VaR approach, challenges remain in accurately estimating parameters, singularity of the covariance matrix and managing risks in volatile markets. In this paper we consider the mean-variance and mean-Var optimal portfolios and take into account the case when the covariance estimated matrix is singular. We use the Moore-Penrose pseudoinverse and Singular Value Decomposition (SVD) to find solutions. We apply these approaches and methodics to real financial data, construct mean-variance and mean-Var optimal portfolios and compare the dynamics of expected returns (mean), volatility and VaR for it. Thanks to the proposed approaches, the investor gets a tool that allows him to make decisions about choosing an approach to building an optimal portfolio, as well as taking into account the singularity of the covariance matrix.",
+    "abstract_license": null,
+    "authors": [
+      "Anastasiia Burdym",
+      "Євгенія Андріївна Данилюк",
+      "Nataliya Shchestyuk"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.18523/2617-70808202546-55",
+    "journal_ref": null,
+    "pdf_url": "https://mmj.ukma.edu.ua/article/download/348493/335490",
+    "published": "2025-12-22",
+    "source": "openalex",
+    "source_id": "W7150757459",
+    "title": "Portfolio optimization for real data: approaches and challenges",
+    "url": "https://doi.org/10.18523/2617-70808202546-55",
+    "venue": "Mohyla Mathematical Journal",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Mohyla Mathematical Journal"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

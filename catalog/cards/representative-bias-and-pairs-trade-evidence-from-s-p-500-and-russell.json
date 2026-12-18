@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "factor_investing"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Russell"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…etrical responsiveness to information shock over the sample period of 2004 to 2020, and during the 2008 global financial crisis. However, the empirical…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…etrical responsiveness to information shock over the sample period of 2004 to 2020, and during the 2008 global financial crisis. However, the empirical…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…etrical responsiveness to information shock over the sample period of 2004 to 2020, and during the 2008 global financial crisis. However, the empirical…",
+      "value": 16.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "representative-bias-and-pairs-trade-evidence-from-s-p-500-and-russell",
+  "key": "doi:10.1177/21582440221120361",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study tests whether pairs trade conditional on representative bias in the options and stock markets leads to abnormal returns. While previous literature on representativeness focuses on a single index, S&P 500 and Russell 2000 indexes are used to examine the extent to which representative bias arises due to a pattern of similar information shock in the three analyzed periods. The empirical results of the options market lend little support to the representativeness anomalies because Russell 2000 index, relative to S&P 500 index, does not adjust to a sequence of information shocks in the 2020 economic downturn inflicted by the coronavirus pandemic, despite the asymmetrical responsiveness to information shock over the sample period of 2004 to 2020, and during the 2008 global financial crisis. However, the empirical findings of the stock market verify, to some degree, the existence of representative bias during the sample period of 2004 to 2020. To examine whether asymmetrical representativeness in the options market or representativeness in the stock market yields abnormal returns, pairs trade is designed to exploit riskless profits via buying S&P 500 index and selling Russell 2000 index. Based on the Fama and French three-factor model, the empirical evidence is in support of market efficiency because the pairs trading strategy cannot generate positive abnormal returns in both options and stock markets.",
+    "abstract_license": null,
+    "authors": [
+      "Yen-Sheng Lee"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.1177/21582440221120361",
+    "journal_ref": null,
+    "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/21582440221120361",
+    "published": "2022-07-01",
+    "source": "openalex",
+    "source_id": "W4293539948",
+    "title": "Representative Bias and Pairs Trade: Evidence From S&P 500 and Russell 2000 Indexes",
+    "url": "https://doi.org/10.1177/21582440221120361",
+    "venue": "SAGE Open",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "16 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: SAGE Open"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.78"
+    ],
+    "region": "us",
+    "relevance": 0.78
+  },
+  "verification": null
+}

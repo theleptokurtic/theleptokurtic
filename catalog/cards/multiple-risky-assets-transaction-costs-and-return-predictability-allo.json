@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "Multiple Risky Assets, Transaction Costs, and Return Predictability: Allocation Rules and Implications for U.S…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "multiple-risky-assets-transaction-costs-and-return-predictability-allo",
+  "key": "doi:10.1017/s0022109010000360",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper numerically solves the decision problem of a multiperiod constant relative risk aversion individual who faces transaction costs and has access to two risky assets, both with predictable returns. With proportional transaction costs and independent and identically distributed returns, we numerically find the rebalancing rule to be a no-trade region for the portfolio weights with rebalancing to the boundary. The shape of the no-trade region depends on the correlation between the two risky assets. With predictable returns, there is instead a no-trade region for each state. We also examine several important economic questions, including the utility cost of not being able to buy on margin or short stock.",
+    "abstract_license": null,
+    "authors": [
+      "Anthony W. Lynch",
+      "Sinan Tan"
+    ],
+    "categories": [],
+    "cited_by": 104,
+    "comment": null,
+    "doi": "https://doi.org/10.1017/s0022109010000360",
+    "journal_ref": null,
+    "pdf_url": "https://archive.nyu.edu/bitstream/2451/26507/2/02-63.pdf",
+    "published": "2010-07-02",
+    "source": "openalex",
+    "source_id": "W2148216043",
+    "title": "Multiple Risky Assets, Transaction Costs, and Return Predictability: Allocation Rules and Implications for U.S. Investors",
+    "url": "https://doi.org/10.1017/s0022109010000360",
+    "venue": "Journal of Financial and Quantitative Analysis",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Financial and Quantitative Analysis"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us; relevance 0.36"
+    ],
+    "region": "us",
+    "relevance": 0.36
+  },
+  "verification": null
+}

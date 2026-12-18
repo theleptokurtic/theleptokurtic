@@ -1,0 +1,163 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…sing a panel data model covering 53 African countries over the period 2003–2021, the results, obtained through various econometric techniques and rob…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…sing a panel data model covering 53 African countries over the period 2003–2021, the results, obtained through various econometric techniques and rob…",
+      "value": 2003
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…sing a panel data model covering 53 African countries over the period 2003–2021, the results, obtained through various econometric techniques and rob…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "The role of institutional transaction costs in the transmission of financial development's effects on inclusive g…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-role-of-institutional-transaction-costs-in-the-transmission-of-fin",
+  "key": "doi:10.5281/zenodo.19485626",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "While existing literature has extensively documented the direct effects of financial development on inclusive growth, the mediating and moderating roles of institutional transaction costs remain largely unexplored within the African context. This study examines the role of institutional transaction costs in transmitting the effects of financial development to inclusive growth in Africa. Using a panel data model covering 53 African countries over the period 2003–2021, the results, obtained through various econometric techniques and robustness tests to address potential endogeneity, reveal that financial development positively and significantly influences inclusive growth, with a GMM coefficient of 0.2727. However, this relationship remains fragile in the African context. The analysis of indirect effects demonstrates that institutional transaction costs serve not only as a transmission channel (mediator), as the Sobel test yields a positive and significant mediation coefficient of 0.009, representing 14% of the total effect, supported by the bootstrap result showing a robust bias-corrected confidence interval (BC) with positive values ranging from 0.0003 to 0.1253, but also as an amplifier (moderator) of the impact of financial development on inclusive growth. Although the Driscoll-Kraay estimation for moderation shows a positive and significant coefficient of 0.6213, it lacks the robustness required to produce a uniform effect across all African countries. Consequently, African governments should implement policies aimed at reducing institutional transaction costs to ensure more effective and inclusive growth.",
+    "abstract_license": null,
+    "authors": [
+      "Pascal KULU Mulindwa",
+      "Paul Ningaye",
+      "Alain Kikandi Kiuma"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.19485626",
+    "journal_ref": null,
+    "pdf_url": "https://ijafame.org/index.php/ijafame/article/download/2365/2422",
+    "published": "2026-04-09",
+    "source": "openalex",
+    "source_id": "W7153460979",
+    "title": "The role of institutional transaction costs in the transmission of financial development's effects on inclusive growth in Africa",
+    "url": "https://ijafame.org/index.php/ijafame/article/view/2365",
+    "venue": "International Journal of Accounting, Finance, Auditing, Management and Economics",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Accounting, Finance, Auditing, Management and Economics"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 30.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

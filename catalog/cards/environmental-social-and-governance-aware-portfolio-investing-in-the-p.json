@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…eed to consider more aspects than return and risk, such as dividends, liquidity, and social responsibility, was noticed early. In particular, the pop…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "environmental-social-and-governance-aware-portfolio-investing-in-the-p",
+  "key": "arxiv:2612.09652",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In the financial research community, the need to consider more aspects than return and risk, such as dividends, liquidity, and social responsibility, was noticed early. In particular, the popularity of environmental, social, and governance responsible investment has considerably increased over the past several decades. To measure how much such a responsibility is accounted for in portfolio investments, combinations of environmental, social, and governance factors in the aggregated form of composite indices are assigned to assets. Therefore, incorporating such indices into the Markowitz problem, resulting in tri-objective optimization problems, is natural, and such extensions are present in the literature. However, all of them consider only continuous variables, which results in smooth efficient frontiers. When the portfolio cardinality constraint and constraints on the lower and upper limits for asset fractions in the portfolio are considered, as we do, which necessitate the use of discrete variables, some of the findings reported become irrelevant. We provide an analysis for the case with both types of constraints and propose an adequate investment scheme. The scheme covers the option to include shares of the risk-free asset in portfolios. We illustrate the operation of this scheme with realistic data.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Przemysław Juszczuk",
+      "Ignacy Kaliszewski",
+      "Janusz Miroforidis"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "math.OC"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.09652v1",
+    "published": "2026-12-06",
+    "source": "arxiv",
+    "source_id": "2612.09652v1",
+    "title": "Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint",
+    "url": "https://arxiv.org/abs/2612.09652v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 7.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

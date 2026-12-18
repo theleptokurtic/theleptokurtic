@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "technical_indicators",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…, the Athens General Index. The data used are for the period from 1/1/1990 to 31/12/2004. Overall, our results confirm the existence of technical anomalies in…",
+      "value": 2004
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…, the Athens General Index. The data used are for the period from 1/1/1990 to 31/12/2004. Overall, our results confirm the existence of technical anomalies in…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…, the Athens General Index. The data used are for the period from 1/1/1990 to 31/12/2004. Overall, our results confirm the existence of technical anomalies in…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "testing-technical-anomalies-in-athens-stock-exchange-ase",
+  "key": "title:testing technical anomalies in athens stock exchange ase",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The purpose of this paper is to investigate the existence of historical Market anomalies in the Athens Stock Market (ASE). The market anomalies that are going to be explored are technical ones concerning the trading rules of the various types of moving averages. The above anomalies were observed in most developed and developing markets. This study will investigate these effects for the most important index of the Athens market, the Athens General Index. The data used are for the period from 1/1/1990 to 31/12/2004. Overall, our results confirm the existence of technical anomalies in ASE and provide strong support for profitability of those technical trading rules.",
+    "abstract_license": null,
+    "authors": [
+      "Nikolaos Eriotis",
+      "Dimitrios Vasiliou",
+      "Spyros Papathanasiou"
+    ],
+    "categories": [],
+    "cited_by": 9,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://www.um.edu.mt/library/oar/bitstream/123456789/31490/1/Testing_technical_anomalies_in_Athens_Stock_Exchange_%28ASE%29_2006.pdf",
+    "published": "2006-01-01",
+    "source": "openalex",
+    "source_id": "W2133664076",
+    "title": "Testing Technical Anomalies in Athens Stock Exchange (ASE)",
+    "url": "https://EconPapers.repec.org/RePEc:ers:journl:v:ix:y:2006:i:3-4:p:75-90",
+    "venue": "EUROPEAN RESEARCH STUDIES JOURNAL",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: EUROPEAN RESEARCH STUDIES JOURNAL"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

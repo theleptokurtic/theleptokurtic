@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "price-efficiency-and-speculative-trading-in-cocoa-futures-markets",
+  "key": "doi:10.22004/ag.econ.7970",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In recent years a number of market participants called into question the efficiency of the price discovery mechanism in commodity futures markets. They believe that speculators move commodity futures markets away from their fundamentals by distorting prices and exacerbating volatility. The smoking gun of these allegations is the empirical observation that speculative buying (selling) precedes movements in the cocoa futures markets. Among soft commodities, the cocoa futures market represents an interesting case study. In the last decades, speculators' open interest is increased by nearly 4 times, fuelling the apprehension of practitioners and market analysts. This paper evaluates the efficiency of the price discovery mechanism in cocoa futures markets. Results show that the price discovery mechanism in both LIFFE and NYBOT cocoa futures markets is efficient. In addition, they rule out the existence of any casual relationship between speculative activity and cocoa prices (i.e. level and volatility) at the least for the NYBOT. This evidence supports the hypothesis that successful speculators are reacting quicker than any other market participant to new information emerging from the market. That is why profitable speculative buying (selling) occurs just before the market makes a move.",
+    "abstract_license": null,
+    "authors": [
+      "Michele Nardella",
+      "Nardella, Michele"
+    ],
+    "categories": [],
+    "cited_by": 9,
+    "comment": null,
+    "doi": "https://doi.org/10.22004/ag.econ.7970",
+    "journal_ref": null,
+    "pdf_url": "https://ageconsearch.umn.edu/record/7970/files/cp07na01.pdf",
+    "published": "2007-01-01",
+    "source": "openalex",
+    "source_id": "W1511240657",
+    "title": "Price efficiency and speculative trading in cocoa futures markets",
+    "url": "https://ageconsearch.umn.edu/record/7970/files/cp07na01.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…s default potential. During market crises, IG spreads often widen and liquidity tends to decrease, likely due to increased credit risk (evidenced by…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "carry_term_structure"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "on-the-efficacy-of-shorting-corporate-bonds-as-a-tail-risk-hedging-sol",
+  "key": "arxiv:2504.06289",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "United States (US) IG bonds typically trade at modest spreads over US Treasuries, reflecting the credit risk tied to a corporation's default potential. During market crises, IG spreads often widen and liquidity tends to decrease, likely due to increased credit risk (evidenced by higher IG Credit Default Index spreads) and the necessity for asset holders like mutual funds to liquidate assets, including IG credits, to manage margin calls, bolster cash reserves, or meet redemptions. These credit and liquidity premia occur during market drawdowns and tend to move non-linearly with the market. The research herein refers to this non-linearity (during periods of drawdown) as downside convexity, and shows that this market behavior can effectively be captured through a short position established in IG Exchange Traded Funds (ETFs). The following document details the construction of three signals: Momentum, Liquidity, and Credit, that can be used in combination to signal entries and exits into short IG positions to hedge a typical active bond portfolio (such as PIMIX). A dynamic hedge initiates the short when signals jointly correlate and point to significant future hedged return. The dynamic hedge removes when the short position's predicted hedged return begins to mean revert. This systematic hedge largely avoids IG Credit drawdowns, lowers absolute and downside risk, increases annualised returns and achieves higher Sortino ratios compared to the benchmark funds. The method is best suited to high carry, high active risk funds like PIMIX, though it also generalises to more conservative funds similar to DODIX.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Travis Cable",
+      "Amir Mani",
+      "Wei Qi",
+      "Georgios Sotiropoulos",
+      "Yiyuan Xiong"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "q-fin.RM"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2504.06289v1",
+    "published": "2025-04-03",
+    "source": "arxiv",
+    "source_id": "2504.06289v1",
+    "title": "On the Efficacy of Shorting Corporate Bonds as a Tail Risk Hedging Solution",
+    "url": "https://arxiv.org/abs/2504.06289v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 7.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: etfs; region us; relevance 0.60"
+    ],
+    "region": "us",
+    "relevance": 0.6
+  },
+  "verification": null
+}

@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-new-quantitative-approach-for-the-management-of-a-studentmanaged-inv",
+  "key": "doi:10.1108/03074351111140261",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose The purpose of this study is to develop an investment strategy designed both to enable student‐managed investment fund (SMIF) students to more quickly build out their portfolio at the beginning of the academic year and to give them some exposure to quantitative approaches to investment management. Design/methodology/approach This study uses data and software that would be readily available to typical SMIF students to develop both an asset‐allocation model and a security‐selection model that can be described as a long‐flat (or synthetic protective put) equity strategy with a momentum‐based style‐rotation overlay. Findings Over the time period since the requisite style‐based ETFs began trading, the composite strategy would have outperformed the S&P 500 index during both market downturns and market upturns, providing better than market returns at lower than market levels of risk. Originality/value The key innovation of this paper is the development of a quantitative investment strategy tailored specifically to meet both the educational and the portfolio management needs of SMIF students; a secondary innovation is the demonstration of the efficacy of a style‐rotation strategy, in contrast to the more typical sector/industry‐rotation type of strategy.",
+    "abstract_license": null,
+    "authors": [
+      "Peter A. Ammermann",
+      "L.R. Runyon",
+      "Reuben Conceicao"
+    ],
+    "categories": [],
+    "cited_by": 18,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/03074351111140261",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2011-06-14",
+    "source": "openalex",
+    "source_id": "W2093814485",
+    "title": "A new quantitative approach for the management of a student‐managed investment fund",
+    "url": "https://doi.org/10.1108/03074351111140261",
+    "venue": "Managerial Finance",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Managerial Finance"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…istent and robust across all examined conventional asset classes from 1969 to 2015. We find that the duration and magnitude of time-series momentum is d…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…istent and robust across all examined conventional asset classes from 1969 to 2015. We find that the duration and magnitude of time-series momentum is d…",
+      "value": 1969
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…istent and robust across all examined conventional asset classes from 1969 to 2015. We find that the duration and magnitude of time-series momentum is d…",
+      "value": 46.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-trend-is-your-friend-time-series-momentum-strategies-across-equity",
+  "key": "doi:10.1093/rof/rfw048",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article documents a significant time-series momentum effect that is consistent and robust across all examined conventional asset classes from 1969 to 2015. We find that the duration and magnitude of time-series momentum is different in developed and emerging markets, but this is no longer the case when controlling for the currency component. We further demonstrate that time-series momentum captures a significant proportion of international mutual fund performance, but this is predominantly with respect to its long aspect. Finally, the market interventions by central banks in recent years have distorted correlations across assets; this challenges the performance of such portfolios.",
+    "abstract_license": null,
+    "authors": [
+      "Athina Athina Georgopoulou",
+      "Jiaguo Wang"
+    ],
+    "categories": [],
+    "cited_by": 99,
+    "comment": null,
+    "doi": "https://doi.org/10.1093/rof/rfw048",
+    "journal_ref": null,
+    "pdf_url": "https://pure.manchester.ac.uk/ws/files/39718724/The_Trend_is_Your_Friend_Time_Series_Momentum_Strategies_Across_Equity_and_Commodity_Markets.pdf",
+    "published": "2016-10-12",
+    "source": "openalex",
+    "source_id": "W3121207504",
+    "title": "The Trend Is Your Friend: Time-Series Momentum Strategies across Equity and Commodity Markets",
+    "url": "https://doi.org/10.1093/rof/rfw048",
+    "venue": "European Finance Review",
+    "venue_lists": [
+      "abdc-a-star",
+      "cwts-core",
+      "fnege-1",
+      "poland-140"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "46 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: European Finance Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fx"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

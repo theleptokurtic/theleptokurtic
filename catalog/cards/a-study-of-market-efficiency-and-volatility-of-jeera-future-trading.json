@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…mpulse Response and the Variance Decomposition, are used on data from 2005 to 2019 from the NCDEX. The analysis revealed a longterm correlation between…",
+      "value": 2019
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…mpulse Response and the Variance Decomposition, are used on data from 2005 to 2019 from the NCDEX. The analysis revealed a longterm correlation between…",
+      "value": 2005
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…mpulse Response and the Variance Decomposition, are used on data from 2005 to 2019 from the NCDEX. The analysis revealed a longterm correlation between…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-study-of-market-efficiency-and-volatility-of-jeera-future-trading",
+  "key": "doi:10.37075/ea.2024.4.06",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In 2004, the Jeera futures contract was launched on the National Commodity & Derivatives Exchange Limited (NCDEX) platform. Since Jeera was launched on the NCDEX it has witnessed volatility, and in the last 10 years, the Jeera rates have doubled on the spot markets. This was due to a fall in production – especially in Gujarat. To examine the performance of the Jeera futures market and its efficiency, econometric models, specifically Johansen’s Co-integration, the Vector Error Correction Model, the Impulse Response and the Variance Decomposition, are used on data from 2005 to 2019 from the NCDEX. The analysis revealed a longterm correlation between spot and futures prices, demonstrating that futures contracts are a viable hedging tool. Information flows unidirectionally from spot markets to future markets. Both markets undergo error correction to restore market equilibrium. The Granger causality test is utilised to assess the causal connection between future and spot prices. The augmented GARCH model was utilised to examine the contemporaneous relationship between spot volatility and unexpected futures trading activity, and the Granger Causality test was utilised to determine causality. The finding supports regulators’, real hedgers’, and other traders’ concerns.",
+    "abstract_license": null,
+    "authors": [
+      "Tanushree Sharma",
+      "Puja Sharma",
+      "Simon Grima"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.37075/ea.2024.4.06",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.37075/ea.2024.4.06",
+    "published": "2024-12-27",
+    "source": "openalex",
+    "source_id": "W4405867932",
+    "title": "A Study of Market Efficiency and Volatility of Jeera Future Trading",
+    "url": "https://doi.org/10.37075/ea.2024.4.06",
+    "venue": "Economic Alternatives",
+    "venue_lists": [
+      "anvur-scientific",
+      "erih-plus",
+      "poland-20",
+      "russia-white-list-4",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Economic Alternatives"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.72
+  },
+  "verification": null
+}

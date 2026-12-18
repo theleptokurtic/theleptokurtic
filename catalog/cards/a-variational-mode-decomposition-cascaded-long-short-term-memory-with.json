@@ -1,0 +1,187 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…nce. Experimental evaluations using VIX and S&P 500 data from January 2020 to December 2024 demonstrate the superior predictive capability of the proposed model…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…nce. Experimental evaluations using VIX and S&P 500 data from January 2020 to December 2024 demonstrate the superior predictive capability of the proposed model…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…nce. Experimental evaluations using VIX and S&P 500 data from January 2020 to December 2024 demonstrate the superior predictive capability of the proposed model…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-variational-mode-decomposition-cascaded-long-short-term-memory-with",
+  "key": "doi:10.3390/app15105630",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Financial time-series forecasting presents a significant challenge due to the inherent volatility and complex patterns in market data. This study introduces a novel forecasting framework that integrates Variational Mode Decomposition (VMD) with a Cascaded Long Short-Term Memory (LSTM) network enhanced by an Attention mechanism. The primary objective is to enhance the predictive accuracy of the VIX, a key measure of market uncertainty, through advanced signal processing and deep learning techniques. VMD is employed as a preprocessing step to decompose financial time-series data into multiple Intrinsic Mode Functions (IMFs), effectively isolating short-term fluctuations from long-term trends. These decomposed features serve as inputs to a Cascaded LSTM model with an Attention mechanism, which enables the model to capture critical temporal dependencies, thereby improving forecasting performance. Experimental evaluations using VIX and S&P 500 data from January 2020 to December 2024 demonstrate the superior predictive capability of the proposed model compared to seven benchmark models. The results highlight the effectiveness of combining signal decomposition techniques with Attention-based deep learning architectures for financial market forecasting. This research contributes to the field by introducing a hybrid model that improves predictive accuracy, enhances robustness against market fluctuations, and underscores the importance of Attention mechanisms in capturing essential temporal dynamics.",
+    "abstract_license": null,
+    "authors": [
+      "Do-Hyeon Kim",
+      "Dong-Jun Kim",
+      "Sun‐Yong Choi"
+    ],
+    "categories": [],
+    "cited_by": 15,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/app15105630",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2076-3417/15/10/5630/pdf?version=1747557986",
+    "published": "2025-05-18",
+    "source": "openalex",
+    "source_id": "W4410500591",
+    "title": "A Variational-Mode-Decomposition-Cascaded Long Short-Term Memory with Attention Model for VIX Prediction",
+    "url": "https://doi.org/10.3390/app15105630",
+    "venue": "Applied Sciences",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Applied Sciences"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

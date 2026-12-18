@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "data-driven-distributionally-robust-cvar-portfolio-optimization-under",
+  "key": "doi:10.1287/msom.2023.1229",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Problem definition: Nonstationarity of the random environment is a critical yet challenging concern in decision-making under uncertainty. We illustrate the challenge from the nonstationarity and the solution framework using the portfolio selection problem, a typical decision problem in a time-varying financial market. Methodology/Results: This paper models the nonstationarity by a regime-switching ambiguity set. In particular, we incorporate the time-varying feature of the stochastic environment into the traditional Wasserstein ambiguity set to build our regime-switching ambiguity set. This modeling framework has strong financial interpretations because the financial market is exposed to different economic cycles. We show that the proposed distributional optimization framework is computationally tractable. We further provide a general data-driven portfolio allocation framework based on a covariate-based estimation and a hidden Markov model. We prove that the approach can include the underlying distribution with a high probability when the sample size is larger than a quantitative bound, from which we further analyze the quality of the obtained portfolio. Extensive empirical studies are conducted to show that the proposed portfolio consistently outperforms the equally weighted portfolio (the 1/N strategy) and other benchmarks across both time and data sets. In particular, we show that the proposed portfolio exhibited a prompt response to the regime change in the 2008 financial crisis by reallocating the wealth into appropriate asset classes on account of the time-varying feature of our proposed model. Managerial implications: The proposed framework helps decision-makers hedge against time-varying uncertainties. Specifically, applying the proposed framework to portfolio selection problems helps investors respond promptly to the regime change in financial markets and adjust their portfolio allocation accordingly. Funding: This work was supported by the Neptune Orient Lines Fellowship [NOL21RP04], Singapore Ministry of Education Academic Research Fund Tier 2 [MOE-T2EP20220-0013], and Singapore Ministry of Education Academic Research Fund Tier 1 [Grant RG17/21]. Supplemental Material: The e-companion is available at https://doi.org/10.1287/msom.2023.1229",
+    "abstract_license": null,
+    "authors": [
+      "Chi Seng Pun",
+      "Tianyu Wang",
+      "Zhenzhen Yan"
+    ],
+    "categories": [],
+    "cited_by": 26,
+    "comment": null,
+    "doi": "https://doi.org/10.1287/msom.2023.1229",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.4378930",
+    "published": "2023-06-19",
+    "source": "openalex",
+    "source_id": "W4381190584",
+    "title": "Data-Driven Distributionally Robust CVaR Portfolio Optimization Under A Regime-Switching Ambiguity Set",
+    "url": "https://doi.org/10.1287/msom.2023.1229",
+    "venue": "Manufacturing & Service Operations Management",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Manufacturing & Service Operations Management"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

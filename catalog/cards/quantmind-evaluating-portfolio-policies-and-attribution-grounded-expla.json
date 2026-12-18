@@ -1,0 +1,162 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…out claiming these have been repaired. Evaluated repository snapshot: https://github.com/hk1metla/QuantMind The supplement contains reanalysis code, numerical results, figures a…",
+      "value": "https://github.com/hk1metla/QuantMind"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…s and diagnostic explanation-checker probes. Over 751 return dates in 2022-2024, five price-only policies have a mean annualised Sharpe ratio of 0.55…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…s and diagnostic explanation-checker probes. Over 751 return dates in 2022-2024, five price-only policies have a mean annualised Sharpe ratio of 0.55…",
+      "value": 2022
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…s and diagnostic explanation-checker probes. Over 751 return dates in 2022-2024, five price-only policies have a mean annualised Sharpe ratio of 0.55…",
+      "value": 2.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…n dates in 2022-2024, five price-only policies have a mean annualised Sharpe ratio of 0.553 (seed standard deviation 0.260), compared with 0.811 for equal-initia…",
+      "value": 0.553
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "quantmind-evaluating-portfolio-policies-and-attribution-grounded-expla",
+  "key": "doi:10.5281/zenodo.25178428",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "QuantMind combines a Proximal Policy Optimization portfolio policy, sampled Shapley attribution, a local language-model explanation layer and a web interface. This revised preprint evaluates saved experiments and adds statistical reanalysis and diagnostic explanation-checker probes. Over 751 return dates in 2022-2024, five price-only policies have a mean annualised Sharpe ratio of 0.553 (seed standard deviation 0.260), compared with 0.811 for equal-initial-weight buy and hold. A joint-date bootstrap gives a mean seed Sharpe difference of -0.259 with a 95% interval of [-0.718, 0.206]. A 20-day circular-block sensitivity analysis also includes zero. Real and shuffled sentiment variants have similar mean Sharpes, but the full-period shuffle mixes training and test eras and cannot isolate an informational mechanism. The explanation checker accepts language-model output for 83 of 100 sampled decisions after up to two attempts. Accepted saved outputs contain unsupported interpretations, and five deliberately misleading supplementary probes also pass. Acceptance does not establish semantic faithfulness. A small non-randomised user comparison is confounded by recruitment and interface differences. The paper documents accounting, attribution, sentiment-control and study limitations, without claiming these have been repaired. Evaluated repository snapshot: https://github.com/hk1metla/QuantMind The supplement contains reanalysis code, numerical results, figures and input hashes. No new policy training, participant observations or language-model generations were performed for this revision. This is a research preprint, not a peer-reviewed journal or conference publication.",
+    "abstract_license": null,
+    "authors": [
+      "Shahzaib Naeem"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.25178428",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/25178429/files/QuantMind_Revised_Preprint.pdf",
+    "published": "2026-12-14",
+    "source": "openalex",
+    "source_id": "W7251620529",
+    "title": "QuantMind: Evaluating Portfolio Policies and Attribution-Grounded Explanations",
+    "url": "https://doi.org/10.5281/zenodo.25178428",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.78: not statistically significant"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "2 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 11.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.93
+  },
+  "verification": null
+}

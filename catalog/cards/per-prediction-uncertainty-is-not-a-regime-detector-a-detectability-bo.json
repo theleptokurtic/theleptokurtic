@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…stemic uncertainty, rank-geometry coupling, and a two-level gate on a walk-forward LightGBM US AI-exposure panel, this paper asks whether per-stock scor…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "per-prediction-uncertainty-is-not-a-regime-detector-a-detectability-bo",
+  "key": "arxiv:2611.27992",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Quantitative finance is increasingly exploring AI-native and agent-mediated allocation: when should an allocator trust a cross-sectional ranker after a silent regime shift that volatility controls miss? Aleatoric scaling addresses market noise; it does not detect epistemic invalidity when ranking structure breaks without a volatility footprint. Building on Sanderink (2026), \"When Alpha Breaks\" (arXiv:2603.13252), which established per-stock epistemic uncertainty, rank-geometry coupling, and a two-level gate on a walk-forward LightGBM US AI-exposure panel, this paper asks whether per-stock scores can be pooled into portfolio-wide health, or whether strategy-level abstention must condition on realised outcomes. RQ1 (Separation): Does epistemic uncertainty capture model-specific failure distinct from volatility? RQ2 (Decision value): Does a two-level architecture beat baselines on risk-adjusted return and drawdown? RQ3 (Robustness): Do answers hold across regimes, a second ranker, falsification tests, and a universe-readiness gate? We prove a detectability bound: score-only aggregates of per-prediction error predictors cannot beat chance under strict concept shift. CIFAR-10-C confirms the covariate-versus-concept dichotomy (AUROC 0.955 vs 0.500); equity cross-sectional aggregates stay near chance (bad-day AUROC ~0.55) despite valid per-stock signals. The constructive escape is Y-conditioning: partial-horizon RankIC CUSUM (k=5; AUROC 0.796) and a matured-RankIC regime-trust index. Falsification tests and a universe-readiness stop verdict bound allocator claims. Rank-geometry coupling (rho=0.616) forces a discrete tail-cap and strategy gate. Evidence is historical walk-forward simulation on one thematic universe (N<=100) through February 2025; the validated object is reliability architecture, not transportable alpha.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Ursina Sanderink"
+    ],
+    "categories": [
+      "q-fin.ST",
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": "66 pages, 15 figures (11 external + 4 TikZ), 38 tables, 7 appendices. Author affiliation: Quant Signal Lab. Builds on prior deployment study arXiv:2603.13252 (\"When Alpha Breaks\"). Keywords: epistemic uncertainty, aleatoric uncertainty, regime detection, selective prediction, cross-sectional equity ranking, distribution shift, regime-trust monitoring. JEL: G11, G17, C53, C58",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.27992v1",
+    "published": "2026-07-02",
+    "source": "arxiv",
+    "source_id": "2611.27992v1",
+    "title": "Per-Prediction Uncertainty Is Not a Regime Detector: A Detectability Bound and Two-Level Deployment for Cross-Sectional Equity Rankers",
+    "url": "https://arxiv.org/abs/2611.27992v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "mostly pure_theory; empirical part may be small"
+    ],
+    "region": "us",
+    "relevance": 0.72
+  },
+  "verification": null
+}

@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ugh behavioral finance. This paper studies the period from January 1, 2000 to December 31, 2022, and aims to explore the cross-sectional correlation between left-tai…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ugh behavioral finance. This paper studies the period from January 1, 2000 to December 31, 2022, and aims to explore the cross-sectional correlation between left-tai…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ugh behavioral finance. This paper studies the period from January 1, 2000 to December 31, 2022, and aims to explore the cross-sectional correlation between left-tai…",
+      "value": 22.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-left-tail-momentum-of-the-chinese-stock-market",
+  "key": "doi:10.54097/j9qqh875",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In the research on the correlation between \"risk and return\", the capital pricing model and arbitrage pricing model have always occupied an important position, but in recent years, when the research market continues to expand and the research indicators are constantly enriched, the negative correlation between tail risk and cross-sectional returns of stocks has received more and more attention. Studies have used data from the U.S. stock market to find that the relationship between the left-tail risk of individual stocks and their cross-sectional returns is significantly negatively correlated, that is, stocks with higher left-tail risk have lower future returns. This finding contradicts the positive correlation between return and risk under traditional financial research, and then promotes the formation of left-tail risk anomalies. However, compared with the US stock market, the overall development time of China's stock market is relatively short, there are many retail investors, and market participants often do not have professional investment knowledge, so information asymmetry prompts blindly following market participants to invest irrationally like a herd, and most of the anomalies in asset pricing can be explained from the perspective of behavioral finance. Therefore, this paper draws on his research ideas to examine whether there is left-tailed momentum in the Chinese stock market, and whether the company characteristic indicator can strengthen this relationship and explain it through behavioral finance. This paper studies the period from January 1, 2000 to December 31, 2022, and aims to explore the cross-sectional correlation between left-tail risk and stock return in the coming month, using the return of all stocks in the Shanghai and Shenzhen markets to measure left-tail risk at risk. Firstly, the fundamental relationship between risk and return is explored through univariate combination analysis, and then the role and marginal contribution of company characteristic indicators on the relationship between risk and return are considered from the perspective of behavioral finance, considering common company characteristic indicators, such as book-to-market capitalization ratio, and indicators linked to poor investor information, such as analyst coverage, etc., to consider the role of corporate characteristic indicators on the relationship between risk and return from the perspective of behavioral finance. The results show that there is a significant left-tail momentum in China's stock market, that is, there is a negative correlation between left-tail risk and expected return, and the phenomenon of left-tail risk is more obvious in stocks with retail holdings and low analyst attention. When the yield is adjusted by the four-factor model, the performance of the left-tail momentum effect will be significantly strengthened, which is significantly better than the traditional capital asset pricing model and the three-factor model. In the research sense, frequent \"black swan\" events have made investors pay more and more attention to the huge risk contagion chain behind small probability events or extreme events, and at the same time suggest that the tail risks of relevant government departments may pose a major threat to the systematic smooth and orderly operation of the entire financial market.",
+    "abstract_license": null,
+    "authors": [
+      "Rong Fan"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.54097/j9qqh875",
+    "journal_ref": null,
+    "pdf_url": "https://drpress.org/ojs/index.php/jid/article/download/31006/30373",
+    "published": "2025-05-28",
+    "source": "openalex",
+    "source_id": "W4410878500",
+    "title": "The Left-tail Momentum of The Chinese Stock Market",
+    "url": "https://doi.org/10.54097/j9qqh875",
+    "venue": "Journal of innovation and development",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "22 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of innovation and development"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.78"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.78
+  },
+  "verification": null
+}

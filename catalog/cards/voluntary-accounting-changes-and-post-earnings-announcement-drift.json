@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…approach – The authors collect VAC firms in the US in the period from 1994 to 2008 and identify the heterogeneity of accounting choices between VAC and…",
+      "value": 2008
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…approach – The authors collect VAC firms in the US in the period from 1994 to 2008 and identify the heterogeneity of accounting choices between VAC and…",
+      "value": 1994
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…approach – The authors collect VAC firms in the US in the period from 1994 to 2008 and identify the heterogeneity of accounting choices between VAC and…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "voluntary-accounting-changes-and-post-earnings-announcement-drift",
+  "key": "doi:10.1108/ara-01-2014-0005",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose – The purpose of this paper is to investigate the relation between voluntary accounting changes (VACs) and post-earnings announcement drift. In addition, the authors examine how accounting choice heterogeneity moderates such association. Design/methodology/approach – The authors collect VAC firms in the US in the period from 1994 to 2008 and identify the heterogeneity of accounting choices between VAC and non-VAC firms. To test the hypotheses, the authors consider a 10-Q filing window and a post-filing drift window. The 10-Q filing window begins from one trading day before and ends on one trading day after the quarterly report filing date. The post-filing drift window begins from two trading days after the filing date and ends on 60 trading days with respect to the earnings announcement date. Findings – The results demonstrate that, overall, VAC does not affect the three-day market reactions to 10-Q filings. However, after taking into account the accounting choice heterogeneity, the authors observe that VAC is positively related to the market reactions to surprises and negatively associated with the post-filing period drift. Originality/value – The paper contributes to the literature by showing that VACs affect the market’s responses to 10-Q filings only when such change results in different accounting practices compared to the VAC firm’s major competitors. Furthermore, given the change with heterogeneity requires more time to process, VACs are related to post-filing announcement drift.",
+    "abstract_license": null,
+    "authors": [
+      "Yi-Ching Chen",
+      "Tawei Wang",
+      "Jia‐Lang Seng"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/ara-01-2014-0005",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2015-05-05",
+    "source": "openalex",
+    "source_id": "W1821290131",
+    "title": "Voluntary accounting changes and post-earnings announcement drift",
+    "url": "https://doi.org/10.1108/ara-01-2014-0005",
+    "venue": "Asian Review of Accounting",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Asian Review of Accounting"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.3
+  },
+  "verification": null
+}

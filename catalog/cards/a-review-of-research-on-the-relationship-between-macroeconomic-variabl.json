@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "regime_macro",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-review-of-research-on-the-relationship-between-macroeconomic-variabl",
+  "key": "doi:10.54097/0nc9fa59",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper provides a comprehensive review of research on the relationship between macroeconomic variables and stock market returns. Theoretical foundations such as the Capital Asset Pricing Model (CAPM), Arbitrage Pricing Theory (APT), and Discounted Cash Flow (DCF) models explain how macroeconomic factors influence asset pricing through risk premiums, factor exposures, and corporate cash flows. Foreign studies, which began earlier, have developed mature analytical frameworks ranging from linear regressions to dynamic and nonlinear models such as VAR/SVAR, GARCH, and copula functions. Their findings generally confirm stable and significant linkages between macroeconomic indicators and stock returns in mature markets. In contrast, domestic research emphasizes market inefficiency, policy intervention, and investor behavior, employing methods such as cointegration analysis, event studies, and semi-parametric models. Results often reveal weak or stage-specific correlations, reflecting incomplete transmission mechanisms. Overall, macroeconomic variables—including GDP, inflation, money supply, interest rates, and exchange rates—affect stock markets through multiple channels, but the strength and stability of these effects depend on institutional and structural contexts. Future research should incorporate high-frequency data, strengthen expectation and behavioral modeling, refine industry-level analysis, and expand cross-market comparisons to better capture the complex dynamics between macroeconomics and financial markets.",
+    "abstract_license": null,
+    "authors": [
+      "Zhihao Liu",
+      "Yuanhao Wang",
+      "Jing Wu",
+      "Kaier Chen"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.54097/0nc9fa59",
+    "journal_ref": null,
+    "pdf_url": "https://hbemdata.org/index.php/ojs/article/download/145/125",
+    "published": "2025-12-27",
+    "source": "openalex",
+    "source_id": "W7117359260",
+    "title": "A Review of Research on the Relationship between Macroeconomic Variables and Stock Market Returns",
+    "url": "https://doi.org/10.54097/0nc9fa59",
+    "venue": "Highlights in Business Economics and Management",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Highlights in Business Economics and Management"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…s announcement drift (PEAD) anomaly for the Greek market in the years 2000–2006 (covering earnings announcements in the years 2001–2007). The impact…",
+      "value": 2006
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…s announcement drift (PEAD) anomaly for the Greek market in the years 2000–2006 (covering earnings announcements in the years 2001–2007). The impact…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…s announcement drift (PEAD) anomaly for the Greek market in the years 2000–2006 (covering earnings announcements in the years 2001–2007). The impact…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "post-earnings-announcement-drift-in-greece",
+  "key": "doi:10.1142/s0219091515500198",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper presents evidence regarding the post-earnings announcement drift (PEAD) anomaly for the Greek market in the years 2000–2006 (covering earnings announcements in the years 2001–2007). The impact of the introduction of International Financial Reporting Standards on the size and prevalence of the PEAD anomaly is examined. Unlike recent evidence for the US market we find PEAD to be alive and well, and of growing importance in our Greek sample. It may be the adoption of international financial reporting standards (IFRS) has served to reduce earnings predictability in Greece and thus enhance PEAD in the Athens stock exchange (ASE) market. This contrasts strongly with US evidence that the post-earnings-announcement drift anomaly is now waning as more efficient markets and smarter, fundamentals-based, traders arbitrage its impact on stock prices.",
+    "abstract_license": null,
+    "authors": [
+      "William Patrick Forbes",
+      "George Giannopoulos"
+    ],
+    "categories": [],
+    "cited_by": 8,
+    "comment": null,
+    "doi": "https://doi.org/10.1142/s0219091515500198",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2015-09-01",
+    "source": "openalex",
+    "source_id": "W1820794540",
+    "title": "Post-Earnings Announcement Drift in Greece",
+    "url": "https://doi.org/10.1142/s0219091515500198",
+    "venue": "Review of Pacific Basin Financial Markets and Policies",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Review of Pacific Basin Financial Markets and Policies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

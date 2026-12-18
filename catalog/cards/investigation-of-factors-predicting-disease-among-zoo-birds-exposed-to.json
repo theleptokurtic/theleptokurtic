@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…nt in the bird collection of the Zoological Society of San Diego from 1991 through 2005. PROCEDURES: Inventory and necropsy records from all eligible, expose…",
+      "value": 2005
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…nt in the bird collection of the Zoological Society of San Diego from 1991 through 2005. PROCEDURES: Inventory and necropsy records from all eligible, expose…",
+      "value": 1991
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…nt in the bird collection of the Zoological Society of San Diego from 1991 through 2005. PROCEDURES: Inventory and necropsy records from all eligible, expose…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "investigation-of-factors-predicting-disease-among-zoo-birds-exposed-to",
+  "key": "doi:10.2460/javma.236.2.211",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "OBJECTIVE: To characterize infection patterns and identify factors associated with avian mycobacteriosis among zoo birds that were housed with infected enclosure mates. DESIGN: Matched case-control study. ANIMALS: 79 birds with avian mycobacteriosis (cases) and 316 nondiseased birds (controls) of similar age and taxonomic group that were present in the bird collection of the Zoological Society of San Diego from 1991 through 2005. PROCEDURES: Inventory and necropsy records from all eligible, exposed birds (n = 2,413) were examined to determine disease incidence and prevalence in the exposed cohort. Cases were matched in a 1:4 ratio to randomly selected controls of similar age and taxonomic grouping. Risk factors for mycobacteriosis (demographic, temporal, enclosure, and exposure characteristics as well as translocation history) were evaluated with univariate and multivariable conditional logistic regression analyses. RESULTS: Disease prevalence and incidence were estimated at 3.5% and 8 cases/1,000 bird-years at risk, respectively. In the multivariable model, cases were more likely to have been imported into the collection, exposed to mycobacteriosis at a young age, exposed to the same bird species, and exposed in small enclosures than were controls. Odds for disease increased with an increasing amount of time spent with other disease-positive birds. CONCLUSIONS AND CLINICAL RELEVANCE: The low incidence of mycobacteriosis and the risk factors identified suggested that mycobacteria may not be easily transmitted through direct contact with infected enclosure mates. Identification of risk factors for avian mycobacteriosis will help guide future management of this disease in zoo bird populations.",
+    "abstract_license": null,
+    "authors": [
+      "Carmel Witte",
+      "Laura L. Hungerford",
+      "Rebecca E. Papendick",
+      "Ilse H. Stalis",
+      "Bruce A. Rideout"
+    ],
+    "categories": [],
+    "cited_by": 23,
+    "comment": null,
+    "doi": "https://doi.org/10.2460/javma.236.2.211",
+    "journal_ref": null,
+    "pdf_url": "https://avmajournals.avma.org/downloadpdf/journals/javma/236/2/javma.236.2.211.pdf",
+    "published": "2010-01-15",
+    "source": "openalex",
+    "source_id": "W2056789547",
+    "title": "Investigation of factors predicting disease among zoo birds exposed to avian mycobacteriosis",
+    "url": "https://doi.org/10.2460/javma.236.2.211",
+    "venue": "Journal of the American Veterinary Medical Association",
+    "venue_lists": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of the American Veterinary Medical Association"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.57
+  },
+  "verification": null
+}

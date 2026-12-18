@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…(focusing on the top 1000 most viewed videos from each channel) from 2006 to 2019. Separately, educational content in a subsample of the most viewed an…",
+      "value": 2019
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…(focusing on the top 1000 most viewed videos from each channel) from 2006 to 2019. Separately, educational content in a subsample of the most viewed an…",
+      "value": 2006
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…(focusing on the top 1000 most viewed videos from each channel) from 2006 to 2019. Separately, educational content in a subsample of the most viewed an…",
+      "value": 13.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "education-is-entertainment-zoo-science-communication-on-youtube",
+  "key": "doi:10.3390/jzbg2020017",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "YouTube is the dominant online video-sharing platform and offers zoos an opportunity to engage a vast audience with conservation content. As there is limited research evaluating how zoos currently utilize YouTube, we cataloged and evaluated the content of 20 zoological organizations (focusing on the top 1000 most viewed videos from each channel) from 2006 to 2019. Separately, educational content in a subsample of the most viewed and recently produced videos from three zoo-YouTube channels was catalogued and evaluated for the period 2016 to 2019. We found that channels are becoming more focused on producing entertainment, rather than education-based content and not reflecting the taxonomic diversity of their animals. Videos containing conservation content may not be the most popular with the YouTube audience (making up only 3% of the most viewed videos), but there is evidence that outputs are becoming more conservation orientated, with more conservation-focused videos being produced over time. Zoos may be engaging with large audiences via YouTube, but should carefully consider how they represent different taxonomic classes and how they can create educational material in interesting and accessible forms.",
+    "abstract_license": null,
+    "authors": [
+      "Thomas Llewellyn",
+      "Paul E. Rose"
+    ],
+    "categories": [],
+    "cited_by": 23,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jzbg2020017",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2673-5636/2/2/17/pdf?version=1620711029",
+    "published": "2021-05-11",
+    "source": "openalex",
+    "source_id": "W3160835292",
+    "title": "Education Is Entertainment? Zoo Science Communication on YouTube",
+    "url": "https://doi.org/10.3390/jzbg2020017",
+    "venue": "Journal of Zoological and Botanical Gardens",
+    "venue_lists": [
+      "cwts-core",
+      "doaj"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "13 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Zoological and Botanical Gardens"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.45
+  },
+  "verification": null
+}

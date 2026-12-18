@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-accrual-anomaly-international-evidence",
+  "key": "doi:10.2308/accr.2007.82.1.169",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We consider stock markets in 20 countries to investigate whether the accrual anomaly (Sloan 1996), characterized by U.S. stock prices overweighting the role of accrual persistence, is a local manifestation of a global phenomenon. We explore whether the occurrence of the anomaly is related to country differences in accounting and institutional structures, and examine alternative explanations for its occurrence. We find stock prices overweight accruals in general, with accruals overweighting occurring in countries with a common law relative to a code law tradition. Using firmlevel data on a country-by-country basis, we document the occurrence of the anomaly in four countries, Australia, Canada, the U.K., and the U.S., and also in a sample of American Depository Receipts (ADRs) of firms domiciled in countries where we do not detect the anomaly. Using country-level data, we confirm the anomaly is more likely to occur in countries having a common law tradition, and also in countries allowing extensive use of accrual accounting and having a lower concentration of share ownership. Additional analyses reveal that earnings management and barriers to arbitrage best explain the anomaly.",
+    "abstract_license": null,
+    "authors": [
+      "Morton Pincus",
+      "Shivaram Rajgopal",
+      "Mohan Venkatachalam"
+    ],
+    "categories": [],
+    "cited_by": 394,
+    "comment": null,
+    "doi": "https://doi.org/10.2308/accr.2007.82.1.169",
+    "journal_ref": null,
+    "pdf_url": "https://escholarship.org/content/qt9cw8j8ns/qt9cw8j8ns.pdf?t=nph3w3",
+    "published": "2007-01-01",
+    "source": "openalex",
+    "source_id": "W3122697520",
+    "title": "The Accrual Anomaly: International Evidence",
+    "url": "https://doi.org/10.2308/accr.2007.82.1.169",
+    "venue": "The Accounting Review",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Accounting Review"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

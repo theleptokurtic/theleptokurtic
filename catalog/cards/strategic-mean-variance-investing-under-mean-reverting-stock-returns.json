@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion"
+    ],
+    "instruments": [],
+    "methods": [
+      "stochastic_control"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "strategic-mean-variance-investing-under-mean-reverting-stock-returns",
+  "key": "arxiv:2201.05375",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this report we derive the strategic (deterministic) allocation to bonds and stocks resulting in the optimal mean-variance trade-off on a given investment horizon. The underlying capital market features a mean-reverting process for equity returns, and the primary question of interest is how mean-reversion effects the optimal strategy and the resulting portfolio value at the horizon. In particular, we are interested in knowing under which assumptions and on which horizons, the risk-reward trade-off is so favourable that the value of the portfolio is effectively bounded from below on the horizon. In this case, we might think of the portfolio as providing a stochastic excess return on top of a \"guarantee\" (the lower bound). Deriving optimal strategies is a well-known discipline in mathematical finance. The modern approach is to derive and solve the Hamilton-Jacobi-Bellman (HJB) differential equation characterizing the strategy leading to highest expected utility, for given utility function. However, for two reasons we approach the problem differently in this work. First, we wish to find the optimal strategy depending on time only, i.e., we do not allow for dependencies on capital market state variables, nor the value of the portfolio itself. This constraint characterizes the strategic allocation of long-term investors. Second, to gain insights on the role of mean-reversion, we wish to identify the entire family of extremal strategies, not only the optimal strategies. To derive the strategies we employ methods from calculus of variations, rather than the usual HJB approach.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Søren Fiig Jarner"
+    ],
+    "categories": [
+      "q-fin.MF",
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2201.05375v1",
+    "published": "2022-01-14",
+    "source": "arxiv",
+    "source_id": "2201.05375v1",
+    "title": "Strategic mean-variance investing under mean-reverting stock returns",
+    "url": "https://arxiv.org/abs/2201.05375v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

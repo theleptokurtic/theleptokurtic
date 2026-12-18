@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…m international stock markets used. Dataset selection prioritizes top liquidity and trading activity. Python analytical tools were employed to clean,…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…f portfolio diversification beyond traditional volatility metrics. An open dataset from Yahoo Finance includes a ten-year historical period (2014–202…",
+      "value": true
+    },
+    "families": [
+      "value_fundamental",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…pen dataset from Yahoo Finance includes a ten-year historical period (2014–2024) of 130 actively traded securities from international stock markets u…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…pen dataset from Yahoo Finance includes a ten-year historical period (2014–2024) of 130 actively traded securities from international stock markets u…",
+      "value": 2014
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…pen dataset from Yahoo Finance includes a ten-year historical period (2014–2024) of 130 actively traded securities from international stock markets u…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "expanding-portfolio-diversification-through-cluster-analysis-beyond-tr",
+  "key": "doi:10.21511/imfi.22(1).2025.12",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The study reviews the application of machine learning tools in financial investment portfolio management, focusing on cluster analysis for asset allocation, diversification, and risk optimization. The paper aims to explore the use of clustering analysis to broaden the concept of portfolio diversification beyond traditional volatility metrics. An open dataset from Yahoo Finance includes a ten-year historical period (2014–2024) of 130 actively traded securities from international stock markets used. Dataset selection prioritizes top liquidity and trading activity. Python analytical tools were employed to clean, process, and analyze the data. The methodology combines classical Markowitz optimization with clustering analysis techniques, highlighting variance-return trade-offs. Various asset characteristics, including annualized return, standard deviation, Sharpe ratio, correlation with indices, skewness, and kurtosis, were incorporated into the clustering models to reveal hidden patterns and groupings among financial assets. Results show that while clustering enhances insights into asset diversity, classical approaches remain historically superior in optimizing risk-adjusted returns. This study concludes that clustering complements, rather than replaces, classical methods by broadening the understanding of diversification and addressing many diversity factors, such as metrics of the technical, graphical, and fundamental analysis. The paper also introduces the diversity rate based on clustering, which measures the variance balance by all features within and between clusters, providing a broader perspective on diversification beyond traditional metrics. Future research should investigate dynamic clustering techniques, integrate fundamental economic indicators, and develop adaptive models for effective portfolio management in evolving financial markets.",
+    "abstract_license": null,
+    "authors": [
+      "Mykhailo Kuzheliev",
+      "Dmytro M. Zherlitsyn",
+      "Ihor Rekunenko",
+      "Alina Nechyporenko",
+      "Sergii Stabias"
+    ],
+    "categories": [],
+    "cited_by": 16,
+    "comment": null,
+    "doi": "https://doi.org/10.21511/imfi.22(1).2025.12",
+    "journal_ref": null,
+    "pdf_url": "https://www.businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/21459/IMFI_2025_01_Kuzheliev.pdf",
+    "published": "2025-01-23",
+    "source": "openalex",
+    "source_id": "W4406772224",
+    "title": "Expanding portfolio diversification through cluster analysis beyond traditional volatility",
+    "url": "https://doi.org/10.21511/imfi.22(1).2025.12",
+    "venue": "Investment Management and Financial Innovations",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Investment Management and Financial Innovations"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 29.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

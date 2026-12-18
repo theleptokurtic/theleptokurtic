@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…and the Disrupted Growth Trajectory of Global Health Sector Equities (2024–2026) The escalation of armed conflict in the Middle East and the resultin…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…and the Disrupted Growth Trajectory of Global Health Sector Equities (2024–2026) The escalation of armed conflict in the Middle East and the resultin…",
+      "value": 2024
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…and the Disrupted Growth Trajectory of Global Health Sector Equities (2024–2026) The escalation of armed conflict in the Middle East and the resultin…",
+      "value": 2.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "below-the-trendline-oil-price-shocks-the-strait-of-hormuz-crisis-and-t",
+  "key": "doi:10.65166/emmhmm48",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The escalation of armed conflict in the Middle East and the resulting disruption to oil transit through the Strait of Hormuz have produced a major commodity price shock. Brent crude oil prices surged from approximately $73.86 per barrel in December 2024 to over $112 per barrel by March 2026, a rise of roughly 52 percent in under 15 months. This study investigates the extent to which this geopolitical energy shock has disrupted the growth trajectory of global health sector equities, using the Health Care Select Sector SPDR ETF (XLV) as a sector proxy benchmarked against the S&P 500. Employing a trend-deviation analytical framework, the study projects expected sector performance based on XLV's historical compound annual growth rate of 10.25 percent, then compares that projection against actual observed performance as of March 2026. Results indicate that XLV was trading approximately 4.5 percent below its expected trendline value, compared to a 1.8 percent shortfall observed in the S&P 500. This differential—an excess disruption penalty of roughly 2.7 percentage points—is attributed to the sector's dual exposure to oil-price-sensitive cost inputs and demand-side compression driven by household budget constraints during inflationary episodes. The findings indicate that energy shocks are not neutral for defensive sectors, with implications for portfolio strategy, pharmaceutical supply chain policy, and health equity in oil-importing economies.",
+    "abstract_license": null,
+    "authors": [
+      "Ramon George Atento",
+      "Andrea Gwyneth Atento",
+      "Cherry Ann Marie H. Espelita"
+    ],
+    "categories": [],
+    "cited_by": 11,
+    "comment": null,
+    "doi": "https://doi.org/10.65166/emmhmm48",
+    "journal_ref": null,
+    "pdf_url": "https://journal.ijhba.com/index.php/ijhba/article/download/105/105",
+    "published": "2026-03-22",
+    "source": "openalex",
+    "source_id": "W7140027126",
+    "title": "Below the Trendline: Oil Price Shocks, the Strait of Hormuz Crisis, and the Disrupted Growth Trajectory of Global Health Sector Equities (2024–2026)",
+    "url": "https://doi.org/10.65166/emmhmm48",
+    "venue": "International Journal of Health & Business Analytics",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "2 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Health & Business Analytics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs, futures; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

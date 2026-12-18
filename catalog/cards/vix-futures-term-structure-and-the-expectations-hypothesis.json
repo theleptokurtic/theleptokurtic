@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "carry_term_structure",
+      "volatility",
+      "factor_investing"
+    ],
+    "instruments": [
+      "VIX futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "vix-futures-term-structure-and-the-expectations-hypothesis",
+  "key": "doi:10.1080/14697688.2019.1684549",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Tests of the expectations hypothesis reveal that the slope of the VIX futures term structure predicts the direction but not the magnitude of the evolution of the short-end of the curve, but predicts neither the direction nor the magnitude of short-term changes in the long-end of the curve. Relative value seeking spread trades, constructed to exploit such violations, deliver excess returns with annualized Sharpe ratios equal or greater than those of volatility-writing strategies deployed by VIX ETN's for a majority of the 32 spread trade combinations tested. I demonstrate that profits from beta-neutral variations of the spread trades, which are not compensation for taking on equity downside risk by design, are propagated by inflows of capital into VIX futures markets, after controlling for factors that measure changes in the availability of hedge fund capital, risk appetite, and momentum. At the heart of profits, and by extension the term structure anomalies, is a disproportionally elevated basis propagated by long VIX demand that enters the futures market through ETN channels.",
+    "abstract_license": null,
+    "authors": [
+      "Ivan Oscar Asensio"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/14697688.2019.1684549",
+    "journal_ref": null,
+    "pdf_url": "https://repository.usfca.edu/context/fe/article/1016/viewcontent/VIX_futures_term_structure_and_the_expectations_hypothesis.pdf",
+    "published": "2019-11-27",
+    "source": "openalex",
+    "source_id": "W2990206785",
+    "title": "VIX futures term structure and the expectations hypothesis",
+    "url": "https://doi.org/10.1080/14697688.2019.1684549",
+    "venue": "Quantitative Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Quantitative Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities, futures; region us; relevance 0.60"
+    ],
+    "region": "us",
+    "relevance": 0.6
+  },
+  "verification": null
+}

@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "target-volatility-strategies-for-group-self-annuity-portfolios",
+  "key": "doi:10.1017/asb.2022.7",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "While the current pandemic is causing mortality shocks globally, the management of longevity risk remains a major challenge for both individuals and institutions. It is high time there be private market solutions designed for efficient longevity risk transfer among various stakeholders such as individuals, pension funds and annuity providers. From individuals’ point of view, appealing features of post-retirement solutions include stable and satisfactory benefit levels, flexibility, meeting bequest preferences and low fees. This paper proposes a dynamic target volatility strategy for group self-annuitization (GSA) schemes aimed at enhancing living benefits for pool participants. More specifically, we suggest investing GSA funds in a portfolio consisting of equity and cash, continuously rebalanced to maintain a target volatility level. The performance of a dynamic target volatility strategy is assessed against the static case which does not involve portfolio rebalancing. Benefit profiles are assessed by analysing quantiles and alternative strategies involving varying equity compositions. The case of death benefits is included, and the fund dynamics analysed by assessing resulting investment returns and the mortality credits. Overall, higher living benefit profiles are obtained under a dynamic target volatility strategy. From the analysis performed, a trade-off between the equity proportion and the impact on the lower quantile of the living benefit amount emerges, suggesting an optimal proportion of equity composition.",
+    "abstract_license": null,
+    "authors": [
+      "Annamaria Olivieri",
+      "Samuel Thirurajah",
+      "Jonathan Ziveyi"
+    ],
+    "categories": [],
+    "cited_by": 29,
+    "comment": null,
+    "doi": "https://doi.org/10.1017/asb.2022.7",
+    "journal_ref": null,
+    "pdf_url": "https://air.unipr.it/bitstream/11381/2921828/1/ASTIN_Accepted_GSAtargetvol_paper.pdf",
+    "published": "2022-04-11",
+    "source": "openalex",
+    "source_id": "W4223574623",
+    "title": "TARGET VOLATILITY STRATEGIES FOR GROUP SELF-ANNUITY PORTFOLIOS",
+    "url": "https://doi.org/10.1017/asb.2022.7",
+    "venue": "Astin Bulletin",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "erih-plus",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Astin Bulletin"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

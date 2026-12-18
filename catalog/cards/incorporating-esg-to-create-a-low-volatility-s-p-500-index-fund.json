@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "incorporating-esg-to-create-a-low-volatility-s-p-500-index-fund",
+  "key": "doi:10.3390/su18020645",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The integration of environmental, social, and governance (ESG) principles into investment strategies represents a potential pathway for advancing financial sustainability and long-term market resilience. The usage of ESG screening techniques in portfolio construction is currently a subject of debate among practitioners and policymakers. This paper introduces a methodology that incorporates ESG scores into a low-volatility, Standard & Poor’s 500 index-based strategy without relying on traditional exclusionary screening. Rather than removing firms based solely on low ESG scores, we treat ESG as a predictive sustainability factor in identifying firms likely to experience extreme return volatility in the subsequent year, using a probit model and Fama–Macbeth estimation techniques. Firms with high ESG scores are found to be less likely to exhibit such behavior, suggesting an inverse relationship between ESG and risk. Our results show that portfolios constructed using this approach achieve higher average ESG scores, maintain returns equivalent to the benchmark, and reduce annualized return volatility by approximately 1.0%, a statistically significant reduction. By reframing ESG from a moral filter into a measurable risk mitigation mechanism, this study demonstrates how sustainability integration can enhance portfolio stability while supporting both financial and societal objectives. The proposed framework offers practical alternative for investors seeking exposure to sustainability-focused strategies while preserving traditional performance objectives.",
+    "abstract_license": null,
+    "authors": [
+      "John Clark",
+      "Kevin Krieger",
+      "Nathan Mauck"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/su18020645",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2071-1050/18/2/645/pdf?version=1767869135",
+    "published": "2026-01-08",
+    "source": "openalex",
+    "source_id": "W7118441830",
+    "title": "Incorporating ESG to Create a Low-Volatility S&P 500 Index Fund",
+    "url": "https://doi.org/10.3390/su18020645",
+    "venue": "Sustainability",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Sustainability"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us; relevance 0.60"
+    ],
+    "region": "us",
+    "relevance": 0.6
+  },
+  "verification": null
+}

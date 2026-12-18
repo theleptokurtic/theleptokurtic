@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…nsferring verbatim to R) of Theorems 1 and 3. Open-source code (MIT): https://github.com/fabien-pierret/evolveguard Research Showcase: https://fabien-pierret.github.io/evolveguard/ Live…",
+      "value": "https://github.com/fabien-pierret/evolveguard"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "genealogical-overfitting-in-evolutionary-llm-search-exact-heavy-tail-r",
+  "key": "doi:10.5281/zenodo.24608676",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Large language model (LLM)-driven evolutionary coding agents (AlphaEvolve, OpenEvolve, ShinkaEvolve, QuantEvolve, MadEvolve, and SwarmEvolve) have rapidly entered stochastic financial backtesting and autonomous strategy optimization. While static Gaussian multiple-testing baselines (e.g., MadEvolve Sec. 7) assume O(sqrt(2 ln N)) null growth and conservative positive correlation, we prove both premises fail under adaptive evolutionary search on finite datasets. We establish four theorems: (1) Genealogical Ratchet Law and Slepian Reversal (Theorem 1): elitist (1+lambda) evolution contracts residual noise as E[Z_G^2 | R_d] = R_d^2 [1 - (1 - 1/d)(1 - c_2(lambda)/(d-1))^G] (12.92 empirical vs 12.93 theoretical at G=100, lambda=10, d=252, or 3.99x static null 3.24), reversing Slepian's inequality by 18.92x at rho=0.98. (2) Heavy-Tail Single-Big-Jump and MAP-Elites Multiplicity (Theorem 2): static DSR(N) collapses to 100.0% false positive rate across all tail regimes; EvolveGuard Heavy-Tail Q-DSR_nu^evo restores 3.0% to 5.4% nominal 5% control across Student-t_2.5 to Gaussian. (3) Minimax SIPS_infinity^evo Hard Veto (Theorem 3): rejects 100.0% of single-mode evolutionary cheats (where linear evaluators suffer 70% to 100% blindness) with 0.0% false rejection on genuine alpha. (4) Overfitting Cliff and Optimal Stopping G* (Theorem 4): halts evolution automatically at G*=12.3, cutting LLM compute spend by 72.6% while increasing realized live OOS Sharpe by +40.0% (5.11x Sharpe-per-dollar ROI). On a 15-seed Competition-to-Live Numerai v5.2 benchmark (24 strictly unseen live eras), EvolveGuard elevates live CORR Sharpe from +1.311 to +1.660 (+26.6%, 80% win rate) while slashing max feature exposure by 74.0% and max era drawdown by 42.4%. Formal Verification: EvolveGuardCore.lean (Lean v4.36.0, 14 declarations, 0 sorry, standard kernel axioms only, dual-agent audited) machine-checks the deterministic rational algebraic cores over Q (transferring verbatim to R) of Theorems 1 and 3. Open-source code (MIT): https://github.com/fabien-pierret/evolveguard Research Showcase: https://fabien-pierret.github.io/evolveguard/ Live Edge Auditor: https://evolve.wallstreetdebug.com Research Hub: https://wallstreetdebug.com",
+    "abstract_license": null,
+    "authors": [
+      "Fabien Pierret"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.24608676",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/24608677/files/EvolveGuard_Preprint_Pierret_2026.pdf",
+    "published": "2026-11-27",
+    "source": "openalex",
+    "source_id": "W7240235093",
+    "title": "Genealogical Overfitting in Evolutionary LLM Search: Exact Heavy-Tail Ratchet Laws for MAP-Elites and Certified Minimax Control via EvolveGuard",
+    "url": "https://doi.org/10.5281/zenodo.24608676",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.93
+  },
+  "verification": null
+}

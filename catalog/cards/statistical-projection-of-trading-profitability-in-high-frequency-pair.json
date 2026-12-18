@@ -1,0 +1,168 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "statistical-projection-of-trading-profitability-in-high-frequency-pair",
+  "key": "doi:10.54254/3049-5768/2026.37532",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines whether historical return correlations and Z-score signals help predict profitable pairs trades using high-frequency equity data. Stocks are matched by industry and market capitalization, and minute-by-minute prices are divided into separate lookback and trading periods of equivalent lengths. Historical correlations are calculated at several frequencies (5-minute, 10-minute, 1-hour, and 2-hour), while trading-period Z-scores are computed from spread parameters estimated during formation. The results provide insufficient evidence that stronger historical correlation predicts higher subsequent gross profit and loss at any of the frequencies examined. The current Z-score has a statistically significant association with gross P&L, but the regression explains almost none of the variation in trading outcomes. Most predicted returns also fall below the lowest transaction-cost threshold, leaving few potentially profitable opportunities under the assumed costs. Overall, these results suggest that historical convergence of stock pairs does not guarantee economic profitability. They also illustrate the reasons for statistically significant signals to be assessed concurrently with its predictability and associated costs. Within the sample studied, historical pair similarity and spread deviations alone offer limited guidance for identifying trades that remain profitable after execution costs.",
+    "abstract_license": null,
+    "authors": [
+      "Heng Du"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.54254/3049-5768/2026.37532",
+    "journal_ref": null,
+    "pdf_url": "https://jfba.ewapub.com/article/view/37532.pdf",
+    "published": "2026-10-08",
+    "source": "openalex",
+    "source_id": "W7220898341",
+    "title": "Statistical projection of trading profitability in high-frequency pairs trading: empirical evidence from Z-scores and return correlations",
+    "url": "https://doi.org/10.54254/3049-5768/2026.37532",
+    "venue": "Journal of Fintech and Business Analysis",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Fintech and Business Analysis"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.78
+  },
+  "verification": null
+}

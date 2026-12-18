@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…nced indices offer the best abnormal performance after accounting for liquidity risk. Momentum and term structure enhancements also earn a positive,…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "carry_term_structure",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "strategic-and-tactical-roles-of-enhanced-commodity-indices",
+  "key": "doi:10.1002/fut.21571",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This article formally compares two traditional long‐only commodity indices, Standard & Poor's Goldman Sachs Commodity Index (S&P‐GSCI) and Dow Jones‐UBS Commodity Index (DJ‐UBSCI), with their enhanced versions that exploit signals based on contract maturity, momentum, and term structure. The enhanced indices are found to be useful for tactical asset allocation. With alphas ranging from 2.77% to 5.49% per annum, the maturity‐enhanced indices offer the best abnormal performance after accounting for liquidity risk. Momentum and term structure enhancements also earn a positive, albeit smaller, alpha of 2.10% per annum on average. All the enhanced indices are found to have comparable effectiveness for risk diversification and inflation hedging as their traditional counterparts, making them useful for strategic asset allocation.",
+    "abstract_license": null,
+    "authors": [
+      "Georgios Rallis",
+      "Joëlle Miffre",
+      "Ana-María Fuertes"
+    ],
+    "categories": [],
+    "cited_by": 32,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.21571",
+    "journal_ref": null,
+    "pdf_url": "https://openaccess.city.ac.uk/id/eprint/6419/1/SSRN_JFM3_9Feb2012_FINAL.pdf",
+    "published": "2012-06-28",
+    "source": "openalex",
+    "source_id": "W2313195545",
+    "title": "Strategic and Tactical Roles of Enhanced Commodity Indices",
+    "url": "https://doi.org/10.1002/fut.21571",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities, futures; region us; relevance 0.36"
+    ],
+    "region": "us",
+    "relevance": 0.36
+  },
+  "verification": null
+}

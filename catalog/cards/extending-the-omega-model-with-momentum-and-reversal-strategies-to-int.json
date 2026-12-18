@@ -1,0 +1,187 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "allocation_portfolio",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…od. The M_Omega and R_Omega reach the highest final market value from 2020 to 2021, when COVID 19 pandemic emerged. The rebalancing of the momentum or r…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…od. The M_Omega and R_Omega reach the highest final market value from 2020 to 2021, when COVID 19 pandemic emerged. The rebalancing of the momentum or r…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…od. The M_Omega and R_Omega reach the highest final market value from 2020 to 2021, when COVID 19 pandemic emerged. The rebalancing of the momentum or r…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…location by incorporating intraday winners or losers' information and trading cost. The study finds that the proposed models generate positive returns (…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "extending-the-omega-model-with-momentum-and-reversal-strategies-to-int",
+  "key": "doi:10.1371/journal.pone.0291119",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study develops the Omega model integrated with momentum and reversal strategies using high-frequency data on the component stocks of the S&P 500 Index and the NASDAQ 100. The Omega model based on the momentum strategy (M_Omega), the reversal strategy (R_Omega), and both strategies (M_R_Omega) are designed to simulate trading over three periods. The portfolio is rebalanced every transaction day to optimize asset allocation by incorporating intraday winners or losers' information and trading cost. The study finds that the proposed models generate positive returns (net of trading costs), in spite of fact that intraday trading frequently erodes profits. The M_Omega and R_Omega models produce a higher return than that of the S&P 500 index or NASDAQ 100 index, considering the intraday trading cost. The performance of the Omega model integrated with the momentum or reversal strategy is more profitable in a volatile market or period. The M_Omega and R_Omega reach the highest final market value from 2020 to 2021, when COVID 19 pandemic emerged. The rebalancing of the momentum or reversal strategy is suitable for the short term but not recommended in the long term for intraday trading as the trading costs become increasingly significant over time.",
+    "abstract_license": null,
+    "authors": [
+      "Jing‐Rung Yu",
+      "Chieh-Hui Wei",
+      "Chi-Ju Lai",
+      "Wen‐Yi Lee"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1371/journal.pone.0291119",
+    "journal_ref": null,
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0291119&type=printable",
+    "published": "2023-09-08",
+    "source": "openalex",
+    "source_id": "W4386562329",
+    "title": "Extending the Omega model with momentum and reversal strategies to intraday trading",
+    "url": "https://doi.org/10.1371/journal.pone.0291119",
+    "venue": "PLoS ONE",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: PLoS ONE"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 19.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq"
+    ],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "rrst-recurrent-relational-stock-transformer-for-cross-sectional-stock",
+  "key": "arxiv:2612.17441",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Cross-sectional stock ranking orders hundreds of stocks by their next-day return, and the public benchmarks judge the order two ways: by the correlation of scores with returns over the whole universe, and by the return of the few stocks at the top. We present the Recurrent Relational Stock Transformer (RRST), one recurrent cell that steps over the last days of a window and carries two states per stock: a stock state that carries each stock's representation from one day to the next through a per-channel retention spread over timescales, so that recent days dominate while longer memory is kept, and a relation state holding each stock's loadings on latent factors, trained by an auxiliary loss to explain the next day's cross-section and consumed by the scoring layer as risk exposures. A scoring layer assembles one score for both kinds of metrics. On the two public benchmark families, RRST is above all 24 methods reported on NASDAQ and NYSE in cumulative return and Sharpe ratio (SR 4.48 and 7.02 against the best published 2.32 and 2.35) and above StockMixer on all four of its metrics on the same markets, with every hyperparameter chosen by a validation-only rule; the ablation locates the consistent top-of-ranking gain in the relation state used as exposures. We also prove that the benchmarks' price normalisation, by each stock's maximum over the whole series, encodes the future, measure what that column is worth, and report every result with and without the level inputs: NASDAQ and NYSE stay above every published top-of-ranking result in both settings, and S&P500 gains in IC and ICIR with the level inputs.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Xu Ouyang"
+    ],
+    "categories": [
+      "q-fin.ST"
+    ],
+    "cited_by": null,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.17441v1",
+    "published": "2026-09-25",
+    "source": "arxiv",
+    "source_id": "2612.17441v1",
+    "title": "RRST: Recurrent Relational Stock Transformer for Cross-Sectional Stock Ranking",
+    "url": "https://arxiv.org/abs/2612.17441v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us; relevance 0.36"
+    ],
+    "region": "us",
+    "relevance": 0.36
+  },
+  "verification": null
+}

@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…estment portfolios and common commodities for the period from January 1990 to December 2023, we find that the I‐XTSM strategy increases profitability substantial…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…estment portfolios and common commodities for the period from January 1990 to December 2023, we find that the I‐XTSM strategy increases profitability substantial…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…estment portfolios and common commodities for the period from January 1990 to December 2023, we find that the I‐XTSM strategy increases profitability substantial…",
+      "value": 33.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…of the industrial metal assets' past signals. Even after considering transaction costs and market exposure, the I‐XTSM demonstrates superior performance and…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "crossasset-timeseries-momentum-strategy-a-new-perspective",
+  "key": "doi:10.1111/acfi.70001",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We propose a new investment strategy, the improved cross‐asset time‐series momentum (I‐XTSM) strategy, to predict future returns and make investments. Using data on 25 investment portfolios and common commodities for the period from January 1990 to December 2023, we find that the I‐XTSM strategy increases profitability substantially in the stock market and avoids momentum collapse effectively. We also document that its profitability is driven by the predictive power of the industrial metal assets' past signals. Even after considering transaction costs and market exposure, the I‐XTSM demonstrates superior performance and explains the excess profits of other momentum strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Dezhong Xu",
+      "Bin Li",
+      "Tarlok Singh",
+      "Jung Chul Park"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/acfi.70001",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/acfi.70001",
+    "published": "2025-02-07",
+    "source": "openalex",
+    "source_id": "W4407371591",
+    "title": "Cross‐asset time‐series momentum strategy: A new perspective",
+    "url": "https://doi.org/10.1111/acfi.70001",
+    "venue": "Accounting and Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "33 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Accounting and Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 39.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.9
+  },
+  "verification": null
+}

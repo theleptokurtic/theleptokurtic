@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-promises-challenges-and-futures-of-media-literacy",
+  "key": "doi:10.23860/jmle-2018-10-1-1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Media literacy has become a center of gravity for countering fake news, and a diverse array of stakeholders – from educators to legislators, philanthropists to technologists – have pushed significant resources toward media literacy programs. Media literacy, however, cannot be treated as a panacea. This paper provides a foundation for evaluating media literacy efforts and contextualizing them relative to the current media landscape. Media literacy is traditionally conceived as a process or set of skills based on critical thinking. It has a long history of development aligned along the dialectic between protection and participation. Contemporary media literacy tends to organize around five themes: youth participation, teacher training and curricular resources, parental support, policy initiatives, and evidence base construction. Programs like these have demonstrated positive outcomes, particularly in the case of rapid responses to breaking news events, connecting critical thinking with behavior change, and evaluating partisan content. However, media literacy programs also have their challenges. In general, there is a lack of comprehensive evaluation data of media literacy efforts. Some research shows that media literacy efforts can have little-to-no impact for certain materials, or even produce harmful conditions of overconfidence. The longitudinal nature of both assessing and updating media literacy programs makes this a perennial struggle. Because of these challenges, we make recommendations for future work in the field.",
+    "abstract_license": null,
+    "authors": [
+      "Monica Bulger",
+      "Patrick Davison"
+    ],
+    "categories": [],
+    "cited_by": 577,
+    "comment": null,
+    "doi": "https://doi.org/10.23860/jmle-2018-10-1-1",
+    "journal_ref": null,
+    "pdf_url": "https://digitalcommons.uri.edu/cgi/viewcontent.cgi?article=1365&context=jmle",
+    "published": "2018-01-01",
+    "source": "openalex",
+    "source_id": "W2801480010",
+    "title": "The Promises, Challenges, and Futures of Media Literacy",
+    "url": "https://doi.org/10.23860/jmle-2018-10-1-1",
+    "venue": "Journal of Media Literacy Education",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Media Literacy Education"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": {
+    "oa_checked_none": true
+  }
+}

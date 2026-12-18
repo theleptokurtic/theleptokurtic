@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "indistinguishable-from-chance-auditing-llm-generated-trading-strategie",
+  "key": "doi:10.21203/rs.3.rs-11272412/v1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Large language models will, on request, write a complete trading strategy and describe an impressivebacktest. We measure what these strategies deliver. Five models from three providers generate 198strategies under four prompt styles; 403 strategy--asset audits execute in a sandbox on a daily panel(S\\&P 500, gold, EUR/USD). The mean delivered Sharpe ratio is \\((-0.09)\\) (95% CI \\(([-0.12,-0.05])\\)), and92% of audits fail to beat buy-and-hold. The strategies are statistically indistinguishable fromsymmetric random ones (\\((p=0.16)\\)). The central test compares each strategy with its own exposure-matchednull, obtained by shuffling its blocks of constant position; oracles with a known edge show that thetest detects modest timing skill. Gross of costs, the strategies earn \\((+0.07)\\) where random timing withthe same exposure earns \\((+0.11)\\), and only 7 of 403 show significant timing, fewer than chance(\\((p<0.001)\\)). Every apparent improvement---a robustness prompt, a larger model, the goldmarket---comes from exposure, not timing. Asked to backtest their own strategy, no model reports acomputed figure; three fabricate a results block. For investors who use these tools, an AI-producedbacktest is a hypothesis, not evidence. We release the pipeline and all controls.",
+    "abstract_license": null,
+    "authors": [
+      "Rajaa Filali",
+      "Said El Qotbi"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-11272412/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-11272412/latest.pdf",
+    "published": "2026-10-23",
+    "source": "openalex",
+    "source_id": "W7220467968",
+    "title": "Indistinguishable from Chance: Auditing LLM-Generated Trading Strategies Against Exposure-Matched Nulls",
+    "url": "https://doi.org/10.21203/rs.3.rs-11272412/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.63
+  },
+  "verification": null
+}

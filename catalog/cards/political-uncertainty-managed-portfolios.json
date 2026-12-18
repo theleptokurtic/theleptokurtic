@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "political-uncertainty-managed-portfolios",
+  "key": "doi:10.3390/risks13030055",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Forward-looking metrics of uncertainty based on options-implied information should be highly predictive of equity market returns in accordance with asset pricing theory. Empirically, however, the ability of the VIX, for example, to predict returns is statistically weak. In contrast to other studies that typically analyze a short time-series of option prices, I make use of a ‘VIX-type’ but a text-based measure of uncertainty starting in 1890, which is constructed using the titles and abstracts of front-page articles of the Wall Street Journal. I hypothesize that uncertainty timing might increase Sharpe ratios because changes in uncertainty are not necessarily correlated with changes in equity risk and, therefore, not offset by proportional changes in expected returns. Using a major US equity portfolio, I propose a dynamic trading strategy and show that lagged news-based uncertainty explains future excess returns on the market portfolio at the short horizon. While policy- and war-related concerns mainly drive these predictability results, stock market-related news has no predictive power. A managed equity portfolio that takes more risk when news-based uncertainty is high generates an annualized equity risk-adjusted alpha of 5.33% with an appraisal ratio of 0.46. Managing news-based uncertainty contrasts with conventional investment knowledge because the strategy takes relatively less risks in recessions, which rules out typical risk-based explanations. Interestingly, I find that the uncertainty around governmental policy is lower and, by taking less risk, it performs better during periods when the Republicans control the senate. I conclude that my text-based measure is a plausible proxy for investor policy uncertainty and performs better in terms of predictability compared to other options-based measures.",
+    "abstract_license": null,
+    "authors": [
+      "Thorsten Lehnert"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/risks13030055",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.3390/risks13030055",
+    "published": "2025-03-18",
+    "source": "openalex",
+    "source_id": "W4408550592",
+    "title": "Political Uncertainty-Managed Portfolios",
+    "url": "https://doi.org/10.3390/risks13030055",
+    "venue": "Risks",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Risks"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

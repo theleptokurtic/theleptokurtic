@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…employed, and 288 strategies are tested across a sample of 28 highly liquid U.S. blue chip stocks during the period 2020–2021, a timeframe marked…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…benchmark strategy both prior to and following adjustments for risk, data snooping, and luck, none outperform the benchmark strategy once reasonable tra…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…a sample of 28 highly liquid U.S. blue chip stocks during the period 2020–2021, a timeframe marked by significant market volatility, notably the COV…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…a sample of 28 highly liquid U.S. blue chip stocks during the period 2020–2021, a timeframe marked by significant market volatility, notably the COV…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…a sample of 28 highly liquid U.S. blue chip stocks during the period 2020–2021, a timeframe marked by significant market volatility, notably the COV…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ing, and luck, none outperform the benchmark strategy once reasonable transaction costs are accounted for. These findings suggest that sophisticated retail t…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "high-frequency-momentum-and-contrarian-strategies-in-u-s-blue-chips",
+  "key": "doi:10.21511/imfi.22(3).2025.30",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Type of the article: Research Article AbstractA high-frequency enough dataset may be able to identify very short-term opportunities that can potentially generate significant profits. The present study aims to test the performance of momentum and contrarian trading strategies in a high-frequency setting. To this end, tick-by-tick data from Refinitiv (TRTH) are employed, and 288 strategies are tested across a sample of 28 highly liquid U.S. blue chip stocks during the period 2020–2021, a timeframe marked by significant market volatility, notably the COVID-19-induced crash of February–March 2020 and the subsequent recovery phase from April 2020 to December 2021. The analysis reveals that, although certain strategies exhibit superior performance relative to the benchmark strategy both prior to and following adjustments for risk, data snooping, and luck, none outperform the benchmark strategy once reasonable transaction costs are accounted for. These findings suggest that sophisticated retail traders may be unable to exploit underreaction or overreaction in stock prices at high frequency. The main contribution of this study lies in the application of stringent robustness checks, including a robustness check based on luck within the context of intraday trading strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Floris Laly"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21511/imfi.22(3).2025.30",
+    "journal_ref": null,
+    "pdf_url": "https://www.businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/22862/IMFI_2025_03_Laly.pdf",
+    "published": "2025-09-16",
+    "source": "openalex",
+    "source_id": "W4414253355",
+    "title": "High-frequency momentum and contrarian strategies in U.S. blue chips",
+    "url": "https://doi.org/10.21511/imfi.22(3).2025.30",
+    "venue": "Investment Management and Financial Innovations",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Investment Management and Financial Innovations"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 32.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

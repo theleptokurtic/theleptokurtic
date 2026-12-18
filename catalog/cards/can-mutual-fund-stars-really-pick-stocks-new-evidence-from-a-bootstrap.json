@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…e of the U.S. open‐end, domestic equity mutual fund industry over the 1975 to 2002 period. A bootstrap approach is necessary because the cross section o…",
+      "value": 2002
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…e of the U.S. open‐end, domestic equity mutual fund industry over the 1975 to 2002 period. A bootstrap approach is necessary because the cross section o…",
+      "value": 1975
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…e of the U.S. open‐end, domestic equity mutual fund industry over the 1975 to 2002 period. A bootstrap approach is necessary because the cross section o…",
+      "value": 27.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "can-mutual-fund-stars-really-pick-stocks-new-evidence-from-a-bootstrap",
+  "key": "doi:10.1111/j.1540-6261.2006.01015.x",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We apply a new bootstrap statistical technique to examine the performance of the U.S. open‐end, domestic equity mutual fund industry over the 1975 to 2002 period. A bootstrap approach is necessary because the cross section of mutual fund alphas has a complex nonnormal distribution due to heterogeneous risk‐taking by funds as well as nonnormalities in individual fund alpha distributions. Our bootstrap approach uncovers findings that differ from many past studies. Specifically, we find that a sizable minority of managers pick stocks well enough to more than cover their costs. Moreover, the superior alphas of these managers persist.",
+    "abstract_license": null,
+    "authors": [
+      "Robert L. Kosowski",
+      "Allan Timmermann",
+      "Russ R. Wermers",
+      "Halbert White"
+    ],
+    "categories": [],
+    "cited_by": 1225,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/j.1540-6261.2006.01015.x",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2006.01015.x",
+    "published": "2006-12-01",
+    "source": "openalex",
+    "source_id": "W3122713808",
+    "title": "Can Mutual Fund “Stars” Really Pick Stocks? New Evidence from a Bootstrap Analysis",
+    "url": "https://doi.org/10.1111/j.1540-6261.2006.01015.x",
+    "venue": "The Journal of Finance",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "27 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Finance"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.54"
+    ],
+    "region": "us",
+    "relevance": 0.54
+  },
+  "verification": {
+    "oa_checked_none": true
+  }
+}

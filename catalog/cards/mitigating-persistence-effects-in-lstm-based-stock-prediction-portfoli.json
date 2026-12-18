@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "500 stocks"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…he framework on 50 S\\&P 500 stocks spanning 2016--2024, with rigorous out-of-sample testing from January 2022 to December 2024. We explicitly address the…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ptimization. We evaluate the framework on 50 S\\&P 500 stocks spanning 2016--2024, with rigorous out-of-sample testing from January 2022 to December 20…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ptimization. We evaluate the framework on 50 S\\&P 500 stocks spanning 2016--2024, with rigorous out-of-sample testing from January 2022 to December 20…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ptimization. We evaluate the framework on 50 S\\&P 500 stocks spanning 2016--2024, with rigorous out-of-sample testing from January 2022 to December 20…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…d price-based features alone. A critical limitation is the absence of transaction cost modeling. Preliminary estimates suggest moderate trading frictions co…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "mitigating-persistence-effects-in-lstm-based-stock-prediction-portfoli",
+  "key": "doi:10.21203/rs.3.rs-8703148/v1",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Stock price prediction and portfolio optimization remain challenging due to market efficiency and the persistence problem in recurrent neural networks, where models achieve misleading accuracy by tracking recent prices rather than forecasting genuine movements. This study integrates Long Short-Term Memory (LSTM) networks with financial sentiment analysis for return prediction, combined with mean-variance portfolio optimization. We evaluate the framework on 50 S\\&P 500 stocks spanning 2016--2024, with rigorous out-of-sample testing from January 2022 to December 2024. We explicitly address the persistence problem through five complementary strategies: log return prediction, temporal feature engineering, sentiment integration, dropout regularization, and limited input windows. This approach reduces lag-1 autocorrelation from 0.89 to 0.23, enabling the model to capture genuine predictive patterns rather than trivial extrapolation. The LSTM achieves modest directional accuracy (59.3%) with explained variance of \\((R^2 = 0.16)\\). When integrated into monthly portfolio rebalancing, the strategy delivers a cumulative three-year return of 28.7%, modestly exceeding equal-weight benchmarks (22.4%) with marginal statistical significance (\\((p = 0.036)\\)). The Sharpe ratio improves by 18% over equal-weight portfolios, though the strategy underperforms the S\\&P 500 index over the same period. Ablation studies demonstrate that sentiment features contribute meaningfully beyond price-based features alone. A critical limitation is the absence of transaction cost modeling. Preliminary estimates suggest moderate trading frictions could reduce returns by approximately one percentage point annually. Despite modest individual prediction accuracy, results demonstrate that carefully designed machine learning predictions can generate measurable portfolio-level improvements over naive strategies when subjected to rigorous validation.",
+    "abstract_license": null,
+    "authors": [
+      "Sripriya N",
+      "Aakarsh Murali",
+      "Adharsh Gurudev"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-8703148/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-8703148/latest.pdf",
+    "published": "2026-03-10",
+    "source": "openalex",
+    "source_id": "W7134923591",
+    "title": "Mitigating Persistence Effects in LSTM-Based Stock Prediction: Portfolio Optimization with Sentiment Integration",
+    "url": "https://doi.org/10.21203/rs.3.rs-8703148/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 18.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

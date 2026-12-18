@@ -1,0 +1,163 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…rsification versus classical regime-switching benchmarks in 2000–2025 out-of-sample tests.",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…egime diversification versus classical regime-switching benchmarks in 2000–2025 out-of-sample tests.",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…egime diversification versus classical regime-switching benchmarks in 2000–2025 out-of-sample tests.",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…egime diversification versus classical regime-switching benchmarks in 2000–2025 out-of-sample tests.",
+      "value": 25.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "snapshots-of-regime-aware-asset-allocation-with-dual-regime-signals-an",
+  "key": "doi:10.3905/snp.2026.jfds.011",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Quickly apply original, key PMR-published papers with Snapshots—a short article companion that distills PMR research into compressed, digestible takeaways, so you can put the paper’s core ideas to work in your investment process—fast. This Snapshot article is based on research arguing that combining forecasted global and asset-specific regimes into dynamic defensive and growth asset sets improved downside resilience and cross-regime diversification versus classical regime-switching benchmarks in 2000–2025 out-of-sample tests.",
+    "abstract_license": null,
+    "authors": [
+      "Derived from original PMR research written by Robert F. Engle and Ahmet K. Karagozoglu using AI and an editor"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/snp.2026.jfds.011",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2026-08-03",
+    "source": "openalex",
+    "source_id": "W7172324768",
+    "title": "Snapshots of Regime-Aware Asset Allocation with Dual-Regime Signals and Regime-Dependent Asset Selection",
+    "url": "https://doi.org/10.3905/snp.2026.jfds.011",
+    "venue": "Practical Applications",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "25 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Practical Applications"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 34.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.54
+  },
+  "verification": null
+}

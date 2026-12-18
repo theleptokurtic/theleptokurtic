@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…C) continue to face persistent performance constraints, including low liquidity, high transaction costs, and operational inefficiencies. Although tra…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…secondary data from the four EAC securities exchanges over the period 2015–2024. To examine the combined influence of the explanatory variables, a pa…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…secondary data from the four EAC securities exchanges over the period 2015–2024. To examine the combined influence of the explanatory variables, a pa…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…secondary data from the four EAC securities exchanges over the period 2015–2024. To examine the combined influence of the explanatory variables, a pa…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "Trade Automation, Market Efficiency, Transaction Costs and Performance of Securities Markets in East African Community, With…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "trade-automation-market-efficiency-transaction-costs-and-performance-o",
+  "key": "doi:10.9790/5933-1703010106",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Background: Securities markets in the East African Community (EAC) continue to face persistent performance constraints, including low liquidity, high transaction costs, and operational inefficiencies. Although trade automation has been adopted to improve trading processes and enhance market efficiency, its impact on overall market performance remains inconclusive. These challenges are compounded by fragmented market structures, limited real-time information access, and deviations from efficient market conditions. In particular, high transaction costs such as brokerage and settlement fees continue to suppress trading activity and offset potential gains from automation. Consequently, this study evaluated the joint effect of trade automation, market efficiency, and transaction costs on securities market performance in the EAC. Materials and Methods: The study employed a panel data design using secondary data from the four EAC securities exchanges over the period 2015–2024. To examine the combined influence of the explanatory variables, a panel random-effects regression model was estimated, with model selection guided by the Hausman specification test. The analysis focused on a joint-effect specification, where trade automation, market efficiency, and transaction cost components were simultaneously included in the model to assess their collective impact on securities market performance. Estimation was conducted using Stata version 16 with robust standard errors. Results: The findings reveal that trade automation, market efficiency, and transaction costs jointly exert a statistically significant influence on securities market performance in the EAC. However, trade automation exhibits a negative and statistically insignificant effect when considered independently, while market efficiency shows a positive but marginal effect. Transaction costs (particularly brokerage fees) have a significant negative impact, indicating that cost-related frictions play a dominant role in shaping market outcomes. Conclusion: The results demonstrate that the impact of trade automation on market performance is conditional on the broader efficiency and cost environment. Policy efforts should prioritize reducing transaction costs, especially brokerage fees, while strengthening market efficiency through improved trading infrastructure and information dissemination systems. Trade automation initiatives must be contextually aligned with the structural characteristics of EAC markets to ensure that technological adoption translates into meaningful and sustainable performance improvements.",
+    "abstract_license": null,
+    "authors": [
+      "Charles Omwega Kunyoria",
+      "Duncan Elly Ochieng",
+      "Johnbosco Mutuku Kisimbii"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.9790/5933-1703010106",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.9790/5933-1703010106",
+    "published": "2026-03-01",
+    "source": "openalex",
+    "source_id": "W7167829466",
+    "title": "Trade Automation, Market Efficiency, Transaction Costs and Performance of Securities Markets in East African Community, Within Member States",
+    "url": "https://doi.org/10.9790/5933-1703010106",
+    "venue": "IOSR Journal of Economics and Finance",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: IOSR Journal of Economics and Finance"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 29.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.72
+  },
+  "verification": null
+}

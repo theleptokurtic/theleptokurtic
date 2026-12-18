@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…analysis of the time series momentum strategy using S&P500 data from 2000 to 2022. A regression model was applied to estimate the expected returns and…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…analysis of the time series momentum strategy using S&P500 data from 2000 to 2022. A regression model was applied to estimate the expected returns and…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…analysis of the time series momentum strategy using S&P500 data from 2000 to 2022. A regression model was applied to estimate the expected returns and…",
+      "value": 22.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…The author evaluates the performance of the strategy with and without transaction costs. The study contributes to the literature by providing empirical evide…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "performance-of-time-series-momentum-strategy-us-evidence",
+  "key": "doi:10.54254/2754-1169/35/20231722",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines the effectiveness of the time series momentum strategy in generating positive returns in the US stock market, with a focus on exploring its dynamics and performance using different moving average methods. The author conducted an empirical analysis of the time series momentum strategy using S&P500 data from 2000 to 2022. A regression model was applied to estimate the expected returns and volatility of each as-set, and then an evaluation of momentum trading strategy based on different moving average methods was developed. The author evaluates the performance of the strategy with and without transaction costs. The study contributes to the literature by providing empirical evidence on the effectiveness of the time series momentum strategy in the US stock market and by exploring the performance of different moving average methods on the strategy. The findings of this study can provide insights for investors and portfolio managers interested in implementing momentum strategies in their investment portfolios.",
+    "abstract_license": null,
+    "authors": [
+      "Siyao Duan"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.54254/2754-1169/35/20231722",
+    "journal_ref": null,
+    "pdf_url": "https://www.ewadirect.com/proceedings/aemps/article/view/5936/pdf",
+    "published": "2023-11-10",
+    "source": "openalex",
+    "source_id": "W4388535504",
+    "title": "Performance of Time-series Momentum Strategy: US Evidence",
+    "url": "https://doi.org/10.54254/2754-1169/35/20231722",
+    "venue": "Advances in Economics Management and Political Sciences",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "22 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Advances in Economics Management and Political Sciences"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 36.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

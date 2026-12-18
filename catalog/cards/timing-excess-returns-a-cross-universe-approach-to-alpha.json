@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…the Eonia Total Return Index and find significant outperformance at a sharpe ratio of 1.8. Furthermore, we demonstrate that our model delivers a benefit versus…",
+      "value": 1.8
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…cance. Also, we show that our model delivers an alpha after deducting transaction costs. 23 pages, 10 figures",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "timing-excess-returns-a-cross-universe-approach-to-alpha",
+  "key": "arxiv:2002.04304",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We present a simple model that uses time series momentum in order to construct strategies that systematically outperform their benchmark. The simplicity of our model is elegant: We only require a benchmark time series and several related investable indizes, not requiring regression or other models to estimate our parameters. We find that our one size fits all approach delivers significant outperformance in both equity and bond markets while meeting the ex-ante risk requirements, nearly doubling yearly returns vs. the MSCI World and Bloomberg Barclays Euro Aggregate Corporate Bond benchmarks in a long-only backtest. We then combine both approaches into an absolute return strategy by benchmarking vs. the Eonia Total Return Index and find significant outperformance at a sharpe ratio of 1.8. Furthermore, we demonstrate that our model delivers a benefit versus a static portfolio with fixed mean weights, showing that timing of excess return momentum has a sizeable benefit vs. static allocations. This also applies to the passively investable equity factors, where we outperform a static factor exposure portfolio with statistical significance. Also, we show that our model delivers an alpha after deducting transaction costs.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Marc Rohloff",
+      "Alexander Vogt"
+    ],
+    "categories": [
+      "q-fin.PM",
+      "q-fin.MF"
+    ],
+    "cited_by": null,
+    "comment": "23 pages, 10 figures",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2002.04304v1",
+    "published": "2020-02-11",
+    "source": "arxiv",
+    "source_id": "2002.04304v1",
+    "title": "Timing Excess Returns A cross-universe approach to alpha",
+    "url": "https://arxiv.org/abs/2002.04304v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 6.0,
+        "reason": "Sharpe 1.8 reported, but no sample length or t-stat to judge significance"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 18.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.99
+  },
+  "verification": null
+}

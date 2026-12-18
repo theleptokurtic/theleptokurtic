@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "factor-momentum-and-regime-switching-overlay-strategy",
+  "key": "doi:10.3905/jfds.2021.1.072",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Investors are faced with challenges in diversifying risks and protecting capital during crash periods. In this article, the authors incorporate regime information in the portfolio optimization context by identifying regimes for historical time periods using an ℓ1-trend filtering algorithm and exploring different machine learning techniques to forecast the probability of an upcoming stock market crash. They then apply a regime-based asset allocation to nominal risk parity strategy. Investors can further improve their investment performance by implementing a dollar-neutral factor momentum strategy as an overlay in conjunction with the core portfolio. The authors demonstrate that the time-series factor momentum strategy generates high risk-adjusted returns and exhibits pronounced defensive characteristics during market crashes. A volatility scaling approach is employed to manage the risk and further magnify the benefits of factor momentum. Empirical results suggest that the approach improves risk-adjusted returns by a substantial amount over the benchmark from both the standalone perspective and the contributory perspective. Key Findings ▪ The authors identify historical regimes with ℓ1-trend filtering and implement a regime-switching risk parity strategy with supervised learning methods to optimize the core portfolio allocation. ▪ By adding a long–short factor momentum strategy on top of the core diversified portfolios, the authors are able to further enhance the portfolio’s risk-adjusted return. ▪ The factor momentum strategy exhibits defensive characteristics during crashes, and its risks can be further managed by scaling the leverage based on the realized volatility.",
+    "abstract_license": null,
+    "authors": [
+      "Junhan Gu",
+      "John M. Mulvey"
+    ],
+    "categories": [],
+    "cited_by": 9,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jfds.2021.1.072",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2021-08-31",
+    "source": "openalex",
+    "source_id": "W3198578719",
+    "title": "Factor Momentum and Regime-Switching Overlay Strategy",
+    "url": "https://doi.org/10.3905/jfds.2021.1.072",
+    "venue": "The Journal of Financial Data Science",
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Financial Data Science"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.75
+  },
+  "verification": null
+}

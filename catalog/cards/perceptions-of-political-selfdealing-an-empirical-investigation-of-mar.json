@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…of our arguments in a broad sample of senator stock purchases between 2012 and 2020. Managerial summary We examine stock purchases of the members of the…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…of our arguments in a broad sample of senator stock purchases between 2012 and 2020. Managerial summary We examine stock purchases of the members of the…",
+      "value": 2012
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…of our arguments in a broad sample of senator stock purchases between 2012 and 2020. Managerial summary We examine stock purchases of the members of the…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "perceptions-of-political-selfdealing-an-empirical-investigation-of-mar",
+  "key": "doi:10.1002/smj.3459",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Research summary We investigate how congressional stock purchases may impact investor expectations of firm outcomes. Specifically, we argue that because there is information asymmetry regarding how public policy may impact a firm and investors perceive that members of the U.S. Congress possess insider governmental information and power over the regulatory landscape of a firm, a legislator's purchase of firm stock will generate abnormal returns. Furthermore, we argue that this response will be greater if the Congressperson has jurisdiction over the firm through committee assignments, and that the effect of jurisdiction will be strongest when the firm ties itself directly to the politician through political strategies (e.g., lobbying sponsored legislation, committee testimony, and political action committee contributions). We find support for many of our arguments in a broad sample of senator stock purchases between 2012 and 2020. Managerial summary We examine stock purchases of the members of the U.S. Senate for years 2012–2020 and find that stock purchases by senate members generate abnormal returns. We also find that abnormal returns are higher if the senator has direct jurisdiction over the firm through committee assignments. We see an increase in abnormal returns if the firm is tied to the member of the U.S. Senate through lobbying‐sponsored legislation and political action committee contributions. We also find that stocks both purchased and sold by senators experience negative abnormal returns over the 6–12 months following the transaction date. Our study provides insights into important public policy questions related to transparency and ethics in government and speaks to the question of investments by public servants.",
+    "abstract_license": null,
+    "authors": [
+      "Mirzokhidjon Abdurakhmonov",
+      "Roary E. Snider",
+      "Jason W. Ridge",
+      "Dinesh Hasija"
+    ],
+    "categories": [],
+    "cited_by": 17,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/smj.3459",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.3459",
+    "published": "2022-10-18",
+    "source": "openalex",
+    "source_id": "W4303985993",
+    "title": "Perceptions of political Self‐Dealing? An empirical investigation of market returns surrounding the disclosure of politician stock purchases",
+    "url": "https://doi.org/10.1002/smj.3459",
+    "venue": "Strategic Management Journal",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Strategic Management Journal"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

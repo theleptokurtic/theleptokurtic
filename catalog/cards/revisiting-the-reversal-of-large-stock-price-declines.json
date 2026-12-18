@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "technical_indicators"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ding days after the original price decline using data over the period 1997-2001. Results show that buying the 20 worst performing stocks and selling…",
+      "value": 2001
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ding days after the original price decline using data over the period 1997-2001. Results show that buying the 20 worst performing stocks and selling…",
+      "value": 1997
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ding days after the original price decline using data over the period 1997-2001. Results show that buying the 20 worst performing stocks and selling…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "revisiting-the-reversal-of-large-stock-price-declines",
+  "key": "doi:10.3905/jai.2006.640266",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The impact of bid/ask spreads on price reversal is of significant interest and deserves further study. Prior to June 24th 1997 minimum bid/ask spreads were $0.125. After June 1997, the minimum was reduced to $0.0625 followed by a further decrease to the current $0.01 minimum on January 29, 2001. The impact of these reductions on the price reversal phenomenon is however, uncertain. This study evaluates both short- and long-term price reversals with stock prices examined over seven different time periods: one, three, seven, 30, 90, 180 and 360 trading days after the original price decline using data over the period 1997-2001. Results show that buying the 20 worst performing stocks and selling them one day later achieves significantly positive market adjusted annual returns on the NYSE and the NASDAQ. Results also show that during bull markets the price reversal strategy achieves positive adjusted returns on both NYSE and NASDAQ stocks for holding periods up to 7 days. Results during the years when the minimum bid/ask spread declined to $0.01 did not reduce returns from the price reversal investing strategy. TOPICS:Technical analysis, performance measurement",
+    "abstract_license": null,
+    "authors": [
+      "Harlan D. Platt"
+    ],
+    "categories": [],
+    "cited_by": 8,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jai.2006.640266",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2006-06-30",
+    "source": "openalex",
+    "source_id": "W2012394220",
+    "title": "Revisiting the Reversal of Large Stock-Price Declines",
+    "url": "https://doi.org/10.3905/jai.2006.640266",
+    "venue": "The Journal of Alternative Investments",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Alternative Investments"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.69"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

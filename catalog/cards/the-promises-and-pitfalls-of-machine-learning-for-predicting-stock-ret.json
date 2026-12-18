@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ional stock returns. The authors confirm this finding when predicting one-month-forward-looking returns based on a set of common stock characteristic…",
+      "value": 0.08
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "the-promises-and-pitfalls-of-machine-learning-for-predicting-stock-ret",
+  "key": "doi:10.3905/jfds.2021.1.062",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Recent research suggests that machine learning models dominate traditional linear models in predicting cross-sectional stock returns. The authors confirm this finding when predicting one-month-forward-looking returns based on a set of common stock characteristics, including predictors such as short-term reversal. Despite the statistical advantage of machine learning model predictions, the authors demonstrate that the economic gains tend to be more limited and critically dependent on the ability to take risk and implement trades efficiently. Unlike traditional models, machine learning models have been somewhat more effective over the past decade at discerning valuable predictions from cross-sectional equity characteristics. TOPICS:Security analysis and valuation, big data/machine learning Key Findings ▪ The authors compare a nonlinear machine learning model called gradient boosting machine (GBM) with traditional linear models in predicting cross-sectional stock returns based on well-known equity characteristics. ▪ They demonstrate how to rationalize the mechanics and outcome of GBM to alleviate its black-box characteristics. ▪ The extent to which the statistical advantage of GBM’s performance over that of linear models can be translated into economic gains depends critically on one’s ability to take risk and implement trades efficiently.",
+    "abstract_license": null,
+    "authors": [
+      "Edward Leung",
+      "Harald Lohre",
+      "David Mischlich",
+      "Yifei Shea",
+      "Maximilian Stroh"
+    ],
+    "categories": [],
+    "cited_by": 41,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jfds.2021.1.062",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.3546725",
+    "published": "2021-04-03",
+    "source": "openalex",
+    "source_id": "W3144056899",
+    "title": "The Promises and Pitfalls of Machine Learning for Predicting Stock Returns",
+    "url": "https://doi.org/10.3905/jfds.2021.1.062",
+    "venue": "The Journal of Financial Data Science",
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "0.08 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Financial Data Science"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

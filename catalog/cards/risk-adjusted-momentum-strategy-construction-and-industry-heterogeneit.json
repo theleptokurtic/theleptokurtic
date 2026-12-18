@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…tors in the U.S. and Japanese equity markets. Using monthly data from 2010 to 2025, the strategy constructs Sharpe- and STARR-based momentum factors and…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…tors in the U.S. and Japanese equity markets. Using monthly data from 2010 to 2025, the strategy constructs Sharpe- and STARR-based momentum factors and…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…tors in the U.S. and Japanese equity markets. Using monthly data from 2010 to 2025, the strategy constructs Sharpe- and STARR-based momentum factors and…",
+      "value": 15.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "risk-adjusted-momentum-strategy-construction-and-industry-heterogeneit",
+  "key": "doi:10.54254/2754-1169/2025.lh25691",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study proposes a risk-adjusted momentum strategy based on the STARR (Stable Tail-adjusted Return Ratio) indicator and investigates its performance across different industry sectors in the U.S. and Japanese equity markets. Using monthly data from 2010 to 2025, the strategy constructs Sharpe- and STARR-based momentum factors and applies mean-variance optimization to industry-level ETFs from the S&P 500 and Nikkei 225. Empirical results show that the STARR-based strategy offers superior downside risk control, particularly under extreme market conditions such as the COVID-19 crisis. Moreover, performance varies significantly across sectors and volatility regimes, confirming the presence of industry heterogeneity. The strategy demonstrates robust performance through various parameter configurations and cross-market validation. These findings suggest that incorporating downside-sensitive metrics like CVaR into momentum signal construction can enhance risk-adjusted returns and improve portfolio stability in diverse market environments. This research aims to evaluate the STARR-based momentum strategy's effectiveness across heterogeneous industries under uncertain market conditions.",
+    "abstract_license": null,
+    "authors": [
+      "Xupeng Zhang"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.54254/2754-1169/2025.lh25691",
+    "journal_ref": null,
+    "pdf_url": "https://www.ewadirect.com/proceedings/aemps/article/view/25691/pdf",
+    "published": "2025-08-06",
+    "source": "openalex",
+    "source_id": "W4413001482",
+    "title": "Risk-adjusted Momentum Strategy Construction and Industry Heterogeneity Analysis Based on STARR Indicator",
+    "url": "https://doi.org/10.54254/2754-1169/2025.lh25691",
+    "venue": "Advances in Economics Management and Political Sciences",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "15 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Advances in Economics Management and Political Sciences"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us_and_intl; relevance 1.00"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

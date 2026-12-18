@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…ation in the stock market, utilizing the perspectives of return rate, liquidity, volatility, market sentiment, closing price and firm governance. Add…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "market-manipulation-in-stock-and-power-markets-a-study-of-indicator-ba",
+  "key": "doi:10.3390/en16041894",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In recent years, algorithmic-based market manipulation in stock and power markets has considerably increased, and it is difficult to identify all such manipulation cases. This causes serious challenges for market regulators. This work highlights and lists various aspects of the monitoring of stock and power markets, using as test cases the regulatory agencies and regulatory policies in diverse regions, including Hong Kong, the United Kingdom, the United States and the European Union. Reported cases of market manipulations in the regions are examined. In order to help establish a relevant digital regulatory system, this work reviews and categorizes the indicators used to monitor the stock and power markets, and provides an in-depth analysis of the relationship between the indicators and market manipulation. This study specifically compiles a set of 10 indicators for detecting manipulation in the stock market, utilizing the perspectives of return rate, liquidity, volatility, market sentiment, closing price and firm governance. Additionally, 15 indicators are identified for detecting manipulation in the power market, utilizing the perspectives of market power (also known as pricing power or market structure), market conduct and market performance. Finally, the study elaborates on the current challenges in the regulation of stock and power markets in terms of parameter performance, data availability and technical requirements.",
+    "abstract_license": null,
+    "authors": [
+      "Yuna Hao",
+      "Behrang Vand",
+      "Benjamín Manrique Delgado",
+      "Simone Baldi"
+    ],
+    "categories": [],
+    "cited_by": 33,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/en16041894",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1996-1073/16/4/1894/pdf?version=1677047930",
+    "published": "2023-02-14",
+    "source": "openalex",
+    "source_id": "W4320920880",
+    "title": "Market Manipulation in Stock and Power Markets: A Study of Indicator-Based Monitoring and Regulatory Challenges",
+    "url": "https://doi.org/10.3390/en16041894",
+    "venue": "Energies",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Energies"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 11.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.39"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.39
+  },
+  "verification": null
+}

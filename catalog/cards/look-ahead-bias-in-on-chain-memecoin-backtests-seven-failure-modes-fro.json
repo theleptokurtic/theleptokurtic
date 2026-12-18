@@ -1,0 +1,161 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…thatdisappear in live trading. This paper documents why, drawing on a two-month research log of rules thatwere built and tested in 2026 on pump.fun,…",
+      "value": 0.17
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "look-ahead-bias-in-on-chain-memecoin-backtests-seven-failure-modes-fro",
+  "key": "doi:10.5281/zenodo.23452785",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Backtests of trading rules for newly launched Solana tokens routinely report returns thatdisappear in live trading. This paper documents why, drawing on a two-month research log of rules thatwere built and tested in 2026 on pump.fun, the dominant Solana token launchpad. Seven routes areidentified by which information from after the decision time entered a backtest: exits valued on therealized price path; features computed from samples taken after entry; third-party timestamps that run15–45 seconds ahead of the chain state they label; conditioning on activity within a block that the tradercan enter only partway through; wallet attributes resolved without an as-of bound and only for survivingtokens; calendar-time proxies; and design-time leakage, in which knowledge of the winners, whether heldby the researcher or embedded in a language-model prompt, shapes the rule itself. For each route, theheadline figure is reported alongside the figure obtained once the leak is removed. The corrections arelarge. A wallet-funding classifier reported at 87.5% accuracy produced no positive cell in 21 as-of tests; anarrative rule under which 14% of in-sample tokens reached 50× produced a single 50× in 311 live alerts;and a slot-conditioned trade that earns +10.5% per trade when it is assumed to execute first in thefollowing slot loses 1.1% when it executes behind the other buyers. A freeze-then-test protocol isdescribed, under which at most a modest relative effect survived. The paper argues that on-chain data,although public and finely timestamped, is unusually prone to look-ahead, because the timestamp ofrecord is rarely the moment at which the information became actionable.",
+    "abstract_license": null,
+    "authors": [
+      "Hassan Farouq"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.23452785",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/23452786/files/lookahead_bias.pdf",
+    "published": "2026-10-18",
+    "source": "openalex",
+    "source_id": "W7222868151",
+    "title": "Look-Ahead Bias in On-Chain Memecoin Backtests: Seven Failure Modes from the Pump.fun Bonding Curve",
+    "url": "https://doi.org/10.5281/zenodo.23452785",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "0.17 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 5.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

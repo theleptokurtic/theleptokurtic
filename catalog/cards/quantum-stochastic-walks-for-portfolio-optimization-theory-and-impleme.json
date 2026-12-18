@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…six scenario portfolios calibrated on 1- and 2-year windows lift the out-of-sample Sharpe ratio by up to 27\\% while cutting annual turnover from 480\\% (…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…s support the approach. (i) For the top 100 S&P 500 constituents over 2016-2024, six scenario portfolios calibrated on 1- and 2-year windows lift the…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…s support the approach. (i) For the top 100 S&P 500 constituents over 2016-2024, six scenario portfolios calibrated on 1- and 2-year windows lift the…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…s support the approach. (i) For the top 100 S&P 500 constituents over 2016-2024, six scenario portfolios calibrated on 1- and 2-year windows lift the…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "quantum-stochastic-walks-for-portfolio-optimization-theory-and-impleme",
+  "key": "doi:10.1038/s44335-025-00050-4",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Financial markets are noisy yet contain a latent graph-theoretic structure that can be exploited for superior risk-adjusted returns. We propose a quantum stochastic walk (QSW) optimizer that embeds assets in a weighted graph: nodes represent securities while edges encode the return-covariance kernel. Portfolio weights are derived from the walk's stationary distribution. Three empirical studies support the approach. (i) For the top 100 S&P 500 constituents over 2016-2024, six scenario portfolios calibrated on 1- and 2-year windows lift the out-of-sample Sharpe ratio by up to 27\\% while cutting annual turnover from 480\\% (mean-variance) to 2-90%. (ii) A $5^{4}=625$-point grid search identifies a robust sweet spot, $α,λ\\lesssim0.5$ and $ω\\in[0.2,0.4]$, that delivers Sharpe $\\approx0.97$ at $\\le 5\\%$ turnover and Herfindahl-Hirschman index $\\sim0.01$. (iii) Repeating the full grid on 50 random 100-stock subsets of the S&P 500 adds 31\\,350 back-tests: the best-per-draw QSW beats re-optimised mean-variance on Sharpe in 54\\% of cases and always wins on trading efficiency, with median turnover 36\\% versus 351\\%. Overall, QSW raises the annualized Sharpe ratio by 15\\% and cuts turnover by 90\\% relative to classical optimisation, all while respecting the UCITS 5/10/40 rule. These results show that hybrid quantum-classical dynamics can uncover non-linear dependencies overlooked by quadratic models and offer a practical, low-cost weighting engine for themed ETFs and other systematic mandates.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Yen Jui Chang",
+      "Wei-Ting Wang",
+      "Yun-Yuan Wang",
+      "Chen-Yu Liu",
+      "Kuan-Cheng Chen",
+      "Ching-Ray Chang"
+    ],
+    "categories": [
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": "56 pages. 25 Figures",
+    "doi": "10.1038/s44335-025-00050-4",
+    "journal_ref": "npj Unconv. Comput. 3, 7 (2026)",
+    "pdf_url": "https://arxiv.org/pdf/2507.03963v2",
+    "published": "2025-07-05",
+    "source": "arxiv",
+    "source_id": "2507.03963v2",
+    "title": "Quantum Stochastic Walks for Portfolio Optimization: Theory and Implementation on Financial Networks",
+    "url": "https://arxiv.org/abs/2507.03963v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 5.0,
+        "reason": "preprint with later publication (npj Unconv. Comput. 3, 7 (2026))"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 21.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

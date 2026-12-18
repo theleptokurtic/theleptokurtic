@@ -1,0 +1,175 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…of factors effectively span the country-level factors over the period 1964–2022.",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…of factors effectively span the country-level factors over the period 1964–2022.",
+      "value": 1964
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…of factors effectively span the country-level factors over the period 1964–2022.",
+      "value": 58.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "encompassing-and-progression-testing-in-high-dimensions",
+  "key": "doi:10.1080/07350015.2026.2695448",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper introduces the Subseries-based Cauchy Combination Test (SCT), a novel procedure for testing encompassing relationships or model validity using identification conditions formulated as multiple moment restrictions. SCT applies to weakly or short-range-dependent data and eliminates the need to estimate high-dimensional covariance matrices. Unlike Wald- or J-type tests, it remains reliable in both low- and high-dimensional settings. The test is asymptotically unbiased and near-minimax-rate optimal, with asymptotic power no less than that of an oracle max-type test under alternatives in which the selected model fails to encompass the valid model. SCT accommodates redundancy, progression, and nonlinearity testing in rank-deficient systems. As an empirical illustration, we apply SCT to the U.S. factor zoo and show how a handful of factors effectively span the country-level factors over the period 1964–2022.",
+    "abstract_license": null,
+    "authors": [
+      "Rosnel SESSINOU"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/07350015.2026.2695448",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.1080/07350015.2026.2695448",
+    "published": "2026-08-03",
+    "source": "openalex",
+    "source_id": "W7166577579",
+    "title": "Encompassing and Progression Testing in High-Dimensions",
+    "url": "https://doi.org/10.1080/07350015.2026.2695448",
+    "venue": "Journal of Business and Economic Statistics",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "fnege-1",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "58 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Business and Economic Statistics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.72
+  },
+  "verification": null
+}

@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…rate value for risk reporting, stress testing, and attribution. Code: https://github.com/nolanalexander/inherent-correlation-decomposition",
+      "value": "https://github.com/nolanalexander/inherent-correlation-decomposition"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "on-the-structure-of-risk-contribution-a-leave-one-out-decomposition-in",
+  "key": "arxiv:2604.10375",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Risk Contribution (RC) is a widely used risk attribution metric that assigns each position a share of portfolio volatility, with contributions that sum to total portfolio volatility. This paper proposes a leave-one-out decomposition of RC into two interpretable components at the position level: an inherent term (position's own scaled variance) and a correlation term (covariance with the other holdings). Unlike the X-sigma-rho framework, which uses the position's correlation with the full portfolio, ICD uses covariance with the other holdings, yielding qualitatively different diagnostic signals when a position is large relative to the portfolio. The contribution is the interpretive framing and an exact identity linking the components to incremental volatility (iVol), which allows the discrete condition under which a position reduces portfolio volatility to be stated in closed form. That condition differs from the marginal condition and the two can disagree for over-hedged or levered positions. The decomposition also inherits RC's strict additivity. Empirical illustrations on three multi-asset portfolios show the components shift differently across regimes, distinguishing stand-alone volatility spikes from correlation breakdown, and demonstrate value for risk reporting, stress testing, and attribution.",
+    "abstract_license": "CC0",
+    "authors": [
+      "Nolan Alexander",
+      "Frank Fabozzi"
+    ],
+    "categories": [
+      "q-fin.RM",
+      "q-fin.PM",
+      "stat.AP"
+    ],
+    "cited_by": null,
+    "comment": "Code: https://github.com/nolanalexander/inherent-correlation-decomposition",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2604.10375v2",
+    "published": "2026-04-11",
+    "source": "arxiv",
+    "source_id": "2604.10375v2",
+    "title": "On the Structure of Risk Contribution: A Leave-One-Out Decomposition into Inherent and Correlation Risk",
+    "url": "https://arxiv.org/abs/2604.10375v2",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 8.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

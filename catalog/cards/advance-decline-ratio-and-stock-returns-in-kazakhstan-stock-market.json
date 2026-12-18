@@ -1,0 +1,166 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…least squares regression analysis was performed using weekly data for 2019-2023 period. Originality/value of the research – although market breadth i…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…least squares regression analysis was performed using weekly data for 2019-2023 period. Originality/value of the research – although market breadth i…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…least squares regression analysis was performed using weekly data for 2019-2023 period. Originality/value of the research – although market breadth i…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "advance-decline-ratio-and-stock-returns-in-kazakhstan-stock-market",
+  "key": "doi:10.52821/2789-4401-2025-6-186-195",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Purpose of the research is to identify whether there is a significant relationship between the advance decline ratio (ADR) and returns on KASE index. Research methodology – least squares regression analysis was performed using weekly data for 2019-2023 period. Originality/value of the research – although market breadth is widely implemented in developed financial markets, to the best of our knowledge, there are no studies on analysis of the relationships in Kazakhstan stock market particularly, this study adds to the existing knowledge base by examining the relationships in Kazakhstan equity market. Findings – our findings suggest that there is a weak, but significant relationship between returns on KASE index and ADR, provided the low beta and R 2 of 0.22, in line with other studies and practical observations, suggesting that ADR is not a driving factor for the stock price moves but rather an accompanying signal which can be used to strengthen the conclusions about potential stock market trends, specifically, investors should pay attention that any uptrend in the stock market is associated with improving ADR leading to more robust and longer trends rather than short term weak price spikes.",
+    "abstract_license": null,
+    "authors": [
+      "I. I. Imachikov",
+      "Murat Issabayev"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.52821/2789-4401-2025-6-186-195",
+    "journal_ref": null,
+    "pdf_url": "https://caer.narxoz.kz/jour/article/download/1680/677",
+    "published": "2026-02-26",
+    "source": "openalex",
+    "source_id": "W7133199660",
+    "title": "Advance decline ratio and stock returns in Kazakhstan stock market",
+    "url": "https://doi.org/10.52821/2789-4401-2025-6-186-195",
+    "venue": "Central Asian Economic Review",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Central Asian Economic Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

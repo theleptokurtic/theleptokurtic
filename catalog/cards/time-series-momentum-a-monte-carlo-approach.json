@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ts may (1) exhibit tail risks and (2) underperform or outperform when out-of-sample. The results are robust to using different time-series models, time p…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "time-series-momentum-a-monte-carlo-approach",
+  "key": "doi:10.3905/jfds.2019.1.012",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In this article the authors develop a Monte Carlo backtesting procedure for risk premium strategies and employ it to study time-series momentum (TSM). Relying on time-series models, empirical residual distributions, and copulas, the authors address two key drawbacks of conventional backtesting procedures. They create 10,000 paths of different TSM strategies based on the S&P 500 and a cross-asset-class futures portfolio. The simulations reveal a probability distribution that shows that strategies that outperform buy-and-hold in-sample using historical backtests may (1) exhibit tail risks and (2) underperform or outperform when out-of-sample. The results are robust to using different time-series models, time periods, asset classes, and risk measures. TOPICS:Statistical methods, simulations, big data/machine learning Key Findings • Historical backtests suffer from the problem that they contain few tail events which may be an important driver for the performance of risk premium strategies. • We develop a Monte-Carlo procedure that uses a combination of copulas, time-series models, and empirical residual distributions to overcome this problem. • Applied to time-series momentum, we find that this strategy may (1) exhibit tail risks (2) underperform or outperform in the long run.",
+    "abstract_license": null,
+    "authors": [
+      "Clemens C. Struck",
+      "Enoch Cheng"
+    ],
+    "categories": [],
+    "cited_by": 3,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jfds.2019.1.012",
+    "journal_ref": null,
+    "pdf_url": "https://www.econstor.eu/bitstream/10419/198582/1/WP2019_06.pdf",
+    "published": "2019-09-06",
+    "source": "openalex",
+    "source_id": "W2937515920",
+    "title": "Time-Series Momentum: A Monte Carlo Approach",
+    "url": "https://doi.org/10.3905/jfds.2019.1.012",
+    "venue": "The Journal of Financial Data Science",
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Financial Data Science"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

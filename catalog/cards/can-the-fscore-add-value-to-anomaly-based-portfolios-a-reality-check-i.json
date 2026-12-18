@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental",
+      "factor_investing",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "Can the FSCORE add value to anomaly-based portfolios? A reality check in the German stock market This paper examines the added value of usi…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…the first to show that although the FSCORE boost is strongest for the 1-year holding period length, it also holds, on average, for the 3-year hold…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "can-the-fscore-add-value-to-anomaly-based-portfolios-a-reality-check-i",
+  "key": "doi:10.1007/s11408-021-00400-9",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines the added value of using financial statement information, particularly that of Piotroski’s (J Account Res 38:1, 2000. https://doi.org/10.2307/2672906 ) FSCORE, for equity portfolio selection in the German stock market in a realistic research setting in which the critique against the implementability of FSCORE-based trading strategies is taken into account. We show that the performance of annually rebalanced long-only portfolios formed on any of the examined 12 accounting-based primary criteria improves by including the FSCORE as a supplementary criterion. Our study is the first to show that although the FSCORE boost is strongest for the 1-year holding period length, it also holds, on average, for the 3-year holding period. The use of a 3-year updating frequency is particularly beneficial for the low-accrual portfolio that—when supplemented with the high-FSCORE threshold—generates the best overall performance among all 75 portfolios examined. Moreover, we show that a high FSCORE is also an efficient stand-alone criterion for long-only portfolio formation.",
+    "abstract_license": null,
+    "authors": [
+      "Eero J. Pätäri",
+      "Timo H. Leivo",
+      "Sheraz Ahmed"
+    ],
+    "categories": [],
+    "cited_by": 13,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s11408-021-00400-9",
+    "journal_ref": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11408-021-00400-9.pdf",
+    "published": "2021-08-18",
+    "source": "openalex",
+    "source_id": "W3193829610",
+    "title": "Can the FSCORE add value to anomaly-based portfolios? A reality check in the German stock market",
+    "url": "https://doi.org/10.1007/s11408-021-00400-9",
+    "venue": "Financial markets and portfolio management",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Financial markets and portfolio management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 17.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.48
+  },
+  "verification": null
+}

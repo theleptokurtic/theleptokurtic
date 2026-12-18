@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…e S&P 500 Stock Index. The specific products studied are: VIX Futures 1-month roll, VIXM, VIXY, VIIX, VXX and VXZ. The VIXM and VIXY funds comprise…",
+      "value": 0.08
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "an-alternate-interpretation-of-vix-evidence-will-the-real-vix-please-s",
+  "key": "doi:10.31031/siam.2020.01.000516",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "In spite of efforts to securitize the VIX, it cannot be done. The theoretical benefits of VIX have provided invaluable insight into the behavior of volatility but the attempts to create a tradable alternative have failed. This paper rejects the notion that VIX-products are related to the VIX, rejects the misnomer index, in favor of statistic, rejects the idea of the VIX-statistic as a separate asset class and rejects the VIX as a measure of fear. Instead, VIX-products are by design between 6-16 times different from the VIX-statistic. Using daily data from inception, the VIX is first tested as a predictor for the actual 30-day forward volatility of the S&P 500 Stock Index. Subsequent tests are based on hypotheses of equality between movements in VIX and selected VIX-products to changes in the S&P 500 Stock Index. The specific products studied are: VIX Futures 1-month roll, VIXM, VIXY, VIIX, VXX and VXZ. The VIXM and VIXY funds comprise the ETF group, while VIIX, VXX and VXZ notes represent the ETN group. The findings show that VIX is a poor predictor of SPFV and VIX-products exhibit large, significant differences from the VIX-statistic. The basic idea behind tradable volatility is to offer the benefits of VIX by mimicking its behavior. But the very creation of a security provides a tangible contract that, by definition, is no longer just a statistic.",
+    "abstract_license": null,
+    "authors": [
+      "G. D. Hancock"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.31031/siam.2020.01.000516",
+    "journal_ref": null,
+    "pdf_url": "https://crimsonpublishers.com/siam/pdf/SIAM.000516.pdf",
+    "published": "2020-03-05",
+    "source": "openalex",
+    "source_id": "W3162465238",
+    "title": "An Alternate Interpretation of VIX Evidence: Will the Real VIX Please Stand-Up?",
+    "url": "https://doi.org/10.31031/siam.2020.01.000516",
+    "venue": "Strategies in Accounting and Management",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "0.08 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Strategies in Accounting and Management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities, etfs, futures; region us; relevance 0.45"
+    ],
+    "region": "us",
+    "relevance": 0.45
+  },
+  "verification": null
+}

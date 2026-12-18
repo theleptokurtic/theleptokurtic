@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "VIX futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…rance against stock market crashes. Therefore, over the calmer period 2009-2014, the most traded vIX futures exchange-traded product lost practically…",
+      "value": 2014
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…rance against stock market crashes. Therefore, over the calmer period 2009-2014, the most traded vIX futures exchange-traded product lost practically…",
+      "value": 2009
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…rance against stock market crashes. Therefore, over the calmer period 2009-2014, the most traded vIX futures exchange-traded product lost practically…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "when-gambling-is-not-winning-exploring-optimality-of-vix-trading-under",
+  "key": "doi:10.26870/jbafp.2018.01.004",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Recently, financial innovations have given rise to complex derivatives within the asset management industry. Although traditional assets pay dividends or coupons, vIX futures contracts have been partly misunderstood by unsophisticated investors, as they only provide portfolio insurance against stock market crashes. Therefore, over the calmer period 2009-2014, the most traded vIX futures exchange-traded product lost practically all of its value, ruining unexperienced investors. hence, this paper investigates appropriateness of these complex derivatives with investor's risk aversion. We address portfolio-choice optimality under uncertainty, for overlay allocations composed of equities, bonds, and vIX futures. This paper proposes a non-trivial solution based on the expected utility theory to simulate investor's behavior with risk aversion. Furthermore, it derives an investor's surprise metric defined as a welfare criterion measure, and a modelimplied risk premium defined as the insurance premium investor pays ex post to hedge. Empirical results show investing in vIX futures significantly beats traditionally diversified portfolios, but they turn to be particularly inappropriate for risk-loving investors. From the asset management perspective, this paper has practical implications since it recommends pedagogical efforts to raise investors' awareness of overlay strategies.",
+    "abstract_license": null,
+    "authors": [
+      "Anmar Al Wakil"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.26870/jbafp.2018.01.004",
+    "journal_ref": null,
+    "pdf_url": "https://jbafp.jams.pub/download/article/1/1/5/pdf",
+    "published": "2019-08-26",
+    "source": "openalex",
+    "source_id": "W2805645354",
+    "title": "WHEN GAMBLING IS NOT WINNING: EXPLORING OPTIMALITY OF VIX TRADING UNDER THE EXPECTED UTILITY THEORY",
+    "url": "https://doi.org/10.26870/jbafp.2018.01.004",
+    "venue": "Journal of Business Accounting and Finance Perspectives",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Business Accounting and Finance Perspectives"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

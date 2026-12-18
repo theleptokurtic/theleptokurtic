@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…stock market, using data from S&P 500 companies over the period from 2007 to 2022 using aggregate ESG scores from Refinitiv (LSEG). We employed an empi…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…stock market, using data from S&P 500 companies over the period from 2007 to 2022 using aggregate ESG scores from Refinitiv (LSEG). We employed an empi…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…stock market, using data from S&P 500 companies over the period from 2007 to 2022 using aggregate ESG scores from Refinitiv (LSEG). We employed an empi…",
+      "value": 15.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "sustainability-as-a-defensive-strategy-esg-risk-exposure-and-returns-i",
+  "key": "doi:10.1002/bse.71463",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We analyzed the relationship between environmental, social, and governance (ESG) metrics, financial risk, and expected returns in the US stock market, using data from S&P 500 companies over the period from 2007 to 2022 using aggregate ESG scores from Refinitiv (LSEG). We employed an empirical approach that combines portfolio analysis based on ESG and ESG‐Momentum quintiles, traditional and tail risk measures (standard deviation, Value at Risk, and Expected Shortfall), higher order moments of return distributions (skewness and kurtosis), as well as cross‐sectional regressions using the method of Fama and MacBeth. We show that ESG scores, in isolation, do not exhibit significant predictive power over future returns. However, firms with high ESG performance are consistently associated with lower risk exposure, reflecting a more conservative and resilient profile. The ESG‐Momentum factor, although it does not consistently deliver superior returns, has shown greater stability and lower sensitivity to extreme losses. The findings suggest that ESG metrics add value primarily by mitigating financial risk rather than enhancing return potential. Thus, ESG functions as a strategic risk management mechanism that reduces firms' exposure to downside and tail risks. These results offer practical implications for investors and portfolio managers seeking defensive strategies with a sustainability focus.",
+    "abstract_license": null,
+    "authors": [
+      "Gabriel da Rosa Janone",
+      "Henrique Pinto Ramos",
+      "Cristian Rogério Foguesatto"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/bse.71463",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bse.71463",
+    "published": "2026-09-13",
+    "source": "openalex",
+    "source_id": "W7212438217",
+    "title": "Sustainability as a Defensive Strategy: ESG, Risk Exposure, and Returns in US Stocks",
+    "url": "https://doi.org/10.1002/bse.71463",
+    "venue": "Business Strategy and the Environment",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "15 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Business Strategy and the Environment (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 23.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

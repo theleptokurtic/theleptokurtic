@@ -1,0 +1,196 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "event_driven",
+      "mean_reversion",
+      "momentum",
+      "seasonality_calendar",
+      "sentiment_text",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Russell",
+      "500 stocks"
+    ],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…dict its earnings and announcement returns. Using a broad sample from 2009 to 2012, we find that the aggregate opinion from individual tweets successful…",
+      "value": 2012
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…dict its earnings and announcement returns. Using a broad sample from 2009 to 2012, we find that the aggregate opinion from individual tweets successful…",
+      "value": 2009
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…dict its earnings and announcement returns. Using a broad sample from 2009 to 2012, we find that the aggregate opinion from individual tweets successful…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": "…w, OPI_BAYES is significantly positive, with a coefficient of 0.0275 (t-statistic = 2.84), and similarly OPI_VOCAB is significantly positive, with a coefficie…",
+      "value": 2.84
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…the difference in EXRET is much higher, [0.2360*(0.784 – -0.504)=] 30.4 bps per three trading days (approximately 29.0 percent annualized return). Th…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": {
+    "added": "2026-12-18",
+    "characters_read": 83861,
+    "pages": 67,
+    "source": "open-access copy listed by OpenAlex: https://utoronto.scholaris.ca/bitstreams/6d333244-3cf6-4ca6-b86e-7ffe48e75868/download"
+  },
+  "id": "can-twitter-help-predict-firm-level-earnings-and-stock-returns",
+  "key": "doi:10.2308/accr-51865",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Prior research has examined how companies exploit Twitter in communicating with investors, and whether Twitter activity predicts the stock market as a whole. We test whether opinions of individuals tweeted just prior to a firm's earnings announcement predict its earnings and announcement returns. Using a broad sample from 2009 to 2012, we find that the aggregate opinion from individual tweets successfully predicts a firm's forthcoming quarterly earnings and announcement returns. These results hold for tweets that convey original information, as well as tweets that disseminate existing information, and are stronger for tweets providing information directly related to firm fundamentals and stock trading. Importantly, our results hold even after controlling for concurrent information or opinion from traditional media sources, and are stronger for firms in weaker information environments. Our findings highlight the importance of considering the aggregate opinion from individual tweets when assessing a stock's future prospects and value.",
+    "abstract_license": null,
+    "authors": [
+      "Eli Bartov",
+      "Lucile Faurel",
+      "Partha S. Mohanram"
+    ],
+    "categories": [],
+    "cited_by": 734,
+    "comment": null,
+    "doi": "https://doi.org/10.2308/accr-51865",
+    "journal_ref": null,
+    "pdf_url": "https://utoronto.scholaris.ca/bitstreams/6d333244-3cf6-4ca6-b86e-7ffe48e75868/download",
+    "published": "2017-07-01",
+    "source": "openalex",
+    "source_id": "W3125521553",
+    "title": "Can Twitter Help Predict Firm-Level Earnings and Stock Returns?",
+    "url": "https://doi.org/10.2308/accr-51865",
+    "venue": "The Accounting Review",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "t-stat = 2.84: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Accounting Review"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 31.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.57
+  },
+  "verification": null
+}

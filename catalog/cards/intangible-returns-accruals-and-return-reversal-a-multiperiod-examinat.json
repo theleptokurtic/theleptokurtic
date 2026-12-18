@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ice the information contained in accruals. My study shows that in the four-year period prior to accrual recognition, equity prices tend to be driven…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "intangible-returns-accruals-and-return-reversal-a-multiperiod-examinat",
+  "key": "doi:10.2308/accr.2010.85.4.1347",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Prior studies employ a two-period empirical model and interpret the negative association between accruals in period one and returns in period two as evidence that investors misprice the information contained in accruals. In contrast to prior studies, I employ a three-period log-linear model decomposed from a firm’s book-to-market ratio and show that investors do not misprice the information contained in accruals. My study shows that in the four-year period prior to accrual recognition, equity prices tend to be driven disproportionately by intangible returns, or returns not explained by accounting measures. Accordingly, the relation between prior period intangible returns and future period returns subsumes the relation between current period accruals and future returns. In addition, I link the accrual anomaly and the value/growth anomaly to a common economic mechanism (intangible returns) and show that a strong negative relation between external financing activities and future returns is not subsumed by the accrual anomaly.",
+    "abstract_license": null,
+    "authors": [
+      "Robert J. Resutek"
+    ],
+    "categories": [],
+    "cited_by": 29,
+    "comment": null,
+    "doi": "https://doi.org/10.2308/accr.2010.85.4.1347",
+    "journal_ref": null,
+    "pdf_url": "https://repositories.lib.utexas.edu/bitstreams/af3d7231-2027-46f1-9102-1f7008600ce8/download",
+    "published": "2010-06-30",
+    "source": "openalex",
+    "source_id": "W3121991943",
+    "title": "Intangible Returns, Accruals, and Return Reversal: A Multiperiod Examination of the Accrual Anomaly",
+    "url": "https://doi.org/10.2308/accr.2010.85.4.1347",
+    "venue": "The Accounting Review",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Accounting Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

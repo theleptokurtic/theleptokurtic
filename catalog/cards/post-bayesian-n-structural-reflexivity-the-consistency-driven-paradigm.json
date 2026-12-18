@@ -1,0 +1,162 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "post-bayesian-n-structural-reflexivity-the-consistency-driven-paradigm",
+  "key": "doi:10.5281/zenodo.19997355",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The evolution of traditional quantitative strategies is driven by historical return signals, where strategy selection, elimination, and weight allocation are basedsolely on backtest performance. This paradigm faces an unavoidable epistemological dilemma: repeatedly searching over a limited sample of historical data inevitably uncovers a large number of strategies that appear “optimal” ex post, yettheir excess returns are merely statistical artifacts of noise. This paper proposesan alternative paradigm —the evolution of a strategy pool is no longer drivenby profit and loss signals, but instead by the internal consistency measure of theentire strategy set as a trigger criterion. When the existing strategy set, as a cognitive whole, can no longer coherently explain the incoming market data stream,the system judges that the current conceptual architecture is no longer suitablefor the environment, thereby triggering structural revision —pruning obsolete factors, introducing new variables, and restructuring the constraint network. Thispaper translates this idea into a practical engineering framework: each strategyis formalized as a weighted constraint network, and the entire strategy pool isrepresented as a hypergraph structure of these subnetworks. A consistency measure composed of three components —cross-consistency, structural stability, andexplanatory compression —is defined, and its sustained decline is adopted as thestrict trigger condition for structural revision. A formalized diagnostic mappinglayer is constructed to bridge consistency decomposition and operator triggering. Three types of topological operators —coagulation, dimension lifting, and surgery—together with their normative constraints are designed. The principle of inductive saturation is incorporated into model complexity control, yielding an upperbound on the total weight of the constraint network based on the Cramér-Raolower bound. The paper further points out that the framework entails a fundamental safety risk —a system empowered to modify its own cognitive architecturemay bypass preset value constraints during self-referential revision. To addressthis, three rigid boundary constraints —the non-manipulability principle, the selfreferential safety principle, and the disengagement switch —are embedded atopthe technical framework, supplemented by a safety-conservative protocol for SMTsolver timeouts, forming the structural prerequisite to prevent the meta-strategyfrom spiraling out of control.",
+    "abstract_license": null,
+    "authors": [
+      "Changzheng Zhou",
+      "ZIQING zhou"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.19997355",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/19997356/files/Post-Bayesian%20N;%20%20Structural%20Reflexivity%20%E2%80%94%20The%20Consistency-Driven%20Paradigm%20and%20Meta-Constraint%20Security%20Boundaries%20in%20Quantitative%20Strategy%20Self-Evolution.pdf",
+    "published": "2026-05-03",
+    "source": "openalex",
+    "source_id": "W7159927447",
+    "title": "Post-Bayesian N: Structural Reflexivity —The Consistency-Driven Paradigm and Meta-Constraint Security Boundaries in Quantitative Strategy Self-Evolution",
+    "url": "https://doi.org/10.5281/zenodo.19997355",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

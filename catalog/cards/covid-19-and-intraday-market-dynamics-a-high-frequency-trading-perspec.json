@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ogy stocks during the COVID-19 pandemic (2020) compared to pre-COVID (2019) and post- COVID (2021) periods. Using daily market data from Apple, Microsoft, Tesla, and A…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ogy stocks during the COVID-19 pandemic (2020) compared to pre-COVID (2019) and post- COVID (2021) periods. Using daily market data from Apple, Microsoft, Tesla, and A…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ogy stocks during the COVID-19 pandemic (2020) compared to pre-COVID (2019) and post- COVID (2021) periods. Using daily market data from Apple, Microsoft, Tesla, and A…",
+      "value": 2.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "covid-19-and-intraday-market-dynamics-a-high-frequency-trading-perspec",
+  "key": "doi:10.46609/ijsser.2026.v11i03.008",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study examines intraday volatility and trading volume patterns in major U.S. technology stocks during the COVID-19 pandemic (2020) compared to pre-COVID (2019) and post- COVID (2021) periods. Using daily market data from Apple, Microsoft, Tesla, and Amazon, we calculate intraday and overnight returns, volatility metrics, and volume statistics. Statistical analysis using two-sample t-tests confirms that intraday volatility increased significantly during COVID-19 (p < 0.001 for all stocks), with percentage increases ranging from 81% to 114% and large effect sizes (Cohen's d > 0.9). Results show that intraday price movements contributed over 50% of total daily volatility. The clustering of volatility and volume spikes during March-April 2020 crisis months, combined with circuit breaker activations, suggests patterns consistent with highfrequency trading (HFT) activity. These findings contribute to understanding how algorithmic trading amplifies market stress during unprecedented economic shocks.",
+    "abstract_license": null,
+    "authors": [
+      "Rishab Pillai"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.46609/ijsser.2026.v11i03.008",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.46609/ijsser.2026.v11i03.008",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7155224579",
+    "title": "COVID-19 and Intraday Market Dynamics: A High-Frequency Trading Perspective",
+    "url": "https://doi.org/10.46609/ijsser.2026.v11i03.008",
+    "venue": "International Journal of Social Science and Economic Research",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "2 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Social Science and Economic Research"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.57"
+    ],
+    "region": "us",
+    "relevance": 0.57
+  },
+  "verification": null
+}

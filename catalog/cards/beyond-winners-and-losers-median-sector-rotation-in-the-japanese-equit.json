@@ -1,0 +1,170 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "beyond-winners-and-losers-median-sector-rotation-in-the-japanese-equit",
+  "key": "doi:10.5121/ijdkp.2025.15301",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This study evaluates the effectiveness of a median sector rotation strategy within the Nikkei 500 component sectors, building on prior research that demonstrated superior risk-adjusted returns by selecting midperforming assets. Unlike traditional momentum-based investing, which focuses on winners or losers, the median strategy systematically reallocates capital to sectors with moderate past performance, reducing volatility while maintaining steady growth. Our findings reveal that quarterly and semi-annual rebalancing optimize returns in Japan, differing from U.S.-based studies where monthly rebalancing was more effective. Unlike buy-and-hold investing, the median strategy tends to outperforms total return and drawdown reduction, making it a viable alternative for public investors. By applying structured sector rotation rather than passive indexing, investors gain exposure to Japan’s strongest industries while mitigating downside risk. The results highlight the strategy’s adaptability across markets and suggest broader applications in global equities, fixed income, and multi-asset portfolios for enhanced portfolio resilience.",
+    "abstract_license": null,
+    "authors": [
+      "Sreeya Kotrakona",
+      "Natasya Liew",
+      "Eugene Pinsky"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5121/ijdkp.2025.15301",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.5121/ijdkp.2025.15301",
+    "published": "2025-05-28",
+    "source": "openalex",
+    "source_id": "W4410048313",
+    "title": "BEYOND WINNERS AND LOSERS: MEDIAN SECTOR ROTATION IN THE JAPANESE EQUITY MARKET",
+    "url": "https://doi.org/10.5121/ijdkp.2025.15301",
+    "venue": "International Journal of Data Mining & Knowledge Management Process",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Data Mining & Knowledge Management Process"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.87"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.87
+  },
+  "verification": null
+}

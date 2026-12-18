@@ -1,0 +1,167 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "dynamics-of-changes-in-commodity-indices-for-commodities-wheat-corn-so",
+  "key": "title:dynamics of changes in commodity indices for commodities wheat corn soybeans sugar cocoa",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Commodity indices determine the weighted price of various groups of goods. At the same time, the dynamics of such indices reflects the dynamics of prices for the corresponding goods. In turn, commodity indices are interconnected with the dynamics of indices, both the securities market and the general world market. An analysis of this relationship helps to understand the dynamics of the functioning and development of individual market segments, the economy as a whole, and various business entities. An important aspect of this analysis is the assessment of relationships, primarily between groups of goods that are placed on the commodity market. Based on this, the paper considers the main aspects of the analysis of the dynamics of commodity indices, presents graphs of commodity indices for individual groups of goods, and considers the main statistical characteristics of such data. To assess the mutual analysis of the dynamics of changes in commodity indices, the wavelet coherence methodology was used. This methodology makes it possible to evaluate the mutual dynamics of commodity indices over different time horizons. We can better understand the dynamics of the relevant relationship, which is important for making investment decisions. Such assessments are also important for making decisions about interaction in different segments of the world market or the stock market. Some results of assessments of such a methodology are presented. The paper presents a lot of factual material, which helps to understand the logic of the study.",
+    "abstract_license": null,
+    "authors": [
+      "V. I. Lyashenko",
+      "Olena A. Serhiienko",
+      "Oleksandr B. Bilotserkivskyi"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://repository.kpi.kharkov.ua/bitstreams/a96fe045-57cc-4c02-8a88-3068e617a50c/download",
+    "published": "2022-01-01",
+    "source": "openalex",
+    "source_id": "W7199653339",
+    "title": "Dynamics of Changes in Commodity Indices for Commodities: Wheat, Corn, Soybeans, Sugar, Cocoa",
+    "url": "https://repository.kpi.kharkov.ua/handle/KhPI-Press/58837",
+    "venue": "eNTUKhPIIR Repository (Kharkiv Polytechnic Institute)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

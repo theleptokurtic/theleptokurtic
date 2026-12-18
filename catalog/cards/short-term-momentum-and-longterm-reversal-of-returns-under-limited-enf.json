@@ -1,0 +1,165 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "short-term-momentum-and-longterm-reversal-of-returns-under-limited-enf",
+  "key": "doi:10.22004/ag.econ.269729",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We evaluate the ability of the Lucas [25] tree and the Alvarez-Jermann [3] models, both with homogeneous as well as heterogeneous beliefs, to generate a time series of excess returns that displays both short-term momentum and long-term reversal, i.e., positive autocorrelation in the short-run and negative autocorrelation in the long-run. Our analysis is based on a methodological contribution that consists in (i) a recursive characterisation of the set of constrained Pareto optimal allocations in economies with limited enforceability and belief heterogeneity and (ii) an alternative decentralisation of these allocations as competitive equilibria with endogenous borrowing constraints. We calibrate the model to U.S. data as in Alvarez and Jermann [4]. We find that only the Alvarez-Jermann model with heterogeneous beliefs delivers autocorrelations that not only have the correct sign but are also of magnitude similar to the US data.",
+    "abstract_license": null,
+    "authors": [
+      "Pablo F. Beker",
+      "Emilio Espino"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.22004/ag.econ.269729",
+    "journal_ref": null,
+    "pdf_url": "https://ageconsearch.umn.edu/record/269729/files/twerp_1096_beker.pdf",
+    "published": "2015-01-01",
+    "source": "openalex",
+    "source_id": "W2230144810",
+    "title": "Short-Term Momentum and LongTerm Reversal of Returns under Limited Enforceability and Belief Heterogeneity",
+    "url": "https://ageconsearch.umn.edu/record/269729/files/twerp_1096_beker.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

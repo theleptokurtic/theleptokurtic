@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…Based on data for 59 futures covering all major asset classes between 2000 and 2018, they find that the average optimal allocation to time-series (cross-…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…Based on data for 59 futures covering all major asset classes between 2000 and 2018, they find that the average optimal allocation to time-series (cross-…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…Based on data for 59 futures covering all major asset classes between 2000 and 2018, they find that the average optimal allocation to time-series (cross-…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "optimal-allocation-to-time-series-and-cross-sectional-momentum",
+  "key": "doi:10.3905/jpm.2021.1.213",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The authors examine the optimal combination of time-series (absolute) and cross-sectional (relative) momentum in a pure trend-following strategy. They show that the solution depends on two main inputs: (1) the signal (trend) strengths of and (2) the covariances between the different instruments in the investment universe. Time-series momentum leads to superior results when all instruments have similar trends and correlations are low. Conversely, cross-sectional momentum (relative momentum) is preferable in periods in which the correlations are high and the dispersion in the signals is large. The authors construct an (ex ante) optimal momentum portfolio and provide empirical evidence that an (ex ante) optimal dynamic allocation to absolute and relative trends outperforms (ex post) the pure time-series and cross-sectional strategies. Based on data for 59 futures covering all major asset classes between 2000 and 2018, they find that the average optimal allocation to time-series (cross-sectional) momentum is around 80% (20%). TOPICS:Statistical methods, portfolio construction, performance measurement Key Findings ▪ A trend follower should dynamically amend the allocation to time-series and cross-sectional trends to adapt to the changing market conditions. ▪ The ex ante optimal allocation to time-series and cross-sectional trends depends on the trend strengths of and the covariances between the instruments traded. ▪ The higher the trend dispersion and the correlation between the instruments the more a trend follower should weight cross-sectional trend bets ceteris paribus.",
+    "abstract_license": null,
+    "authors": [
+      "Olivier Schmid",
+      "Patrick Wirth"
+    ],
+    "categories": [],
+    "cited_by": 5,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jpm.2021.1.213",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2021-01-30",
+    "source": "openalex",
+    "source_id": "W3128938304",
+    "title": "Optimal Allocation to Time-Series and Cross-Sectional Momentum",
+    "url": "https://doi.org/10.3905/jpm.2021.1.213",
+    "venue": "The Journal of Portfolio Management",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "The Journal of Portfolio Management (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 23.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

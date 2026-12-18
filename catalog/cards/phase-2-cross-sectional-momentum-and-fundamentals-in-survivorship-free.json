@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…e H2 composite is an equal-weighted rank average — a transparent, low-capacity signal designed to test whether the five characteristics add informat…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [
+      "S&P 500",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…e, volatility, momentum, and fundamental features produced detectable out-of-sample alpha in a fixed 50-stock large-cap universe over 2023–2026. Phase 1…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…l equity return predictability in the US large-cap universe. Phase 1 (2024–2026) tested whether an XGBoost machine-learning ranking model trained on…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…l equity return predictability in the US large-cap universe. Phase 1 (2024–2026) tested whether an XGBoost machine-learning ranking model trained on…",
+      "value": 2024
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…l equity return predictability in the US large-cap universe. Phase 1 (2024–2026) tested whether an XGBoost machine-learning ranking model trained on…",
+      "value": 2.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "phase-2-cross-sectional-momentum-and-fundamentals-in-survivorship-free",
+  "key": "doi:10.17605/osf.io/peh9c",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Pre-Registration: Cross-Sectional Return Predictability in a Survivorship-Bias-Free S&P 500 Universe: Sector-Neutral Momentum and Fundamental Quality Signals Background This study is Phase 2 of an ongoing research programme into cross-sectional equity return predictability in the US large-cap universe. Phase 1 (2024–2026) tested whether an XGBoost machine-learning ranking model trained on price, volatility, momentum, and fundamental features produced detectable out-of-sample alpha in a fixed 50-stock large-cap universe over 2023–2026. Phase 1 concluded with a definitive null result: zero of 21 pre-registered hypothesis families were statistically significant after Holm family-wise error rate correction (FWER ≤ 0.10). Phase 1's null result is not disputed and is not the subject of this study. A post-hoc forensic analysis of Phase 1's strongest single signal (12-month price momentum, IC = +0.0234, ICIR = 2.58, p = 0.013) identified that the result was concentrated in three semiconductor stocks (NVIDIA, Micron, Broadcom) rather than broad cross-sectional dispersion, and was not primarily explained by market beta exposure. This concentration finding motivates the design of Phase 2: testing whether momentum and fundamental signals produce detectable monthly information coefficients in a survivorship-bias-free universe of all historical S&P 500 constituents, after explicitly controlling for sector concentration. Purpose: This study tests two pre-specified hypotheses using survivorship-bias-free CRSP historical data (1,087 unique PERMNOs, 2000–2026) and Compustat point-in-time quarterly fundamentals, both accessed via WRDS: H1 (confirmatory): Does sector-neutral 12-month price momentum (skip-month, GICS sector median de-meaned) produce a positive and statistically significant monthly cross-sectional Spearman information coefficient (IC) when measured against Fama-French 5-factor + momentum residualised monthly excess returns over the confirmatory window 2003–2026? H2 (confirmatory, conditional on H1): Does a pre-specified equal-weighted rank composite of sector-neutral momentum plus five Compustat quality characteristics (return-on-assets, asset growth, accruals, net issuance, leverage change) improve the monthly IC over the momentum-only baseline by at least 0.005, as measured by a paired block-bootstrap test? H3 (exploratory only, no confirmatory claims): Does earnings-surprise conditioning using SEC EDGAR reported earnings data further modulate the IC signal? A pre-committed stopping rule applies: if H1 fails (block-bootstrap p > 0.10), H2 and H3 are immediately reclassified as exploratory and no confirmatory inference proceeds. Data and Methods Universe: All historical S&P 500 constituents from CRSP (crsp.dsp500list), identified by PERMNO, with delisting returns applied using the Shumway (1997) convention. No survivorship bias: a stock enters the cross-section in month t if and only if it was an S&P 500 member at end-of-month t per the CRSP constituent panel. Prices and returns: CRSP monthly stock file (crsp.msf). Target variable: FF5+MOM-residualised monthly excess return, estimated by rolling 36-month OLS on Fama-French 5 factors plus momentum (Ken French Data Library). Fundamentals: Compustat quarterly (comp.fundq) linked via CCM (crsp.ccmxpf_lnkhist). Point-in-time rule: a quarterly observation is available in month t only if max(rdq, datadate + 1 day) + 1 business day ≤ end-of-month(t). Primary test statistic: Monthly cross-sectional Spearman IC, with inference via block-bootstrap (block = 6 months, N = 5,000 resamples), one-tailed p(IC > 0). No machine learning or optimised model weights are used in the confirmatory tests. The H2 composite is an equal-weighted rank average — a transparent, low-capacity signal designed to test whether the five characteristics add information to momentum, not to maximise backtest performance. Expected Outcomes We make no directional prediction. The prior Phase 1 null result, combined with the concentration diagnosis from the forensic epilogue, makes both outcomes plausible: - If H1 passes: it would suggest that sector-neutral momentum in a survivorship-free universe captures genuine cross-sectional dispersion that was obscured in the 50-stock Phase 1 universe by sector concentration. - If H1 fails: it would extend the Phase 1 null result to the broader historical universe and the monthly IC framework, constituting stronger evidence against exploitable momentum in this asset class. Either outcome is reported fully and without selective presentation. The stopping rule and pre-committed definitions in the attached registration document are binding. Relationship to Phase 1: This is a new, independently pre-registered study. It does not revise, repair, or reinterpret the Phase 1 null result. The two studies differ in universe, data source, signal construction, return target, and inference framework. They address complementary but distinct questions and are expected to be written up as separate papers. Data snapshot: WRDS pull completed 2026-03-17. SHA-256 checksums of input data files are recorded in the attached pre-registration document.",
+    "abstract_license": null,
+    "authors": [
+      "Sungmin Hong"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.17605/osf.io/peh9c",
+    "journal_ref": null,
+    "pdf_url": "https://osf.io/peh9c",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7138210577",
+    "title": "Phase 2: Cross-Sectional Momentum and Fundamentals in Survivorship-Free S&P 500 Universe",
+    "url": "https://osf.io/peh9c",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": null
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "2 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 18.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

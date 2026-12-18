@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "Cost Viability and Cointegration Are Anti-Correlated in Liquid US ETF Pairs: A ground-truth-validated negative result for daily-freq…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "stat_arb_pairs"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ttributable to microstructure noise. Walk-forward evaluation over 7.6 out-of-sample years gives Sharpe ratios between +0.25 and -0.37 (all indistinguisha…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…d twins, HOLDRs-style baskets, and deliberate negative controls) over 2010–2026, with pair selection confined to data through 2018 and evaluation con…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…d twins, HOLDRs-style baskets, and deliberate negative controls) over 2010–2026, with pair selection confined to data through 2018 and evaluation con…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…d twins, HOLDRs-style baskets, and deliberate negative controls) over 2010–2026, with pair selection confined to data through 2018 and evaluation con…",
+      "value": 16.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…owered at the evaluated bond-pair spread amplitudes (median synthetic Sharpe 1.4–1.9 at 12–44 bp) and underpowered at tight-tracker amplitudes (0.2 at…",
+      "value": 1.4
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…three have sub-daily half-lives attributable to microstructure noise. Walk-forward evaluation over 7.6 out-of-sample years gives Sharpe ratios between +…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "cost-viability-and-cointegration-are-anti-correlated-in-liquid-us-etf",
+  "key": "doi:10.5281/zenodo.22059836",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We test whether cointegration-based pairs trading in liquid US exchange-traded funds is exploitable at daily frequency under realistic retail execution costs. From a preregistered-style universe of 104 structurally motivated pairs (same-index trackers, sector/parent relations, currency-hedged/unhedged twins, HOLDRs-style baskets, and deliberate negative controls) over 2010–2026, with pair selection confined to data through 2018 and evaluation confined to 2019–2026, we find that cost-viable spreads and cointegrated spreads are nearly disjoint. Of the 104 candidates, 98 have sufficient discovery-window history, 95 of those are wide enough to pay for their own execution, yet only five simultaneously clear cost viability, tradable mean reversion, and a spread-shape reliability flag. Width is abundant; credible reversion is what is scarce. Benjamini–Hochberg correction at q = 0.05 yields eight discoveries, all same-index trackers, of which three have sub-daily half-lives attributable to microstructure noise. Walk-forward evaluation over 7.6 out-of-sample years gives Sharpe ratios between +0.25 and -0.37 (all indistinguishable from zero) for the four discoveries our reliability flag passed, and -1.19 (t = -3.3, significantly negative) for the one discovery it had marked unreliable in advance. Power calibration on synthetic ground truth shows the instrument is well-powered at the evaluated bond-pair spread amplitudes (median synthetic Sharpe 1.4–1.9 at 12–44 bp) and underpowered at tight-tracker amplitudes (0.2 at 5 bp), so the negative result is demonstrated where it is testable, and the tight-tracker segment is untestable at this frequency and cost. The viability–significance rank correlation across the universe (ρ = +0.446) is reported descriptively only: no-market control universes reproduce it at +0.997 or erase it entirely depending on generator structure the data cannot identify, so it supports no economic inference. A methodological byproduct is reported in full: on a null calibrated to the real SPY/IVV spread — a persistent wandering component under heavy white noise — every short-lag ADF policy rejects the true null on 95–100% of draws, while AIC-selected long augmentation, often mistaken for a power bug, is the least distorted at 33%, which is why the scan carries the reliability flag rather than trusting p-values on noise-dominated spreads.",
+    "abstract_license": null,
+    "authors": [
+      "Michael M. Ross"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.22059836",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/22059837/files/Cost_Viability_and_Cointegration.pdf",
+    "published": "2026-08-22",
+    "source": "openalex",
+    "source_id": "W7204001217",
+    "title": "Cost Viability and Cointegration Are Anti-Correlated in Liquid US ETF Pairs: A ground-truth-validated negative result for daily-frequency statistical arbitrage",
+    "url": "https://doi.org/10.5281/zenodo.22059836",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 5.60: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "16 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 58.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs",
+      "fx",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs; region us; relevance 0.99"
+    ],
+    "region": "us",
+    "relevance": 0.99
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-18"
+  }
+}

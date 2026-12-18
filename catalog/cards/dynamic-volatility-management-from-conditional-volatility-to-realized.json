@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…rtfolio value subject to an upper cap on the realized volatility. Our out-of-sample backtesting results show that this novel strategy delivers higher ris…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "dynamic-volatility-management-from-conditional-volatility-to-realized",
+  "key": "doi:10.21314/jois.2019.109",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "The volatility of concern in conventional volatility-managed strategies such as volatility targeting and mean–variance optimization is the expected conditional volatility. However, for investors, it is the realized volatility that is important, because there is only one realization in the market. Simply managing the conditional volatility may not help regulate the realized volatility of the actual portfolio performance. This paper provides a multiperiod strategy that directly manages the realized volatility over a long horizon. More specifically, the strategy maximizes the expected portfolio value subject to an upper cap on the realized volatility. Our out-of-sample backtesting results show that this novel strategy delivers higher risk-adjusted returns than volatility targeting, and it successfully caps the realized volatility below the targeted level. The results are consistent across twelve equity markets and five targeted volatility levels.",
+    "abstract_license": null,
+    "authors": [
+      "Rongju Zhang",
+      "Nicolas Langrené",
+      "Yu Tian",
+      "Zili Zhu"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.21314/jois.2019.109",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2019-01-01",
+    "source": "openalex",
+    "source_id": "W2969571148",
+    "title": "Dynamic volatility management: from conditional volatility to realized volatility",
+    "url": "https://doi.org/10.21314/jois.2019.109",
+    "venue": "The Journal of Investment Strategies",
+    "venue_lists": [
+      "cwts-core",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Investment Strategies"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

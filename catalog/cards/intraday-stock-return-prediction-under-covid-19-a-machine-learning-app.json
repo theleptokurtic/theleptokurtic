@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "intraday-stock-return-prediction-under-covid-19-a-machine-learning-app",
+  "key": "doi:10.54254/2754-1169/2025.lh25205",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This research examines the constraints of the Fama-French Five-Factor (FF5) model within high-frequency trading contexts and suggests the amalgamation of Machine Learning (ML) methodologies with newly developed intraday features to more effectively capture return dynamics at the index level. We use high-frequency data from all the stocks that make up the S&P 500 to see how well linear and nonlinear predictive frameworks work when the market is very volatile and when structural changes happen because of the COVID-19 pandemic. In predicting next-day open-to-close returns, our results demonstrate that machine learning models—in particular, XGBoost—perform noticeably better than linear benchmarks, especially when enhanced with unique intraday factors like realized volatility and volume-price dynamics. In the long run, the model produces economically significant excess returns and exhibits high predictive accuracy with positive and statistically significant alpha under standard factor models. These findings suggest that traditional asset pricing models fall short in capturing short-term market dynamics, and that integrating high-frequency signals can substantially improve return forecasting in turbulent periods.",
+    "abstract_license": null,
+    "authors": [
+      "Ruiyang Huang",
+      "Xuanxuan Pan"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.54254/2754-1169/2025.lh25205",
+    "journal_ref": null,
+    "pdf_url": "https://www.ewadirect.com/proceedings/aemps/article/view/25205/pdf",
+    "published": "2025-07-20",
+    "source": "openalex",
+    "source_id": "W4412495323",
+    "title": "Intraday Stock Return Prediction under COVID-19: A Machine Learning Approach with High-Frequency Factor Design",
+    "url": "https://doi.org/10.54254/2754-1169/2025.lh25205",
+    "venue": "Advances in Economics Management and Political Sciences",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Advances in Economics Management and Political Sciences"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.90"
+    ],
+    "region": "us",
+    "relevance": 0.9
+  },
+  "verification": null
+}

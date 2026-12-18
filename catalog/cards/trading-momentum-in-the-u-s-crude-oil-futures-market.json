@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "technical_indicators"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…rmediate (WTI) crude oil prices are collected for the period 28th May 2004 – 30th April 2024. The performance of the trading system is measured using both the Sha…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…rmediate (WTI) crude oil prices are collected for the period 28th May 2004 – 30th April 2024. The performance of the trading system is measured using both the Sha…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…rmediate (WTI) crude oil prices are collected for the period 28th May 2004 – 30th April 2024. The performance of the trading system is measured using both the Sha…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "trading-momentum-in-the-u-s-crude-oil-futures-market",
+  "key": "doi:10.32479/ijeep.16520",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper investigates if the Rate of Change (ROC), as a popular measure of momentum, can serve as a reliable technical analysis indicator to improve stock price prediction for U.S. West Texas Intermediate (WTI) crude oil futures market. The methodology centers on the application of the ROC and/or Moving Average (MA) price crossover/cross under strategies as a trading system. End of month futures prices of West Texas Intermediate (WTI) crude oil prices are collected for the period 28th May 2004 – 30th April 2024. The performance of the trading system is measured using both the Sharpe and Sortino ratios, thereby adjusting for total and downside risks. The model is also benchmarked against the naïve buy-and-hold strategy. Overall findings suggest a ROC based on 14-month periods outperform other momentum-based indicators, including when combined with price-crossover moving average strategies, and the naïve buy-and-hold strategy. After adjusting for the negative returns, the downside risk or semi-deviation amounted to 8.5%, and a Sortino value of 4.58. The Sortino value is however biased due to the 295% return witnessed in 2009. Findings have some vital policy implications for regulatory bodies and traders in the WTI crude oil energy futures market.",
+    "abstract_license": null,
+    "authors": [
+      "Ikhlaas Gurrib",
+      "Olga Starkova",
+      "Dalia Hamdan"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.32479/ijeep.16520",
+    "journal_ref": null,
+    "pdf_url": "https://econjournals.com/index.php/ijeep/article/download/16520/8218",
+    "published": "2024-09-07",
+    "source": "openalex",
+    "source_id": "W4402334388",
+    "title": "Trading Momentum in the U.S. Crude Oil Futures Market",
+    "url": "https://doi.org/10.32479/ijeep.16520",
+    "venue": "International Journal of Energy Economics and Policy",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-70"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Energy Economics and Policy"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities, futures; region us; relevance 0.48"
+    ],
+    "region": "us",
+    "relevance": 0.48
+  },
+  "verification": null
+}

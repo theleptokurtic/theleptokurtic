@@ -1,0 +1,164 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…0 largest U.S. public pension plans over the fifteen year period from 2001 through 2015, we evaluate the Efficient Markets Hypothesis and its implication tha…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…0 largest U.S. public pension plans over the fifteen year period from 2001 through 2015, we evaluate the Efficient Markets Hypothesis and its implication tha…",
+      "value": 2001
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…0 largest U.S. public pension plans over the fifteen year period from 2001 through 2015, we evaluate the Efficient Markets Hypothesis and its implication tha…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "active-versus-passive-investment-strategy-evidence-from-public-pension",
+  "key": "title:active versus passive investment strategy evidence from public pension plans",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Using a database of the 160 largest U.S. public pension plans over the fifteen year period from 2001 through 2015, we evaluate the Efficient Markets Hypothesis and its implication that it is difficult for active strategies to outperform passive strategies. Specifically, we compare the performance of public pension plans’ active strategies with an estimated, less expensive, passive strategy on an annual basis. Potential passive strategy performance is calculated using a weighted average return. Pension plan provided asset allocations are utilized for weights and the performance of related, common, indexed exchange traded funds (ETFs) are used for returns. In addition, we consider the impact of plan size on performance to evaluate the potential benefit of additional resources. Finally, we illustrate the significant management expenses and fees paid by public pension plans and investigate their relation with pension plans’ performance to evaluate the implication that professional managers are worth their pay because they can “beat the market”",
+    "abstract_license": null,
+    "authors": [
+      "Sydney MacWhorter"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://scholarworks.lib.csusb.edu/meeting-minds/2017/full_conference.pdf",
+    "published": "2017-01-01",
+    "source": "openalex",
+    "source_id": "W2990976560",
+    "title": "Active Versus Passive Investment Strategy: Evidence From Public Pension Plans",
+    "url": "https://scholarworks.lib.csusb.edu/meeting-minds/2017/oral-pres-full/9",
+    "venue": "CSUSB ScholarWorks (California State University, San Bernardino)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

@@ -1,0 +1,172 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "a-review-of-momentum-as-an-investment-strategy",
+  "key": "doi:10.17010/ijf/2015/v9i10/79556",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Existing literature claims momentum as a profitable investment strategy. It is widely documented in finance literature that momentum profit has explanatory power, and it provides additional information for explaining the abnormal returns of the stocks. The paper was written with a purpose to report the findings of existing literature to identify decompose and define the dynamics of momentum as an investment strategy. The contribution of the study would broadly be four folded: (a) The outcome of the study fills the void in the existing stocks of literature on momentum investing strategies, (b) the presence of momentum profits may induce the investors to develop momentum investment strategies so as to minimize the vulnerability, and (c) understanding of the drivers of momentum profits in the up market and down market states of the market may help the market participants to devise their trading strategies under momentum investing, (d) the knowledge of volatility behaviour of winners, losers, and momentum profits and the volatility drivers of momentum would contribute to market participants in trading of volatility risk and returns.",
+    "abstract_license": null,
+    "authors": [
+      "Ranajee Ranajee",
+      "Rajesh Pathak",
+      "Satish Kumar"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.17010/ijf/2015/v9i10/79556",
+    "journal_ref": null,
+    "pdf_url": "https://www.indianjournaloffinance.co.in/index.php/IJF/article/download/79556/75471",
+    "published": "2015-10-01",
+    "source": "openalex",
+    "source_id": "W2202084045",
+    "title": "A Review of Momentum as an Investment Strategy",
+    "url": "https://doi.org/10.17010/ijf/2015/v9i10/79556",
+    "venue": "Indian Journal of Finance",
+    "venue_lists": [
+      "poland-20",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Indian Journal of Finance"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 6.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.36
+  },
+  "verification": null
+}

@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "mean_reversion",
+      "stat_arb_pairs",
+      "technical_indicators",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "GICS sectors"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…during the COVID-19 shockconfirm that profitability is not driven by data-snooping or microstructure artifacts. Overall, the findings provide new eviden…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "trade-level-regression-analysis-of-predictive-signals-in-pairs-trading",
+  "key": "doi:10.54254/3049-5768/2026.31347",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "This paper examines the viability of high-frequency pairs trading in China's A-share market using minute-level data across three GICS sectors. Applying a Bollinger-band framework to 4,500 cointegrated stock pairs, we document consistentthough moderategross profitability. We then conduct trade-level regressions to isolate drivers of profitability and identify three key determinants: spread volatility, market-cap disparity within pairs, and multi-frequency return correlations. Further diagnostics show that execution latency significantly erodes returns, convergence reliability closely aligns with estimated half-lives, and exit effectiveness varies asymmetrically across long and short trades. Sector-level results reveal that Consumer Discretionary delivers the strongest risk-adjusted performance, while Retailing features the fastest mean-reversion and highest trade frequency. Robustness checksincluding random-pair bootstraps, threshold sensitivity tests, and stress-period performance during the COVID-19 shockconfirm that profitability is not driven by data-snooping or microstructure artifacts. Overall, the findings provide new evidence that high-frequency statistical arbitrage remains feasible in an emerging market setting, while highlighting the critical roles of execution speed, volatility conditions, and behavioral inattention in shaping trade-level outcomes.",
+    "abstract_license": null,
+    "authors": [
+      "Zhouyang Ren",
+      "Yuelin Li",
+      "Sibo Yan"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.54254/3049-5768/2026.31347",
+    "journal_ref": null,
+    "pdf_url": "https://jfba.ewapub.com/article/view/31347.pdf",
+    "published": "2026-01-16",
+    "source": "openalex",
+    "source_id": "W7124451914",
+    "title": "Trade-level regression analysis of predictive signals in pairs trading",
+    "url": "https://doi.org/10.54254/3049-5768/2026.31347",
+    "venue": "Journal of Fintech and Business Analysis",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Fintech and Business Analysis"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.75"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.75
+  },
+  "verification": null
+}

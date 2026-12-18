@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…market. Analyzing the yearly database of non-financial US firms from 2000 to 2019, we find that an increase in the VIX index has a positive impact on t…",
+      "value": 2019
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…market. Analyzing the yearly database of non-financial US firms from 2000 to 2019, we find that an increase in the VIX index has a positive impact on t…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…market. Analyzing the yearly database of non-financial US firms from 2000 to 2019, we find that an increase in the VIX index has a positive impact on t…",
+      "value": 19.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "cboe-volatility-index-vix-and-corporate-market-leverage",
+  "key": "doi:10.1080/23322039.2022.2111798",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "Our paper investigates the nexus between the CBOE Volatility Index (VIX) and the market leverage of firms listed on the US stock market. Analyzing the yearly database of non-financial US firms from 2000 to 2019, we find that an increase in the VIX index has a positive impact on the leverage of the corporate market. We also find robust evidence that the US-listed firms tend to use more market leverage in the future year when the VIX index ascends. Furthermore, we find a more prominent positive effect of the change in the VIX index on the long-term market leverage than the short-term market leverage. Different approaches for the panel models firmly support our findings. In addition, our research suggests that the implied volatility index is a good proxy to measure investors’ fear of securities investment and provides a good foundation for making the capital structure decisions for the firms listed on the US stock market.",
+    "abstract_license": null,
+    "authors": [
+      "Giang Huong Thi Vuong",
+      "Huu Manh Nguyen",
+      "Wing‐Keung Wong"
+    ],
+    "categories": [],
+    "cited_by": 31,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/23322039.2022.2111798",
+    "journal_ref": null,
+    "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23322039.2022.2111798",
+    "published": "2022-08-21",
+    "source": "openalex",
+    "source_id": "W4292512756",
+    "title": "CBOE volatility index (VIX) and corporate market leverage",
+    "url": "https://doi.org/10.1080/23322039.2022.2111798",
+    "venue": "Cogent Economics & Finance",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "19 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Cogent Economics & Finance"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities; region us; relevance 0.30"
+    ],
+    "region": "us",
+    "relevance": 0.3
+  },
+  "verification": null
+}

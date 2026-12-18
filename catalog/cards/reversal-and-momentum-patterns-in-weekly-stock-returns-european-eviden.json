@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "seasonality_calendar",
+      "sentiment_text"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…edium‐term momentum strategies remain profitable after accounting for transaction costs, short‐term reversal strategies can be mainly explained by transactio…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-18",
+  "fulltext": null,
+  "id": "reversal-and-momentum-patterns-in-weekly-stock-returns-european-eviden",
+  "key": "doi:10.1002/rfe.1037",
+  "last_updated": "2026-12-18",
+  "paper": {
+    "abstract": "We analyze short‐term reversal and medium‐term momentum patterns in weekly stock returns in Europe. Focusing on raw and stock‐specific returns, our empirical results show for both return specifications (a) a negative relation between weekly past returns and future returns in the short run and (b) a positive relation in the medium run. However, returns from reversal and momentum strategies based on stock‐specific returns are less volatile. In further analyses, we find short‐term reversal and medium‐term momentum patterns to be connected to stock characteristics. Looking at the potential causes of these effects, our results do not support the idea that short‐term reversal in weekly stock returns is due to an over‐ or underreaction to firm‐specific news nor that it is mainly driven by illiquidity. Medium‐term momentum in weekly stock returns, on the other hand, can be connected to behavioral biases. Our concluding tests confirm that our findings are robust among industries, in subperiods, for the January effect and in varying market states. Finally, while medium‐term momentum strategies remain profitable after accounting for transaction costs, short‐term reversal strategies can be mainly explained by transaction costs due to their high turnover.",
+    "abstract_license": null,
+    "authors": [
+      "Hannah Lea Hühn",
+      "Hendrik Scholz"
+    ],
+    "categories": [],
+    "cited_by": 7,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/rfe.1037",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.2552580",
+    "published": "2018-08-22",
+    "source": "openalex",
+    "source_id": "W3125810641",
+    "title": "Reversal and momentum patterns in weekly stock returns: European evidence",
+    "url": "https://doi.org/10.1002/rfe.1037",
+    "venue": "Review of Financial Economics",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Review of Financial Economics"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 16.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

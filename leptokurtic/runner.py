@@ -40,14 +40,16 @@ def implemented(card_ids: set[str]) -> dict[str, tuple[Path, str]]:
     return found
 
 
-def run_card(cat: Catalog, card_id: str, path: Path, label: str, ticker: str = "SPY", n_sims: int = 1000) -> dict:
-    from leptokurtic.data.providers import YahooProvider
+def run_card(cat: Catalog, card_id: str, path: Path, label: str, ticker: str = "SPY", n_sims: int = 1000,
+             provider: str | None = None) -> dict:
+    from leptokurtic.data.providers import get_provider
     from leptokurtic.factors import factor_regression, load_french_factors
     from leptokurtic.validation import validate
 
     card = next(c for c in cat.cards if c.id == card_id)
     cls = load_strategy_class(path)
-    raw = YahooProvider().daily_bars(ticker, date(2000, 1, 1), date.today())
+    prov = get_provider(provider)
+    raw = prov.daily_bars(ticker, date(2000, 1, 1), date.today())
     ratio = raw["adj_close"] / raw["close"]                 # dividend/split adjustment, applied to all prices
     df = raw[["open", "high", "low", "close", "volume"]].copy()
     for c in ("open", "high", "low", "close"):
@@ -62,6 +64,8 @@ def run_card(cat: Catalog, card_id: str, path: Path, label: str, ticker: str = "
     out.update({
         "implementation": label, "strategy_file": str(path.relative_to(REPO_ROOT)),
         "run_date": date.today().isoformat(),
+        "data": {"provider": getattr(prov, "credit", prov.name), "ticker": ticker,
+                 "survivorship_risk": not prov.point_in_time},
         "split": rep.split,
         "walk_forward": {k: v for k, v in rep.walk_forward.items() if k != "param_cv"},
         "bootstrap": {k: v for k, v in rep.bootstrap.items() if k != "distribution"},
@@ -74,13 +78,14 @@ def run_card(cat: Catalog, card_id: str, path: Path, label: str, ticker: str = "
     return {"id": card_id, "verdict": rep.result.verdict, "oos_sharpe": rep.result.oos_sharpe}
 
 
-def run_all(catalog_dir: str = "catalog", ticker: str = "SPY", limit: int = 20) -> list[dict]:
+def run_all(catalog_dir: str = "catalog", ticker: str = "SPY", limit: int = 20,
+            provider: str | None = None) -> list[dict]:
     cat = Catalog(catalog_dir)
     todo = implemented({c.id for c in cat.cards})
     log = []
     for cid, (path, label) in list(todo.items())[:limit]:
         try:
-            log.append(run_card(cat, cid, path, label, ticker))
+            log.append(run_card(cat, cid, path, label, ticker, provider=provider))
         except Exception as e:                     # one broken strategy must not stop the others
             log.append({"id": cid, "error": f"{type(e).__name__}: {e}"[:200]})
     return log

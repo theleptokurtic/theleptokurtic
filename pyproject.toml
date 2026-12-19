@@ -19,6 +19,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5", "pandas>=2.0", "numpy>=1.26", "matplotlib>=3.7"]
 data = ["pandas>=2.0", "yfinance>=0.2"]
+openbb = ["pandas>=2.0", "openbb>=4.3", "openbb-equity", "openbb-yfinance"]
 pdf = ["pypdf>=4.0"]
 glossary = ["beautifulsoup4>=4.12", "python-docx>=1.1"]
 

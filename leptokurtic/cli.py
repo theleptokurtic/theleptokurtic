@@ -216,11 +216,30 @@ def cmd_replicate(a) -> int:
 
     if a.card_id:
         path = runner.GENERATED / f"{a.card_id}.py" if not a.strategy else Path(a.strategy)
-        r = runner.run_card(Catalog(a.catalog), a.card_id, path, a.label, a.ticker, n_sims=a.sims)
+        r = runner.run_card(Catalog(a.catalog), a.card_id, path, a.label, a.ticker, n_sims=a.sims,
+                            provider=a.provider)
         print(json.dumps(r))
         return 0
-    for e in runner.run_all(a.catalog, a.ticker, a.limit):
+    for e in runner.run_all(a.catalog, a.ticker, a.limit, provider=a.provider):
         print("  " + json.dumps(e))
+    return 0
+
+
+def cmd_data_check(a) -> int:
+    """Fetch a few bars to prove a data source works on this machine (prints no prices to share)."""
+    from datetime import date, timedelta
+
+    from leptokurtic.data.providers import OpenBBProvider, get_provider
+
+    prov = OpenBBProvider(a.source) if a.provider == "openbb" else get_provider(a.provider)
+    end = date.today()
+    df = prov.daily_bars(a.symbol, end - timedelta(days=a.days), end)
+    print(f"  OK  {getattr(prov, 'credit', prov.name)}  {a.symbol}: {len(df)} daily bars "
+          f"{df.index[0].date()} .. {df.index[-1].date()}  columns={list(df.columns)}")
+    gaps = int(df[["open", "high", "low", "close"]].isna().any(axis=1).sum())
+    oc = df[["open", "close"]]
+    bad = int(((df["high"] < oc.max(axis=1)) | (df["low"] > oc.min(axis=1))).sum())
+    print(f"      missing rows: {gaps}   OHLC inconsistencies: {bad}   point-in-time: {prov.point_in_time}")
     return 0
 
 
@@ -305,7 +324,15 @@ def main(argv: list[str] | None = None) -> int:
     rp.add_argument("--ticker", default="SPY")
     rp.add_argument("--limit", type=int, default=20)
     rp.add_argument("--sims", type=int, default=1000)
+    rp.add_argument("--provider", help="data source: yahoo (default), openbb, ... (or set LEPTO_DATA_PROVIDER)")
     rp.set_defaults(fn=cmd_replicate)
+
+    dc = sub.add_parser("data-check", help="test a data source on this machine (default: OpenBB)")
+    dc.add_argument("--provider", default="openbb")
+    dc.add_argument("--source", help="OpenBB source: yfinance, fmp, polygon, tiingo, ... (or LEPTO_OPENBB_PROVIDER)")
+    dc.add_argument("--symbol", default="SPY")
+    dc.add_argument("--days", type=int, default=30)
+    dc.set_defaults(fn=cmd_data_check)
 
     k = sub.add_parser("check-strategy", help="static look-ahead and sandbox checks for a strategy file")
     k.add_argument("file")

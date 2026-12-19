@@ -23,14 +23,16 @@
       <span class="brand-name"><span class="brand-the">The</span> Leptokurtic</span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="{{ root }}start.html" class="{% if page != 'start' %}nav-start{% endif %}" {% if page == 'start' %}aria-current="page"{% endif %}>New? Start here</a>
-      <a href="{{ root }}index.html" {% if page == 'index' %}aria-current="page"{% endif %}>Research</a>
-      <a href="{{ root }}reviews.html" {% if page == 'reviews' %}aria-current="page"{% endif %}>Practitioner reviews</a>
-      <a href="{{ root }}paper-to-python.html" {% if page == 'p2p' %}aria-current="page"{% endif %}>Paper → Python</a>
-      <a href="{{ root }}glossary/index.html" {% if page == 'glossary' %}aria-current="page"{% endif %}>Glossary</a>
-      <a href="{{ root }}resources.html" {% if page == 'resources' %}aria-current="page"{% endif %}>Code &amp; data</a>
-      <a href="{{ root }}methodology.html" {% if page == 'methodology' %}aria-current="page"{% endif %}>Methodology</a>
-      <a href="{{ root }}about.html" {% if page == 'about' %}aria-current="page"{% endif %}>About</a>
+      <div class="nav-dock">
+        <a href="{{ root }}index.html" style="--c:#6366f1" {% if page == 'index' %}aria-current="page"{% endif %}><i aria-hidden="true"></i>Research</a>
+        <a href="{{ root }}reviews.html" style="--c:#f59e0b" {% if page == 'reviews' %}aria-current="page"{% endif %}><i aria-hidden="true"></i>Reviews</a>
+        <a href="{{ root }}paper-to-python.html" style="--c:#10b981" {% if page == 'p2p' %}aria-current="page"{% endif %}><i aria-hidden="true"></i>Paper → Python</a>
+        <a href="{{ root }}glossary/index.html" style="--c:#ec4899" {% if page == 'glossary' %}aria-current="page"{% endif %}><i aria-hidden="true"></i>Glossary</a>
+        <a href="{{ root }}resources.html" style="--c:#06b6d4" {% if page == 'resources' %}aria-current="page"{% endif %}><i aria-hidden="true"></i>Code &amp; data</a>
+        <a href="{{ root }}methodology.html" style="--c:#8b5cf6" {% if page == 'methodology' %}aria-current="page"{% endif %}><i aria-hidden="true"></i>Methodology</a>
+        <a href="{{ root }}about.html" style="--c:#f43f5e" {% if page == 'about' %}aria-current="page"{% endif %}><i aria-hidden="true"></i>About</a>
+      </div>
+      <a class="nav-cta" href="{{ root }}start.html" {% if page == 'start' %}aria-current="page"{% endif %}>New? Start here <span aria-hidden="true">→</span></a>
     </nav>
   </div>
 </header>

@@ -88,7 +88,12 @@ a:hover { color: var(--tail-ink); }
   box-shadow: 0 10px 22px -8px rgba(232, 85, 62, .85), inset 0 1px 0 rgba(255,255,255,.22); }
 .nav-cta:hover span { transform: translateX(3px); }
 .nav-cta[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, #e8553e 30%, transparent); }
-@media (max-width: 1260px) { .nav-dock a { padding: 8px 9px; font-size: 13.5px; } .nav-dock a i { display: none; } }
+@media (max-width: 1260px) and (min-width: 1121px) { .nav-dock a { padding: 8px 9px; font-size: 13.5px; } .nav-dock a i { display: none; } }
+@media (max-width: 1120px) {
+  .masthead-inner { flex-wrap: wrap; padding: 10px 0 12px; gap: 10px 12px; }
+  .nav { display: contents; } .nav-cta { order: 2; }
+  .nav-dock { order: 3; flex: 1 0 100%; justify-content: safe center; }
+}
 @media (prefers-reduced-motion: reduce) { .nav-dock a, .nav-dock a i, .nav-cta, .nav-cta span { transition: none; } }
 
 /* ---------- hero ---------- */
@@ -437,10 +442,9 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
   .gl-tag { display: none; } .gl-prev { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; } .az a, .az span { min-width: 34px; height: 36px; }
   body { font-size: 16.5px; }
   .masthead { position: static; }
-  .masthead-inner { flex-wrap: wrap; padding: 12px 0; gap: 10px 12px; }
-  .nav { display: contents; } .nav-cta { order: 2; padding: 9px 12px; font-size: 13.5px; }
+  .nav-cta { padding: 9px 12px; font-size: 13.5px; }
   .brand-name { font-size: 19px; } .brand-mark { width: 38px; }
-  .nav-dock { order: 3; flex: 1 0 100%; } .nav-dock a i { display: inline-block; }
+  .nav-dock { justify-content: flex-start; }
   .chain-steps { grid-template-columns: repeat(2, 1fr); }
   .chain-step { border-right: 1px solid var(--rule) !important; border-bottom: 1px solid var(--rule); }
   .chain-step:nth-child(2n) { border-right: 0 !important; }
@@ -504,3 +508,7 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 .kt { text-decoration: none; font-size: 14px; padding: 6px 11px; border-radius: 999px; background: #f1f0f6; color: var(--ink); border: 1px solid var(--rule); }
 .kt:hover { border-color: var(--brand); } .kt-new { background: #fff1e6; border-color: #fdba74; } .kt small { color: #c2410c; font-weight: 700; }
 .res-list li{margin:.45rem 0;line-height:1.5}
+@media (max-width: 600px) {
+  .nav-dock { flex-wrap: wrap; justify-content: center; border-radius: 18px; white-space: normal; overflow: visible; }
+  .nav-dock a { padding: 7px 10px; font-size: 13.5px; }
+}

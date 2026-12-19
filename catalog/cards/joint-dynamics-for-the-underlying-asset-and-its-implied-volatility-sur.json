@@ -1,0 +1,188 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…et returns. Estimated on S&P 500 index return and option data for the 1996–2020 period, the model captures the IV surface movements well and uses the…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…et returns. Estimated on S&P 500 index return and option data for the 1996–2020 period, the model captures the IV surface movements well and uses the…",
+      "value": 1996
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…et returns. Estimated on S&P 500 index return and option data for the 1996–2020 period, the model captures the IV surface movements well and uses the…",
+      "value": 24.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-19",
+  "fulltext": null,
+  "id": "joint-dynamics-for-the-underlying-asset-and-its-implied-volatility-sur",
+  "key": "doi:10.1002/fut.70068",
+  "last_updated": "2026-12-19",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Pascal François",
+      "Rémi Galarneau‐Vincent",
+      "Geneviève Gauthier",
+      "Frédéric Godin"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.70068",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2025-12-14",
+    "source": "openalex",
+    "source_id": "W4417313970",
+    "title": "Joint Dynamics for the Underlying Asset and Its Implied Volatility Surface: A New Methodology for Option Risk Management",
+    "url": "https://doi.org/10.1002/fut.70068",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "24 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 29.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.42"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -2,7 +2,7 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…ons based on market volatility. They test their algorithms on 50 very liquid futures contracts from 2011 to 2019 and investigate how performance v…",
+      "snippet": "…ons based on market volatility. We test our algorithms on the 50 most liquid futures contracts from 2011 to 2019, and investigate how performance…",
       "value": true
     },
     "code_url": {
@@ -21,12 +21,25 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "microstructure_execution",
       "momentum",
-      "trend_following"
+      "sentiment_text",
+      "stat_arb_pairs",
+      "technical_indicators",
+      "trend_following",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "50 most liquid futures contracts"
+    ],
     "methods": [
-      "reinforcement_learning"
+      "deep_learning",
+      "reinforcement_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -35,28 +48,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eters. Model parameters are then ﬁxed for the next 5 years to produce out-of-sample results. In total, our testing period is from 2011 to 2019. 4.2 Basel…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…. They test their algorithms on 50 very liquid futures contracts from 2011 to 2019 and investigate how performance varies across different asset classes…",
+      "snippet": "…. We test our algorithms on the 50 most liquid futures contracts from 2011 to 2019, and investigate how performance varies across different asset classe…",
       "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…. They test their algorithms on 50 very liquid futures contracts from 2011 to 2019 and investigate how performance varies across different asset classes…",
+      "snippet": "…. We test our algorithms on the 50 most liquid futures contracts from 2011 to 2019, and investigate how performance varies across different asset classe…",
       "value": 2011
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…. They test their algorithms on 50 very liquid futures contracts from 2011 to 2019 and investigate how performance varies across different asset classes…",
+      "snippet": "…. We test our algorithms on the 50 most liquid futures contracts from 2011 to 2019, and investigate how performance varies across different asset classe…",
       "value": 8.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r model. Long Sign(R) MACD DQN PG A2C 2.5 2.0 1.5 1.0 0.5 0.0 0.5 1.0 Sharpe Ratio 1bp 5bp 10bp 15bp 20bp 25bp 30bp 35bp 40bp 45bp Long Sign(R) MACD DQN P…",
+      "value": 1.0
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,10 +82,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…forms such baseline models, delivering positive profits despite heavy transaction costs. The experiments show that the proposed algorithms can follow large m…",
+      "snippet": "…rforms such baseline models, delivering positive proﬁts despite heavy transaction costs. The experiments show that the proposed algorithms can follow large m…",
       "value": true
     },
     "walk_forward": {
@@ -82,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-19",
+    "characters_read": 33390,
+    "pages": 16,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1911.10107"
+  },
   "id": "deep-reinforcement-learning-for-trading",
   "key": "doi:10.3905/jfds.2020.1.030",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -121,8 +139,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.83: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
@@ -133,8 +151,8 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -155,36 +173,30 @@
         "reason": "journal: The Journal of Financial Data Science"
       }
     ],
-    "coverage": 0.5,
-    "flags": [
-      "abstract_only",
-      "scope_review"
-    ],
-    "grade": "E",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "D",
     "penalties": [
       {
         "max_points": 0.0,
         "name": "Overfitting risk",
         "points": -10.0,
-        "reason": "flexible model (reinforcement_learning) on a short or unstated sample"
+        "reason": "flexible model (deep_learning, reinforcement_learning) on a short or unstated sample"
       }
     ],
     "rubric_version": "1.0",
-    "total": 19.0
+    "total": 39.0
   },
   "triage": {
-    "asset_classes": [
-      "equities",
-      "futures",
-      "fx",
-      "fixed_income"
-    ],
-    "decision": "review",
+    "asset_classes": [],
+    "decision": "reject",
     "reasons": [
-      "market/region not stated in the abstract"
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.00)"
     ],
     "region": "unknown",
-    "relevance": 0.81
+    "relevance": 0.0
   },
   "verification": null
 }

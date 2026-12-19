@@ -2,7 +2,7 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "Cross-sectional Variation in Stock Returns: Liquidity and Idiosyncratic Risk The roles played by idiosyncratic risk and liq…",
+      "snippet": "Cross-sectional Variation in Stock Returns: Liquidity and Idiosyncratic Risk Xiaotong Wang would like to thank Jianxin “Dan…",
       "value": true
     },
     "code_url": {
@@ -17,12 +17,28 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…5% level for all three columns and the 1% level for both the CAPM and Carhart-4 columns.23 Some intuition regarding the portfolios used to create T…",
+      "value": "Carhart 4"
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "CRSP stocks",
+      "Russell",
+      "619 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -30,23 +46,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…me is excluded from the analysis Amihud’s (2002) measure does provide out of sample explanatory power for cross sectional stock returns. However, with do…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…and idiosyncratic risk in stock returns. Theoretical work by Merton (1987), and O’Hara (2003) indicates that liquidity should be priced by the market. 2 In contra…",
+      "value": 2003
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…and idiosyncratic risk in stock returns. Theoretical work by Merton (1987), and O’Hara (2003) indicates that liquidity should be priced by the market. 2 In contra…",
+      "value": 1987
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…and idiosyncratic risk in stock returns. Theoretical work by Merton (1987), and O’Hara (2003) indicates that liquidity should be priced by the market. 2 In contra…",
+      "value": 16.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,11 +80,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…trader incurs from a particular transaction. Examples in include the bid-ask spread and Kyle’s lambda. Reflective measures, such as volume, rely i…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +93,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-19",
+    "characters_read": 63769,
+    "pages": 51,
+    "source": "open-access copy listed by OpenAlex: https://repec.som.yale.edu/icfpub/publications/2540.pdf"
+  },
   "id": "cross-sectional-variation-in-stock-returns-liquidity-and-idiosyncratic",
   "key": "title:cross sectional variation in stock returns liquidity and idiosyncratic risk",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -115,20 +136,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "16 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 5.0,
-        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -143,27 +164,24 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage",
-      "scope_review"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 7.0
+    "total": 39.0
   },
   "triage": {
     "asset_classes": [
       "equities"
     ],
-    "decision": "review",
+    "decision": "reject",
     "reasons": [
-      "market/region not stated in the abstract"
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.12)"
     ],
     "region": "unknown",
-    "relevance": 0.54
+    "relevance": 0.12
   },
   "verification": null
 }

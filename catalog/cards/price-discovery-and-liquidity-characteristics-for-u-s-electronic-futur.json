@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "Price Discovery and Liquidity Characteristics for U.S. Electronic Futures and ETF Markets Using hig…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-19",
+  "fulltext": null,
+  "id": "price-discovery-and-liquidity-characteristics-for-u-s-electronic-futur",
+  "key": "doi:10.3905/jot.2017.12.2.059",
+  "last_updated": "2026-12-19",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Ahmet Senol Oztekin",
+      "Suchismita Mishra",
+      "Pankaj K. Jain",
+      "Robert T. Daigler",
+      "Sascha Strobl",
+      "Richard D. Holowczak"
+    ],
+    "categories": [],
+    "cited_by": 10,
+    "comment": null,
+    "doi": "https://doi.org/10.3905/jot.2017.12.2.059",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2017-03-31",
+    "source": "openalex",
+    "source_id": "W2598511397",
+    "title": "Price Discovery and Liquidity Characteristics for U.S. Electronic Futures and ETF Markets",
+    "url": "https://doi.org/10.3905/jot.2017.12.2.059",
+    "venue": "The Journal of Trading",
+    "venue_lists": [
+      "abdc-c",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-20"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Trading"
+      }
+    ],
+    "coverage": 0.167,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 11.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities, etfs, futures; region us; relevance 0.30"
+    ],
+    "region": "us",
+    "relevance": 0.3
+  },
+  "verification": null
+}

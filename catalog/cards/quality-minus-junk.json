@@ -1,0 +1,198 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…tivated by the theory that large stocks are more liquid and have less liquidity risk than small firms and thus higher prices and lower required retur…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…s relative to the five-factor model of Fama and French (2015) and the six-factor model augmented with the (UMD) momentum portfolio.19 While using this six-f…",
+      "value": "Fama-French 6"
+    },
+    "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "momentum",
+      "value_fundamental",
+      "volatility"
+    ],
+    "instruments": [
+      "CRSP stocks",
+      "616 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…obust data mining, including across countries, size, and periods, and out-of-sample, relative to the first draft of the paper) or the results of a still-…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…cy ultimately depend on prices, not returns, as emphasized by Summer (1986) and Cochrane (2011). Do the highest quality firms command the highest price so that thes…",
+      "value": 2011
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…cy ultimately depend on prices, not returns, as emphasized by Summer (1986) and Cochrane (2011). Do the highest quality firms command the highest price so that thes…",
+      "value": 1986
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…cy ultimately depend on prices, not returns, as emphasized by Summer (1986) and Cochrane (2011). Do the highest quality firms command the highest price so that thes…",
+      "value": 25.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…) (9.31) Beta 1.28 1.16 1.10 1.06 1.04 1.00 0.97 0.97 0.97 0.92 −0.36 Sharpe Ratio 0.14 0.27 0.30 0.37 0.41 0.41 0.38 0.48 0.40 0.53 0.33 Information Ratio −…",
+      "value": 0.14
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": "…e can reject the null hypothesis of no difference in average returns (t-statistics of 2.56 and 2.49). When we control for market risk and other factor exposures…",
+      "value": 2.56
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ty stocks earn higher average returns than low quality stocks (42 and 52 basis points per month depending on the sample), and we can reject the null hypothesis…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-19",
+  "fulltext": {
+    "added": "2026-12-19",
+    "characters_read": 198954,
+    "pages": 79,
+    "source": "open-access copy listed by OpenAlex: https://link.springer.com/content/pdf/10.1007/s11142-018-9470-2.pdf"
+  },
+  "id": "quality-minus-junk",
+  "key": "doi:10.1007/s11142-018-9470-2",
+  "last_updated": "2026-12-19",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Clifford S. Asness",
+      "Andrea Frazzini",
+      "Lasse Heje Pedersen"
+    ],
+    "categories": [],
+    "cited_by": 787,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s11142-018-9470-2",
+    "journal_ref": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11142-018-9470-2.pdf",
+    "published": "2018-11-05",
+    "source": "openalex",
+    "source_id": "W3124476761",
+    "title": "Quality minus junk",
+    "url": "https://doi.org/10.1007/s11142-018-9470-2",
+    "venue": "Review of Accounting Studies",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "t-stat = 2.56: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "25 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Review of Accounting Studies"
+      }
+    ],
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 61.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "reject",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.00)"
+    ],
+    "region": "unknown",
+    "relevance": 0.0
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-19"
+  }
+}

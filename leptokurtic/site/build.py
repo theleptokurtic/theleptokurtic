@@ -276,6 +276,16 @@ def build_glossary(env, out: Path, catalog_dir: str, render, cards: list[dict] |
     return pages, paper_terms
 
 
+def _asset_version() -> str:
+    """Short hash of the static files, appended as ?v= so browsers fetch changed CSS/JS at once."""
+    import hashlib
+
+    h = hashlib.sha256()
+    for f in sorted((HERE / "static").glob("*.[cj]s")):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:10]
+
+
 def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "https://theleptokurtic.com",
           repo: str | None = None, notebooks_dir: str | None = None) -> int:
     cat = Catalog(catalog_dir)
@@ -313,6 +323,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         repo_url="https://github.com/" + (repo or os.getenv("LEPTO_REPO") or os.getenv("GITHUB_REPOSITORY")
                                           or "trbaluv30/theleptokurtic"),
         built=date.today().isoformat(), rubric_version=RUBRIC_VERSION, grades=GRADES,
+        asset_v=_asset_version(),
         stages=STAGES, stage_labels=STAGE_LABELS, stage_help=STAGE_HELP, reached=reached,
         n_papers=len(rows), n_review=sum(1 for r in rows if r.get("decision") == "review"),
         n_rejected=len(cat._rejected),

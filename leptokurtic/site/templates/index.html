@@ -74,7 +74,7 @@
 {% endblock %}
 {% block scripts %}
 <script>window.LEPTO = { families: {{ family_labels|tojson }}, methods: {{ method_labels|tojson }}, assets: {{ asset_labels|tojson }} };</script>
-<script src="static/app.js" defer></script>
+<script src="static/app.js?v={{ asset_v }}" defer></script>
 <link rel="stylesheet" href="pagefind/pagefind-ui.css">
 <script src="pagefind/pagefind-ui.js" onerror="document.querySelector('.search').hidden=true"></script>
 <script>

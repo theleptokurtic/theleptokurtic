@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "momentum"
     ],
@@ -81,7 +86,7 @@
   "key": "doi:10.1002/fut.70022",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper examines the factor momentum in commodity futures markets. Based on the US and UK data from 1985 to 2022, we first show that a commodity factor's past returns positively predict its future returns. This predictability is at its strongest over the 1‐month horizon, and could be explained by mispricing. The factor momentum suggests mean‐variance inefficient commodity factors and negatively impacts the efficiency of pricing models. We then construct the time‐series efficient factors, which exhibit higher Sharpe ratios and improve the performance of pricing models. These findings are robust across international commodity futures markets, but the transaction costs erode the economic gains of factor momentum and efficient factor strategies due to high portfolio turnover. Overall, our results point to the potential to time commodity factors and highlight the importance of conditional asset pricing in commodity futures markets.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Yiyan Qian",
@@ -169,9 +174,10 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: futures; region us; relevance 1.00"
+      "in scope: futures; region us_and_intl; relevance 1.00",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
-    "region": "us",
+    "region": "us_and_intl",
     "relevance": 1.0
   },
   "verification": null

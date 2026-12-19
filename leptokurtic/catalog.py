@@ -40,9 +40,13 @@ class Catalog:
                     self._rejected.add(json.loads(line)["key"])
 
     def save_card(self, c: StrategyCard) -> None:
+        """Write one card. Abstracts are stored only when their licence allows republishing (arXiv, CC0):
+        the repository is public, so publisher abstracts from OpenAlex stay in memory for triage only."""
+        d = c.model_dump(mode="json")
+        if c.paper.abstract_license != "CC0":
+            d["paper"]["abstract"] = ""
         path = self.cards_dir / f"{c.id}.json"
-        path.write_text(json.dumps(c.model_dump(mode="json"), indent=2, sort_keys=True, ensure_ascii=False) + "\n",
-                        encoding="utf-8")
+        path.write_text(json.dumps(d, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
 
     def log_rejection(self, p: RawPaper, reasons: list[str]) -> None:
         rec = {"key": p.key, "title": p.title, "source": p.source.value, "source_id": p.source_id,
@@ -99,8 +103,29 @@ class Catalog:
         """Recompute scores after a rubric change, without re-downloading anything."""
         n = 0
         for c in list(self._cards.values()):
-            c.triage = triage(c.paper)
+            if c.paper.abstract:                 # without the abstract, keep the triage made when it was read
+                c.triage = triage(c.paper)
             c.score = score(c.paper, c.extraction, c.triage)
             self.save_card(c)
             n += 1
         return n
+
+    def retriage_all(self) -> dict[str, int]:
+        """Re-apply the scope rules to every card that still has its text. Cards that are now out of scope
+        are removed from the catalog and logged in rejected.jsonl with the new reason."""
+        counts = {"kept": 0, "removed": 0, "unchanged_no_text": 0}
+        for key, c in list(self._cards.items()):
+            if not c.paper.abstract:
+                counts["unchanged_no_text"] += 1
+                continue
+            t = triage(c.paper)
+            if t.decision == Decision.REJECT:
+                (self.cards_dir / f"{c.id}.json").unlink(missing_ok=True)
+                del self._cards[key]
+                self.log_rejection(c.paper, ["re-triaged: " + r for r in t.reasons])
+                counts["removed"] += 1
+                continue
+            c.triage, c.score = t, score(c.paper, c.extraction, t)
+            self.save_card(c)
+            counts["kept"] += 1
+        return counts

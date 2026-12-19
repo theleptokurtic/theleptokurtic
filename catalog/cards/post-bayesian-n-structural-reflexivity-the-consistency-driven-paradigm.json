@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [],
@@ -77,7 +82,7 @@
   "key": "doi:10.5281/zenodo.19997355",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "The evolution of traditional quantitative strategies is driven by historical return signals, where strategy selection, elimination, and weight allocation are basedsolely on backtest performance. This paradigm faces an unavoidable epistemological dilemma: repeatedly searching over a limited sample of historical data inevitably uncovers a large number of strategies that appear “optimal” ex post, yettheir excess returns are merely statistical artifacts of noise. This paper proposesan alternative paradigm —the evolution of a strategy pool is no longer drivenby profit and loss signals, but instead by the internal consistency measure of theentire strategy set as a trigger criterion. When the existing strategy set, as a cognitive whole, can no longer coherently explain the incoming market data stream,the system judges that the current conceptual architecture is no longer suitablefor the environment, thereby triggering structural revision —pruning obsolete factors, introducing new variables, and restructuring the constraint network. Thispaper translates this idea into a practical engineering framework: each strategyis formalized as a weighted constraint network, and the entire strategy pool isrepresented as a hypergraph structure of these subnetworks. A consistency measure composed of three components —cross-consistency, structural stability, andexplanatory compression —is defined, and its sustained decline is adopted as thestrict trigger condition for structural revision. A formalized diagnostic mappinglayer is constructed to bridge consistency decomposition and operator triggering. Three types of topological operators —coagulation, dimension lifting, and surgery—together with their normative constraints are designed. The principle of inductive saturation is incorporated into model complexity control, yielding an upperbound on the total weight of the constraint network based on the Cramér-Raolower bound. The paper further points out that the framework entails a fundamental safety risk —a system empowered to modify its own cognitive architecturemay bypass preset value constraints during self-referential revision. To addressthis, three rigid boundary constraints —the non-manipulability principle, the selfreferential safety principle, and the disengagement switch —are embedded atopthe technical framework, supplemented by a safety-conservative protocol for SMTsolver timeouts, forming the structural prerequisite to prevent the meta-strategyfrom spiraling out of control.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Changzheng Zhou",

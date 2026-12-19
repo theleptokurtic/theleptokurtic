@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "allocation_portfolio"
     ],
@@ -81,7 +86,7 @@
   "key": "doi:10.48550/arxiv.2611.39911",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality. Causal discovery algorithms supply this as a directed acyclic graph (DAG), which can be decomposed into a skeleton (which assets are linked) and edge orientations (which assets affect which). This paper asks whether replacing the correlation matrix in hierarchical allocation with a causal graph improves performance, and how much of any improvement comes from the skeleton rather than the orientations. I feed an identical DAG to two classes of allocators: one that uses only the graph's skeleton, and a new family that also uses its edge orientations. Comparing them with each other and with standard Hierarchical Risk Parity (HRP) decomposes the effect of the graph into its two components. I estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimation windows from 9 months to 2 years, using DYNOTEARS and VARLiNGAM for causal discovery. Replacing the correlation matrix with a causal DAG does not improve the Sharpe ratio. Standard HRP outperforms every graph-fed hierarchical allocator at the two shorter windows, while at the two longer windows, that is not the case (though the performance difference is slight). The skeleton lowers performance at every window and the edge orientations offset part or all of this, so the total effect is indistinguishable from zero. The orientations' contribution comes from the DAG's removal of the common market factor: a de-factored covariance built without any graph reproduces it. No Sharpe-ratio comparison is statistically significant after correcting for the search over allocators. A test on mean returns rejects only because of a single allocator, which earns higher returns by taking more risk.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Joshua Muthu"

@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "mean_reversion",
       "stat_arb_pairs",
@@ -86,7 +91,7 @@
   "key": "doi:10.54254/3049-5768/2026.31347",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper examines the viability of high-frequency pairs trading in China's A-share market using minute-level data across three GICS sectors. Applying a Bollinger-band framework to 4,500 cointegrated stock pairs, we document consistentthough moderategross profitability. We then conduct trade-level regressions to isolate drivers of profitability and identify three key determinants: spread volatility, market-cap disparity within pairs, and multi-frequency return correlations. Further diagnostics show that execution latency significantly erodes returns, convergence reliability closely aligns with estimated half-lives, and exit effectiveness varies asymmetrically across long and short trades. Sector-level results reveal that Consumer Discretionary delivers the strongest risk-adjusted performance, while Retailing features the fastest mean-reversion and highest trade frequency. Robustness checksincluding random-pair bootstraps, threshold sensitivity tests, and stress-period performance during the COVID-19 shockconfirm that profitability is not driven by data-snooping or microstructure artifacts. Overall, the findings provide new evidence that high-frequency statistical arbitrage remains feasible in an emerging market setting, while highlighting the critical roles of execution speed, volatility conditions, and behavioral inattention in shaping trade-level outcomes.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Zhouyang Ren",
@@ -164,7 +169,8 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us_and_intl; relevance 0.75"
+      "in scope: equities; region us_and_intl; relevance 0.75",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 0.75

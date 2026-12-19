@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "sentiment_text"
     ],
@@ -164,9 +169,10 @@
     "decision": "accept",
     "reasons": [
       "no trading-strategy language (strategy, backtest, portfolio, returns...)",
-      "in scope: equities, etfs; region us; relevance 0.30"
+      "in scope: equities, etfs; region us_and_intl; relevance 0.30",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
-    "region": "us",
+    "region": "us_and_intl",
     "relevance": 0.3
   },
   "verification": null

@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "regime_macro"
     ],
@@ -81,7 +86,7 @@
   "key": "doi:10.23977/jaip.2026.090206",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Machine learning forecasts of equity volatility are routinely reported to outperform econometric benchmarks, yet the reported margin confounds two distinct sources: the information a model is allowed to see and the freedom a researcher retains while estimating it. This paper develops a comparison framework built on two constraints and one reconciliation rule. Information set equivalence is enforced by an availability-time audit of every feature, by isolating all preprocessing inside the training window, and by a two-by-two factorial design in which benchmark and machine learning models are estimated on both a basic and an extended information set; a decomposition identity then separates the information effect, the algorithm effect and their interaction, with the interaction read as complementarity rather than capability. Estimation equivalence is enforced by purged and embargoed walk-forward splits, a fixed hyperparameter search space, an equal and disclosed tuning budget, and multiple-comparison control through the model confidence set, the deflated Sharpe ratio and a seed-robustness protocol. Statistical loss and economic utility are then mapped onto a common plane, and disagreement between the two layers is not averaged away but traced back through an ordered diagnostic sequence covering information mismatch, preprocessing leakage, tuning overfitting, test-set reuse and regime dependence. A divergence that survives the audit is treated as evidence of an applicability boundary. The framework converts a ranking exercise into conditional, attributable and reproducible claims, and it yields a compact audit form that can be embedded in the governance of forecasting systems.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Sitong Diao"

@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "microstructure_execution"
     ],
@@ -81,7 +86,7 @@
   "key": "doi:10.1080/23322039.2026.2749158",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "High-frequency cryptocurrency trades require aggregation before machine-learning prediction. We examine whether bar construction changes predictive and economic conclusions under close-confirmed triple-barrier labelling, purged validation and transaction-cost assumptions. The analysis uses Binance BTC/USDT and ETH/USDT perpetual-futures aggregate trades over 2020–2024 and records 4.43 billion raw observations. Hourly bars are compared with tick, volume, dollar, tick-imbalance, volume-imbalance, CUSUM and range bars using 13 bar-close features, Random Forest and histogram gradient boosting. Labels share a 24-hour calendar horizon; the economic score instead refreshes directional positions after each bar. For histogram gradient boosting, BTC/USDT accuracy is 0.537 on hourly bars and 0.528 on range bars, against majority-class proportions of 0.508 and 0.522. ETH/USDT accuracy is 0.543 on hourly bars and 0.531 on range bars, with the latter below its 0.535 majority proportion. CUSUM Sharpe ratios are positive, but maximum drawdowns reach 66.7% for BTC/USDT and effectively 100% for ETH/USDT. None of the 16 strategies within either asset passes the submitted one-sided 5% deflated-Sharpe screen. These findings provide no basis for deployment. Economic interpretation remains conditional on verification of the archived price path, extreme hourly compounded returns, omitted trading frictions and the stated strategy-selection family. Comparisons apply to these assets, venue, classifiers and sampling thresholds.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Edson Pindza",

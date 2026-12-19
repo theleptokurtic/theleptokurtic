@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [
@@ -79,7 +84,7 @@
   "key": "doi:10.1016/j.jfds.2026.100205",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This article examines the reliability of deep reinforcement learning (DRL) in financial decision-making under stochastic optimization. While DRL has become increasingly popular in algorithmic trading and portfolio management, empirical studies frequently rely on single-run backtests and unadjusted algorithm comparisons. We show that such practices can generate a false impression of stable economic outperformance. Across equity trading and cryptocurrency portfolio allocation experiments, we reproduce established DRL architectures under fixed hyperparameters across multiple independent training runs. We show that Sharpe ratios vary substantially across random seeds and that apparent outperformance often disappears under multi-run, multiplicity-aware evaluation. Relative comparisons between algorithms that appear economically meaningful in raw leaderboards frequently lose statistical significance after permutation testing and family-wise error correction. In high-volatility cryptocurrency markets, similarly large Sharpe ratios can receive markedly different levels of diagnostic support under the Deflated Sharpe Ratio, demonstrating that the evidential value of an exceptional backtest depends not only on its magnitude but also on its rarity relative to the distribution of outcomes across stochastic training runs. We argue that when trading policies are produced by non-convex stochastic optimization, performance should be treated as a random variable over learned policies rather than as a deterministic function of the data. We provide a prescriptive framework for evaluating DRL-based financial models based on multi-run assessment, uncertainty quantification, and explicit control for multiplicity. Our findings suggest that without multiplicity-aware evaluation and stability analysis, reported improvements in financial DRL may reflect stochastic optimization and model-selection procedures rather than robust improvements in economic performance.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Przemysław Grądzki"

@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "factor_investing",
       "microstructure_execution"
@@ -82,7 +87,7 @@
   "key": "doi:10.3905/jii.2011.1.4.040",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "The authors present an empirical investigation of the intraday minute by minute relationship between the U.S. S&P 500 Index Futures and the three major European stock indexes (CAC 40,DAX-100, and FTSE 100). Data analysis shows that the well-established positive correlation between futures and stock indexes extends to this specific cross-country case. The correlation is particularly strong in the opening and closing of the European markets but decreases quickly and remarkably between 13:00 and 13:30 CET. This fall is interpreted as derived from the expected release of press communication from U.S. companies. Whereas in the U.S., futures traded volumes decrease until the announcements are made, in Europe the expectation of new information coming from the U.S. affects index price sensitivity, providing arbitrage opportunities due to the imperfect international integration of financial markets. TOPICS:Developed, commodities, equity portfolio management",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Alessandro Innocenti",
@@ -167,7 +172,8 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities, futures; region us_and_intl; relevance 0.54"
+      "in scope: equities, futures; region us_and_intl; relevance 0.54",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 0.54

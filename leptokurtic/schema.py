@@ -110,6 +110,7 @@ class Extraction(BaseModel):
     code_url: Evidence = Field(default_factory=Evidence)
     data_public: Evidence = Field(default_factory=Evidence)
     simulation_only: Evidence = Field(default_factory=Evidence)
+    factor_model: Evidence = Field(default_factory=Evidence)   # e.g. "Fama-French 5"; alpha reported after factors
     summary: str | None = None             # our own words; only set by the LLM step or a human
     text_basis: str = "abstract"           # "abstract" | "full_text"
 

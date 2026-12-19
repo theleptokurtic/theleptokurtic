@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "volatility"
     ],
@@ -79,7 +84,7 @@
   "key": "doi:10.1016/j.bir.2024.07.006",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper investigates the dynamics of the interactions between international stock returns and perceived volatility measured by the VIX index using quantile-on-quantile spillover analysis. Using weekly data from 1995 to 2023 and a comprehensive data set from developed and emerging stock markets, we investigate the relationship between the VIX and stock market returns accounting for time-varying relationships and cross-quantile relationships. Empirical results show that the indirectly related quantile total spillovers between the VIX and equity returns surpasses the directly related quantile total spillovers. High returns occur at low VIX levels and low returns at high VIX levels. The highest total spillovers across all stock markets occur at the highest quantile level for the VIX and the lowest quantile level for stock returns, for both developed and emerging markets. High connectedness between the VIX and stock market returns, particularly at extreme quantiles, suggests that investors should look at other investment vehicles for diversification during uncertain times.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Buket Kırcı Altınkeski",
@@ -165,9 +170,10 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us; relevance 0.87"
+      "in scope: equities; region us_and_intl; relevance 0.87",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
-    "region": "us",
+    "region": "us_and_intl",
     "relevance": 0.87
   },
   "verification": null

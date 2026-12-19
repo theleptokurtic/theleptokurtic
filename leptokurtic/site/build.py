@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 from collections import Counter
 from datetime import date
@@ -145,13 +146,79 @@ def letter_file(L: str) -> str:
     return {"0-9": "0-9.html", "#": "symbols.html"}.get(L, f"{L.lower()}.html")
 
 
-def build_glossary(env, out: Path, catalog_dir: str, render) -> list[str]:
-    """Render glossary/index.html and one page per letter from catalog/glossary/glossary.json."""
+# Existing glossary terms that also get "seen in N papers" links (curated: specific enough to match precisely).
+LINKED_TERMS = {
+    "Deflated Sharpe ratio": r"deflated sharpe", "Probability of backtest overfitting": r"backtest overfitting|\bpbo\b",
+    "Hierarchical risk parity": r"hierarchical risk parity|\bhrp\b", "Factor zoo": r"factor zoo",
+    "Betting against beta": r"betting against beta", "Time-series momentum": r"time[- ]series momentum",
+    "Cointegration": r"cointegrat", "Hidden Markov model": r"hidden markov", "Kelly criterion": r"\bkelly\b",
+    "Risk parity": r"risk[- ]parity", "Alpha decay": r"alpha decay", "Data snooping": r"data[- ]snooping",
+    "Look-ahead bias": r"look[- ]ahead bias", "Survivorship bias": r"survivorship", "Market impact": r"market impact",
+    "Implementation shortfall": r"implementation shortfall", "Black-Litterman": r"black[- ]litterman",
+    "Contango": r"contango", "Backwardation": r"backwardation", "Roll yield": r"roll yield",
+    "Alternative data": r"alternative data", "Factor crowding": r"crowd(ing|ed) (factor|trade)",
+    "Reinforcement learning": r"reinforcement learning", "Sharpe ratio": r"sharpe ratio",
+    "Information ratio": r"information ratio", "Change-point detection": r"change[- ]point",
+}
+
+
+def _gslug(s: str) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-") or "term"
+
+
+def _paper_text(d: dict) -> str:
+    x = d["extraction"]
+    snippets = " ".join(v.get("snippet") or "" for v in x.values() if isinstance(v, dict))
+    return " ".join([d["paper"]["title"], d["paper"].get("abstract") or "", snippets])
+
+
+def build_glossary(env, out: Path, catalog_dir: str, render, cards: list[dict] | None = None):
+    """Render glossary/index.html and one page per letter from catalog/glossary/glossary.json, merged with the
+    site's own emerging-terms file. Returns (pages, {card id: [(term, href), ...]}) for the paper pages."""
     src = Path(catalog_dir) / "glossary" / "glossary.json"
     if not src.exists():
-        return []
+        return [], {}
     data = json.loads(src.read_text(encoding="utf-8"))
     entries, meta = data["entries"], data["meta"]
+    patterns: dict[str, str] = {}                                   # slug -> regex for paper mentions
+    names = {e["term"].casefold(): e for e in entries}
+    for term, pat in LINKED_TERMS.items():
+        hit = names.get(term.casefold()) or next((e for n, e in names.items() if n.startswith(term.casefold())), None)
+        if hit:
+            patterns[hit["slug"]] = pat
+    em_path = src.parent / "emerging.json"
+    for t in (json.loads(em_path.read_text(encoding="utf-8")) if em_path.exists() else []):
+        base = re.sub(r"\s*\(.*?\)\s*", " ", t["term"]).strip().casefold()
+        dup = next((e for n, e in names.items()
+                    if n == base or n.startswith(base + " (") or n.startswith(base + "s")), None)
+        if dup:                                                       # already defined: just link papers to it
+            patterns.setdefault(dup["slug"], t["pattern"])
+            continue
+        first = t["term"][0].upper()
+        e = {"term": t["term"], "slug": _gslug(t["term"]), "letter": first if first.isalpha() else "0-9",
+             "sort": t["term"].casefold(), "text": t["definition"], "see": [], "new": True, "em_cat": t["category"],
+             "html": f"<p>{t['definition']}</p><p class=\"gl-src\">Definition by The Leptokurtic (CC BY 4.0).</p>"}
+        entries.append(e)
+        names[e["term"].casefold()] = e
+        patterns[e["slug"]] = t["pattern"]
+    entries.sort(key=lambda e: (e["letter"], e["sort"]))
+    paper_terms: dict[str, list] = {}
+    if cards:
+        compiled = {slug: re.compile(pat, re.I) for slug, pat in patterns.items()}
+        ranked = sorted(cards, key=lambda d: -d["score"]["total"])
+        texts = [(d, _paper_text(d)) for d in ranked if d["triage"]["decision"] != "reject"]
+        by_slug_tmp = {e["slug"]: e for e in entries}
+        for slug, rx in compiled.items():
+            hits = [d for d, t in texts if rx.search(t)]
+            e = by_slug_tmp[slug]
+            e["n_papers"] = len(hits)
+            e["papers"] = [{"id": d["id"], "title": d["paper"]["title"], "grade": d["score"]["grade"]}
+                           for d in hits[:6]]
+            for d in hits:
+                paper_terms.setdefault(d["id"], []).append(
+                    (e["term"], f"glossary/{letter_file(e['letter'])}#{slug}", e.get("new", False)))
     gdir = out / "glossary"
     gdir.mkdir()
     if (src.parent / "media").exists():
@@ -162,7 +229,7 @@ def build_glossary(env, out: Path, catalog_dir: str, render) -> list[str]:
     by_slug = {e["slug"]: e for e in entries}
     for e in entries:
         e["preview"] = (e["text"][:118] + "…") if len(e["text"]) > 120 else e["text"]
-        e["cat"] = classify(e["term"], e["text"], draft)
+        e["cat"] = e.get("em_cat") or classify(e["term"], e["text"], draft)
     cat_counts = Counter(e["cat"] for e in entries)
     counts = Counter(e["letter"] for e in entries)
     g = {**meta, "count": len(entries), "references_html": data.get("references_html", "")}
@@ -178,9 +245,13 @@ def build_glossary(env, out: Path, catalog_dir: str, render) -> list[str]:
                   categories=CATEGORIES, cat_counts=cat_counts,
                   n_images=sum("<img" in e["html"] for e in entries),
                   n_formulas=sum('class="math' in e["html"] for e in entries))
+    new_terms = sorted([e for e in entries if e.get("new")], key=lambda e: -e.get("n_papers", 0))
     render("glossary_index.html", gdir / "index.html", page="glossary", root="../", featured=featured,
-           examples=examples, **common)
+           examples=examples, new_terms=new_terms, **common)
     pages = ["glossary/index.html"]
+    render("glossary_letter.html", gdir / "new-in-research.html", page="glossary", root="../",
+           L="New in research", topic="new", entries=new_terms, has_math=False, **common)
+    pages.append("glossary/new-in-research.html")
     for L in GLOSSARY_LETTERS:
         group = [e for e in entries if e["letter"] == L]
         if not group:
@@ -195,12 +266,14 @@ def build_glossary(env, out: Path, catalog_dir: str, render) -> list[str]:
                topic=cat, entries=group, has_math=any('class="math' in e["html"] for e in group), **common)
         pages.append(f"glossary/topic-{cat}.html")
     (gdir / "terms.json").write_text(json.dumps(
-        [{"t": e["term"], "s": e["slug"], "f": letter_file(e["letter"]), "p": e["preview"], "c": e["cat"]}
-         for e in entries],
+        [{"t": e["term"], "s": e["slug"], "f": letter_file(e["letter"]), "p": e["preview"], "c": e["cat"],
+          **({"n": 1} if e.get("new") else {})} for e in entries],
         ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (gdir / "text.json").write_text(json.dumps({e["slug"]: e["text"].lower() for e in entries}, ensure_ascii=False,
                                                separators=(",", ":")), encoding="utf-8")
-    return pages
+    for terms in paper_terms.values():
+        terms.sort(key=lambda t: (not t[2], t[0]))
+    return pages, paper_terms
 
 
 def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "https://theleptokurtic.com",
@@ -241,7 +314,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
                                           or "trbaluv30/theleptokurtic"),
         built=date.today().isoformat(), rubric_version=RUBRIC_VERSION, grades=GRADES,
         stages=STAGES, stage_labels=STAGE_LABELS, stage_help=STAGE_HELP, reached=reached,
-        n_papers=len(rows), n_rejected=len(cat._rejected),
+        n_papers=len(rows), n_review=sum(1 for r in rows if r.get("decision") == "review"),
+        n_rejected=len(cat._rejected),
         n_reviews=sum(review_ratings.values()), review_ratings=review_ratings,
         grade_counts=Counter(r["grade"] for r in rows),
         family_labels=FAMILY_LABELS, method_labels=METHOD_LABELS, asset_labels=ASSET_LABELS,
@@ -270,10 +344,14 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
 
     render("index.html", out / "index.html", page="index", root="")
     render("start.html", out / "start.html", page="start", root="")
-    glossary_pages = build_glossary(env, out, catalog_dir, render)
+    glossary_pages, paper_terms = build_glossary(env, out, catalog_dir, render, cards)
     render("reviews.html", out / "reviews.html", page="reviews", root="", reviews=reviews)
     render("methodology.html", out / "methodology.html", page="methodology", root="")
     render("about.html", out / "about.html", page="about", root="")
+    import yaml
+    res_path = Path(catalog_dir).resolve().parent / "config" / "resources.yaml"
+    res = yaml.safe_load(res_path.read_text(encoding="utf-8")) if res_path.exists() else {"groups": []}
+    render("resources.html", out / "resources.html", page="resources", root="", groups=res["groups"])
     wanted = fulltext_wanted(cards)
     render("fulltext_wanted.html", out / "fulltext-wanted.html", page="wanted", root="", wanted=wanted)
     from leptokurtic.byo_notebook import build_paper_to_python
@@ -285,7 +363,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
            p2p_colab=f"https://colab.research.google.com/github/{repo_url.split('github.com/')[1]}"
                      "/blob/main/notebooks/paper_to_python.ipynb")
     for d in cards:
-        render("paper.html", out / "paper" / f"{d['id']}.html", page="paper", root="../", c=d)
+        render("paper.html", out / "paper" / f"{d['id']}.html", page="paper", root="../", c=d,
+               key_terms=paper_terms.get(d["id"], [])[:12])
     from leptokurtic.external.oxfordstrat import short_citation
     review_pages = [r for r in reviews if r.get("section") != "data"]
     for r in review_pages:
@@ -317,8 +396,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
-    urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "fulltext-wanted.html",
-             "paper-to-python.html"]
+    urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html",
+             "fulltext-wanted.html", "paper-to-python.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages
             + [f"review/{r['id']}.html" for r in review_pages])
     (out / "sitemap.xml").write_text(

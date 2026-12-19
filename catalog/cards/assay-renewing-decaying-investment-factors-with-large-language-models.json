@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [
@@ -80,7 +85,7 @@
   "key": "doi:10.21203/rs.3.rs-11997403/v1",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Artificial intelligence now searches data far faster than people, but the more candidates a search tries, the more of them look good by chance. Stock-selection factors make this problem acute: a factor loses its predictive power after it is discovered, so it must be renewed repeatedly, and every renewal adds trials. Current methods that let large language models write factors reward them for backtest performance without counting these trials. Here we present ASSAY, a two-layer reinforcement learning framework that renews factors under cumulative multiple-testing control. The first layer selects stocks and, when its factors decay, asks a large language model to write new ones. Every candidate is recorded in a trial ledger kept over the whole investment period, and a candidate is rewarded and admitted only if its Sharpe ratio, deflated by all recorded trials, clears a bar that never falls. The second layer rebalances the portfolio daily, and a trial-for-alpha analysis determines when renewal pays. Across six stock and cryptocurrency markets, ASSAY raises the annualized return over the best benchmark by 4.60%–12.22% and the Sharpe ratio by 3.24%–9.80%, and its factors reach a median deflated Sharpe ratio of 0.91, against at most 0.46 for language-model benchmarks.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Yuchen He"

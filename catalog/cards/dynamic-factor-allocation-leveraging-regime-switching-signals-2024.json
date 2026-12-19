@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "momentum",
       "volatility",
@@ -81,7 +86,7 @@
   "key": "doi:10.3905/jpm.2024.1.649",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This article explores dynamic factor allocation by analyzing the cyclical performance of factors through regime analysis. The authors focus on a US equity investment universe comprising seven long-only indices representing the market and six style factors: value, size, momentum, quality, low volatility, and growth. Their approach integrates factor-specific regime inferences of each factor index’s active performance relative to the market into the Black–Litterman model to construct a fully invested, long-only multifactor portfolio. First, the authors apply the sparse jump model (SJM) to identify bull and bear market regimes for individual factors, using a feature set based on risk and return measures from historical factor active returns, as well as variables reflecting the broader market environment. The regimes identified by the SJM exhibit enhanced stability and interpretability compared with traditional methods. A hypothetical single-factor long–short strategy is then used to assess these regime inferences and fine-tune hyperparameters, resulting in a positive Sharpe ratio of this strategy across all factors with low correlation among them. These regime inferences are then incorporated into the Black–Litterman framework to dynamically adjust allocations among the seven indices, with an equally weighted (EW) portfolio serving as the benchmark. Empirical results show that the constructed multifactor portfolio significantly improves the information ratio (IR) relative to the market, raising it from just 0.05 for the EW benchmark to approximately 0.4. When measured relative to the EW benchmark itself, the dynamic allocation achieves an IR of around 0.4 to 0.5. The strategy also enhances absolute portfolio performance across key metrics such as the Sharpe ratio and maximum drawdown. These findings highlight the effectiveness of leveraging regime-switching signals to enhance factor allocation by capitalizing on factor cyclicality.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Yizhan Shu",

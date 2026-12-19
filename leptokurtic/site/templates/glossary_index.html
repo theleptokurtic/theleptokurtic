@@ -43,6 +43,17 @@
   <p class="gl-random"><button type="button" class="btn btn-soft" id="grand">🎲 Show me a random term</button> <span class="muted small">a quick way to learn one new idea a day</span></p>
 </section>
 
+{% if new_terms %}
+<section class="gl-newsec" aria-labelledby="gl-new-h">
+  <h2 class="sec-h" id="gl-new-h">New in research: terms you'll meet in today's papers</h2>
+  <p class="muted">Newer ideas that standard trading glossaries don't cover yet, defined in plain words, each linked to the papers on this site that use it.</p>
+  <div class="gl-cards">
+    {% for e in new_terms[:9] %}<a class="gl-card" href="{{ e.letter|letterfile }}#{{ e.slug }}"><b>{{ e.term }}</b><span>{{ e.preview }}</span>{% if e.n_papers %}<em>{{ e.n_papers }} paper{{ 's' if e.n_papers != 1 }}</em>{% endif %}</a>{% endfor %}
+  </div>
+  <p><a class="btn btn-soft" href="new-in-research.html">All {{ new_terms|length }} new terms →</a></p>
+</section>
+{% endif %}
+
 <section aria-labelledby="gl-topics-h">
   <h2 class="sec-h" id="gl-topics-h">Learn by topic</h2>
   <div class="gl-topics">
@@ -62,6 +73,6 @@
   </div>
 </section>
 
-<p class="gl-credit"><a href="../start.html">New to quant? Start with the 10-minute learning path.</a></p>
+<p class="gl-credit">Thanks to J.C. from CA for compiling the glossary. <a href="../start.html">New to quant? Start with the 10-minute learning path.</a></p>
 {% endblock %}
 {% block scripts %}<script src="{{ root }}static/glossary.js" defer></script>{% endblock %}

@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "allocation_portfolio",
       "regime_macro"
@@ -80,7 +85,7 @@
   "key": "doi:10.48550/arxiv.2611.41189",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "A portfolio manager who allocates assets depending on market regimes needs the regimes to retain their economic meaning when the underlying model is re-estimated. We develop a semi-supervised procedure that uses economic templates and fourteen historical months selected as clear examples of crisis, inflation, expansion, or fragile market conditions to guide the identification of these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models and hidden Markov models, with Hungarian matching and constrained expectation-maximization as benchmarks. From January 1990 through April 2026, the same three-asset allocation rule applied to the Student-$t$ hidden Markov model produced annualized sample Sharpe ratios of 1.19 under anchored identification, 0.98 under Hungarian matching, and 0.83 under constrained EM. The anchored strategy compounded at 9.16\\% per year with a maximum drawdown of 17.08\\%, compared with 7.01\\% growth and a 33.15\\% drawdown for equal weighting of the same three assets. Buy-and-hold US equities earned more, at 11.07\\% per year, and experienced a maximum drawdown of 50.95\\%.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "A. Allain",
@@ -156,9 +161,10 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us; relevance 1.00"
+      "in scope: equities; region us_and_intl; relevance 1.00",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
-    "region": "us",
+    "region": "us_and_intl",
     "relevance": 1.0
   },
   "verification": null

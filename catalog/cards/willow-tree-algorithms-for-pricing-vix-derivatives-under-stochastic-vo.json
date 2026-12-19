@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "carry_term_structure",
       "volatility"
@@ -82,7 +87,7 @@
   "key": "doi:10.1142/s2424786320500036",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "VIX futures and options are the most popular contracts traded in the Chicago Board Options Exchange. The bid-ask spreads of traded VIX derivatives remain to be wide, possibly due to the lack of reliable pricing models. In this paper, we consider pricing VIX derivatives under the consistent model approach, which considers joint modeling of the dynamics of the S&P index and its instantaneous variance. Under the affine jump-diffusion formulation with stochastic volatility, analytic integral formulas can be derived to price VIX futures and options. However, these integral formulas invariably involve Fourier inversion integrals with cumbersome hyper-geometric functions, thus posing various challenges in numerical evaluation. We propose a unified numerical approach based on the willow tree algorithms to price VIX derivatives under various common types of joint process of the S&P index and its instantaneous variance. Given the analytic form of the characteristic function of the instantaneous variance of the S&P index process in the Fourier domain, we apply the fast Fourier transform algorithm to obtain the transition density function numerically in the real domain. We then construct the willow tree that approximates the dynamics of the instantaneous variance process up to the fourth order moment. Our comprehensive numerical tests performed on the willow tree algorithms demonstrate high level of numerical accuracy, runtime efficiency and reliability for pricing VIX futures and both European and American options under the affine model and 3/2-model. We also examine the implied volatility smirks and the term structures of the implied skewness of VIX options.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Changfu Ma",

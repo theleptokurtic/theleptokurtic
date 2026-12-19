@@ -26,6 +26,20 @@
 <h3>Grades</h3>
 <p>{% for cut, g in grades %}<span class="grade grade-{{ g }} grade-inline"><span class="g">{{ g }}</span></span> ≥ {{ cut }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
 
+<h2>How verdicts are computed (harness v1.0)</h2>
+<p>A verdict is issued only for a <b>real implementation of the paper's rules</b>, never for a starter template. Every test runs on daily data after costs: 10 bps commission, 5 bps spread, square-root market impact and 2 bps random slippage.</p>
+<table class="method">
+<thead><tr><th>Test</th><th>What it asks</th><th>Setting</th></tr></thead>
+<tbody>
+<tr><td>Look-ahead check</td><td>Does changing tomorrow's prices change today's position?</td><td>12 random days scrambled; any change is a critical flag</td></tr>
+<tr><td>Train / validation / test split</td><td>Does it work on data it never saw?</td><td>60% / 20% / 20%, strictly in time order</td></tr>
+<tr><td>Walk-forward analysis</td><td>Does re-tuning on the past keep working in the future?</td><td>Train 252 bars, test 63, step 21; WFE = OOS return ÷ IS return</td></tr>
+<tr><td>Monte Carlo</td><td>Could luck produce this Sharpe ratio?</td><td>21-day block bootstrap, 1,000 runs; 95% CI and p-value</td></tr>
+<tr><td>Permutation test</td><td>Does the timing of the signal matter?</td><td>1,000 circular shifts of the positions against returns</td></tr>
+<tr><td>Multiple testing</td><td>How much of the result is the best of many tries?</td><td>PBO (CSCV, 16 blocks), Deflated Sharpe Ratio, White's Reality Check</td></tr>
+<tr><td>Orthogonality</td><td>Is it just known factor exposure?</td><td>Regression on Fama-French 5 + momentum, Newey-West t-statistics</td></tr>
+</tbody></table>
+<p><b>APPROVE</b> needs all of: out-of-sample Sharpe &gt; 0.5, max drawdown better than −25%, WFE &gt; 0.5, Monte Carlo p &lt; 0.05 and no critical flag. <b>REJECT</b> on any of: negative out-of-sample Sharpe, drawdown worse than −40%, WFE &lt; 0.3, Monte Carlo p &gt; 0.10, or look-ahead bias. Everything else is <b>CONDITIONAL</b>. Every notebook on the site runs the same battery in sections 6 and 7.</p>
 <h2>What the score cannot do</h2>
 <ul>
 <li><b>Unknown scores zero.</b> Most cards start from the abstract only, so a low score often means "not shown in the text we read". Each card shows its <i>coverage</i>, the share of the rubric we could check.</li>

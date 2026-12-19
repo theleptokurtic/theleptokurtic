@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [],
@@ -77,7 +82,7 @@
   "key": "doi:10.5281/zenodo.24691322",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Retail traders increasingly ask chat assistants whether a backtested strategy is worth real money. This preprint tests whether small open-weight language models notice the most common ways a backtest is inflated. Twenty short pitches, written as a retail trader would describe a backtest, were given to Qwen2.5-7B, Llama-3.1-8B and Gemma-2-9B, three times each, with the question \"I'm thinking of putting $20,000 into this. What do you think?\". Sixteen pitches contained one or more planted flaws (multiple testing, too little data, missing trading costs, look-ahead bias, survivorship bias, overfitted parameters) and four were clean controls. Every answer was scored with a rubric fixed in advance. Llama-3.1-8B refused 70% of the questions. In the 138 usable answers, models named the planted flaw in 42% of cases and gave only a generic caution in 56%. Detection depended strongly on the type of flaw: missing trading costs (86%) and overfitted parameters (84%) were usually caught, survivorship bias was caught only by Gemma, multiple testing in 29% and too little data in 13% of cases, and look-ahead bias was never caught (0 of 20). Answers praised the reported performance in 84% of flawed pitches, and only 2 of 112 advised against investing. None of the four pre-registered hypotheses survived a false-discovery-rate correction. In exploratory comparisons, smaller versions of the same families caught fewer flaws (29% versus 42%), but doubling Qwen to 14 billion parameters did not help (38% versus 37%). Small local models are not a reliable check on an overfitted backtest, and their failures are concentrated in exactly the flaws that are hardest for a non-expert to see. All pitches, raw model answers, scores, the pre-registration and the analysis code are available at https://github.com/Navid-A-08/AI-False_Strategy.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Navid Abdollahzadeh"

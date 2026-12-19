@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "stat_arb_pairs"
     ],
@@ -83,7 +88,7 @@
   "key": "doi:10.4236/jfrm.2025.143013",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This study develops three pairs trading strategies tailored for China’s A-share market, addressing unique constraints including price limits and transaction costs. Using GICS sector 2010 stocks (2018-2019), we establish: (1) A stable 20-day lookback strategy with 8.6% annualized returns and 10.7% max DD. (2) A dynamic volatility-adjusted approach delivering 13.6% annualized returns at 7.7% max DD. (3) A hybrid cointegration-volatility strategy achieving 10.6% annualized returns with 6% max DD. All strategies incorporate China-specific parameters (0.4% round-trip costs, short-selling constraints). The hybrid approach demonstrates superior performance with an 84% positive return probability and robust risk-adjusted returns (Sharpe ratio ≈ 1.03). Regression analysis reveals limited predictability (R2 = 3.38%), highlighting modeling challenges in China’s retail-driven market. These findings provide institutional investors with a quantifiable tradeoff between returns (dynamic) and robustness (hybrid), while advancing emerging market strategies through explicit price-limit integrations.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Jichen Zhao"
@@ -160,7 +165,8 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us_and_intl; relevance 0.99"
+      "in scope: equities; region us_and_intl; relevance 0.99",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 0.99

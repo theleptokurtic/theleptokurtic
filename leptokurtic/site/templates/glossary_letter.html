@@ -38,8 +38,10 @@
     <span data-pagefind-filter="type:Glossary"></span>
     {% for e in entries %}
     <details class="gl-entry" id="{{ e.slug }}" data-term="{{ e.term|lower }}" data-cat="{{ e.cat }}">
-      <summary><span class="gl-tag cat-{{ e.cat }}">{{ categories[e.cat] }}</span><h2>{{ e.term }}</h2><span class="gl-prev">{{ e.preview }}</span><span class="gl-plus" aria-hidden="true">+</span></summary>
+      <summary><span class="gl-tag cat-{{ e.cat }}">{{ categories[e.cat] }}</span>{% if e.new %}<span class="gl-new">New in research</span>{% endif %}<h2>{{ e.term }}</h2>{% if e.n_papers %}<span class="gl-seen" title="Papers in the catalog that use this term">{{ e.n_papers }} paper{{ 's' if e.n_papers != 1 }}</span>{% endif %}<span class="gl-prev">{{ e.preview }}</span><span class="gl-plus" aria-hidden="true">+</span></summary>
       <div class="gl-def">{{ e.html|safe }}</div>
+      {% if e.papers %}<div class="gl-papers" data-pagefind-ignore><b>Seen in {{ e.n_papers }} paper{{ 's' if e.n_papers != 1 }} on this site</b>{% if e.n_papers > e.papers|length %}, top {{ e.papers|length }} by credibility{% endif %}:
+        <ul>{% for q in e.papers %}<li><span class="g-mini">{{ q.grade }}</span> <a href="../paper/{{ q.id }}.html">{{ q.title }}</a></li>{% endfor %}</ul></div>{% endif %}
       <p class="gl-tools" data-pagefind-ignore>
         <button type="button" class="gl-copy" data-link="{{ e.letter|letterfile }}#{{ e.slug }}">🔗 Copy link</button>
         {% if topic %}<a href="{{ e.letter|letterfile }}#{{ e.slug }}">Open in A–Z</a>{% else %}<a href="topic-{{ e.cat }}.html#{{ e.slug }}">More {{ categories[e.cat]|lower }} terms</a>{% endif %}

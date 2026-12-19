@@ -1,4 +1,4 @@
-# Discovery queries. Each runs weekly against arXiv and/or OpenAlex.
+# Discovery queries. Each runs daily against arXiv and/or OpenAlex.
 # Scope: US equities, ETFs, futures. Options are deferred (see ROADMAP in README).
 # Add a query by pull request; triage still decides what is in scope.
 
@@ -36,3 +36,29 @@ openalex:
     - post earnings announcement drift
     - index addition deletion effect S&P 500
     - trend following managed futures CTA
+    # Foundations: classic market-independent theory (kept regardless of region or era by triage)
+    - {q: "Shiryaev optimal stopping disorder problem", from_year: 1950}
+    - {q: "Kolmogorov stochastic processes forecasting", from_year: 1930}
+    - {q: "Stratonovich conditional Markov processes filtering", from_year: 1950}
+    - {q: "quickest detection change point sequential analysis", from_year: 1950}
+
+# Priority sources: every new paper from these journals and firms (newest first); triage keeps the
+# trading-strategy papers. IDs are OpenAlex's.
+openalex_sources:
+  max_results: 100
+  from_year: 2000
+  journals:
+    - {name: "Journal of Finance", id: S5353659}
+    - {name: "Review of Financial Studies", id: S170137484}
+    - {name: "Journal of Financial Economics", id: S149240962}
+    - {name: "Journal of Portfolio Management", id: S143806524}
+    - {name: "Financial Analysts Journal", id: S162525099}
+    - {name: "Journal of Alternative Investments", id: S38909374}
+    - {name: "Journal of Futures Markets", id: S136612413}
+    - {name: "Journal of Trading", id: S961788667}
+  institutions:
+    - {name: "Two Sigma", id: I4210139661}
+    - {name: "Jane Street", id: I4401726835}
+  affiliations:      # firms OpenAlex does not list as institutions: matched on the authors' affiliation text
+    - {name: "AQR Capital Management", text: "AQR Capital Management", from_year: 1998}
+    - {name: "Renaissance Technologies", text: "Renaissance Technologies", from_year: 1990}

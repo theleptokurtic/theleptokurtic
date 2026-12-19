@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [
@@ -79,7 +84,7 @@
   "key": "doi:10.21203/rs.3.rs-11272412/v1",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Large language models will, on request, write a complete trading strategy and describe an impressivebacktest. We measure what these strategies deliver. Five models from three providers generate 198strategies under four prompt styles; 403 strategy--asset audits execute in a sandbox on a daily panel(S\\&P 500, gold, EUR/USD). The mean delivered Sharpe ratio is \\((-0.09)\\) (95% CI \\(([-0.12,-0.05])\\)), and92% of audits fail to beat buy-and-hold. The strategies are statistically indistinguishable fromsymmetric random ones (\\((p=0.16)\\)). The central test compares each strategy with its own exposure-matchednull, obtained by shuffling its blocks of constant position; oracles with a known edge show that thetest detects modest timing skill. Gross of costs, the strategies earn \\((+0.07)\\) where random timing withthe same exposure earns \\((+0.11)\\), and only 7 of 403 show significant timing, fewer than chance(\\((p<0.001)\\)). Every apparent improvement---a robustness prompt, a larger model, the goldmarket---comes from exposure, not timing. Asked to backtest their own strategy, no model reports acomputed figure; three fabricate a results block. For investors who use these tools, an AI-producedbacktest is a hypothesis, not evidence. We release the pipeline and all controls.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Rajaa Filali",

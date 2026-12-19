@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "mean_reversion",
       "value_fundamental",
@@ -84,7 +89,7 @@
   "key": "doi:10.54097/6c5gq238",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Based on the research of the US stock market, it is found that the fierce long-short battle between heterogeneous investors with different views is manifested as the high-frequency inversion between overnight returns and daytime returns over a period of time. This kind of long-short battle has an impact on asset prices over time, resulting in pricing anomaly on a cross-section. Based on the research of A-share market, this paper finds that after controlling the characteristics of scale, book-to-market ratio, reversal effect, profitability, turnover rate, etc., the abnormal frequency of opening high and closing low (AB_NR) is significantly positively correlated with the future return of stocks. The hedge portfolio constructed according to AB_NR has excess returns in time series (opening high and closing low anomaly) which cannot be explained by the existing asset pricing model. Further testing shows that the anomaly is significant in the period of high arbitrage cost and high investor sentiment. The empirical results show that the anomaly is due to mispricing rather than risk premium.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Huiqiang Li"
@@ -162,7 +167,8 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us_and_intl; relevance 0.87"
+      "in scope: equities; region us_and_intl; relevance 0.87",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 0.87

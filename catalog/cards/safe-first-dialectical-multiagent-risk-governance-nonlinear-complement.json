@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [],
@@ -77,7 +82,7 @@
   "key": "doi:10.5281/zenodo.24864470",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Automated and multiagent trading architectures typically concentrate on improving directional forecasts while treating capital protection at the portfolio level as an auxiliary filter. When markets shift into sideways chop or correlated selloffs, that design leaves capital exposed to deep drawdowns. This paper formalizes and tests a five layer Safe First Dialectical Multiagent Risk Governance architecture combining strictly lagged multi timeframe confluence, a 30 day rolling correlation filter across assets (r < 0.70), an asymmetric dialectical council of three personas (Bullish Trend Hunter, Bearish Risk Inquisitor, and Chief Risk Arbiter), half Kelly sizing scaled by confluence (lambda = 0.50), a vectorized portfolio Monte Carlo ruin gate, and a 10% drawdown circuit breaker paired with lagged Chandelier trailing stops. We evaluate a nine step portfolio ablation (P0 through P7) and an isolated cross sectional study across 37 assets across cryptocurrencies (n = 11), Indonesian equities (n = 10), U.S. equities (n = 9), and global commodities (n = 7) from January 2024 to October 2026 under next bar open fills and 0.30% round trip transaction costs. Isolating individual controls exposes an unexpected interaction: an adversarial entry veto alone (P4, Sharpe 0.009) or a reactive 10% circuit breaker alone (P6b, Sharpe -0.086, locked out for 916 of 1,009 daily bars) degrades returns, whereas combining pretrade portfolio Monte Carlo sizing with the circuit breaker (P7) cuts lockout time by 6.8x (to 135 days) and yields the highest Sharpe ratio (0.739), Probabilistic Sharpe Ratio (92.8%), Deflated Sharpe Ratio (0.374), and Profit Factor (1.527), while reducing maximum drawdown to 10.77% compared with 33.58% for equal weight Buy & Hold. Moving block bootstrapping (5,000 resamples) confirms 100.0% probability of lower drawdown and daily CVaR95 against all baselines without Monte Carlo gating. Across 16 fee and Kelly perturbations, P7 remains positive in all 16 cells with maximum drawdown bounded within 10.37%-11.25%. Comparing unified portfolio rotation against isolated individual asset runs (n = 37, Wilcoxon p < 0.0001 on drawdown) shows that conservative veto councils require capital rotation across assets to avoid idle cash drag on individual assets. A full daily governance cycle across 37 assets executes in 0.477 ms on average (P99: 3.182 ms).",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Mochamad Syaiful Anwar"
@@ -155,7 +160,8 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities, futures; region us_and_intl; relevance 0.90"
+      "in scope: equities, futures; region us_and_intl; relevance 0.90",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 0.9

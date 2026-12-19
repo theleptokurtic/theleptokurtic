@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "momentum",
       "trend_following"
@@ -82,7 +87,7 @@
   "key": "doi:10.3390/jrfm19010046",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This study investigates the measurement bias introduced by the widespread use of overlapping returns in time series momentum (TSM) research, which can materially overstate the strength of TSM signals. Using a univariate AR(1) framework, simulations, and S&P 500 and S&P/ASX 200 index data from 1996 to 2019, we link TSM strength to return autocorrelation, volatility and the look-back horizon under both overlapping and non-overlapping return constructions. The analysis shows that overlapping returns mechanically accumulate autocorrelation, generating the familiar monotonic increase in measured TSM strength as the look-back period lengthens. Empirically, we find that return autocorrelation is the dominant driver of measured TSM strength and that the monotonic look-back profile becomes weaker and less systematic when non-overlapping returns are used. The AR(1) framework predicts a negative relation between volatility and TSM strength, and we observe this sign in both markets, but the estimated effects are not statistically significant at conventional levels. These results highlight the risk that overlapping returns artificially inflate momentum signals, with implications for backtesting robustness and portfolio risk management.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Keunbae Ahn",
@@ -166,9 +171,10 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us; relevance 1.00"
+      "in scope: equities; region us_and_intl; relevance 1.00",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
-    "region": "us",
+    "region": "us_and_intl",
     "relevance": 1.0
   },
   "verification": null

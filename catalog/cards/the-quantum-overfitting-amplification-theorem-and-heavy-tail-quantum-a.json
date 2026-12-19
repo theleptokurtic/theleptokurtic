@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [
@@ -79,7 +84,7 @@
   "key": "doi:10.5281/zenodo.24591339",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Quantum search and amplitude amplification algorithms (Grover, 1996; Durr & Hoyer, 1996; Brassard et al., 2002) provide an optimal quadratic query speedup over unstructured classical search, scanning M_quant(C) = floor((kappa * C)^2) candidate hypotheses with only C coherent oracle evaluations. While celebrated in combinatorial optimization and quantum machine learning (QML), we prove that applying quadratic quantum search to model selection, hyperparameter tuning, or trading-strategy backtesting on a fixed finite historical sample induces a sharp, previously unformalized statistical pathology: Quantum Overfitting Amplification. Under the complete null hypothesis H_0 (zero true out-of-sample signal), we establish four rigorous theorems: (1) Universal Sub-Weibull Amplification Law: for any null score distribution with sub-Weibull right tail -ln F_bar(t) ~ c * t^alpha (alpha > 0), fixing the oracle query budget C leaves expected out-of-sample performance identically zero while amplifying the expected in-sample false discovery by the universal asymptotic factor 2^(1/alpha) -- strictly independent of the algorithm's constant kappa -- yielding sqrt(2) ~= 1.414x for Gaussian tails (alpha = 2) and 2.000x for Laplace tails (alpha = 1); (2) Polynomial Heavy-Tail Explosion: in the Frechet maximum domain of attraction F_bar(t) ~ c_nu * t^(-nu) (nu > 1, e.g., Student-t financial or genomic statistics), the constant factor breaks down into an unbounded polynomial explosion scaling as kappa^(2/nu) * C^(1/nu), reaching 11.76x at C = 1,000 for Student-t_3; (3) Collapse of C-Indexed Multiple Testing and Exact Q-DSR_nu: any multiple-testing procedure (Bonferroni, Sidak, or Bailey-Lopez de Prado's Deflated Sharpe Ratio) calibrated on the quantum query count C suffers asymptotic collapse FPR(C) -> 1, and Gaussian quantum corrections still fail at 100% FPR on heavy tails. We derive the exact closed-form heavy-tail Quantum-Adjusted Deflated Sharpe Ratio Q-DSR_nu(x; C) = [F_{t_nu}(x)]^{M_eff^quant}, proving exact control FPR = alpha under independence and conservative control FPR <= alpha under non-negative correlation via Slepian's inequality while demonstrating why naive participation-ratio discounting fails (56.9% FPR); (4) Landauer Thermodynamic Reconciliation: extracting and resetting the winning index register incurs a minimal Landauer dissipation Q_min^quant(C) ~ 2 * k_B * T * ln(C), exactly twice the minimal classical selection dissipation at equal query budget C. Exact unitary statevector Grover simulations (q <= 12) and large-scale extreme-value benchmarks (R = 4,000 replicates, C in [10, 1,000]) validate all four theorems to high precision. Reproducible code and data: https://github.com/fabien-pierret/dcqe-postselection-ai (DOI: 10.5281/zenodo.24591062).",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Fabien Pierret"

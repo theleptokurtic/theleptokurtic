@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "sentiment_text"
     ],
@@ -79,7 +84,7 @@
   "key": "doi:10.5281/zenodo.25178428",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "QuantMind combines a Proximal Policy Optimization portfolio policy, sampled Shapley attribution, a local language-model explanation layer and a web interface. This revised preprint evaluates saved experiments and adds statistical reanalysis and diagnostic explanation-checker probes. Over 751 return dates in 2022-2024, five price-only policies have a mean annualised Sharpe ratio of 0.553 (seed standard deviation 0.260), compared with 0.811 for equal-initial-weight buy and hold. A joint-date bootstrap gives a mean seed Sharpe difference of -0.259 with a 95% interval of [-0.718, 0.206]. A 20-day circular-block sensitivity analysis also includes zero. Real and shuffled sentiment variants have similar mean Sharpes, but the full-period shuffle mixes training and test eras and cannot isolate an informational mechanism. The explanation checker accepts language-model output for 83 of 100 sampled decisions after up to two attempts. Accepted saved outputs contain unsupported interpretations, and five deliberately misleading supplementary probes also pass. Acceptance does not establish semantic faithfulness. A small non-randomised user comparison is confounded by recruitment and interface differences. The paper documents accounting, attribution, sentiment-control and study limitations, without claiming these have been repaired. Evaluated repository snapshot: https://github.com/hk1metla/QuantMind The supplement contains reanalysis code, numerical results, figures and input hashes. No new policy training, participant observations or language-model generations were performed for this revision. This is a research preprint, not a peer-reviewed journal or conference publication.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Shahzaib Naeem"

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Code & data · open quant research repos · {{ site_name }}{% endblock %}
+{% block description %}Verified open-source code and free data for replicating trading research: replication libraries, backtesters, validation tools, and what AQR, Two Sigma, Jane Street and Man Group publish in the open.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Code &amp; data</p>
+  <h1>Open code and data to test the research yourself</h1>
+  <p class="lede">A short, checked list. Every repository below exists and is public; each note says where it fits in the chain from paper to verdict. We list tools, we do not endorse returns.</p>
+</section>
+<div class="prose" data-pagefind-body>
+<span data-pagefind-filter="type:Guide"></span>
+{% for g in groups %}
+<h2>{{ g.title }}</h2>
+{% if g.note %}<p>{{ g.note }}</p>{% endif %}
+<ul class="res-list">
+{% for it in g["items"] %}
+  <li>{% if it.url %}<a href="{{ it.url }}" rel="noopener">{{ it.name }}</a>{% else %}<b>{{ it.name }}</b>{% endif %}: {{ it.why }}</li>
+{% endfor %}
+</ul>
+{% endfor %}
+<p class="muted">Know a repo that belongs here? Open an issue on <a href="{{ repo_url }}/issues" rel="noopener">GitHub</a>.</p>
+</div>
+{% endblock %}

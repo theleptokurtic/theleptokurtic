@@ -38,7 +38,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -e ".[pdf]"
+      - run: pip install -e ".[pdf,data]"
       - name: Discover new papers
         run: lepto discover --source all
       - name: Read open-access full texts (arXiv, OpenAlex, Unpaywall)
@@ -47,6 +47,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: lepto find-code --limit 30 || echo "code search had errors; continuing"
+      - name: Verdicts for implemented strategies (walk-forward, Monte Carlo, PBO)
+        run: lepto replicate --limit 20 || echo "verdict step had errors; continuing"
       - name: Refresh practitioner reviews (on demand)
         if: github.event_name == 'workflow_dispatch' && inputs.reviews
         run: lepto reviews || echo "reviews refresh failed; keeping previous data"

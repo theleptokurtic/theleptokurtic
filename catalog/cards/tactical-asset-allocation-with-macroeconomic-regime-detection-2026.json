@@ -15,6 +15,11 @@
       "snippet": "…timize portfolio allocations. Using a macroeconomic data set from the FRED-MD database, our approach employs a modified k-means algorithm to ens…",
       "value": true
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "allocation_portfolio",
       "regime_macro"
@@ -82,7 +87,7 @@
   "key": "doi:10.1080/14697688.2026.2659195",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper extends the literature on tactical asset allocation by incorporating regime modeling using techniques from machine learning. We propose a novel model that classifies current regimes, forecasts the distribution of future regimes, and integrates these forecasts with the historical performance of individual assets to optimize portfolio allocations. Using a macroeconomic data set from the FRED-MD database, our approach employs a modified k-means algorithm to ensure consistent regime classification over time. We then leverage these regime predictions to estimate expected returns and volatilities, which are subsequently mapped into portfolio allocations using various sizing schemes. Our method outperforms traditional benchmarks, including equal-weight, buy-and-hold, and random regime models. Furthermore, we are the first to apply a regime detection model from a large macroeconomic dataset to tactical asset allocation, demonstrating significant improvements in portfolio performance. Our work presents several key contributions, including a novel data-driven regime detection algorithm tailored to uncertainty in forecasted regimes, as well as the application of the FRED-MD data set for tactical asset allocation.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Daniel Guimarães de Oliveira",

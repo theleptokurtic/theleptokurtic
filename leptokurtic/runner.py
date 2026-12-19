@@ -1,0 +1,86 @@
+"""Run the validation harness on implemented strategies and store the verdicts on their cards.
+
+A verdict is only issued for a *real implementation of the paper's rules*:
+  * strategies/generated/<card-id>.py  (one class subclassing BaseSignalGenerator, reviewed before commit), or
+  * a verified example registered in notebooks.EXAMPLES.
+Family starter templates never produce verdicts: testing a template is not testing the paper.
+"""
+
+from __future__ import annotations
+
+import importlib.util
+import inspect
+from datetime import date
+from pathlib import Path
+
+from leptokurtic.catalog import Catalog
+from leptokurtic.notebooks import REPO_ROOT
+from leptokurtic.strategy_base import BaseSignalGenerator
+
+GENERATED = REPO_ROOT / "strategies" / "generated"
+
+
+def load_strategy_class(path: Path):
+    spec = importlib.util.spec_from_file_location(path.stem.replace("-", "_"), path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    classes = [c for _, c in inspect.getmembers(mod, inspect.isclass)
+               if issubclass(c, BaseSignalGenerator) and c is not BaseSignalGenerator and c.__module__ == mod.__name__]
+    if len(classes) != 1:
+        raise ValueError(f"{path.name}: expected exactly one strategy class, found {len(classes)}")
+    return classes[0]
+
+
+def implemented(card_ids: set[str]) -> dict[str, tuple[Path, str]]:
+    """card id -> (strategy file, implementation label)."""
+    found = {}
+    for f in sorted(GENERATED.glob("*.py")):
+        if f.stem in card_ids:
+            found[f.stem] = (f, "implementation of the paper's rules (generated, reviewed)")
+    return found
+
+
+def run_card(cat: Catalog, card_id: str, path: Path, label: str, ticker: str = "SPY", n_sims: int = 1000) -> dict:
+    from leptokurtic.data.providers import YahooProvider
+    from leptokurtic.factors import factor_regression, load_french_factors
+    from leptokurtic.validation import validate
+
+    card = next(c for c in cat.cards if c.id == card_id)
+    cls = load_strategy_class(path)
+    raw = YahooProvider().daily_bars(ticker, date(2000, 1, 1), date.today())
+    ratio = raw["adj_close"] / raw["close"]                 # dividend/split adjustment, applied to all prices
+    df = raw[["open", "high", "low", "close", "volume"]].copy()
+    for c in ("open", "high", "low", "close"):
+        df[c] = df[c] * ratio
+    rep = validate(cls, df, universe=ticker, n_sims=n_sims)
+    try:
+        from leptokurtic.validation import strategy_returns
+        ortho = factor_regression(strategy_returns(cls(), df)[0], load_french_factors())
+    except Exception as e:                         # factor data is optional for the verdict
+        ortho = {"error": f"{type(e).__name__}"}
+    out = rep.result.model_dump(mode="json")
+    out.update({
+        "implementation": label, "strategy_file": str(path.relative_to(REPO_ROOT)),
+        "run_date": date.today().isoformat(),
+        "split": rep.split,
+        "walk_forward": {k: v for k, v in rep.walk_forward.items() if k != "param_cv"},
+        "bootstrap": {k: v for k, v in rep.bootstrap.items() if k != "distribution"},
+        "permutation": rep.permutation, "pbo_detail": rep.pbo, "dsr_detail": rep.dsr,
+        "reality_check": rep.reality_check, "red_flags": rep.red_flags,
+        "orthogonality": {k: v for k, v in ortho.items() if k not in ("start", "end")},
+    })
+    card.replication = out
+    cat.save_card(card)
+    return {"id": card_id, "verdict": rep.result.verdict, "oos_sharpe": rep.result.oos_sharpe}
+
+
+def run_all(catalog_dir: str = "catalog", ticker: str = "SPY", limit: int = 20) -> list[dict]:
+    cat = Catalog(catalog_dir)
+    todo = implemented({c.id for c in cat.cards})
+    log = []
+    for cid, (path, label) in list(todo.items())[:limit]:
+        try:
+            log.append(run_card(cat, cid, path, label, ticker))
+        except Exception as e:                     # one broken strategy must not stop the others
+            log.append({"id": cid, "error": f"{type(e).__name__}: {e}"[:200]})
+    return log

@@ -50,7 +50,7 @@
         <dt>Method</dt><dd>{% for m in x.methods %}<span class="chip chip-m">{{ m|method }}</span>{% else %}<span class="unk">not stated</span>{% endfor %}</dd>
         <dt>Assets</dt><dd>{% for a in t.asset_classes %}<span class="chip chip-a">{{ a|asset }}</span>{% else %}<span class="unk">not stated</span>{% endfor %} <span class="muted">· region: {{ t.region|replace('_',' ') }}</span></dd>
         {% if x.instruments %}<dt>Instruments</dt><dd>{{ x.instruments|join(' · ') }}</dd>{% endif %}
-        {% for key, label, gk in [('sharpe','Sharpe ratio','sharpe'),('t_stat','t-statistic','t_stat'),('sample_years','Years of data',None),('out_of_sample','Out-of-sample test','out_of_sample'),('walk_forward','Walk-forward test','walk_forward'),('multiple_testing','Multiple-testing control','multiple_testing'),('transaction_costs','Trading costs included','transaction_costs'),('capacity','Capacity / liquidity',None),('code_url','Authors\' code',None),('data_public','Public data',None)] %}
+        {% for key, label, gk in [('sharpe','Sharpe ratio','sharpe'),('t_stat','t-statistic','t_stat'),('sample_years','Years of data',None),('out_of_sample','Out-of-sample test','out_of_sample'),('walk_forward','Walk-forward test','walk_forward'),('multiple_testing','Multiple-testing control','multiple_testing'),('transaction_costs','Trading costs included','transaction_costs'),('factor_model','Alpha after known factors','factor_model'),('capacity','Capacity / liquidity',None),('code_url','Authors\' code',None),('data_public','Public data',None)] %}
           {% set ev = x[key] %}
           <dt>{% if gk %}{{ term(gk, label, '../') }}{% else %}{{ label }}{% endif %}</dt>
           <dd>{% if ev.value is none or ev.value == false %}<span class="unk">not stated</span>{% else %}
@@ -81,12 +81,37 @@
       </table>
       <p class="muted small">Missing facts score zero. A low score often means "not shown in what we read", not "wrong". See the <a href="../methodology.html">methodology</a>.</p>
       <h2>Replication</h2>
-      {% if c.replication and c.replication.verdict %}<p class="verdict verdict-{{ c.replication.verdict }}">{{ c.replication.verdict }}</p>
+      {% if c.replication and c.replication.verdict %}{% set R = c.replication %}
+      <div class="vpanel">
+        <p><span class="verdict verdict-{{ R.verdict }}">{{ R.verdict }}</span>
+          <span class="muted small">harness v{{ R.harness_version }} · {{ R.universe }} · {{ R.period_start }} → {{ R.period_end }} · run {{ R.run_date }}</span></p>
+        <p class="small"><b>What was tested:</b> {{ R.implementation }} (<a href="{{ repo_url }}/blob/main/{{ R.strategy_file }}" rel="noopener">code</a>), after 10 bps commission, 5 bps spread, square-root impact and 2 bps slippage.</p>
+        <ul class="vreasons">{% for x in R.verdict_reasons %}<li>{{ x }}</li>{% endfor %}</ul>
+        <table class="vtable"><tbody>
+          <tr><th>Out-of-sample Sharpe (last 20%)</th><td>{{ '%.2f'|format(R.oos_sharpe) if R.oos_sharpe is not none else '–' }}</td><td class="muted">target &gt; 0.5</td></tr>
+          <tr><th>Max drawdown</th><td>{{ '%.0f%%'|format(R.max_drawdown*100) if R.max_drawdown is not none else '–' }}</td><td class="muted">better than −25%</td></tr>
+          <tr><th>Walk-forward efficiency</th><td>{{ '%.2f'|format(R.walk_forward_efficiency) if R.walk_forward_efficiency is not none else '–' }}</td><td class="muted">&gt; 0.5 ({{ R.walk_forward.windows }} windows, win rate {{ '%.0f%%'|format((R.walk_forward.win_rate or 0)*100) }})</td></tr>
+          <tr><th>Monte Carlo p-value</th><td>{{ '%.3f'|format(R.mc_p_value) if R.mc_p_value is not none else '–' }}</td><td class="muted">&lt; 0.05{% if R.bootstrap.ci_low is defined %} · Sharpe 95% CI [{{ '%.2f'|format(R.bootstrap.ci_low) }}, {{ '%.2f'|format(R.bootstrap.ci_high) }}]{% endif %}</td></tr>
+          {% if R.permutation.p_value is defined %}<tr><th>Permutation test (timing)</th><td>{{ '%.3f'|format(R.permutation.p_value) }}</td><td class="muted">&lt; 0.05 means the timing matters</td></tr>{% endif %}
+          {% if R.pbo is not none %}<tr><th>Probability of backtest overfitting</th><td>{{ '%.0f%%'|format(R.pbo*100) }}</td><td class="muted">lower is better; &gt; 50% is a red flag</td></tr>{% endif %}
+          {% if R.deflated_sharpe is not none %}<tr><th>Deflated Sharpe ratio</th><td>{{ '%.2f'|format(R.deflated_sharpe) }}</td><td class="muted">probability the edge is real after the search</td></tr>{% endif %}
+          {% if R.orthogonality and R.orthogonality.r2 is defined %}<tr><th>Explained by known factors (R²)</th><td>{{ '%.0f%%'|format(R.orthogonality.r2*100) }}</td><td class="muted">alpha {{ '%.1f%%'|format(R.orthogonality.alpha_ann*100) }}/yr, t = {{ '%.1f'|format(R.orthogonality.alpha_t) }}</td></tr>{% endif %}
+        </tbody></table>
+        {% if R.orthogonality and R.orthogonality.reading %}<p class="small"><b>Orthogonality:</b> {{ R.orthogonality.reading }}</p>{% endif %}
+        {% if R.red_flags %}<p class="small"><b>Red flags:</b></p><ul class="vflags">{% for f in R.red_flags %}<li>⚠ {{ f }}</li>{% endfor %}</ul>{% endif %}
+      </div>
       {% else %}<p class="muted">Not yet replicated. Entries go through the validation harness ({{ term('walk_forward', 'walk-forward', '../') }}, Monte Carlo, {{ term('pbo', 'PBO', '../') }}) in order of score and data availability.</p>{% endif %}
       <h2>Why it's in the catalog</h2>
       <ul class="reasons">{% for r in t.reasons %}<li>{{ r }}</li>{% endfor %}</ul>
     </section>
   </div>
+
+  {% if key_terms %}
+  <section class="keyterms" aria-labelledby="kt-h" data-pagefind-ignore>
+    <h2 id="kt-h">Key terms in this paper</h2>
+    <p>{% for name, href, isnew in key_terms %}<a class="kt{{ ' kt-new' if isnew }}" href="../{{ href }}">{{ name }}{% if isnew %} <small>new</small>{% endif %}</a>{% endfor %}</p>
+  </section>
+  {% endif %}
 
   {{ code_box(c, '../', 'paper') }}
 

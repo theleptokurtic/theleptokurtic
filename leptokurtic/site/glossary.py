@@ -60,6 +60,15 @@ GLOSSARY: dict[str, dict[str, str]] = {
         "long": "The more settings you try, the more likely the best one is lucky. Flexible models (deep "
                 "learning, reinforcement learning) on short samples are especially prone to it.",
     },
+    "factor_model": {
+        "term": "Alpha after known factors (orthogonality)",
+        "short": "Return left over once the market, size, value, momentum and similar factors are taken out.",
+        "long": "Much of what looks like skill is exposure you could buy cheaply in a factor fund. Regress the "
+                "strategy's returns on known factors (CAPM, Fama-French 3 or 5, Carhart momentum, the q-factor "
+                "model): the betas show which exposures it carries, R-squared how much they explain, and the "
+                "alpha with its t-statistic what is genuinely new. A strategy with low R-squared is called "
+                "orthogonal to the factors. Every notebook on this site runs this check.",
+    },
     "multiple_testing": {
         "term": "Multiple testing",
         "short": "Trying many strategies makes some look good by pure chance; the bar must rise.",
@@ -117,7 +126,7 @@ LEARNING_PATH = [
     ("What a backtest can and cannot tell you", ["backtest", "in_sample", "out_of_sample"]),
     ("Measuring performance", ["sharpe", "drawdown", "t_stat"]),
     ("The three ways backtests lie", ["look_ahead", "overfitting", "survivorship"]),
-    ("Making results honest", ["walk_forward", "multiple_testing", "pbo", "transaction_costs"]),
+    ("Making results honest", ["walk_forward", "multiple_testing", "pbo", "transaction_costs", "factor_model"]),
     ("Two ideas behind most strategies", ["momentum", "mean_reversion"]),
     ("Reading this site", ["credibility"]),
 ]

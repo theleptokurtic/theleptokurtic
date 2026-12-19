@@ -1,0 +1,44 @@
+# Curated, verified research code & data. Each repo checked to exist on GitHub (Dec 2026).
+# "why" is our own one-line note on how it fits the Discovered -> Verdict chain.
+groups:
+  - title: "Replication libraries (published signals, re-run in code)"
+    items:
+      - {name: "Open Source Asset Pricing (Chen & Zimmermann)", url: "https://github.com/OpenSourceAP/CrossSection", why: "Code that rebuilds 200+ published cross-sectional anomalies from the original papers; the closest thing to an open replication archive. Data at openassetpricing.com."}
+      - {name: "Machine Learning for Trading (Stefan Jansen)", url: "https://github.com/stefan-jansen/machine-learning-for-trading", why: "Book companion notebooks: alpha factors, ML models, backtests, end to end."}
+      - {name: "Microsoft Qlib", url: "https://github.com/microsoft/qlib", why: "AI-oriented quant platform with data pipeline, model zoo and backtesting."}
+      - {name: "Microsoft RD-Agent", url: "https://github.com/microsoft/RD-Agent", why: "LLM agent that proposes and tests factors and models on top of Qlib."}
+      - {name: "FinRL (AI4Finance)", url: "https://github.com/AI4Finance-Foundation/FinRL", why: "Reinforcement-learning trading environments and agents."}
+      - {name: "FinGPT (AI4Finance)", url: "https://github.com/AI4Finance-Foundation/FinGPT", why: "Open financial language models and data pipelines."}
+      - {name: "quant-trading (je-suis-tm)", url: "https://github.com/je-suis-tm/quant-trading", why: "Short, readable Python versions of classic technical and statistical-arbitrage strategies."}
+  - title: "Backtesting and validation tools"
+    items:
+      - {name: "vectorbt", url: "https://github.com/polakowo/vectorbt", why: "Fast vectorised backtests and parameter sweeps; good for robustness grids."}
+      - {name: "zipline-reloaded", url: "https://github.com/stefan-jansen/zipline-reloaded", why: "Maintained fork of Quantopian's event-driven backtester."}
+      - {name: "backtrader", url: "https://github.com/mementum/backtrader", why: "Event-driven backtester with broker simulation."}
+      - {name: "NautilusTrader", url: "https://github.com/nautechsystems/nautilus_trader", why: "Production-grade event-driven engine; same code for backtest and live."}
+      - {name: "QuantStats", url: "https://github.com/ranaroussi/quantstats", why: "Tear sheets: Sharpe, Sortino, drawdowns, VaR. Used in our Prompt 8.1 reports."}
+      - {name: "pyfolio-reloaded", url: "https://github.com/stefan-jansen/pyfolio-reloaded", why: "Maintained pyfolio: returns, positions and round-trip tear sheets."}
+      - {name: "alphalens-reloaded", url: "https://github.com/stefan-jansen/alphalens-reloaded", why: "Factor analysis: information coefficients, quantile returns, turnover."}
+      - {name: "mlfinlab (Hudson & Thames)", url: "https://github.com/hudson-and-thames/mlfinlab", why: "Lopez de Prado methods: triple-barrier, meta-labeling, purged CV. Check the current licence before use."}
+  - title: "Portfolio, risk and econometrics"
+    items:
+      - {name: "skfolio", url: "https://github.com/skfolio/skfolio", why: "Portfolio optimisation with scikit-learn style cross-validation."}
+      - {name: "Riskfolio-Lib", url: "https://github.com/dcajasn/Riskfolio-Lib", why: "Mean-risk, risk parity and hierarchical portfolio models."}
+      - {name: "PyPortfolioOpt", url: "https://github.com/robertmartin8/PyPortfolioOpt", why: "Classic mean-variance, Black-Litterman and HRP."}
+      - {name: "arch (Kevin Sheppard)", url: "https://github.com/bashtage/arch", why: "GARCH models plus bootstrap tools, including the Stationary bootstrap and SPA test."}
+      - {name: "ta", url: "https://github.com/bukosabino/ta", why: "Technical indicators on pandas, for CMT-style signal code."}
+  - title: "From the firms themselves"
+    note: "What AQR, Two Sigma, Jane Street, Man Group and Renaissance actually publish in the open. Their papers also flow into our daily discovery (by journal and by author affiliation)."
+    items:
+      - {name: "AQR data sets", url: "https://www.aqr.com/Insights/Datasets", why: "Factor returns behind their papers: Betting Against Beta, Quality Minus Junk, Value and Momentum Everywhere, HML Devil, momentum indices. Read AQR's terms of use before redistributing."}
+      - {name: "AQR research library", url: "https://www.aqr.com/Insights/Research", why: "Working papers and journal articles by AQR authors. Most are also on SSRN and in our catalog via OpenAlex."}
+      - {name: "Man Group: ArcticDB", url: "https://github.com/man-group/ArcticDB", why: "Man's open-source time-series database, built for tick and factor data."}
+      - {name: "Man Group: D-Tale", url: "https://github.com/man-group/dtale", why: "Interactive viewer for pandas DataFrames; handy for checking data quality."}
+      - {name: "Two Sigma: Flint", url: "https://github.com/twosigma/flint", why: "Time-series library for Spark (as-of joins, rolling windows). Archived but instructive."}
+      - {name: "Jane Street on GitHub", url: "https://github.com/janestreet", why: "Mostly OCaml systems tooling (core, magic-trace), not trading strategies. Their research output is papers, which we index by affiliation."}
+      - {name: "Renaissance Technologies", url: "", why: "Publishes no trading research or code. Papers carrying a Renaissance affiliation are mostly in machine learning and statistics (written before or alongside employment), and our discovery picks them up by affiliation if they are in scope."}
+  - title: "Free data for replications"
+    items:
+      - {name: "Kenneth R. French Data Library", url: "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html", why: "Fama-French factors and portfolios. Our orthogonality check uses it."}
+      - {name: "Open Source Asset Pricing data", url: "https://www.openassetpricing.com/", why: "Signal and portfolio returns from the Chen-Zimmermann replications."}
+      - {name: "FRED (St. Louis Fed)", url: "https://fred.stlouisfed.org/", why: "Rates, spreads and macro series for regime filters."}

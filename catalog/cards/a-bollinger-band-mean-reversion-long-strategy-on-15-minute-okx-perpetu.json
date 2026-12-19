@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "mean_reversion",
       "technical_indicators",
@@ -81,7 +86,7 @@
   "key": "doi:10.5281/zenodo.24807120",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper investigates a long-only Bollinger-Band mean-reversion strategy on 15-minute candles of OKX USDT-margined perpetual futures. Signals are restricted to six UTC hourly windows and require the price to breach the lower band of a (40, 2) Bollinger Band, the prior bar to close bearish and the current bar to close higher, combined with RSI(14), a 24-hour return floor, KDJ(5,3,3), an ATR ratio band and a slippage gate. A quality score built from breach depth and volume ratio assigns each signal to one of five tiers with tier-specific take-profit, position multiplier and leverage caps. On a 10-coin, 5.8-year main dataset the strategy produces 364 trades with a mean return of +0.346%, a 50.3% win rate, a profit factor of 1.75 and positive returns in 6/6 years; an independent 15-coin, 3-year sample yields +0.364% with PF 1.73. Five formal statistical tests are reported: a Deflated Sharpe Ratio of 1.000 on the main dataset (deflated for 200 trials), a White Reality Check bootstrap p of 0.000, walk-forward out-of-sample folds, a structural-break test (Welch p = 0.0335), and a random-entry Monte Carlo benchmark (p < 0.01). The edge is statistically significant on the main dataset but not on the independent validation set (DSR = 0.783, RC p = 0.403). Critically, the strategy decays after 2026Q3: the trailing 90 days show a mean return of -0.501%, a 14.7% win rate and PF 0.37. We report this failure honestly and discuss likely causes of alpha decay, including a market structure that has shifted toward V-shaped reversals, crowding of technical signals, and the dependence of parameters on historical regimes.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Junhao Liu",

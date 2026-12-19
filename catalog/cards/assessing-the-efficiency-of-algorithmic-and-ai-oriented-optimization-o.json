@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "momentum"
     ],
@@ -82,7 +87,7 @@
   "key": "doi:10.66556/2663-0117.49.porokhnavets-a",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "The purpose of the article is to improve a procedure for assessing the efficiency of algorithmic and AI-oriented optimization of an enterprise investment portfolio according to return, risk, resilience and asset turnover criteria. A transparent algorithmic scoring rule is used as an empirical testing tool and as a baseline that more complex artificial intelligence models should outperform after accounting for risk, drawdown and the operational cost of rebalancing. The methodological framework combines comparative backtesting based on annual total return indicators of liquid exchange-traded funds, calculation of cumulative and average annual returns, diagnostic volatility, Sharpe and Sortino ratios with a time-varying risk-free rate, annual path-based drawdown, minimum annual result, portfolio turnover, an asset correlation matrix and subperiod analysis. The empirical dataset is formed using four liquid exchange-traded funds (ETFs) for 2022–2025: SPY, QQQ, TLT and GLD; the risk-free benchmark is represented by rounded annual proxies of the 3-month U.S. Treasury bill rate. U.S. exchange-traded funds are used as a reproducible liquid testing environment rather than a direct recommendation for a Ukrainian enterprise, since the wartime Ukrainian market does not provide comparable depth and continuity of data for this type of backtesting. The article deliberately applies a transparent algorithmic scoring rule based on previous-year relative strength. It is not equated with a neural network or a reinforcement learning agent, but is treated as a minimal reproducible baseline that a more complex artificial intelligence model should be able to outperform. The results show that algorithmic scoring outperformed equal-weighted and conservative strategies in terms of cumulative return, but did not outperform the risk-oriented benchmark strategy. The scientific novelty lies in clarifying the evaluation procedure for algorithmic and AI-oriented optimization of an enterprise investment portfolio through the combination of a transparent algorithmic rule, benchmark comparison, a time-varying risk-free rate, correlation diagnostics, downside metrics, subperiod analysis and turnover control. The practical significance of the results is related to the applicability of the proposed procedure as a preliminary filter before introducing more complex artificial intelligence solutions into corporate portfolio management.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Andrii Porokhnavets"
@@ -166,9 +171,10 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: etfs; region us; relevance 1.00"
+      "in scope: etfs; region us_and_intl; relevance 1.00",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
-    "region": "us",
+    "region": "us_and_intl",
     "relevance": 1.0
   },
   "verification": null

@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "momentum"
     ],
@@ -81,7 +86,7 @@
   "key": "doi:10.48550/arxiv.2612.19051",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Transferring reinforcement learning from games to frictional markets requires rules that learn from changing experience while accounting for costly actions. Disco103, a state-of-the-art self-discovered RL rule, provides a strong starting point. Motivated by the era of experience and the big world hypothesis, we separate experience organization from rule initialization across 56 matched seed triplets and 168 meta-training runs. At a ten-bar decision interval, structured volatility-by-momentum tasks increase test Sharpe by 0.232 and compound annual growth by 1.58 percentage points over pooling, while reducing annual turnover by 68%, from 16.78 to 5.32 turns (all Holm-adjusted $p_H<0.001$). Trajectories from 96 additional policy evaluations show direct long-short reversals falling from 34.29% to 11.63% and mean completed holding spells extending from 2.85 to 11.78 decisions. At 20 bp one-way cost, mean Sharpe is 0.270 under structured experience versus -0.227 under pooling. Mean fixed-action arithmetic break-even cost rises from 13.12 to 160.78 bp, expanding the friction breakeven margin by more than twelve-fold. Across 1,680 checkpoints and 403,200 meta-training steps, structured adaptation yields 12.7% higher normalized parameter-change effective rank and 26.2% lower late-stage learner-gradient magnitude spread. The game-derived prior accelerates training. A finite-unroll sensitivity bound formalizes the derivative horizon; matched-seed subsampling identifies an exact five-seed resolution barrier for two-sided sign-flip tests at 5% and an empirical 20-30-seed planning range. Using Disco103 as a representative case, we formulate a design principle for transferring self-discovered RL rules and learned optimizers to frictional systems: organize target-domain experience as deliberately as the update rule itself.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Haomin Luo"

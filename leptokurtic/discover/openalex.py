@@ -55,15 +55,26 @@ def parse_work(w: dict) -> RawPaper:
     )
 
 
-def search(query: str, max_results: int = 200, from_year: int | None = None,
-           client: HttpClient | None = None) -> Iterator[RawPaper]:
-    """Yield works matching `query` (title/abstract search), most relevant first, cursor-paged."""
+def search(query: str | None, max_results: int = 200, from_year: int | None = None,
+           client: HttpClient | None = None, extra_filter: str | None = None,
+           sort: str | None = None) -> Iterator[RawPaper]:
+    """Yield works matching `query` (title/abstract search), most relevant first, cursor-paged.
+
+    `extra_filter` narrows to one journal ("primary_location.source.id:S5353659") or one firm's authors
+    ("raw_affiliation_strings.search:AQR Capital Management", "authorships.institutions.id:I4210139661");
+    `query` may then be None to take every new paper, newest first via `sort`.
+    """
     client = client or HttpClient(min_interval=0.2)
     filters = ["type:article|preprint", "has_abstract:true"]
     if from_year:
         filters.append(f"from_publication_date:{from_year}-01-01")
-    params = {"search": query, "filter": ",".join(filters), "per-page": 100,
-              "select": SELECT, "cursor": "*"}
+    if extra_filter:
+        filters.append(extra_filter)
+    params = {"filter": ",".join(filters), "per-page": 100, "select": SELECT, "cursor": "*"}
+    if query:
+        params["search"] = query
+    if sort:
+        params["sort"] = sort
     if os.getenv("OPENALEX_API_KEY"):
         params["api_key"] = os.environ["OPENALEX_API_KEY"]
     if os.getenv("LEPTO_CONTACT_EMAIL"):

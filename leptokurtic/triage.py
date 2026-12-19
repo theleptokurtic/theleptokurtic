@@ -43,9 +43,28 @@ def detect_region(text: str) -> Region:
     return Region.UNKNOWN
 
 
+def is_foundation(p: RawPaper, text: str) -> str | None:
+    """Classic theory kept regardless of region: pre-2000 work by a foundational author or on a foundational topic.
+    (The year limit stops modern authors who merely share a famous surname from qualifying.)"""
+    year = p.published.year if p.published else 9999
+    if year >= 2000:
+        return None
+    if _hits(" ".join(p.authors or []), tx.FOUNDATION_AUTHORS):
+        return "foundational author"
+    if _hits(text, tx.FOUNDATION_TOPICS):
+        return "foundational topic"
+    return None
+
+
 def triage(p: RawPaper) -> TriageResult:
     text = paper_text(p)
     reasons: list[str] = []
+    found = is_foundation(p, text)
+    if found:
+        assets = detect_asset_classes(text)
+        return TriageResult(decision=Decision.ACCEPT, relevance=1.0, asset_classes=assets, region=detect_region(text),
+                            reasons=[f"foundations: {found}; classic market-independent theory, kept regardless "
+                                     "of region or era"])
 
     # 1. Relevance: strategy language + empirical language.
     pos = _hits(text, tx.RELEVANCE_POSITIVE)
@@ -97,5 +116,7 @@ def triage(p: RawPaper) -> TriageResult:
             f"in scope: {', '.join(a.value for a in in_scope_assets)}; region {region.value}; "
             f"relevance {relevance:.2f}"
         )
+        if region == Region.US_AND_INTL:
+            reasons.append("compares or combines US and non-US markets: kept, because the US evidence is part of it")
     return TriageResult(decision=decision, relevance=round(relevance, 3), asset_classes=assets,
                         region=region, reasons=reasons)

@@ -71,14 +71,28 @@ IN_SCOPE_ASSETS = {"equities", "etfs", "futures"}
 DEFERRED_ASSETS = {"options"}
 
 # --- Region ---------------------------------------------------------------------------
-US_MARKERS = [r"\bu\.?s\.?\b(?! dollar)", r"\bunited states\b", r"\bamerican\b", r"s&p ?500", r"s&p index",
+US_MARKERS = [r"\bu\.?s\.?\b(?! dollar)", r"\bunited states\b", r"(?<!latin )(?<!south )(?<!central )\bamerican\b", r"s&p ?500", r"s&p index",
               r"\bdow jones\b", r"\bnasdaq\b", r"\bnyse\b", r"\bamex\b", r"\bcrsp\b", r"\bcompustat\b",
               r"\brussell (1000|2000|3000)\b", r"\be-?mini\b", r"\bcme\b", r"\bcboe\b", r"\bvix\b", r"\bspy\b",
               r"\bwrds\b", r"\bgics\b"]
 NON_US_MARKERS = [r"\bchin(a|ese)\b", r"\bcsi ?300\b", r"\bsse\b", r"shanghai", r"shenzhen", r"\ba-shares?\b",
                   r"nikkei", r"\bjapan", r"\bkorea", r"\bkospi\b", r"\bindia", r"\bnifty\b", r"\bsensex\b",
                   r"\bbrazil", r"\bftse\b", r"\bdax\b", r"\beuro ?stoxx\b", r"\btaiwan", r"hong kong",
-                  r"\bvietnam", r"\bturk", r"\bindonesia", r"\bpakistan", r"\bnigeria", r"\bausx\b"]
+                  r"\bvietnam", r"\bturk", r"\bindonesia", r"\bpakistan", r"\bnigeria", r"\basx\b", r"\bausx\b",
+                  # Europe, Russia, Americas ex-US, Africa, Middle East, Oceania
+                  r"\bwarsaw\b", r"\bpoland\b", r"\bpolish\b", r"\bwig ?20\b", r"\bgerman", r"\bfrance\b",
+                  r"\bfrench (stock|market|firms?)", r"\bital(y|ian)\b", r"\bspain\b", r"\bspanish\b",
+                  r"\bgreece\b", r"\bgreek\b", r"\bportug", r"\bswiss\b", r"\bswitzerland\b", r"\bnordic\b",
+                  r"\bswed(en|ish)\b", r"\bnorw", r"\bdenmark\b", r"\bdanish\b", r"\bfinland\b", r"\bnetherlands\b",
+                  r"\bdutch\b", r"\bbelgi", r"\baustria", r"\bczech", r"\bhungar", r"\bromania", r"\bcroatia",
+                  r"\bu\.?k\.?\b", r"\bunited kingdom\b", r"\bbritish\b", r"\blondon stock", r"\beurope(an)? (stock|equity|market)s?",
+                  r"\beurozone\b", r"\brussia", r"\bmoex\b", r"\bukrain", r"\bkazakh", r"\bchile", r"\bargentin",
+                  r"\bmexic", r"\bcolombia", r"\bperu\b", r"\bperuvian\b", r"\blatin america", r"\bcanad(a|ian)\b",
+                  r"\btsx\b", r"\baustralia", r"\bnew zealand", r"\bsouth africa", r"\begypt", r"\bkenya",
+                  r"\bmorocc", r"\bsaudi", r"\btadawul\b", r"\bgcc\b", r"\bgulf (cooperation|stock)", r"\bqatar",
+                  r"\bkuwait", r"\bdubai\b", r"\babu dhabi", r"\bisrael", r"\biran", r"\bjordan\b", r"\bmalaysia",
+                  r"\bthai(land)?\b", r"\bsingapore", r"\bphilippin", r"\bbangladesh", r"\bsri lank", r"\bemerging markets?\b",
+                  r"\bfrontier markets?\b", r"\bbursa\b", r"\bbovespa\b", r"\bibovespa\b", r"\bjse\b"]
 
 # --- Relevance: is this an empirical, tradable strategy paper? ------------------------
 RELEVANCE_POSITIVE = [r"trading strateg", r"\breturns?\b", r"\bperformance\b", r"\bbacktest", r"trading rule", r"\bportfolio", r"long[- ]short",
@@ -112,3 +126,29 @@ COST_PATTERNS = [r"transaction costs?", r"trading costs?", r"\bcommissions?\b", 
 CAPACITY_PATTERNS = [r"\bcapacity\b", r"\bliquidity\b", r"\bliquid\b", r"market impact", r"\bscalab"]
 DATA_PUBLIC_PATTERNS = [r"publicly available", r"open data", r"freely (available|downloadable)",
                         r"yahoo finance", r"kenneth french", r"\bfred\b", r"common crawl"]
+
+
+# Factor models a paper adjusts returns for (most specific first). Raw Sharpe ratios can be repackaged factor
+# exposure; alpha after these models is the orthogonal part of the return.
+FACTOR_MODELS: list[tuple[str, str]] = [
+    ("q-factor model", r"\bq-?factor model|\bq5 model|hou,? xue,? and zhang"),
+    ("Fama-French 6", r"\bsix-factor model|\b6-factor model|fama[- ]french six"),
+    ("Fama-French 5", r"\bfive-factor model|\b5-factor model|fama[- ]french five|\bff5\b"),
+    ("Carhart 4", r"\bcarhart\b|\bfour-factor model|\b4-factor model"),
+    ("Fama-French 3", r"\bthree-factor model|\b3-factor model|fama[- ]french (?:model|factors?|three)"),
+    ("CAPM", r"\bcapm\b|capital asset pricing model|jensen'?s alpha|market[- ]model alpha"),
+    ("factor-adjusted", r"factor[- ]adjusted|risk[- ]adjusted alphas?|alphas? (?:relative|with respect) to (?:the )?"
+                        r"(?:market|factors?)|spanning (?:test|regression)|after controlling for (?:known |common )?"
+                        r"(?:risk )?factors"),
+]
+
+
+# Foundations: classic, market-independent theory kept regardless of region or era (e.g. the Soviet school of
+# probability and control, whose results underpin optimal stopping, filtering and stochastic control in trading).
+FOUNDATION_AUTHORS = [r"\bkolmogorov\b", r"\bshiryaev\b", r"\bshiryayev\b", r"\bstratonovich\b",
+                      r"\bpontryagin\b", r"\blyapunov\b", r"\bkhinchin\b", r"\bkhintchine\b", r"\bkantorovich\b",
+                      r"\bchebyshev\b", r"\bmarkov\b", r"\bgnedenko\b", r"\bdynkin\b", r"\bskorokhod\b",
+                      r"\bgirsanov\b", r"\bliptser\b", r"\bkabanov\b", r"\bkrylov\b"]
+FOUNDATION_TOPICS = [r"optimal stopping", r"quickest (change[- ]point )?detection", r"disorder problem",
+                     r"sequential (analysis|testing)", r"stochastic (filtering|control)", r"nonlinear filtering",
+                     r"maximum principle", r"change[- ]point detection"]

@@ -67,7 +67,7 @@
     {% for cut, g in grades %}<span><span class="grade grade-{{ g }}"><span class="g">{{ g }}</span></span> {{ cut }}+</span>{% endfor %}
     <span><span class="grade grade-E grade-prov"><span class="g">E</span></span> dashed = provisional (scored from the abstract only)</span>
   </div>
-  <p class="finder-meta" aria-live="polite"><span id="count">{{ n_papers }}</span> papers shown · <label><input type="checkbox" id="f-hide-review"> hide entries still needing a scope check</label></p>
+  <p class="finder-meta" aria-live="polite"><span id="count">{{ n_papers }}</span> papers shown · <label><input type="checkbox" id="f-hide-review" checked> show only papers confirmed in scope (untick to include {{ n_review }} still needing a scope check)</label></p>
   <ol id="results" class="results"></ol>
   <noscript><p>Turn on JavaScript to filter, or download <a href="catalog.json">catalog.json</a>.</p></noscript>
 </section>

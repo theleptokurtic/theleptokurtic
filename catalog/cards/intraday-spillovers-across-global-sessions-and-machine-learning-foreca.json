@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "seasonality_calendar",
       "sentiment_text",
@@ -87,7 +92,7 @@
   "key": "doi:10.1016/j.finr.2026.100192",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Global equity markets function as connected intraday systems, yet most forecasting models treat time as continuous and overlook session boundaries. We propose a session-based framework that encodes Asian, London, and overnight-to-open activity as discrete inputs for forecasting the New York morning (09:30–11:00 ET) price range in E-mini NASDAQ-100 futures. Using 30-minute bars from 2009–2025 (4021 trading days), we construct 12 pre-open predictors covering session ranges and directions, the opening gap, volatility persistence, calendar effects, and scheduled macroeconomic news. Two HAR benchmarks use volatility persistence only; HAR-X and 16 linear, tree-based, and LSTM models use all predictors. Models are evaluated on a chronological split (training 2009–2021, testing 2022–2025) and in five expanding-window folds. Because the average morning range rose from 17 points in 2009 to 213 in 2025, models are estimated on the range scaled by its trailing 22-day mean, with forecasts evaluated in points. Session information improves on the HAR benchmark in every walk-forward fold, lowers test mean squared error by 14.6% (Clark–West p = 0.002 ), and raises the out-of-sample R 2 from 0.245 to 0.356. The best tree ensemble (CatBoost, R 2 = 0.403 ) and the LSTM ( R 2 = 0.352 ) are not significantly more accurate than session-augmented linear models, and the London session range is the top predictor in 15 of the 17 models using session information. The midpoint of the overnight gap is reached by 11:00 ET on 70.26% of days; this rate declines monotonically with gap size. Economically structured features, rather than model complexity, drive forecast accuracy.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Ammar N. Sodikov",

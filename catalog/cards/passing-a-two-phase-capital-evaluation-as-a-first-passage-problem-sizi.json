@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "regime_macro"
     ],
@@ -83,7 +88,7 @@
   "key": "doi:10.5281/zenodo.25088621",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "We study how to pass a two-phase capital evaluation offered by a proprietary trading firm. The trader must gain 10% and then 5% of the initial capital, the second phase restarting from that capital, while the equity never falls 10% below the initial capital and never loses 5% of the day's opening equity within a day; our judge applies internal margins of 9% and 4%. We treat the evaluation as a first-passage problem and take the probability of being funded, not a return statistic, as the objective. For a driftless equity, optional stopping bounds this probability by D/(U1+D) · D/(U2+D) under every sizing policy: 0.305 with the internal floor, 1/3 with the official one; a deadline or a daily limit lowers it. With drift μ, volatility σ and exposure λ, the one-phase probability is (1 − e^(−θb)) / (1 − e^(−θ(a+b))) with θ = 2μ/(λσ²), so smaller exposure helps without a deadline and a deadline forces a trade-off between speed and bust. The digital-option solution of Browne (1999) turns into an upper bound for any policy in a constant-Sharpe market. We evaluate policies with a path-exact judge that replays hourly bars of a CFD on the Nasdaq-100 index taken from the evaluator's own server, reads every barrier on intra-bar extremes and starts a two-phase window every five trading days from January 2021 to July 2026 (283 starts, 5.77 independent windows). The final policy is long-only above the 200-day moving average, volatility-targeted, throttled by a TCP-like additive-increase, multiplicative-decrease rule and by a union of three regime detectors, with a stop, a take-profit at the target and no exposure across the financing rollover. It is funded in 0.658 of windows (95% block-bootstrap interval 0.453 to 0.849), busts in 0.094, and needs a median of 193 calendar days. In a constant-opportunity Brownian market this level requires an annualized Sharpe ratio of at least 0.76 (0.32 to 1.31), close to the index's own drift-to-volatility ratio of 0.72 over 2018–2026: the policy harvests the equity premium and predicts nothing. All parameters were chosen on the same 2021–2026 window that produces this number, which is therefore an in-sample level, not an out-of-sample estimate. On a daily history from 1985, used as an unsealed control, the trend filter converts busts in installed bear markets into timeouts and loses in false starts. Supervised learning, used only to generate hypotheses, produced no component that survived the judge, including four preregistered option-market studies.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Mahé Chadeffaud"

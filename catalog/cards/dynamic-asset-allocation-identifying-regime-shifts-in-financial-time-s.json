@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "allocation_portfolio",
       "regime_macro"
@@ -80,7 +85,7 @@
   "key": "title:dynamic asset allocation identifying regime shifts in financial time series to build robust portfolios",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Long-term investors can often bear the risk of outsized market movements or tail events more easily than the average investor; for bearing this risk, they hope to earn signiﬁcant excess returns. Rebalancing periodically to a ﬁxed benchmark allocation,however, is not the way to do this. In the presence of time-varying investment opportunities, portfolio weights should be adjusted as new information arrives to take advantage of favorable regimes and reduce potential drawdowns. This thesis contributes to a better understanding of ﬁnancial markets’ behavior in the form of a model-based framework for dynamic asset allocation. Regime-switching models can match ﬁnancial markets ’tendency to change their behavior abruptly and the phenomenon that the new behavior often persists for several periods after a change. Regime shifts lead to time-varying parameters and, in addition, the parameters within the regimes and the transition probabilities change over time. Using recursive and adaptive estimation techniques to capture this, we are able to better reproduce the volatility persistence that dynamic asset allocation beneﬁts from. With this approach it is suﬃcient to distinguish between two regimes in stock returns in order for it to be proﬁtable to change asset allocation based solely on the inferred regimes, both in a singleand multiasset universe. We advocate the use of model predictive control for translating forecasts into a dynamic strategy and controlling drawdowns by solving a multi-period optimization problem. We implement this based on forecasts from a multivariate hidden Markov model with time-varying parameters. Our results show that a substantial amount of value can be added by adjusting the asset allocation to the current market conditions, rather than rebalancing periodically to a static benchmark. By proposing a practical approach to drawdown control, we demonstrate the theoretical link to dynamic asset allocation and the importance of identifying and acting on regime shifts in order to limit losses and build robust portfolios.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Peter Nystrup"

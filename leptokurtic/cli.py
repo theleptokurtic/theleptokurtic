@@ -54,15 +54,33 @@ def cmd_discover(a) -> int:
     if a.source in ("openalex", "all"):
         c = cfg["openalex"]
         for q in c["queries"]:
+            fy = c.get("from_year")
+            if isinstance(q, dict):                      # per-query overrides, e.g. {q: ..., from_year: 1950}
+                q, fy = q["q"], q.get("from_year", fy)
             print(f"[openalex] {q}")
             try:
-                for p in openalex.search(q, max_results=a.limit or c["max_results_per_query"],
-                                         from_year=c.get("from_year")):
+                for p in openalex.search(q, max_results=a.limit or c["max_results_per_query"], from_year=fy):
                     if not cat.known(p.key):
                         outcomes[cat.ingest(p)[0]] += 1
             except Exception as e:
                 print(f"  ! skipped: {type(e).__name__}: {e}")
                 outcomes["query_failed"] += 1
+    src = cfg.get("openalex_sources") or {}
+    if a.source in ("openalex", "all") and src:
+        for kind, flt in (("journals", "primary_location.source.id:{id}"),
+                          ("institutions", "authorships.institutions.id:{id}"),
+                          ("affiliations", "raw_affiliation_strings.search:{text}")):
+            for s in src.get(kind, []):
+                print(f"[openalex:{kind}] {s['name']}")
+                try:
+                    for p in openalex.search(s.get("q"), max_results=a.limit or src.get("max_results", 100),
+                                             from_year=s.get("from_year", src.get("from_year")),
+                                             extra_filter=flt.format(**s), sort="publication_date:desc"):
+                        if not cat.known(p.key):
+                            outcomes[cat.ingest(p)[0]] += 1
+                except Exception as e:
+                    print(f"  ! skipped: {type(e).__name__}: {e}")
+                    outcomes["query_failed"] += 1
     _report(outcomes)
     total = sum(c["queries"].__len__() for k, c in cfg.items() if k in ("arxiv", "openalex") and a.source in (k, "all"))
     return 1 if total and outcomes["query_failed"] >= total else 0   # fail only if every query failed
@@ -193,6 +211,24 @@ def cmd_apply_submission(a) -> int:
     return 0
 
 
+def cmd_replicate(a) -> int:
+    from leptokurtic import runner
+
+    if a.card_id:
+        path = runner.GENERATED / f"{a.card_id}.py" if not a.strategy else Path(a.strategy)
+        r = runner.run_card(Catalog(a.catalog), a.card_id, path, a.label, a.ticker, n_sims=a.sims)
+        print(json.dumps(r))
+        return 0
+    for e in runner.run_all(a.catalog, a.ticker, a.limit):
+        print("  " + json.dumps(e))
+    return 0
+
+
+def cmd_retriage(a) -> int:
+    print(json.dumps(Catalog(a.catalog).retriage_all()))
+    return 0
+
+
 def cmd_stats(a) -> int:
     cat = Catalog(a.catalog)
     grades = Counter(c.score.grade for c in cat.cards)
@@ -258,6 +294,18 @@ def main(argv: list[str] | None = None) -> int:
     ap_.add_argument("--issue", type=int, required=True)
     ap_.add_argument("--user", required=True)
     ap_.set_defaults(fn=cmd_apply_submission)
+
+    rt = sub.add_parser("retriage", help="re-apply the scope rules to every card; remove ones now out of scope")
+    rt.set_defaults(fn=cmd_retriage)
+
+    rp = sub.add_parser("replicate", help="run the validation harness and store APPROVE/CONDITIONAL/REJECT verdicts")
+    rp.add_argument("card_id", nargs="?", help="one card; default: every card with strategies/generated/<id>.py")
+    rp.add_argument("--strategy", help="path to a strategy file (default strategies/generated/<card_id>.py)")
+    rp.add_argument("--label", default="implementation of the paper's rules (generated, reviewed)")
+    rp.add_argument("--ticker", default="SPY")
+    rp.add_argument("--limit", type=int, default=20)
+    rp.add_argument("--sims", type=int, default=1000)
+    rp.set_defaults(fn=cmd_replicate)
 
     k = sub.add_parser("check-strategy", help="static look-ahead and sandbox checks for a strategy file")
     k.add_argument("file")

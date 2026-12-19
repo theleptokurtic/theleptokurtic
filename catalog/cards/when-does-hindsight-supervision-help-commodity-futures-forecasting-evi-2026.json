@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [
       "Commodity futures"
@@ -81,7 +86,7 @@
   "key": "doi:10.48550/arxiv.2612.14486",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Training a neural forecaster with a hindsight teacher applies learning using privileged information to time series. During training, an iterative solver refines a sparse latent code from realized future targets while an amortized encoder predicts that code from history alone; at issue time, only the causal encoder and decoder run. We evaluate whether this improves deployed commodity futures forecasts or recovers stable economic factors across fifteen public daily futures markets (2007-2026) using purged rolling splits, matched directly supervised controls, and held-out factor diagnostics. On copper, WTI crude oil, and gold, giving the compact teacher realized targets cuts in-sample reconstruction RMSE by roughly 70%. At deployment, however, those gains vanish. Matched direct supervision beats the teacher in nearly all historical cells, no-change persistence beats both neural models across historical and 2026 periods, and zeroing the predicted code lowers error in most cells. Model rankings also reverse between joint-channel and channel-independent patch baselines and disappear once linear Ridge regularization is no longer boundary-constrained. Out-of-sample factor tests find weak cross-seed stability, negligible correlation with crude inventory changes, and perturbation sign flips across refits. Across twelve transfer markets and a larger dual-LSTM, raw teacher edges disappear under amplitude calibration or validation shrinkage, while persistence remains undefeated on protected 2026 outcomes against a pooled redesign and Chronos-Bolt-Tiny. A synthetic experiment reconciles these results: hindsight supervision helps in a pure bottleneck at higher predictability, but fails at commodity-like signal levels or when a parallel history branch absorbs predictable variance.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Abhijit Gupta"

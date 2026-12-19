@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "mean_reversion",
       "volatility",
@@ -83,7 +88,7 @@
   "key": "doi:10.5281/zenodo.20840128",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper tests whether intraday profit-taking on a daily-rebalanced, dollar-neutral cross-sectional long-short portfolio of liquid crypto perpetual futures captures mean reversion. Using approximately 696 trading days of hourly data, eight trigger variants at two aggregation levels (the aggregate long-short spread and individual coins), the central result is a null: post-trigger reversion rates remain near 50% across all specifications; the best directional filter reaches only about 53% and disappears under multiple-testing correction. Intraday direction after a profit-taking trigger is approximately a martingale. A P&L decomposition shows that any apparent Sharpe improvement is volatility reduction, not reversion capture: mean return falls, volatility falls more. Sleeve-level scaling dominates per-coin trimming, which can break dollar/beta neutrality during volatility spikes. The best idealized trigger (single-bar volatility climax) is a liquidity illusion that becomes negative under spike-conditional slippage; the only execution-robust survivor (a fixed band executed as a resting maker limit) adds only about 0.25 Sharpe and fails multiple-testing correction (Bonferroni p about 0.53). Profit-taking does not lock in mean reversion; it is volatility timing, and its incremental benefit is not statistically robust. The base-portfolio construction (entry signal, universe, ranking, parameters) is withheld; only the overlay is studied.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Yuichiro Tanaka"

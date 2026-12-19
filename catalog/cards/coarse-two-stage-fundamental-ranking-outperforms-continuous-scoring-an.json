@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [
       "S&P 500",
@@ -82,7 +87,7 @@
   "key": "doi:10.5281/zenodo.24654612",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "We study whether coarse fundamental ranking outperforms unrounded multi-factor composites and rolling gradient-boosted machine learning (ML) models in monthly U.S. equity selection across 12.5 years (January 2014–July 2026; 1,438 historical constituents of the S&P 500, S&P 400, and Nasdaq-100). Using SEC filing-dated financial statements with zero sell-side analyst forecasts, we document three main findings. First, rounding four operating pillars (Valuation, Growth, Quality, Financial Strength) to a 1–10 integer scale and applying Quality-first boundary tie-breaking yields 25.56% gross CAGR (23.19% net at 40 bps round-trip), excess-return daily Sharpe 1.06 gross / 0.98 net, and Fama–French six-factor (FF6) Newey–West alpha of +12.26%/yr gross (t = 3.59) and +10.10%/yr net (t = 2.98), outperforming unrounded continuous scoring by +2.72%/yr arithmetically (t = 2.62, p = 0.0088). Mechanism tests show that pure integer rounding under random tie-breaking is statistically insignificant in isolation (+1.03%/yr, t = 1.30, p = 0.192), whereas applying an explicit continuous top-K candidate band (K = 22 in core; K = 22–25 in OOS) with Quality-first boundary sorting eliminates the core-universe gap (−1.00%/yr, p = 0.584) and strengthens non-index out-of-sample (OOS) FF6 active spreads to +11.27%–+12.68%/yr (t = 2.43–3.09). The operative mechanism is therefore coarse two-stage selection rather than integer arithmetic alone, which 1–10 quantization implements without tuning an explicit band size. Second, across the full ~922-stock cross-section, one-month Spearman rank IC is modest (≈ 0.011, t = 1.44) and decile long-short spreads are near zero, indicating that multi-factor alpha concentrates in the upper selection tail (~1.6% of the universe). Consistent with low broad-market signal-to-noise ratios, standalone rolling ML ensembles lag passive benchmarks (FF6 alpha −2.00% to +0.01%; trailing integer 4D by 0.59–0.62 in monthly Sharpe, block-bootstrap p ≤ 0.027), while 32 rolling ML hybrids add no statistically detectable value (+0.68%/yr in favor of pure 4D, t = 0.76). Third, alpha does not depend on winner-weight drift: strict monthly 1/15 equal-weight rebalancing preserves +11.68% gross / +9.42% net FF6 alpha (t = 3.57 / 2.92; paired difference vs. Let Winners Ride p = 0.427). Four caveats apply: 2014–2022 net FF6 alpha is positive (+2.46%–+2.74%/yr) but insignificant (t ≈ 1.0), conservative uncorrelated Stress DSR on net active returns over SPY is 81.9%–83.9% (below 95%), commercial fundamental records reflect restated rather than as-first-reported filings, and equal sub-metric weighting matches calibrated weights out-of-sample across 3,722 non-index equities (≥ $1B).",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "EquitAI Research"

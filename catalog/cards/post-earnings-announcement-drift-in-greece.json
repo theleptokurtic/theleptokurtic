@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "event_driven",
       "factor_investing"
@@ -80,7 +85,7 @@
   "key": "doi:10.1142/s0219091515500198",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper presents evidence regarding the post-earnings announcement drift (PEAD) anomaly for the Greek market in the years 2000–2006 (covering earnings announcements in the years 2001–2007). The impact of the introduction of International Financial Reporting Standards on the size and prevalence of the PEAD anomaly is examined. Unlike recent evidence for the US market we find PEAD to be alive and well, and of growing importance in our Greek sample. It may be the adoption of international financial reporting standards (IFRS) has served to reduce earnings predictability in Greece and thus enhance PEAD in the Athens stock exchange (ASE) market. This contrasts strongly with US evidence that the post-earnings-announcement drift anomaly is now waning as more efficient markets and smarter, fundamentals-based, traders arbitrage its impact on stock prices.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "William Patrick Forbes",
@@ -164,9 +169,10 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us; relevance 0.39"
+      "in scope: equities; region us_and_intl; relevance 0.39",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
-    "region": "us",
+    "region": "us_and_intl",
     "relevance": 0.39
   },
   "verification": null

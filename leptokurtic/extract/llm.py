@@ -24,7 +24,7 @@ from leptokurtic.triage import paper_text
 
 DEFAULT_MODELS = {"anthropic": "claude-sonnet-5-5", "openai": "gpt-4.1-mini"}
 FIELDS = ["sharpe", "t_stat", "sample_start", "sample_end", "sample_years", "out_of_sample",
-          "walk_forward", "multiple_testing", "transaction_costs", "capacity", "code_url", "data_public"]
+          "walk_forward", "multiple_testing", "transaction_costs", "capacity", "code_url", "data_public", "factor_model"]
 
 PROMPT = """You extract facts from a quantitative finance paper for a research catalog.
 Return ONLY a JSON object with these keys: {fields}, "summary".

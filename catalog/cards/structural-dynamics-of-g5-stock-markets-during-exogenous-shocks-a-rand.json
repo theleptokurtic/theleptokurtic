@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [],
     "instruments": [],
     "methods": [],
@@ -158,7 +163,8 @@
     "decision": "accept",
     "reasons": [
       "no sign of an empirical test on market data",
-      "in scope: equities; region us_and_intl; relevance 0.48"
+      "in scope: equities; region us_and_intl; relevance 0.48",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 0.48

@@ -16,10 +16,12 @@ beginner gets runnable code immediately and knows exactly which parts to replace
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+REPO = os.environ.get("LEPTO_REPO") or os.environ.get("GITHUB_REPOSITORY") or "trbaluv30/theleptokurtic"
 
 # ----------------------------------------------------------------------------- shared cells
 
@@ -107,19 +109,60 @@ ax = (1 + pd.DataFrame({"Strategy": strat_ret, "Buy & hold": buy_hold})).cumprod
     figsize=(10, 4), logy=True, title=f"{strategy.name}: growth of $1 (log scale, after {COST_BPS} bps costs)")
 ax.set_ylabel("Growth of $1"); plt.show()'''
 
-CHECKS = '''# 1) Look-ahead test: cutting off the future must not change any past position.
-cut = int(len(data) * 0.7)
+CHECKS = '''# 1) Look-ahead test. The position held on day k is decided at the close of day k-1, so scrambling
+#    day k's prices must not change it (or anything earlier). A strategy that peeks at the future fails.
+rng = np.random.default_rng(5)
 full_pos = strategy.positions(data)
-cut_pos = strategy.positions(data.iloc[:cut])
-assert (full_pos.iloc[:cut] == cut_pos).all(), "LOOK-AHEAD BIAS: past positions changed when future data was removed"
-print("✓ No look-ahead: past positions are identical with and without future data")
+for k in rng.integers(len(data) // 5, len(data) - 1, size=10):
+    d = data.iloc[:k + 1].copy()
+    d.iloc[-1, [d.columns.get_loc(c) for c in ("open", "high", "low", "close")]] *= 1.37
+    assert (strategy.positions(d).values == full_pos.iloc[:k + 1].values).all(), (
+        f"LOOK-AHEAD BIAS: changing only the prices on {data.index[k].date()} changed an earlier or same-day position")
+print("✓ No look-ahead: scrambling a future day never changes today's position")
 
 # 2) A simple out-of-sample check: design on the first 70%, judge on the last 30%.
+cut = int(len(data) * 0.7)
 is_sharpe = stats(strat_ret.iloc[:cut])["Sharpe"]
 oos_sharpe = stats(strat_ret.iloc[cut:])["Sharpe"]
 print(f"In-sample Sharpe {is_sharpe:.2f} | Out-of-sample Sharpe {oos_sharpe:.2f} | "
       f"degradation ratio {oos_sharpe / is_sharpe if is_sharpe else float('nan'):.2f}")
 print("Rule of thumb: out-of-sample Sharpe below half the in-sample Sharpe is a warning sign.")'''
+
+VERDICT = '''# Institutional verdict: walk-forward, Monte Carlo, permutation test, PBO, Deflated Sharpe, White's Reality Check.
+# Costs: 10 bps commission + 5 bps spread + square-root market impact + 2 bps random slippage (Prompt 8.1).
+%pip install -q "theleptokurtic @ git+https://github.com/__REPO__"
+from leptokurtic.validation import validate, CostModel
+
+report = validate(type(strategy), data, params=strategy.params, costs=CostModel(), universe=TICKER)
+print(report.text())
+print("\\nLast walk-forward windows (parameters re-chosen on each 252-day training window):")
+display(report.wf_table.tail(6)[["test_start", "test_end", "params", "is_sharpe", "oos_sharpe"]].round(2))
+
+if report.bootstrap:
+    ax = pd.Series(report.bootstrap["distribution"]).plot.hist(bins=40, figsize=(8, 3),
+                                                               title="Monte Carlo: Sharpe ratios of 1,000 block-bootstrap resamples")
+    ax.axvline(report.bootstrap["sharpe"], color="crimson", lw=2, label="actual")
+    ax.axvline(0, color="grey", ls="--", label="no edge"); ax.legend(); plt.show()
+print("APPROVE needs: OOS Sharpe > 0.5, max drawdown better than -25%, WFE > 0.5, Monte Carlo p < 0.05, no red flags.")'''
+
+ORTHO = '''# Orthogonality: how much of this strategy is just known factor exposure?
+# r_strategy - r_f = alpha + beta_mkt*MKT + beta_smb*SMB + beta_hml*HML + beta_rmw*RMW + beta_cma*CMA + beta_mom*MOM + e
+from leptokurtic.factors import load_french_factors, etf_proxy_factors, factor_regression
+try:
+    factors, source = load_french_factors(), "Fama-French 5 factors + momentum (Kenneth French data library)"
+except Exception as e:
+    factors, source = etf_proxy_factors(load_daily), f"ETF proxies (French library unreachable: {type(e).__name__})"
+
+res = factor_regression(strat_ret, factors)
+if "error" in res:
+    print(res["error"])
+else:
+    print(f"Factors: {source}  |  {res['start']} → {res['end']} ({res['n_days']} days)\\n")
+    print(res["reading"], "\\n")
+    display(pd.DataFrame({"beta": res["betas"], "t-stat (Newey-West)": res["beta_t"]}).round(2))
+    print(f"R² {res['r2']:.2f} | alpha {res['alpha_ann']:.2%} a year (t = {res['alpha_t']:.2f}) | "
+          f"information ratio {res['information_ratio']:.2f}")
+    print("Low R² = orthogonal (new information). High R² = you could get most of this from cheap factor funds.")'''
 
 NEXT_STEPS = """## Where to go next
 
@@ -128,8 +171,8 @@ NEXT_STEPS = """## Where to go next
 3. **Raise `COST_BPS`** until the strategy stops working: that is your margin of safety.
 4. **Do not tune parameters on the whole history.** Every setting you try is another lottery ticket
    (see *multiple testing* in the [glossary](https://theleptokurtic.com/start.html#multiple_testing)).
-5. For an institutional-grade test (walk-forward, block-bootstrap Monte Carlo, PBO), follow the
-   [methodology](https://theleptokurtic.com/methodology.html).
+5. Sections 6 and 7 run the institutional battery and the factor check; read the
+   [methodology](https://theleptokurtic.com/methodology.html) for how each number is computed.
 
 *Educational material, not investment advice. Backtests are hypothetical and designed with hindsight.*"""
 
@@ -348,6 +391,13 @@ def build_notebook(entry: dict, kind: str, site_url: str = "https://theleptokurt
         _code(BASE_CLASS), _code(strat_code),
         _md("## 4. Backtest after costs"), _code(BACKTEST),
         _md("## 5. Honesty checks"), _code(CHECKS),
+        _md("## 6. Institutional verdict\nThe same battery the site uses for APPROVE / CONDITIONAL / REJECT: "
+            "walk-forward re-optimisation, 21-day block-bootstrap Monte Carlo, a permutation test of signal timing, "
+            f"and multiple-testing corrections (PBO, Deflated Sharpe, White's Reality Check). See the "
+            f"[methodology]({site_url}/methodology.html)."), _code(VERDICT.replace("__REPO__", REPO)),
+        _md("## 7. Orthogonality check\nIs this new information, or repackaged market, size, value and momentum "
+            f"exposure? See *alpha after known factors* in the [learning path]({site_url}/start.html#factor_model)."),
+        _code(ORTHO),
         _md(NEXT_STEPS),
     ]
     nb = {"cells": cells, "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},

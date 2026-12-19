@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "mean_reversion",
       "regime_macro"
@@ -82,7 +87,7 @@
   "key": "doi:10.5281/zenodo.24608676",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Large language model (LLM)-driven evolutionary coding agents (AlphaEvolve, OpenEvolve, ShinkaEvolve, QuantEvolve, MadEvolve, and SwarmEvolve) have rapidly entered stochastic financial backtesting and autonomous strategy optimization. While static Gaussian multiple-testing baselines (e.g., MadEvolve Sec. 7) assume O(sqrt(2 ln N)) null growth and conservative positive correlation, we prove both premises fail under adaptive evolutionary search on finite datasets. We establish four theorems: (1) Genealogical Ratchet Law and Slepian Reversal (Theorem 1): elitist (1+lambda) evolution contracts residual noise as E[Z_G^2 | R_d] = R_d^2 [1 - (1 - 1/d)(1 - c_2(lambda)/(d-1))^G] (12.92 empirical vs 12.93 theoretical at G=100, lambda=10, d=252, or 3.99x static null 3.24), reversing Slepian's inequality by 18.92x at rho=0.98. (2) Heavy-Tail Single-Big-Jump and MAP-Elites Multiplicity (Theorem 2): static DSR(N) collapses to 100.0% false positive rate across all tail regimes; EvolveGuard Heavy-Tail Q-DSR_nu^evo restores 3.0% to 5.4% nominal 5% control across Student-t_2.5 to Gaussian. (3) Minimax SIPS_infinity^evo Hard Veto (Theorem 3): rejects 100.0% of single-mode evolutionary cheats (where linear evaluators suffer 70% to 100% blindness) with 0.0% false rejection on genuine alpha. (4) Overfitting Cliff and Optimal Stopping G* (Theorem 4): halts evolution automatically at G*=12.3, cutting LLM compute spend by 72.6% while increasing realized live OOS Sharpe by +40.0% (5.11x Sharpe-per-dollar ROI). On a 15-seed Competition-to-Live Numerai v5.2 benchmark (24 strictly unseen live eras), EvolveGuard elevates live CORR Sharpe from +1.311 to +1.660 (+26.6%, 80% win rate) while slashing max feature exposure by 74.0% and max era drawdown by 42.4%. Formal Verification: EvolveGuardCore.lean (Lean v4.36.0, 14 declarations, 0 sorry, standard kernel axioms only, dual-agent audited) machine-checks the deterministic rational algebraic cores over Q (transferring verbatim to R) of Theorems 1 and 3. Open-source code (MIT): https://github.com/fabien-pierret/evolveguard Research Showcase: https://fabien-pierret.github.io/evolveguard/ Live Edge Auditor: https://evolve.wallstreetdebug.com Research Hub: https://wallstreetdebug.com",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Fabien Pierret"

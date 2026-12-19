@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "mean_reversion",
       "sentiment_text"
@@ -80,7 +85,7 @@
   "key": "doi:10.1111/j.1540-6261.2007.01295.x",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Long‐term reversals in U.S. stock returns are better explained as the rational reactions of investors to locked‐in capital gains than an irrational overreaction to news. Predictors of returns based on the overreaction hypothesis have no power, while those that measure locked‐in capital gains do, completely subsuming past returns measures that are traditionally used to predict long‐term returns. In data from Hong Kong, where investment income is not taxed, reversals are nonexistent, and returns are not forecastable either by traditional measures or by measures based on the capital gains lock‐in hypothesis that successfully predict U.S. returns.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "THOMAS J. GEORGE",
@@ -171,7 +176,8 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us_and_intl; relevance 0.42"
+      "in scope: equities; region us_and_intl; relevance 0.42",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 0.42

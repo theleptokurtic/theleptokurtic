@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "mean_reversion",
       "stat_arb_pairs",
@@ -83,7 +88,7 @@
   "key": "doi:10.33138/2957-0506.2025.20.483",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "This paper investigates the profitability and robustness of pairs trading strategies based on non-parametric technical chart constructions—Renko and Kagi—across the U.S. and Chinese equity markets. Within a market-neutral, mean-reversion framework, the study examines strategy performance under varying market regimes, including the Global Financial Crisis (GFC) and the COVID-19 period. Using historical data from indices such as the S&P 500 and the CSI series, pairs are selected via statistical patterns in Renko and Kagi charts. Robustness checks consider varying trading horizons, the number of pairs, and transaction costs. Results show that both chart based strategies generate significant excess returns and exhibit strong Sharpe ratios before costs. While trading frictions reduce profitability, Renko-based strategies remain resilient, especially during crises. The findings highlight that adaptive and non-parametric charting methods can effectively capture transient mispricings and provide viable alternatives for statistical arbitrage in turbulent markets.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Yufei Sun"
@@ -159,7 +164,8 @@
     ],
     "decision": "accept",
     "reasons": [
-      "in scope: equities; region us_and_intl; relevance 1.00"
+      "in scope: equities; region us_and_intl; relevance 1.00",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],
     "region": "us_and_intl",
     "relevance": 1.0

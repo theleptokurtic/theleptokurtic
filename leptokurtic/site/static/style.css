@@ -455,3 +455,23 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 .flowtbl th, .flowtbl td { border: 1px solid var(--rule); padding: 9px 11px; text-align: left; vertical-align: top; }
 .flowtbl th { background: var(--bg-2); }
 @media (max-width: 720px) { .wanted .hide-sm { display: none; } }
+
+/* ---- verdict panel ---- */
+.vpanel { background: var(--card); border: 1px solid var(--rule); border-radius: var(--r); padding: 14px 16px; }
+.vtable { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 14.5px; }
+.vtable th, .vtable td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.vtable th { font-weight: 600; width: 42%; } .vtable td:nth-child(2) { font-variant-numeric: tabular-nums; font-weight: 600; }
+.vreasons, .vflags { margin: 4px 0 8px 18px; padding: 0; font-size: 14.5px; }
+
+/* ---- glossary: new terms, paper links; paper key terms ---- */
+.gl-new { display: inline-block; font: 700 11px/1 var(--sans); letter-spacing: .04em; text-transform: uppercase;
+  background: linear-gradient(90deg, #f97316, #db2777); color: #fff; padding: 4px 7px; border-radius: 6px; margin-right: 8px; }
+.gl-seen { font: 600 12px/1 var(--sans); color: var(--brand); background: #eeeafd; padding: 4px 8px; border-radius: 999px; margin-left: 8px; white-space: nowrap; }
+.gl-papers { margin: 10px 0 4px; font-size: 14.5px; } .gl-papers ul { margin: 6px 0 0 18px; padding: 0; } .gl-papers li { margin: 3px 0; }
+.g-mini { display: inline-block; min-width: 20px; text-align: center; font: 700 11.5px/1.5 var(--mono); background: #f1f0f6; border-radius: 4px; }
+.gl-src { font-size: 13px; color: var(--ink-2); }
+.gl-newsec .gl-card em { display: block; margin-top: 6px; font: 600 12px var(--sans); color: var(--brand); font-style: normal; }
+.keyterms { margin: 22px 0; } .keyterms p { display: flex; flex-wrap: wrap; gap: 8px; }
+.kt { text-decoration: none; font-size: 14px; padding: 6px 11px; border-radius: 999px; background: #f1f0f6; color: var(--ink); border: 1px solid var(--rule); }
+.kt:hover { border-color: var(--brand); } .kt-new { background: #fff1e6; border-color: #fdba74; } .kt small { color: #c2410c; font-weight: 700; }
+.res-list li{margin:.45rem 0;line-height:1.5}

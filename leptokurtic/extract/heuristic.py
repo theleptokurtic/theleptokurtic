@@ -35,6 +35,15 @@ def _tags(text: str, vocab: dict[str, list[str]]) -> list[str]:
     return [k for k, pats in vocab.items() if any(re.search(p, text, re.I) for p in pats)]
 
 
+def extract_factor_model(text: str) -> Evidence:
+    """Which factor model the paper's alpha is measured against, if any (most specific match wins)."""
+    for label, pat in tx.FACTOR_MODELS:
+        m = re.search(pat, text, flags=re.I)
+        if m:
+            return Evidence(value=label, snippet=_snippet(text, m))
+    return Evidence()
+
+
 def extract_sharpe(text: str) -> Evidence:
     pats = [
         r"sharpe(?: ratio)?s?(?: of| is| was| equals| equal to| =| reaches| reaching| around| about| above| near)?\s*(?:approximately |about |roughly |~)?(-?\d+(?:\.\d+)?)",
@@ -145,5 +154,6 @@ def extract(p: RawPaper) -> Extraction:
         code_url=extract_code_url(p, text),
         data_public=_first(text, tx.DATA_PUBLIC_PATTERNS),
         simulation_only=sim,
+        factor_model=extract_factor_model(text),
         text_basis="abstract",
     )

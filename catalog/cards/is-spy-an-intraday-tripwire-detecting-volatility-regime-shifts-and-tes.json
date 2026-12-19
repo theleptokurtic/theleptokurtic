@@ -15,6 +15,11 @@
       "snippet": null,
       "value": null
     },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
     "families": [
       "carry_term_structure",
       "regime_macro",
@@ -81,7 +86,7 @@
   "key": "doi:10.5281/zenodo.24512826",
   "last_updated": "2026-12-18",
   "paper": {
-    "abstract": "Financial markets switch between calm and stressed regimes, and a switch can begin within a trading session. This study evaluates four intraday detectors updated every five minutes on SPY (Gaussian and Student-t hidden Markov models, a hidden semi-Markov model and Bayesian online change-point detection) under a protocol fixed before the main analysis, with every amendment hashed and logged. Because no true labels exist, detectors are scored on real days spliced to change variance at known minutes, on next-hour volatility forecasts and on Federal Reserve statements. In walk-forward development over 2003 to 2024, adding a time-of-day-adjusted realized volatility feature improved detection and forecasting over returns-only baselines for the Gaussian hidden Markov model and the hidden semi-Markov model; in a retrospective replication on 2019 to 2022 and 2025 to 2026, all three hidden-state detectors improved on both criteria, including on unfiltered data. The gains depend on requiring a new state to persist, and absolute sensitivity is limited to large increases in variance. In a post hoc comparison on the development folds, simple volatility rules matched or beat the regime detectors on both detection and forecasting. A second set of tests asks whether SPY regime switches carry information about Treasuries, high-yield credit, gold and the dollar. After SPY switches, no market showed a significant consistent move, next-day volatility did not rise, and there was no evidence that other markets help confirm switches. The results are consistent with SPY reacting alongside other markets rather than leading them.",
+    "abstract": "",
     "abstract_license": null,
     "authors": [
       "Akaki Jvarsheishvili",

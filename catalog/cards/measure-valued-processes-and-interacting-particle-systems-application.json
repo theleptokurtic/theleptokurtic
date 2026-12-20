@@ -22,7 +22,9 @@
     },
     "families": [],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -64,7 +66,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +79,15 @@
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 108664,
+    "pages": 58,
+    "source": "open-access copy listed by OpenAlex: https://projecteuclid.org/journals/annals-of-applied-probability/volume-8/issue-2/Measure-valued-processes-and-interacting-particle-systems-Application-to-nonlinear/10.1214/aoap/1028903535.pdf"
+  },
   "id": "measure-valued-processes-and-interacting-particle-systems-application",
   "key": "doi:10.1214/aoap/1028903535",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -155,7 +162,6 @@
     ],
     "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
     "grade": "E",

@@ -2,8 +2,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…stock returns. Jiang and Yao (2013) argue that the size premium, the liquidity premium, and to a lesser extent the value premium are all realized in…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,22 +12,34 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…The time gap between BM and returns ensures that information on BM is publicly available prior to the returns. 45Book common equity is deﬁned as book value of…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…R. French’s website for daily and monthly returns on the Fama-French-Carhart four-factor portfolios. Lastly, we use the Compustat database for boo…",
+      "value": "Carhart 4"
     },
     "families": [
+      "carry_term_structure",
+      "event_driven",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
       "seasonality_calendar",
-      "microstructure_execution"
+      "sentiment_text",
+      "value_fundamental"
     ],
     "instruments": [
-      "000 stocks"
+      "S&P 500",
+      "CRSP stocks",
+      "985 stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -40,18 +52,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r long-run risk model of Bansal and Yaron 1Early work by Fama et al. (1969) and Blume (1970) generally supports the CAPM. Subsequent promi- nent empirical studie…",
+      "value": 1970
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r long-run risk model of Bansal and Yaron 1Early work by Fama et al. (1969) and Blume (1970) generally supports the CAPM. Subsequent promi- nent empirical studie…",
+      "value": 1969
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…Based on a novel high-frequency data set of almost 1,000 stocks over two decades, we find that the two rough betas associated with intraday discontinu…",
-      "value": 20.0
+      "snippet": "…r long-run risk model of Bansal and Yaron 1Early work by Fama et al. (1969) and Blume (1970) generally supports the CAPM. Subsequent promi- nent empirical studie…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,10 +78,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…orts the return spread for the High-Low portfolio equals 1.71% with a t-statistic of 2.63, while for the βn-sorts the spread and the corresponding t-statistic…",
+      "value": 2.63
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,15 +89,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…pursue that any further here. We did, however, experiment with use of recursively estimated simple AR(1) forecasting models, resulting in t-statistics for the…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 130964,
+    "pages": 57,
+    "source": "open-access copy listed by OpenAlex: https://pure.au.dk/ws/files/83672677/rp14_48.pdf"
+  },
   "id": "roughing-up-beta-continuous-versus-discontinuous-betas-and-the-cross-s",
   "key": "doi:10.1016/j.jfineco.2016.02.001",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,32 +145,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "t-stat = 2.63: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 20.0,
-        "reason": "20 years of data"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -162,27 +179,24 @@
         "reason": "journal: Journal of Financial Economics"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage",
-      "scope_review"
-    ],
-    "grade": "D",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 42.0
   },
   "triage": {
     "asset_classes": [
       "equities"
     ],
-    "decision": "review",
+    "decision": "reject",
     "reasons": [
-      "market/region not stated in the abstract"
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.12)"
     ],
     "region": "unknown",
-    "relevance": 0.42
+    "relevance": 0.12
   },
   "verification": null
 }

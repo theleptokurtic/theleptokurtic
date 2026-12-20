@@ -2,13 +2,13 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…at https://sites.google. com/site/chenandrewy/. The literature on the liquidity effects on anomalies is large,8 as is the literature that finds that…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…de easy-to-use code for generating HF spreads that go back to 1983 at https://github.com/chenandrewy/hf-spreads-all.7 The second result of independent interest is that averaging LF effect…",
+      "value": "https://github.com/chenandrewy/hf-spreads-all.7"
     },
     "data_public": {
       "method": "heuristic",
@@ -17,43 +17,52 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ehensive coverage of published anomalies. It covers all predictors in Hou, Xue, and Zhang (2020) and all but two predictors from McLean and Pontiff (2016).10 T…",
+      "value": "q-factor model"
     },
     "families": [
-      "factor_investing"
+      "factor_investing",
+      "microstructure_execution",
+      "momentum"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks",
+      "Russell",
+      "2000 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ns about whether returns from so long ago are still relevant. Indeed, data-mining bias and investor learning imply that returns in recent years are much sma…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…is not the case. To zero in on the strongest anomalies, we begin with out-of-sample tests. We replicate McLean and Pontiff’s(2016) well-known finding tha…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ock-level returns. Using more strict definitions, McLean and Pontiff (2016), Green, Hand, and Zhang (2017), and Chen and Zimmermann (2022) identify and replicate 97, 94, and 2…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ock-level returns. Using more strict definitions, McLean and Pontiff (2016), Green, Hand, and Zhang (2017), and Chen and Zimmermann (2022) identify and replicate 97, 94, and 2…",
+      "value": 2016
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ock-level returns. Using more strict definitions, McLean and Pontiff (2016), Green, Hand, and Zhang (2017), and Chen and Zimmermann (2022) identify and replicate 97, 94, and 2…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ementations Net return 7.5 /C00.9 3.1 9.5 (4.2) (5.5) (4.5) (5.3) Net sharpe 8.2 /C00.0 0.5 10.5 (5.6) (5.2) (4.1) (4.6) 1/Turnover 8.7 6.8 3.7 0.2 (4…",
+      "value": 8.2
     },
     "simulation_only": {
       "method": "heuristic",
@@ -63,13 +72,13 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…2005 net returns closely resembles a standard normal, with only 7% of t-stats exceeding 2.0 in absolute value. Thus, the hetero- geneity in mean net returns in r…",
+      "value": 2.0
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…oduce impressive net returns in-sample and the omission of additional trading costs, like price impact.",
+      "snippet": "…e approach recommended by Hasbrouck (2009). Gibbs forms the basis for transaction costs in several other studies of portfolio returns, including Brandt et al…",
       "value": true
     },
     "walk_forward": {
@@ -79,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 100629,
+    "pages": 37,
+    "source": "open-access copy listed by OpenAlex: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/945133D5A3ECEEAF466AEE91551FD225/S0022109022000874a.pdf/div-class-title-zeroing-in-on-the-expected-returns-of-anomalies-div.pdf"
+  },
   "id": "zeroing-in-on-the-expected-returns-of-anomalies",
   "key": "doi:10.1017/s0022109022000874",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,32 +138,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "t-stat = 2.00: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -158,27 +172,22 @@
         "reason": "journal: Journal of Financial and Quantitative Analysis"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage",
-      "scope_review"
-    ],
-    "grade": "E",
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 16.0
+    "total": 58.0
   },
   "triage": {
-    "asset_classes": [
-      "equities"
-    ],
-    "decision": "review",
+    "asset_classes": [],
+    "decision": "reject",
     "reasons": [
-      "market/region not stated in the abstract"
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.24)"
     ],
     "region": "unknown",
-    "relevance": 0.63
+    "relevance": 0.24
   },
   "verification": null
 }

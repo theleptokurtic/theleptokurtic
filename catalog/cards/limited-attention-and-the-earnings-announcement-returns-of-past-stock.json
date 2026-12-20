@@ -12,19 +12,32 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s in earlier years, before the internet brought about an explosion of publicly available ﬁnancial data. To estimate the pre-announcement market-adjusted retur…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eturns as a control for risk, we recompute abnormal returns using the four-factor model of Carhart (1997). We apply this model to calendar-time returns gener…",
+      "value": "Carhart 4"
     },
     "families": [
-      "event_driven"
+      "event_driven",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Nasdaq",
+      "E-mini S&P 500 futures",
+      "CRSP stocks",
+      "313 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,18 +50,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Rev Account Stud (2010) 15:317–344 DOI 10.1007/s11142-009-9104-9 the 1998 through 2000 period and a sharp reversal over the subsequent 5 days. Trueman et al…",
+      "value": 2000
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Rev Account Stud (2010) 15:317–344 DOI 10.1007/s11142-009-9104-9 the 1998 through 2000 period and a sharp reversal over the subsequent 5 days. Trueman et al…",
+      "value": 1998
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…stock market winners We document that stocks with the strongest prior 12-month returns experience a significant average market-adjusted return of 1.…",
-      "value": 1.0
+      "snippet": "…Rev Account Stud (2010) 15:317–344 DOI 10.1007/s11142-009-9104-9 the 1998 through 2000 period and a sharp reversal over the subsequent 5 days. Trueman et al…",
+      "value": 2.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,11 +79,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ons costs, stemming principally from the bid-ask spread and brokerage commissions. To assess the bid-ask spread’s impact on pre- and post-announcement…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +92,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 78171,
+    "pages": 28,
+    "source": "open-access copy listed by OpenAlex: https://link.springer.com/content/pdf/10.1007/s11142-009-9104-9.pdf"
+  },
   "id": "limited-attention-and-the-earnings-announcement-returns-of-past-stock",
   "key": "doi:10.1007/s11142-009-9104-9",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -132,7 +150,7 @@
         "max_points": 20.0,
         "name": "Sample length",
         "points": 3.0,
-        "reason": "1 years of data (short: few regimes covered)"
+        "reason": "2 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -143,14 +161,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -159,27 +177,24 @@
         "reason": "journal: Review of Accounting Studies"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage",
-      "scope_review"
-    ],
+    "coverage": 0.667,
+    "flags": [],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 23.0
   },
   "triage": {
     "asset_classes": [
       "equities"
     ],
-    "decision": "review",
+    "decision": "reject",
     "reasons": [
-      "market/region not stated in the abstract"
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.12)"
     ],
     "region": "unknown",
-    "relevance": 0.39
+    "relevance": 0.12
   },
   "verification": null
 }

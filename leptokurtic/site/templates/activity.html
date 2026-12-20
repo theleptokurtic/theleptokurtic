@@ -71,7 +71,7 @@
   <thead><tr><th scope="col">When (UTC)</th><th scope="col">Action</th><th scope="col">Paper</th><th scope="col">Grade</th><th scope="col">Detail</th></tr></thead>
   <tbody>
   {% for e in recent %}
-  <tr><td>{{ e.date }} {{ e.time_utc[:5] }}</td><td><span class="ev ev-{{ e.event }}">{{ e.event|replace('_', ' ') }}</span></td>
+  <tr><td>{{ e.date }} {{ e.time_utc[:5] }}</td><td><span class="evt evt-{{ e.event }}">{{ e.event|replace('_', ' ') }}</span></td>
       <td>{% if e.card_id and e.card_id in live_ids %}<a href="{{ root }}paper/{{ e.card_id }}.html">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</td>
       <td>{{ (e.grade or '')|replace('NI', '?') }}</td><td class="small">{{ e.detail }}</td></tr>
   {% endfor %}
@@ -84,9 +84,9 @@
 <section aria-labelledby="h-def" class="prose act-prose">
 <h2 id="h-def">What each action means</h2>
 <dl class="gloss">
-{% for k, v in event_defs.items() %}<dt><span class="ev ev-{{ k }}">{{ k|replace('_', ' ') }}</span></dt><dd>{{ v }}</dd>{% endfor %}
+{% for k, v in event_defs.items() %}<dt><span class="evt evt-{{ k }}">{{ k|replace('_', ' ') }}</span></dt><dd>{{ v }}</dd>{% endfor %}
 </dl>
 <h2>Adding a paper you can read through your library</h2>
-<p>Open-access papers are read automatically. For a paywalled one you are licensed to read (for example through a university library), save its PDF and run <code>lepto add-fulltext &lt;paper-id&gt; paper.pdf</code>, or put several PDFs in one folder and run <code>lepto add-fulltext-dir &lt;folder&gt;</code>. The facts and short quotes are re-extracted and the card is re-scored. The PDF and its text are never stored or published, and the action appears in this log as <span class="ev ev-fulltext_added">fulltext added</span>.</p>
+<p>Open-access papers are read automatically. For a paywalled one you are licensed to read (for example through a university library), save its PDF and run <code>lepto add-fulltext &lt;paper-id&gt; paper.pdf</code>, or put several PDFs in one folder and run <code>lepto add-fulltext-dir &lt;folder&gt;</code>. The facts and short quotes are re-extracted and the card is re-scored. The PDF and its text are never stored or published, and the action appears in this log as <span class="evt evt-fulltext_added">fulltext added</span>.</p>
 </section>
 {% endblock %}

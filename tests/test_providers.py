@@ -144,3 +144,25 @@ def test_pdf_folder_matching_by_doi_arxiv_and_title(tmp_path):
     c, how = match_card(cat, "Some Header\nOVERNIGHT DRIFT IN S&P 500 FUTURES\nJane Doe", "paper.pdf")
     assert c is not None and how == "title"
     assert match_card(cat, "An unrelated paper about weather", "w.pdf")[0] is None
+
+
+def test_finance_subject_gate():
+    from datetime import date
+
+    from leptokurtic.schema import RawPaper, Source
+    from leptokurtic.triage import NOT_FINANCE, finance_subject, triage
+
+    def oa(title, venue, abstract="", year=2020):
+        return RawPaper(source=Source.OPENALEX, source_id="W1", title=title, authors=["A. Author"],
+                        abstract=abstract, published=date(year, 1, 1), venue=venue, url="https://x")
+
+    zoo = oa("Seasonal mortality in zoo ruminants", "Zoo Biology", "We study deaths of ruminants in zoos.")
+    assert not finance_subject(zoo, zoo.abstract)
+    assert triage(zoo).reasons == [NOT_FINANCE]
+    # a finance journal keeps a title with no finance words
+    assert finance_subject(oa("Flow", "Review of Financial Studies"))
+    # a finance title keeps an off-field venue
+    assert finance_subject(oa("Feature selection based index tracking", "Applied Soft Computing"))
+    # pre-2000 foundations are kept before the gate
+    shiryaev = oa("On optimum methods in quickest detection problems", "Theory of Probability", year=1963)
+    assert triage(shiryaev).reasons[0].startswith("foundations")

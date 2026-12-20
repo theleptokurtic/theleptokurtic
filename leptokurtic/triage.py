@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 
 from leptokurtic import taxonomy as tx
-from leptokurtic.schema import AssetClass, Decision, RawPaper, Region, TriageResult
+from leptokurtic.schema import AssetClass, Decision, RawPaper, Region, Source, TriageResult
 
 
 def _hits(text: str, patterns: list[str]) -> list[str]:
@@ -56,6 +56,20 @@ def is_foundation(p: RawPaper, text: str) -> str | None:
     return None
 
 
+def finance_subject(p: RawPaper, abstract: str | None = None) -> bool:
+    """True when the journal, title or stored abstract shows a finance subject (see taxonomy.FINANCE_*).
+    arXiv papers come from q-fin listings and always pass."""
+    if p.source == Source.ARXIV:
+        return True
+    if _hits(p.venue or "", tx.FINANCE_VENUE_TERMS) or _hits(p.title or "", tx.FINANCE_TITLE_TERMS):
+        return True
+    return bool(abstract) and len(_hits(abstract, tx.FINANCE_TITLE_TERMS)) >= 2
+
+
+NOT_FINANCE = ("not a finance paper: no finance subject in its title, journal or abstract "
+               "(it matched a search word used in another field)")
+
+
 def title_scope(title: str, region: Region, decision: Decision, text: str | None = None) -> tuple[Decision, str] | None:
     """Scope rules keyed on the title, so they also work for cards whose abstract we may not store (text=None).
 
@@ -87,6 +101,9 @@ def triage(p: RawPaper) -> TriageResult:
         return TriageResult(decision=Decision.ACCEPT, relevance=1.0, asset_classes=assets, region=detect_region(text),
                             reasons=[f"foundations: {found}; classic market-independent theory, kept regardless "
                                      "of region or era"])
+    if not finance_subject(p, p.abstract):
+        return TriageResult(decision=Decision.REJECT, relevance=0.0, asset_classes=[], region=Region.UNKNOWN,
+                            reasons=[NOT_FINANCE])
 
     # 1. Relevance: strategy language + empirical language.
     pos = _hits(text, tx.RELEVANCE_POSITIVE)

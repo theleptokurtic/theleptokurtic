@@ -18,7 +18,7 @@
 </div>
 
 {% if wanted %}
-<table class="wanted">
+<div class="act-table-wrap"><table class="wanted">
   <thead><tr><th scope="col">Priority</th><th scope="col">Paper</th><th scope="col" class="hide-sm">Grade now</th><th scope="col" class="hide-sm">Cited by</th><th scope="col">Help</th></tr></thead>
   <tbody>
   {% for w in wanted %}
@@ -34,7 +34,7 @@
   </tr>
   {% endfor %}
   </tbody>
-</table>
+</table></div>
 {% else %}
 <p class="callout"><span class="callout-icon" aria-hidden="true">🎉</span><span>Every card has its full text or verified facts.</span></p>
 {% endif %}

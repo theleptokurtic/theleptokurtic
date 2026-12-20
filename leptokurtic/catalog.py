@@ -20,7 +20,7 @@ from leptokurtic import extract as extract_mod
 from leptokurtic import metrics
 from leptokurtic.schema import Decision, RawPaper, StrategyCard, normalize_title, slugify
 from leptokurtic.score import score
-from leptokurtic.triage import title_scope, triage
+from leptokurtic.triage import NOT_FINANCE, finance_subject, title_scope, triage
 
 
 class Catalog:
@@ -218,7 +218,10 @@ class Catalog:
         are removed from the catalog and logged in rejected.jsonl with the new reason."""
         counts = {"kept": 0, "removed": 0, "unchanged_no_text": 0}
         for key, c in list(self._cards.items()):
-            if not c.paper.abstract:
+            is_found = any(r.startswith("foundations") for r in c.triage.reasons)
+            if not c.paper.abstract and not is_found and not finance_subject(c.paper):
+                t = c.triage.model_copy(update={"decision": Decision.REJECT, "reasons": [NOT_FINANCE]})
+            elif not c.paper.abstract:
                 # abstract not stored (licence): apply the title-only rules to the triage made when it was read
                 hit = title_scope(c.paper.title, c.triage.region, c.triage.decision)
                 if hit is None or hit[0] == c.triage.decision:

@@ -160,3 +160,39 @@ FOUNDATION_AUTHORS = [r"\bkolmogorov\b", r"\bshiryaev\b", r"\bshiryayev\b", r"\b
 FOUNDATION_TOPICS = [r"optimal stopping", r"quickest (change[- ]point )?detection", r"disorder problem",
                      r"sequential (analysis|testing)", r"stochastic (filtering|control)", r"nonlinear filtering",
                      r"maximum principle", r"change[- ]point detection"]
+
+# --- Finance-subject gate -----------------------------------------------------------------------
+# OpenAlex keyword and affiliation searches also return papers from other fields that share a word with
+# finance ("factor zoo" -> zoo biology, "delisting" -> gene deletion, "quickest detection" -> radar).
+# A paper stays only if its journal, its title or its stored abstract shows a finance subject.
+# arXiv papers come from q-fin listings and pass automatically; pre-2000 foundations are kept earlier.
+FINANCE_VENUE_TERMS = [
+    r"financ", r"econom", r"portfolio", r"invest", r"futures", r"trading", r"\brisk\b", r"asset",
+    r"banking", r"\bmoney\b", r"monetary", r"accounting", r"quantitative finance", r"derivatives",
+    r"wealth", r"journal of business", r"management science", r"actuar", r"insurance", r"commodit",
+    r"\bmarkets?\b", r"\bfintech", r"index investing", r"behavioral finance", r"credit", r"capital",
+    r"fixed income",
+]
+FINANCE_TITLE_TERMS = [
+    r"\bstocks?\b", r"\bequit", r"\breturns?\b", r"portfolio", r"\btrad(e|es|ing|er|ers)\b", r"\bmarkets?\b",
+    r"\bassets?\b", r"\bpric(e|es|ing)\b", r"volatil", r"\bfunds?\b", r"invest", r"financ", r"futures",
+    r"\boptions?\b", r"\bbonds?\b", r"\bcredit\b", r"hedg", r"\bfactors?\b", r"momentum", r"arbitrage",
+    r"liquidity", r"\balpha\b", r"\bbeta\b", r"sharpe", r"\betfs?\b", r"\bcapital\b", r"earnings",
+    r"\byields?\b", r"anomal", r"\bbanks?\b", r"econom", r"monetary", r"inflation", r"interest rate",
+    r"dividend", r"valuation", r"crypto", r"bitcoin", r"commodit", r"currenc", r"order ?book",
+    r"limit order", r"metaorder", r"market impact", r"\bspreads?\b", r"wealth", r"pension", r"leverag",
+    r"drawdown", r"backtest", r"\bquant", r"cross[- ]section", r"\bfirms?\b", r"corporate", r"analyst",
+    r"\bipos?\b", r"merger", r"sentiment", r"recession", r"\bforex\b", r"\bfx\b", r"\bcarry\b", r"\bvix\b",
+    r"s&p", r"nasdaq", r"\bsectors?\b", r"\besg\b", r"premi(um|a)", r"\bvalue\b", r"\btrend", r"reversal",
+    r"rebalanc", r"markowitz", r"black[- ]litterman", r"efficient frontier", r"mean[- ]variance",
+    r"track records?", r"\bpnl\b", r"p&l", r"\bsignals?\b", r"protective puts?", r"stress test",
+    r"covariance", r"correlation matri", r"robo[- ]advis", r"\bdefi\b", r"fintech", r"buffett",
+    r"turn[- ]of[- ]the[- ]month", r"seasonalit", r"\badr\b", r"diversif", r"cointegration", r"\bvpin\b",
+    r"transaction costs?", r"shorting", r"long[- ]short", r"short[- ]selling", r"investor", r"household",
+    r"borrow", r"\bdebt\b", r"\bloans?\b", r"mortgage", r"insur", r"\btax", r"\bwage", r"startup",
+    r"venture", r"\bboards?\b", r"activis", r"poison pill", r"r&d", r"alternatives", r"quotes",
+    r"flows?\b", r"deleverag", r"selection bias", r"overfitting", r"data[- ]snooping", r"multiple testing",
+    r"earning", r"exchange rate", r"index(ation| tracking| funds?)", r"value[- ]at[- ]risk", r"\bvar\b",
+    r"fixed income", r"purged", r"\bmacro", r"out[- ]of[- ]sample", r"bankrupt", r"executive compensation",
+    r"\bceos?\b", r"regime[- ]switching", r"fineco", r"correlation structure",
+]

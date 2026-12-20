@@ -144,6 +144,7 @@ class StrategyCard(BaseModel):
     replication: dict | None = None         # v0.2: validation-harness verdict lands here
     fulltext: dict | None = None            # set when facts were re-extracted from a full text (never stored)
     verification: dict | None = None        # author/reader-verified facts, code search and OA-check bookkeeping
+    aliases: list[str] = Field(default_factory=list)   # other dedup keys of the same paper (preprint vs journal)
 
     def public_dict(self) -> dict:
         """JSON for the website. Abstracts are only republished when their license allows it."""

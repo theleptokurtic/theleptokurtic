@@ -76,3 +76,71 @@ def test_openalex_bad_key_falls_back_to_no_key(monkeypatch, capsys):
     assert "refused OPENALEX_API_KEY" in capsys.readouterr().out
     list(openalex.search("value", client=FakeClient()))
     assert "api_key" not in calls[2]                    # later queries skip the bad key straight away
+
+
+def test_fulltext_keeps_ingest_scope_when_abstract_not_stored(tmp_path):
+    """Regression: reading a full text must not re-judge scope from the title alone (it rejected good papers)."""
+    from datetime import date
+
+    from leptokurtic.catalog import Catalog
+    from leptokurtic.fulltext import add_fulltext
+    from leptokurtic.schema import Decision, RawPaper, Source
+
+    cat = Catalog(tmp_path / "cat")
+    p = RawPaper(source=Source.OPENALEX, source_id="W1", title="Quality Minus Junk", doi="10.1/qmj",
+                 abstract="We define a quality security as one that has characteristics that, all-else-equal, an "
+                          "investor should be willing to pay a higher price for. A quality minus junk long-short "
+                          "portfolio of US stocks earns significant risk-adjusted returns, 1957-2016.",
+                 published=date(2018, 1, 1))
+    outcome, card = cat.ingest(p)
+    assert card.triage.decision != Decision.REJECT
+    cat = Catalog(tmp_path / "cat")                     # reload: the publisher abstract was not stored
+    assert cat.cards[0].paper.abstract == ""
+    body = ("Quality minus junk. We test a long-short trading strategy on US stocks with CRSP data. " * 60)
+    add_fulltext(cat, card.id, None, text=body, source="open-access copy")
+    assert Catalog(tmp_path / "cat").cards[0].triage.decision == card.triage.decision
+
+
+def test_duplicate_preprint_and_journal_version_merge(tmp_path):
+    from datetime import date
+
+    from leptokurtic.catalog import Catalog
+    from leptokurtic.schema import RawPaper, Source
+
+    abstract = ("We backtest a momentum trading strategy on US stocks (S&P 500, CRSP) and report out-of-sample "
+                "Sharpe ratios and risk-adjusted returns after transaction costs.")
+    cat = Catalog(tmp_path / "cat")
+    a = RawPaper(source=Source.ARXIV, source_id="2501.00001v2", title="A Levered ETF Anomaly, Explained",
+                 abstract=abstract, abstract_license="CC0", published=date(2025, 1, 2))
+    b = RawPaper(source=Source.OPENALEX, source_id="W9", title="A levered ETF anomaly explained", abstract=abstract,
+                 doi="10.1/jam.1", venue="Journal of Asset Management", venue_type="journal",
+                 published=date(2026, 3, 1), cited_by=7)
+    assert cat.ingest(a)[0] == "added"
+    outcome, card = cat.ingest(b)
+    assert outcome == "duplicate" and len(cat.cards) == 1
+    assert card.paper.doi == "10.1/jam.1" and "Journal of Asset Management" in card.paper.journal_ref
+    assert cat.known(b.key)                             # never re-ingested
+
+
+def test_pdf_folder_matching_by_doi_arxiv_and_title(tmp_path):
+    from datetime import date
+
+    from leptokurtic.catalog import Catalog
+    from leptokurtic.fulltext import match_card
+    from leptokurtic.schema import RawPaper, Source
+
+    abstract = ("We backtest a momentum trading strategy on US stocks (S&P 500, CRSP) and report out-of-sample "
+                "Sharpe ratios and risk-adjusted returns after transaction costs.")
+    cat = Catalog(tmp_path / "cat")
+    cat.ingest(RawPaper(source=Source.OPENALEX, source_id="W1", title="Momentum Crashes in US Equity Markets",
+                        doi="10.1016/j.jfineco.2016.09.001", abstract=abstract, published=date(2016, 1, 1)))
+    cat.ingest(RawPaper(source=Source.ARXIV, source_id="2401.01234v1", title="Overnight Drift in S&P 500 Futures",
+                        abstract=abstract, abstract_license="CC0", published=date(2024, 1, 1)))
+    jfe = "Journal of Financial Economics ... https://doi.org/10.1016/j.jfineco.2016.09.001."
+    c, how = match_card(cat, jfe, "x.pdf")
+    assert c.paper.title.startswith("Momentum") and how.startswith("DOI")
+    c, how = match_card(cat, "arXiv:2401.01234v1 [q-fin.TR] 3 Jan 2024 ...", "download (3).pdf")
+    assert c.paper.title.startswith("Overnight") and how.startswith("arXiv")
+    c, how = match_card(cat, "Some Header\nOVERNIGHT DRIFT IN S&P 500 FUTURES\nJane Doe", "paper.pdf")
+    assert c is not None and how == "title"
+    assert match_card(cat, "An unrelated paper about weather", "w.pdf")[0] is None

@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -152,7 +153,8 @@
     "coverage": 0.167,
     "flags": [
       "abstract_only",
-      "low_coverage"
+      "low_coverage",
+      "scope_review"
     ],
     "grade": "E",
     "penalties": [],
@@ -166,9 +168,9 @@
       "fx",
       "crypto"
     ],
-    "decision": "accept",
+    "decision": "review",
     "reasons": [
-      "in scope: equities, etfs; region us; relevance 0.99"
+      "crypto-led study; check how much of it tests US stocks, ETFs or futures"
     ],
     "region": "us",
     "relevance": 0.99

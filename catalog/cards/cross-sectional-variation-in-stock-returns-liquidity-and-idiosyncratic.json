@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -165,7 +166,9 @@
       }
     ],
     "coverage": 0.667,
-    "flags": [],
+    "flags": [
+      "scope_review"
+    ],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
@@ -175,10 +178,10 @@
     "asset_classes": [
       "equities"
     ],
-    "decision": "reject",
+    "decision": "review",
     "reasons": [
-      "no sign of an empirical test on market data",
-      "low strategy relevance (0.12)"
+      "scope to be re-checked: an earlier bug re-judged this card from its title only after its full text was read",
+      "no sign of an empirical test on market data"
     ],
     "region": "unknown",
     "relevance": 0.12

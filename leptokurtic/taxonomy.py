@@ -94,6 +94,14 @@ NON_US_MARKERS = [r"\bchin(a|ese)\b", r"\bcsi ?300\b", r"\bsse\b", r"shanghai", 
                   r"\bthai(land)?\b", r"\bsingapore", r"\bphilippin", r"\bbangladesh", r"\bsri lank", r"\bemerging markets?\b",
                   r"\bfrontier markets?\b", r"\bbursa\b", r"\bbovespa\b", r"\bibovespa\b", r"\bjse\b"]
 
+# --- Crypto: out of scope unless the paper is really about US stocks, ETFs or futures --------------------
+CRYPTO_MARKERS = [r"\bcrypto", r"\bbitcoin\b", r"\bbtc\b", r"\bethereum\b", r"\beth\b", r"\baltcoins?\b",
+                  r"\bstablecoins?\b", r"\bdefi\b", r"\bperpetual (futures|swaps?|contracts?)\b", r"\bperps?\b",
+                  r"\bbinance\b", r"\bokx\b", r"\bbybit\b", r"\bcoinbase\b", r"\bblockchain\b", r"\btokens?\b(?! ?bucket)"]
+# words in a title that show the subject is still US-tradable stocks/ETFs/futures (e.g. "crypto ETFs", "crypto-equity")
+TITLE_IN_SCOPE = [r"\bstocks?\b", r"\bequit", r"s&p", r"\betfs?\b", r"\bexchange[- ]traded", r"\bnasdaq\b",
+                  r"\bdow\b", r"\bcme\b", r"\bindex futures\b", r"\bshares?\b", r"\bu\.?s\.?\b"]
+
 # --- Relevance: is this an empirical, tradable strategy paper? ------------------------
 RELEVANCE_POSITIVE = [r"trading strateg", r"\breturns?\b", r"\bperformance\b", r"\bbacktest", r"trading rule", r"\bportfolio", r"long[- ]short",
                       r"\banomal", r"\bfactor", r"predictab", r"\bsignal", r"\balpha\b", r"excess returns?",

@@ -1,8 +1,11 @@
 {
+  "aliases": [
+    "doi:10.1016/j.jfineco.2026.104374"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…, indicating that lookahead bias is modest. Our results demonstrate a scalable, practical framework to mitigate training leakage, ensuring more cr…",
+      "snippet": "…larger and potentially biased Llama model. Our results demonstrate a scalable, practical framework to mitigate training leakage, ensuring more cr…",
       "value": true
     },
     "code_url": {
@@ -99,10 +102,10 @@
       "q-fin.GN",
       "q-fin.TR"
     ],
-    "cited_by": null,
+    "cited_by": 140,
     "comment": null,
-    "doi": null,
-    "journal_ref": null,
+    "doi": "https://doi.org/10.1016/j.jfineco.2026.104374",
+    "journal_ref": "Journal of Financial Economics (2026)",
     "pdf_url": "https://arxiv.org/pdf/2502.21206v3",
     "published": "2025-02-28",
     "source": "arxiv",
@@ -110,7 +113,20 @@
     "title": "Chronologically Consistent Large Language Models",
     "url": "https://arxiv.org/abs/2502.21206v3",
     "venue": null,
-    "venue_lists": [],
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+    ],
     "venue_type": "repository"
   },
   "replication": null,
@@ -149,11 +165,11 @@
       {
         "max_points": 10.0,
         "name": "Peer review",
-        "points": 2.0,
-        "reason": "preprint, not peer reviewed"
+        "points": 5.0,
+        "reason": "preprint with later publication (Journal of Financial Economics (2026))"
       }
     ],
-    "coverage": 0.0,
+    "coverage": 0.167,
     "flags": [
       "abstract_only",
       "low_coverage",

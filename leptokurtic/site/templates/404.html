@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Page not found · {{ site_name }}{% endblock %}
+{% block description %}This page doesn't exist on The Leptokurtic. Search the research catalog instead.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Error 404</p>
+  <h1>This page isn't here</h1>
+  <p class="lede">The link may be old, mistyped, or point to a paper we have merged with another copy of itself or removed because it is outside our scope (US equities, ETFs and futures).</p>
+</section>
+<div class="prose">
+<p><a class="btn btn-primary" href="/">Search the research</a> <a class="btn btn-line" href="/glossary/index.html">Glossary</a> <a class="btn btn-line" href="/start.html">New? Start here</a></p>
+<h2>Looking for a paper?</h2>
+<p>Type a few words from its title into the search on the <a href="/">home page</a>, or check the <a href="/activity.html">activity log</a>, which records every paper added, merged or removed, with the reason.</p>
+</div>
+{% endblock %}

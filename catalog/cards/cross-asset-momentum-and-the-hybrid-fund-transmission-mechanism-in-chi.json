@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -165,7 +166,8 @@
     "coverage": 0.333,
     "flags": [
       "abstract_only",
-      "low_coverage"
+      "low_coverage",
+      "scope_review"
     ],
     "grade": "D",
     "penalties": [],
@@ -177,8 +179,9 @@
       "equities",
       "fixed_income"
     ],
-    "decision": "accept",
+    "decision": "review",
     "reasons": [
+      "mainly about a non-US market; the US comparison may be minor, so it waits for a scope check",
       "in scope: equities; region us_and_intl; relevance 1.00",
       "compares or combines US and non-US markets: kept, because the US evidence is part of it"
     ],

@@ -156,4 +156,5 @@ def apply(sub: dict, cat: Catalog, issue: int, github_user: str) -> dict:
                          "issue": issue, "date": date.today().isoformat()}
     card.last_updated = date.today()
     cat.save_card(card)
+    cat.event("facts_verified", card, detail=f"{card.verification['status']} via issue #{issue} by {github_user}")
     return {"id": card.id, "status": card.verification["status"], "grade": card.score.grade, "score": card.score.total}

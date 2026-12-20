@@ -26,7 +26,7 @@
     </li>
   {% endfor %}
   </ol>
-  <p class="chain-note">How many research papers have reached each step. Discovered includes {{ n_rejected }} papers set aside as out of scope, each logged with its reason. The {{ n_reviews }} practitioner reviews are independent re-tests, so they start at Replicated. Verdicts arrive with the validation harness in the next release.</p>
+  <p class="chain-note">How many research papers have reached each step. Discovered includes {{ n_rejected }} papers set aside as out of scope, each logged with its reason. The {{ n_reviews }} practitioner reviews are independent re-tests, so they start at Replicated. A paper gets a verdict once its rules are coded and pass the validation tests. <a href="activity.html">See what changed each day →</a></p>
 </section>
 
 <aside class="callout">
@@ -58,6 +58,7 @@
     <label class="sr" for="f-grade">Minimum grade</label>
     <select id="f-grade"><option value="">Any grade</option>
       {% for cut, g in grades if g != 'E' %}<option value="{{ g }}">{{ g }} or better</option>{% endfor %}
+      <option value="NI">Not enough info yet</option>
     </select>
     <label class="sr" for="f-sort">Sort by</label>
     <select id="f-sort"><option value="score">Highest score</option><option value="year">Newest</option><option value="title">Title A–Z</option></select>
@@ -65,7 +66,7 @@
   <div class="legend" aria-label="Grade legend">
     <span>{{ term('credibility', 'Credibility grade') }}:</span>
     {% for cut, g in grades %}<span><span class="grade grade-{{ g }}"><span class="g">{{ g }}</span></span> {{ cut }}+</span>{% endfor %}
-    <span><span class="grade grade-E grade-prov"><span class="g">E</span></span> dashed = provisional (scored from the abstract only)</span>
+    <span><span class="grade grade-ni"><span class="g">?</span></span> Not enough info yet: under half of the 6 key facts are in the text we could read ({{ n_ni }} papers). Full text fixes this.</span>
   </div>
   <p class="finder-meta" aria-live="polite"><span id="count">{{ n_papers }}</span> papers shown · <label><input type="checkbox" id="f-hide-review" checked> show only papers confirmed in scope (untick to include {{ n_review }} still needing a scope check)</label></p>
   <ol id="results" class="results"></ol>

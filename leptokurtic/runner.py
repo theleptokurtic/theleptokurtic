@@ -75,6 +75,8 @@ def run_card(cat: Catalog, card_id: str, path: Path, label: str, ticker: str = "
     })
     card.replication = out
     cat.save_card(card)
+    cat.event("verdict", card, detail=f"{rep.result.verdict}; OOS Sharpe {rep.result.oos_sharpe:.2f}; "
+                                      f"data {out.get('data', {}).get('provider', '?')}")
     return {"id": card_id, "verdict": rep.result.verdict, "oos_sharpe": rep.result.oos_sharpe}
 
 

@@ -5,7 +5,7 @@
 <section class="page-hero">
   <p class="kicker">Help wanted · {{ wanted|length }} papers</p>
   <h1>Full text wanted</h1>
-  <p class="lede">These cards were built from the <strong>abstract only</strong>, so their grades are provisional. Facts such as the test period, the out-of-sample design and the cost assumptions usually sit in the body of the paper. If you wrote one of these papers, or you can read it through a library, you can fill the gaps in a few minutes.</p>
+  <p class="lede">These cards were built from the <strong>abstract only</strong>, so most are marked <b>Not enough info</b> rather than graded. Facts such as the test period, the out-of-sample design and the cost assumptions usually sit in the body of the paper. If you wrote one of these papers, or you can read it through a library, you can fill the gaps in a few minutes.</p>
 </section>
 
 <div class="prose" data-pagefind-body><span data-pagefind-filter="type:Guide"></span>
@@ -25,7 +25,7 @@
   <tr>
     <td class="num"><span class="prio">{{ w.priority|round|int }}</span></td>
     <td><a href="paper/{{ w.id }}.html"><b>{{ w.title }}</b></a><br><span class="muted small">{{ w.authors[:3]|join(', ') }}{% if w.authors|length > 3 %} et al.{% endif %}{% if w.year %} · {{ w.year }}{% endif %} · {{ w.venue }}{% if w.oa_checked %} · no free copy found{% endif %}</span></td>
-    <td class="num hide-sm"><span class="grade grade-{{ w.grade }} grade-prov" role="img" aria-label="Credibility grade {{ w.grade }}, provisional"><span class="g" aria-hidden="true">{{ w.grade }}</span><span class="n" aria-hidden="true">{{ w.score|round|int }}</span></span></td>
+    <td class="num hide-sm">{{ grade_badge({"grade": w.grade, "total": w.score, "coverage": w.coverage}) }}</td>
     <td class="num hide-sm">{{ w.cited_by if w.cited_by is not none else '–' }}</td>
     <td><div class="acts">
       <a href="{{ repo_url }}/issues/new?template=submit-facts.yml&amp;title=Facts:%20{{ w.id }}&amp;card_id={{ w.id }}" rel="noopener">✍️ Submit facts</a>

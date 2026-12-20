@@ -1,4 +1,7 @@
 {
+  "aliases": [
+    "doi:10.1016/j.jfds.2023.100110"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -96,10 +99,10 @@
       "q-fin.PM",
       "stat.AP"
     ],
-    "cited_by": null,
+    "cited_by": 4,
     "comment": "Code: https://github.com/nolanalexander/efficient-frontier-coefficients",
-    "doi": null,
-    "journal_ref": null,
+    "doi": "https://doi.org/10.1016/j.jfds.2023.100110",
+    "journal_ref": "The Journal of Finance and Data Science (2023)",
     "pdf_url": "https://arxiv.org/pdf/2604.03946v1",
     "published": "2026-04-05",
     "source": "arxiv",
@@ -107,7 +110,15 @@
     "title": "Asset allocation using a Markov process of clustered efficient frontier coefficients states",
     "url": "https://arxiv.org/abs/2604.03946v1",
     "venue": null,
-    "venue_lists": [],
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+    ],
     "venue_type": "repository"
   },
   "replication": null,
@@ -146,11 +157,11 @@
       {
         "max_points": 10.0,
         "name": "Peer review",
-        "points": 2.0,
-        "reason": "preprint, not peer reviewed"
+        "points": 5.0,
+        "reason": "preprint with later publication (The Journal of Finance and Data Science (2023))"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
       "abstract_only",
       "low_coverage",
@@ -159,7 +170,7 @@
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 8.0
+    "total": 11.0
   },
   "triage": {
     "asset_classes": [],

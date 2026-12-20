@@ -56,6 +56,28 @@ def is_foundation(p: RawPaper, text: str) -> str | None:
     return None
 
 
+def title_scope(title: str, region: Region, decision: Decision, text: str | None = None) -> tuple[Decision, str] | None:
+    """Scope rules keyed on the title, so they also work for cards whose abstract we may not store (text=None).
+
+    * crypto is the subject of the title:
+        - and nothing in title/abstract points to US stocks, ETFs or futures      -> reject
+        - but the abstract also tests US stocks/ETFs (e.g. crypto -> S&P 500 risk) -> scope check
+        - abstract not available to re-read                                       -> scope check
+    * a single non-US market named in the title, no US marker in it -> at most 'scope check', even when the abstract
+      mentions the US in passing (a real US comparison is kept, but a person confirms it first)
+    """
+    if _hits(title, tx.CRYPTO_MARKERS) and not _hits(title, tx.TITLE_IN_SCOPE):
+        if text is not None and not (_hits(text, tx.TITLE_IN_SCOPE) and _hits(text, tx.US_MARKERS)):
+            return Decision.REJECT, "crypto markets are the subject (current scope: US equities, ETFs, futures)"
+        if decision != Decision.REJECT:
+            return Decision.REVIEW, "crypto-led study; check how much of it tests US stocks, ETFs or futures"
+    if (decision == Decision.ACCEPT and region == Region.US_AND_INTL
+            and _hits(title, tx.NON_US_MARKERS) and not _hits(title, tx.US_MARKERS)):
+        return Decision.REVIEW, ("mainly about a non-US market; the US comparison may be minor, so it waits for a "
+                                 "scope check")
+    return None
+
+
 def triage(p: RawPaper) -> TriageResult:
     text = paper_text(p)
     reasons: list[str] = []
@@ -110,6 +132,11 @@ def triage(p: RawPaper) -> TriageResult:
     elif "pure_theory" in blockers or "simulation_only" in blockers:
         decision = Decision.REVIEW
         reasons.append(f"mostly {' / '.join(blockers)}; empirical part may be small")
+
+    by_title = title_scope(p.title, region, decision, text)
+    if by_title and decision != Decision.REJECT:
+        decision = by_title[0]
+        reasons.append(by_title[1])
 
     if decision == Decision.ACCEPT:
         reasons.append(

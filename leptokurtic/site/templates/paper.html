@@ -2,15 +2,15 @@
 {% from "_macros.html" import term, fam_chip, code_box with context %}
 {% set p = c.paper %}{% set x = c.extraction %}{% set s = c.score %}{% set t = c.triage %}
 {% block title %}{{ p.title }} · {{ site_name }}{% endblock %}
-{% block description %}Credibility {{ s.grade }} ({{ s.total|round|int }}/100). {{ c.plain[0][:150] }}{% endblock %}
+{% block description %}{% if s.coverage < 0.5 %}Not graded yet (abstract only).{% else %}Credibility {{ s.grade }} ({{ s.total|round|int }}/100).{% endif %} {{ c.plain[0][:150] }}{% endblock %}
 {% block content %}
 <p class="crumbs" data-pagefind-ignore><a href="../index.html">Research</a> / paper</p>
 <article class="card-detail" data-pagefind-body>
-  <span data-pagefind-filter="type:Research paper"></span><span data-pagefind-filter="credibility grade:{{ s.grade }}"></span>
+  <span data-pagefind-filter="type:Research paper"></span><span data-pagefind-filter="credibility grade:{% if s.coverage < 0.5 %}Not enough info yet{% else %}{{ s.grade }}{% endif %}"></span>
   {% for f in x.families %}<span data-pagefind-filter="family:{{ f|family }}"></span>{% endfor %}
   {% for a in t.asset_classes if a in ['equities','etfs','futures'] %}<span data-pagefind-filter="asset:{{ a|asset }}"></span>{% endfor %}
   <span data-pagefind-sort="score:{{ '%05.1f'|format(s.total) }}"></span>
-  <span data-pagefind-meta="grade:Credibility {{ s.grade }} · {{ s.total|round|int }}/100{% if s.coverage < 0.5 %} (provisional){% endif %}"></span>
+  <span data-pagefind-meta="grade:{% if s.coverage < 0.5 %}Not enough info to grade yet{% else %}Credibility {{ s.grade }} · {{ s.total|round|int }}/100{% endif %}"></span>
 
   <header class="cd-head">
     <div>
@@ -24,10 +24,7 @@
       </p>{% endif %}
       <p class="cd-links"><a href="{{ p.url }}" rel="noopener">Read the paper</a>{% if p.pdf_url %} · <a href="{{ p.pdf_url }}" rel="noopener">PDF</a>{% endif %} · <a href="#code-{{ c.id }}">Get the code ↓</a></p>
     </div>
-    <div class="grade grade-{{ s.grade }} grade-lg{% if s.coverage < 0.5 %} grade-prov{% endif %}" role="img"
-         aria-label="Credibility grade {{ s.grade }}, {{ s.total|round|int }} out of 100{% if s.coverage < 0.5 %}, provisional{% endif %}">
-      <span class="g" aria-hidden="true">{{ s.grade }}</span><span class="n" aria-hidden="true">{{ s.total|round|int }}/100</span>
-    </div>
+    {{ grade_badge(s, "lg") }}
   </header>
 
   <ol class="mini-chain" aria-label="Progress through the research chain" data-pagefind-ignore>

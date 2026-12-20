@@ -1,4 +1,7 @@
 {
+  "aliases": [
+    "doi:10.1057/s41260-026-00473-z"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -39,17 +42,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…plained Counterintuitively, the S&P 500 Index rose between January 1, 2022, and December 29, 2023, while exchange-traded funds (ETFs) seeking to deliver 2x and 3x dail…",
+      "snippet": "…plained Counterintuitively, the S&P 500 Index rose between January 3, 2022, and December 29, 2023, while exchange-traded funds (ETFs) seeking to deliver $$2\\times $$ a…",
       "value": 2023
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…plained Counterintuitively, the S&P 500 Index rose between January 1, 2022, and December 29, 2023, while exchange-traded funds (ETFs) seeking to deliver 2x and 3x dail…",
+      "snippet": "…plained Counterintuitively, the S&P 500 Index rose between January 3, 2022, and December 29, 2023, while exchange-traded funds (ETFs) seeking to deliver $$2\\times $$ a…",
       "value": 2022
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…plained Counterintuitively, the S&P 500 Index rose between January 1, 2022, and December 29, 2023, while exchange-traded funds (ETFs) seeking to deliver 2x and 3x dail…",
+      "snippet": "…plained Counterintuitively, the S&P 500 Index rose between January 3, 2022, and December 29, 2023, while exchange-traded funds (ETFs) seeking to deliver $$2\\times $$ a…",
       "value": 1.0
     },
     "sharpe": {
@@ -95,10 +98,10 @@
     "categories": [
       "q-fin.PM"
     ],
-    "cited_by": null,
+    "cited_by": 2,
     "comment": "10 pages, 4 figures",
-    "doi": null,
-    "journal_ref": null,
+    "doi": "https://doi.org/10.1057/s41260-026-00473-z",
+    "journal_ref": "Journal of Asset Management (2026)",
     "pdf_url": "https://arxiv.org/pdf/2604.27287v1",
     "published": "2026-04-30",
     "source": "arxiv",
@@ -106,7 +109,17 @@
     "title": "A Levered ETF Anomaly Explained",
     "url": "https://arxiv.org/abs/2604.27287v1",
     "venue": null,
-    "venue_lists": [],
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
     "venue_type": "repository"
   },
   "replication": null,
@@ -145,11 +158,11 @@
       {
         "max_points": 10.0,
         "name": "Peer review",
-        "points": 2.0,
-        "reason": "preprint, not peer reviewed"
+        "points": 5.0,
+        "reason": "preprint with later publication (Journal of Asset Management (2026))"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
       "abstract_only",
       "low_coverage"
@@ -157,7 +170,7 @@
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 5.0
+    "total": 8.0
   },
   "triage": {
     "asset_classes": [

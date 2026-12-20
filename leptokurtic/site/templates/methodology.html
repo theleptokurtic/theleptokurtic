@@ -25,6 +25,7 @@
 </ul>
 <h3>Grades</h3>
 <p>{% for cut, g in grades %}<span class="grade grade-{{ g }} grade-inline"><span class="g">{{ g }}</span></span> ≥ {{ cut }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<p><span class="grade grade-ni grade-inline"><span class="g">?</span></span> <b>Not enough info yet.</b> Six of the checks need facts from the paper itself (test period, headline statistic, out-of-sample design, costs, code, data). When the text we could read shows fewer than three of them, we don't print a letter: a short abstract would earn an E for what it leaves out, not for weak research. The provisional score is still on the paper page. The grade appears as soon as the full text is read (automatically for open-access papers, or when someone with library access adds it) or an author confirms the facts.</p>
 
 <h2>How verdicts are computed (harness v1.0)</h2>
 <p>A verdict is issued only for a <b>real implementation of the paper's rules</b>, never for a starter template. Every test runs on daily data after costs: 10 bps commission, 5 bps spread, square-root market impact and 2 bps random slippage.</p>
@@ -54,7 +55,7 @@
 <table class="method">
 <thead><tr><th>Source</th><th>Label on the card</th><th>How it is checked</th></tr></thead>
 <tbody>
-<tr><td>Abstract</td><td>provisional grade (dashed)</td><td>Pattern rules, plus an optional AI pass whose values are kept only if the quote appears word for word.</td></tr>
+<tr><td>Abstract</td><td>a letter grade if at least 3 of the 6 facts are found, otherwise "? Not enough info"</td><td>Pattern rules, plus an optional AI pass whose values are kept only if the quote appears word for word.</td></tr>
 <tr><td>Open-access full text (arXiv, OpenAlex, Unpaywall)</td><td>📄 Full text read</td><td>Same rules on the whole paper, reference list removed. Read daily, then discarded; only facts and quotes of up to 220 characters are kept.</td></tr>
 <tr><td>Author or reader submission</td><td>✔ Author verified / Reader verified</td><td>Each number must appear inside its own quote (checked automatically), then a maintainer approves it in public on GitHub.</td></tr>
 <tr><td>GitHub code search</td><td>"cites this paper"</td><td>Counts as code only when the repository's README cites the paper's arXiv ID or DOI. Title-only matches are shown as unconfirmed and don't score.</td></tr>

@@ -86,5 +86,9 @@ def run(catalog_dir: str = "catalog", limit: int = 30, search=_search) -> list[d
             card.extraction.code_url = Evidence(value=best["url"], snippet=best["evidence"], method="github-search")
             card.score = score(card.paper, card.extraction, card.triage)
         cat.save_card(card)
+        if hits:
+            top = max(hits, key=lambda h: (h["match"] == "strong", h["stars"]))
+            cat.event("code_found", card, detail=f"{len(strong)} strong, {len(hits) - len(strong)} possible match(es); "
+                                                 f"best: {top['url']}")
         log.append({"id": card.id, "strong": len(strong), "possible": len(hits) - len(strong)})
     return log

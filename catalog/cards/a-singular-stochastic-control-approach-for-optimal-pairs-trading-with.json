@@ -1,4 +1,7 @@
 {
+  "aliases": [
+    "doi:10.3390/jrfm15040147"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -72,7 +75,7 @@
     "text_basis": "abstract",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…ochastic control approach for optimal pairs trading with proportional transaction costs Optimal trading strategies for pairs trading have been studied by mod…",
+      "snippet": "…ochastic Control Approach for Optimal Pairs Trading with Proportional Transaction Costs Optimal trading strategies for pairs trading have been studied by mod…",
       "value": true
     },
     "walk_forward": {
@@ -96,10 +99,10 @@
       "q-fin.TR",
       "econ.EM"
     ],
-    "cited_by": null,
+    "cited_by": 6,
     "comment": null,
-    "doi": null,
-    "journal_ref": null,
+    "doi": "https://doi.org/10.3390/jrfm15040147",
+    "journal_ref": "Journal of risk and financial management (2022)",
     "pdf_url": "https://arxiv.org/pdf/1911.10450v1",
     "published": "2019-11-24",
     "source": "arxiv",
@@ -107,7 +110,13 @@
     "title": "A singular stochastic control approach for optimal pairs trading with proportional transaction costs",
     "url": "https://arxiv.org/abs/1911.10450v1",
     "venue": null,
-    "venue_lists": [],
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
     "venue_type": "repository"
   },
   "replication": null,
@@ -146,19 +155,18 @@
       {
         "max_points": 10.0,
         "name": "Peer review",
-        "points": 2.0,
-        "reason": "preprint, not peer reviewed"
+        "points": 5.0,
+        "reason": "preprint with later publication (Journal of risk and financial management (2022))"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage"
+      "abstract_only"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 23.0
   },
   "triage": {
     "asset_classes": [

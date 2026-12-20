@@ -16,10 +16,12 @@ from datetime import date
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup, escape
 
 from leptokurtic import __version__
 from leptokurtic.catalog import Catalog
 from leptokurtic.chain import STAGE_HELP, STAGE_LABELS, STAGES, stage_of
+from leptokurtic.metrics import NI_COVERAGE, display_grade
 from leptokurtic.notebooks import build_notebook, write_notebook
 from leptokurtic.score import GRADES, RUBRIC_VERSION
 from leptokurtic.site.glossary import GLOSSARY, LEARNING_PATH
@@ -49,6 +51,24 @@ ASSET_LABELS = {"equities": "US equities", "etfs": "ETFs", "futures": "Futures",
                 "fx": "FX", "crypto": "Crypto", "fixed_income": "Fixed income"}
 
 
+def grade_badge(s: dict, size: str = "") -> Markup:
+    """The grade box shown everywhere a paper appears. Under half the checklist found -> a grey 'Not enough info'
+    box instead of a letter: an E built from a short abstract says more about the abstract than the research."""
+    total, cov, g = float(s.get("total", s.get("score", 0))), float(s["coverage"]), s["grade"]
+    found = round(cov * 6)
+    cls = "grade" + (f" grade-{size}" if size else "")
+    if cov < NI_COVERAGE:
+        label = (f"Not enough information to grade yet: the text we could read shows {found} of the 6 things we "
+                 f"check (provisional score {total:.0f} out of 100)")
+        return Markup(f'<div class="{cls} grade-ni" role="img" aria-label="{escape(label)}" title="{escape(label)}">'
+                      f'<span class="g" aria-hidden="true">?</span>'
+                      f'<span class="n" aria-hidden="true">{found}/6 facts</span></div>')
+    label = f"Credibility grade {g}, {total:.0f} out of 100"
+    return Markup(f'<div class="{cls} grade-{escape(g)}" role="img" aria-label="{escape(label)}">'
+                  f'<span class="g" aria-hidden="true">{escape(g)}</span>'
+                  f'<span class="n" aria-hidden="true">{total:.0f}{"/100" if size == "lg" else ""}</span></div>')
+
+
 GRADE_WORDS = {
     "A": "strong evidence by our checklist",
     "B": "solid evidence with some gaps",
@@ -73,10 +93,11 @@ def plain_english(d: dict) -> list[str]:
         when = f", using about {yrs:g} years of data"
     out = [x.get("summary") or f"This paper tests {what}{where}{when}."]
     checked = round(s["coverage"] * 6)
-    trust = f"Our grade is {s['grade']} ({s['total']:.0f}/100): {GRADE_WORDS[s['grade']]}."
-    if s["coverage"] < 0.5:
-        trust += (f" It's provisional: we've only read the abstract, which shows {checked} of the 6 things we check. "
-                  "The full paper may well cover more.")
+    if s["coverage"] < NI_COVERAGE:
+        trust = (f"Not graded yet: the text we could read shows only {checked} of the 6 things we check, so a letter "
+                 "grade would describe the abstract, not the research. Reading the full paper would settle it.")
+    else:
+        trust = f"Our grade is {s['grade']} ({s['total']:.0f}/100): {GRADE_WORDS[s['grade']]}."
     out.append(trust)
     gaps = []
     if x["t_stat"]["value"] is None and x["sharpe"]["value"] is None:
@@ -86,7 +107,7 @@ def plain_english(d: dict) -> list[str]:
     if not x["transaction_costs"]["value"]:
         gaps.append("trading costs not mentioned")
     if yrs is not None and yrs < 10:
-        gaps.append(f"a short test period ({yrs:g} years)")
+        gaps.append(f"a short test period ({yrs:g} year{'' if yrs == 1 else 's'})")
     if any(pen["name"] == "Overfitting risk" for pen in s["penalties"]):
         gaps.append("a flexible model on limited data, which raises overfitting risk")
     if gaps:
@@ -102,6 +123,7 @@ def _index_row(d: dict) -> dict:
         "id": d["id"], "title": p["title"], "authors": p["authors"][:6], "year": (p["published"] or "")[:4],
         "venue": p["venue"] or ("arXiv " + p["source_id"] if p["source"] == "arxiv" else p["source"]),
         "score": s["total"], "grade": s["grade"], "coverage": s["coverage"], "flags": s["flags"],
+        "dg": display_grade(s["grade"], s["coverage"]),
         "families": x["families"], "methods": x["methods"],
         "assets": [a for a in d["triage"]["asset_classes"] if a in ("equities", "etfs", "futures")],
         "region": d["triage"]["region"], "stage": stage_of(d), "decision": d["triage"]["decision"],
@@ -214,7 +236,8 @@ def build_glossary(env, out: Path, catalog_dir: str, render, cards: list[dict] |
             hits = [d for d, t in texts if rx.search(t)]
             e = by_slug_tmp[slug]
             e["n_papers"] = len(hits)
-            e["papers"] = [{"id": d["id"], "title": d["paper"]["title"], "grade": d["score"]["grade"]}
+            e["papers"] = [{"id": d["id"], "title": d["paper"]["title"],
+                            "grade": display_grade(d["score"]["grade"], d["score"]["coverage"]).replace("NI", "?")}
                            for d in hits[:6]]
             for d in hits:
                 paper_terms.setdefault(d["id"], []).append(
@@ -276,6 +299,31 @@ def build_glossary(env, out: Path, catalog_dir: str, render, cards: list[dict] |
     return pages, paper_terms
 
 
+def build_activity(render, out: Path, catalog_dir: Path, live_ids: set[str]) -> None:
+    """Activity page + downloadable CSVs (catalog/metrics -> site/data)."""
+    import csv
+
+    from leptokurtic.metrics import EVENTS, read_daily
+
+    mdir = catalog_dir / "metrics"
+    data = out / "data"
+    data.mkdir(parents=True, exist_ok=True)
+    event_files, recent = [], []
+    if mdir.exists():
+        for f in sorted(mdir.glob("*.csv")):
+            shutil.copy2(f, data / f.name)
+        for f in sorted(mdir.glob("events-*.csv"), reverse=True):
+            with f.open(encoding="utf-8", newline="") as fh:
+                rows = list(csv.DictReader(fh))
+            event_files.append({"name": f.name, "month": f.stem.removeprefix("events-"), "rows": len(rows)})
+            if len(recent) < 80:
+                recent += [r for r in reversed(rows) if r["event"] != "rejected"][: 80 - len(recent)]
+    daily = read_daily(catalog_dir)
+    render("activity.html", out / "activity.html", page="activity", root="", daily=daily,
+           latest=daily[-1] if daily else None, recent=recent, event_files=event_files, event_defs=EVENTS,
+           live_ids=live_ids)
+
+
 def _asset_version() -> str:
     """Short hash of the static files, appended as ?v= so browsers fetch changed CSS/JS at once."""
     import hashlib
@@ -303,6 +351,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     env.filters["asset"] = lambda k: ASSET_LABELS.get(k, k)
     env.filters["famkey"] = lambda k: FAMILY_HUES.get(k, "slate")
     env.filters["letterfile"] = letter_file
+    env.globals["grade_badge"] = grade_badge
 
     cards = [c.public_dict() for c in cat.cards]
     for d in cards:
@@ -328,7 +377,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         n_papers=len(rows), n_review=sum(1 for r in rows if r.get("decision") == "review"),
         n_rejected=len(cat._rejected),
         n_reviews=sum(review_ratings.values()), review_ratings=review_ratings,
-        grade_counts=Counter(r["grade"] for r in rows),
+        grade_counts=Counter(r["dg"] for r in rows), n_ni=sum(1 for r in rows if r["dg"] == "NI"),
         family_labels=FAMILY_LABELS, method_labels=METHOD_LABELS, asset_labels=ASSET_LABELS,
         family_hues=FAMILY_HUES, glossary=GLOSSARY, learning_path=LEARNING_PATH,
     )
@@ -391,6 +440,25 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     (out / "reviews.json").write_text(
         json.dumps([{k: v for k, v in r.items() if k not in ("nb", "originator_short")} for r in reviews],
                    ensure_ascii=False), encoding="utf-8")
+    if notebooks_dir:
+        # drop committed notebooks of papers that were set aside or merged (paper and review notebooks stay)
+        keep = {e["id"] for e in [*cards, *reviews] if "nb" in e}
+        if keep:
+            for f in Path(notebooks_dir).glob("*.ipynb"):
+                if f.stem not in keep:
+                    f.unlink()
+    render("404.html", out / "404.html", page="404", root="/")
+    build_activity(render, out, Path(catalog_dir), {d["id"] for d in cards})
+    # Old addresses of merged duplicate papers -> the kept card (Cloudflare reads site/_redirects)
+    merged_path = Path(catalog_dir) / "merged.json"
+    merged = json.loads(merged_path.read_text(encoding="utf-8")) if merged_path.exists() else {}
+    live = {d["id"] for d in cards}
+    lines = []
+    for old_id, new_id in sorted(merged.items()):
+        if new_id in live and old_id not in live:
+            lines += [f"/paper/{old_id}.html /paper/{new_id}.html 301", f"/paper/{old_id} /paper/{new_id} 301",
+                      f"/notebooks/{old_id}.ipynb /notebooks/{new_id}.ipynb 301"]
+    (out / "_redirects").write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
     (out / "CNAME").write_text("theleptokurtic.com\n", encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     # Cloudflare Pages headers: notebooks download as files; static assets cache well
@@ -399,6 +467,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         "/static/*\n  Cache-Control: public, max-age=86400\n"
         "/pagefind/*\n  Cache-Control: public, max-age=3600\n"
         "/catalog-full.json\n  Access-Control-Allow-Origin: *\n"   # open data: readable by local tools
+        "/data/*\n  Content-Type: text/csv; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/catalog.json\n  Access-Control-Allow-Origin: *\n"
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
         f"  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Content-Security-Policy: {CSP}\n"
@@ -407,7 +476,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
-    urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html",
+    urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html", "activity.html",
              "fulltext-wanted.html", "paper-to-python.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages
             + [f"review/{r['id']}.html" for r in review_pages])

@@ -33,6 +33,9 @@ lepto discover --source arxiv --limit 50     # find new papers (needs internet)
 lepto reviews                                # refresh practitioner reviews
 lepto build-site --out site                  # site + glossary + notebooks + Pagefind search (Node needed for search)
 lepto add-fulltext <card-id> paper.pdf       # re-assess a card from a PDF you are licensed to read
+lepto add-fulltext-dir ~/Downloads/papers     # same for a whole folder: each PDF is matched by DOI, arXiv id or title
+lepto metrics                                # write today's row of the activity log (catalog/metrics/daily.csv)
+lepto dedupe                                 # merge cards that are the same paper (preprint + journal version)
 lepto fulltext-oa --limit 25                 # read legal open-access copies (arXiv, OpenAlex, Unpaywall)
 lepto find-code --limit 30                   # find GitHub repos that cite each paper
 python -m http.server -d site 8000           # open http://localhost:8000
@@ -77,6 +80,13 @@ Most cards start from the abstract only. Three steps fill in the rest, without s
 1. **Open access, daily.** `lepto fulltext-oa` reads free legal copies; `lepto find-code` finds repos whose README cites the paper's arXiv ID or DOI (title-only matches are listed but don't score).
 2. **Author/reader-verified.** The *Submit facts* issue form (`.github/ISSUE_TEMPLATE/submit-facts.yml`) collects each number with its quote. `submissions.yml` checks the quotes, and a maintainer's `approved` label applies them and adds a badge.
 3. **Paper → Python.** `notebooks/paper_to_python.ipynb` runs in the reader's own Colab: upload a PDF, get facts, a grade, look-ahead-checked code and a backtest. Only facts the reader chooses to submit come back.
+
+## Activity log
+
+`catalog/metrics/daily.csv` has one row per day (catalog totals, grades, and that day's activity) and
+`catalog/metrics/events-YYYY-MM.csv` one row per action on a paper (added, rejected with its reason, merged,
+full text read, code found, verdict...). Both are written by the daily job, open in Excel or Google Sheets, and are
+published at <https://theleptokurtic.com/activity.html>.
 
 ## Configuration
 

@@ -1,4 +1,7 @@
 {
+  "aliases": [
+    "doi:10.3390/jrfm19090665"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -37,17 +40,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…stment funds. Using daily Bloomberg data for 30 funds from 4 December 2020 to 24 December 2025, the study evaluates buy-and-hold, mean--variance, CVaR-based, and ta…",
+      "snippet": "…30 actively managed investment funds using daily Bloomberg data from 2020 to 2025. The study compares buy-and-hold, mean–variance, conditional value-at…",
       "value": 2025
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…stment funds. Using daily Bloomberg data for 30 funds from 4 December 2020 to 24 December 2025, the study evaluates buy-and-hold, mean--variance, CVaR-based, and ta…",
+      "snippet": "…30 actively managed investment funds using daily Bloomberg data from 2020 to 2025. The study compares buy-and-hold, mean–variance, conditional value-at…",
       "value": 2020
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…stment funds. Using daily Bloomberg data for 30 funds from 4 December 2020 to 24 December 2025, the study evaluates buy-and-hold, mean--variance, CVaR-based, and ta…",
+      "snippet": "…30 actively managed investment funds using daily Bloomberg data from 2020 to 2025. The study compares buy-and-hold, mean–variance, conditional value-at…",
       "value": 5.0
     },
     "sharpe": {
@@ -69,8 +72,8 @@
     "text_basis": "abstract",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y TC95 and TC99, but these strategies are more sensitive to turnover, transaction costs, and implementation frictions, especially under long–short constraint…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -99,10 +102,10 @@
       "q-fin.RM",
       "q-fin.ST"
     ],
-    "cited_by": null,
+    "cited_by": 3,
     "comment": null,
-    "doi": null,
-    "journal_ref": null,
+    "doi": "https://doi.org/10.3390/jrfm19090665",
+    "journal_ref": "Journal of risk and financial management (2026)",
     "pdf_url": "https://arxiv.org/pdf/2607.03082v1",
     "published": "2026-07-03",
     "source": "arxiv",
@@ -110,7 +113,13 @@
     "title": "Portfolio Optimization and Tail-Risk Analytics of Actively Managed ETFs",
     "url": "https://arxiv.org/abs/2607.03082v1",
     "venue": null,
-    "venue_lists": [],
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
     "venue_type": "repository"
   },
   "replication": null,
@@ -137,8 +146,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -149,20 +158,19 @@
       {
         "max_points": 10.0,
         "name": "Peer review",
-        "points": 2.0,
-        "reason": "preprint, not peer reviewed"
+        "points": 5.0,
+        "reason": "preprint with later publication (Journal of risk and financial management (2026))"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
       "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 10.0
+    "total": 23.0
   },
   "triage": {
     "asset_classes": [

@@ -122,8 +122,16 @@ def cmd_rescore(a) -> int:
 
 
 def cmd_build_site(a) -> int:
+    from leptokurtic import metrics
     from leptokurtic.site.build import build, run_pagefind
 
+    if metrics.in_daily_run():
+        # last step of the daily job before its commit: tidy duplicates and write today's activity-log row,
+        # so both land in the same commit (the workflow file itself needs no change)
+        pairs = Catalog(a.catalog).merge_duplicates(a.notebooks_dir)
+        row = metrics.record_day(a.catalog)
+        print(f"  activity log: {len(pairs)} duplicate(s) merged; today added {row['today_added']}, "
+              f"rejected {row['today_rejected']}, full texts read {row['today_fulltext_read']}")
     n = build(catalog_dir=a.catalog, out_dir=a.out, base_url=a.base_url, repo=a.repo,
               notebooks_dir=a.notebooks_dir)
     print(f"  built {n} pages -> {a.out}")
@@ -180,6 +188,25 @@ def cmd_fulltext(a) -> int:
             print(f"  {cid}: grade {r['grade']} ({r['score']:.0f}/100), coverage {r['coverage']:.0%}")
         except Exception as e:
             print(f"  {cid}: skipped ({e})")
+    return 0
+
+
+def cmd_fulltext_dir(a) -> int:
+    from leptokurtic.fulltext import add_fulltext_dir
+    from leptokurtic.metrics import display_grade
+
+    log = add_fulltext_dir(Catalog(a.catalog), a.folder, dry_run=a.dry_run)
+    for e in log:
+        if e["status"] in ("added", "would add"):
+            before = display_grade(e["before"], e["before_coverage"]).replace("NI", "not enough info")
+            after = (f" -> {display_grade(e['after'], e['after_coverage']).replace('NI', 'not enough info')} "
+                     f"({e['score']:.0f}/100)") if "after" in e else ""
+            print(f"  {e['status']:9} {e['file']}  =  {e['id']}  [matched by {e['matched_by']}]  {before}{after}")
+        else:
+            print(f"  {e['status']:9} {e['file']}  {e.get('why', '')}")
+    ok = sum(e["status"] == "added" for e in log)
+    print(f"  {ok} of {len(log)} PDF(s) added" + (" (dry run: nothing changed)" if a.dry_run else "")
+          + ". The PDFs were only read, never copied or stored.")
     return 0
 
 
@@ -247,6 +274,24 @@ def cmd_data_check(a) -> int:
     return 0
 
 
+def cmd_dedupe(a) -> int:
+    pairs = Catalog(a.catalog).merge_duplicates(a.notebooks_dir)
+    for old, new in pairs:
+        print(f"  merged {old} -> {new}")
+    print(f"  {len(pairs)} duplicate card(s) merged")
+    return 0
+
+
+def cmd_metrics(a) -> int:
+    from leptokurtic import metrics
+
+    if a.backfill:
+        print(f"  backfilled {metrics.backfill_from_git(a.catalog)} day(s) from git history")
+    row = metrics.record_day(a.catalog, note=a.note or "")
+    print("  " + ", ".join(f"{k}={v}" for k, v in row.items() if v not in ("", None)))
+    return 0
+
+
 def cmd_retriage(a) -> int:
     print(json.dumps(Catalog(a.catalog).retriage_all()))
     return 0
@@ -254,7 +299,9 @@ def cmd_retriage(a) -> int:
 
 def cmd_stats(a) -> int:
     cat = Catalog(a.catalog)
-    grades = Counter(c.score.grade for c in cat.cards)
+    from leptokurtic.metrics import display_grade
+
+    grades = Counter(display_grade(c.score.grade, c.score.coverage) for c in cat.cards)
     print(f"  cards: {len(cat.cards)}  rejected: {len(cat._rejected)}  grades: {dict(sorted(grades.items()))}")
     return 0
 
@@ -300,6 +347,11 @@ def main(argv: list[str] | None = None) -> int:
     ft.add_argument("pdf", nargs="?")
     ft.set_defaults(fn=cmd_fulltext)
 
+    fd = sub.add_parser("add-fulltext-dir", help="re-assess every paper whose PDF is in a folder (any file names)")
+    fd.add_argument("folder", help="folder of PDFs you are licensed to read, e.g. downloads from your library")
+    fd.add_argument("--dry-run", action="store_true", help="only show which paper each PDF matches")
+    fd.set_defaults(fn=cmd_fulltext_dir)
+
     oa = sub.add_parser("fulltext-oa", help="read legal open-access full texts (arXiv, OpenAlex, Unpaywall)")
     oa.add_argument("--limit", type=int, default=25)
     oa.set_defaults(fn=cmd_oa)
@@ -317,6 +369,15 @@ def main(argv: list[str] | None = None) -> int:
     ap_.add_argument("--issue", type=int, required=True)
     ap_.add_argument("--user", required=True)
     ap_.set_defaults(fn=cmd_apply_submission)
+
+    dd = sub.add_parser("dedupe", help="merge cards that are the same paper (preprint + journal version)")
+    dd.add_argument("--notebooks-dir", default="notebooks")
+    dd.set_defaults(fn=cmd_dedupe)
+
+    mt = sub.add_parser("metrics", help="write today's row of catalog/metrics/daily.csv (the activity log)")
+    mt.add_argument("--backfill", action="store_true", help="also rebuild past days from the bot's commit messages")
+    mt.add_argument("--note", help="free-text note for today's row")
+    mt.set_defaults(fn=cmd_metrics)
 
     rt = sub.add_parser("retriage", help="re-apply the scope rules to every card; remove ones now out of scope")
     rt.set_defaults(fn=cmd_retriage)

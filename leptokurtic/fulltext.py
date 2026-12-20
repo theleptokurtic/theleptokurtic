@@ -66,11 +66,85 @@ def add_fulltext(cat: Catalog, card_id: str, pdf: str | Path | None, text: str |
     x.families = sorted(set(x.families) | set(card.extraction.families))
     x.summary = x.summary or card.extraction.summary
     x.text_basis = "full_text"
+    before = (card.score.grade, card.score.coverage, card.score.total)
     card.extraction = x
-    card.triage = triage(card.paper)
+    if card.paper.abstract:
+        # Re-check scope only when the abstract is stored. Publisher abstracts are not (licence), and judging those
+        # papers from the title alone wrongly rejected good ones, so their ingest-time decision stands.
+        card.triage = triage(card.paper)
     card.score = score(card.paper, x, card.triage)
     card.fulltext = {"added": date.today().isoformat(), "source": source,
                      "pages": pages, "characters_read": len(body)}
     card.last_updated = date.today()
     cat.save_card(card)
+    cat.event("fulltext_added" if source.startswith("PDF provided") else "fulltext_read", card,
+              detail=f"{source[:120]} · {pages or '?'} pages · grade {before[0]}→{card.score.grade}, "
+                     f"score {before[2]:.0f}→{card.score.total:.0f}, "
+                     f"facts found {before[1]:.0%}→{card.score.coverage:.0%}")
     return {"id": card.id, "grade": card.score.grade, "score": card.score.total, "coverage": card.score.coverage}
+
+
+DOI_RE = re.compile(r"\b(10\.\d{4,9}/[^\s\"<>]+)", re.I)
+ARXIV_RE = re.compile(r"arxiv[:\s/]*(\d{4}\.\d{4,5})", re.I)
+
+
+def match_card(cat: Catalog, text: str, filename: str = ""):
+    """Which catalog card is this PDF? Tries, in order: file named <card-id>.pdf, a DOI or arXiv id printed in the
+    first pages, then the paper's title appearing near the top of the text. Returns (card, how) or (None, reason)."""
+    from leptokurtic.schema import normalize_doi, normalize_title
+
+    by_id = {c.id: c for c in cat.cards}
+    stem = Path(filename).stem
+    if stem in by_id:
+        return by_id[stem], "file name"
+    keys = {}
+    for c in cat.cards:
+        for k in [c.key, *c.aliases]:
+            keys[k] = c
+    head = text[:15000]
+    for m in DOI_RE.finditer(head):
+        doi = normalize_doi(m.group(1).rstrip(".,;)]"))
+        if "doi:" + doi in keys:
+            return keys["doi:" + doi], f"DOI {doi}"
+    for m in ARXIV_RE.finditer(head):
+        if "arxiv:" + m.group(1) in keys:
+            return keys["arxiv:" + m.group(1)], f"arXiv {m.group(1)}"
+    top = " " + normalize_title(text[:4000]) + " "
+    first = " " + normalize_title(text[:600]) + " "        # short titles must sit right at the top of page 1
+    hits = []
+    for c in cat.cards:
+        t = normalize_title(c.paper.title)
+        if (len(t) >= 20 and f" {t} " in top) or (len(t) >= 10 and len(t.split()) >= 2 and f" {t} " in first):
+            hits.append(c)
+    if hits:
+        best = max(hits, key=lambda c: len(c.paper.title))
+        return best, "title"
+    return None, "no DOI, arXiv id or catalog title found in the first pages"
+
+
+def add_fulltext_dir(cat: Catalog, folder: str | Path, dry_run: bool = False) -> list[dict]:
+    """Re-assess every catalog paper whose PDF is in `folder` (PDFs you are licensed to read, any file names).
+    Reads each PDF locally; stores and publishes nothing but the extracted facts and short quotes."""
+    log = []
+    for pdf in sorted(Path(folder).glob("*.pdf")):
+        try:
+            text, pages = pdf_text(pdf)
+        except Exception as e:
+            log.append({"file": pdf.name, "status": f"unreadable: {e}"})
+            continue
+        card, how = match_card(cat, text, pdf.name)
+        if card is None:
+            log.append({"file": pdf.name, "status": "no match", "why": how})
+            continue
+        entry = {"file": pdf.name, "id": card.id, "matched_by": how, "before": card.score.grade,
+                 "before_coverage": card.score.coverage}
+        if dry_run:
+            log.append({**entry, "status": "would add"})
+            continue
+        try:
+            r = add_fulltext(cat, card.id, None, text=text, pages=pages)
+            log.append({**entry, "status": "added", "after": r["grade"], "after_coverage": r["coverage"],
+                        "score": r["score"]})
+        except Exception as e:
+            log.append({**entry, "status": f"skipped: {e}"})
+    return log

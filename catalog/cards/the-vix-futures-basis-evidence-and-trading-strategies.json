@@ -1,4 +1,7 @@
 {
+  "aliases": [
+    "doi:10.3905/jod.2014.2014.1.034"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,12 +24,18 @@
       "value": null
     },
     "families": [
+      "mean_reversion",
+      "carry_term_structure",
       "volatility"
     ],
     "instruments": [
-      "VIX futures"
+      "S&P 500",
+      "VIX futures",
+      "Commodity futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -34,23 +43,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…strategies are highly profitable and robust to transaction costs and out of sample hedge ratio forecasts. Overall, the analysis supports the view that t…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t have significant forecast power for the change in the spot VIX from 2006 through 2011 but does have forecast power for VIX futures price changes. The study…",
+      "value": 2011
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t have significant forecast power for the change in the spot VIX from 2006 through 2011 but does have forecast power for VIX futures price changes. The study…",
+      "value": 2006
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t have significant forecast power for the change in the spot VIX from 2006 through 2011 but does have forecast power for VIX futures price changes. The study…",
+      "value": 5.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -71,8 +80,8 @@
     "text_basis": "abstract",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ate that these trading strategies are highly profitable and robust to transaction costs and out of sample hedge ratio forecasts. Overall, the analysis suppor…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -96,7 +105,7 @@
     "cited_by": 47,
     "comment": null,
     "doi": "https://doi.org/10.3905/jod.2014.21.3.054",
-    "journal_ref": null,
+    "journal_ref": "The Journal of Derivatives (2014)",
     "pdf_url": "https://jod.pm-research.com/content/iijderiv/21/3/54.full.pdf",
     "published": "2014-02-28",
     "source": "openalex",
@@ -129,20 +138,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -157,15 +166,14 @@
         "reason": "The Journal of Derivatives (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage"
+      "abstract_only"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 35.0
   },
   "triage": {
     "asset_classes": [

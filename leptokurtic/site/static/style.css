@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* The Leptokurtic: friendly, colourful, accessible.
    - Text contrast >= 4.5:1 (WCAG 2.1 AA) in light and dark themes; white text sits only on colours that pass.
    - Visible keyboard focus everywhere, skip link, reduced-motion support, 16px+ body text.
@@ -203,6 +204,10 @@ h1 { font: 500 clamp(32px, 5vw, 54px)/1.08 var(--serif); margin: 0 0 18px; lette
 .grade-prov.grade-A { color: var(--gA-ink); } .grade-prov.grade-B { color: var(--gB-ink); } .grade-prov.grade-C { color: var(--gC-ink); }
 .grade-prov.grade-D { color: var(--gD-ink); } .grade-prov.grade-E { color: var(--gE-ink); }
 .grade-prov .n::after { content: " prov."; }
+/* not enough info to grade: neutral, clearly not a verdict */
+.grade-ni { background: var(--slate-bg); color: var(--slate); box-shadow: none; border: 2px dashed color-mix(in srgb, var(--slate) 45%, transparent); }
+.grade-ni .n { font-size: 10.5px; letter-spacing: -.01em; }
+.grade-lg.grade-ni .n { font-size: 12px; }
 .legend { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; font-size: 14px; color: var(--ink-2); margin: 6px 0 0; }
 .legend .grade { width: 28px; height: 28px; border-radius: 7px; vertical-align: middle; } .legend .grade .g { font-size: 15px; } .legend .grade .n { display: none; }
 .flags { margin: 0 0 18px; }
@@ -519,3 +524,23 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
   .nav-dock { flex-wrap: wrap; justify-content: center; border-radius: 18px; white-space: normal; overflow: visible; }
   .nav-dock a { padding: 7px 10px; font-size: 13.5px; }
 }
+
+/* ---- activity log ---- */
+.act-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 0 0 22px; }
+.act { background: var(--card); border: 1px solid var(--rule); border-top: 4px solid var(--c); border-radius: var(--r); padding: 14px 16px; box-shadow: var(--shadow); }
+.act b { display: block; font: 700 28px/1.1 var(--mono); color: var(--ink); }
+.act span { display: block; font-size: 14px; color: var(--ink-2); margin-top: 4px; }
+.act-prose { margin-bottom: 26px; }
+.act-table-wrap { overflow-x: auto; margin: 0 0 12px; border-radius: var(--r); }
+.act-table td, .act-table th { white-space: nowrap; font-family: var(--sans); }
+.act-table td:nth-child(2) { font-family: var(--mono); }
+.act-events td:nth-child(3), .act-events td:nth-child(5) { white-space: normal; min-width: 220px; }
+.act-events td:nth-child(2) { font-family: var(--sans); }
+.ev { display: inline-block; font: 600 12.5px/1 var(--sans); padding: 5px 9px; border-radius: 999px; background: var(--slate-bg); color: var(--slate); white-space: nowrap; }
+.ev-added { background: var(--indigo-bg); color: var(--indigo); }
+.ev-rejected, .ev-removed_out_of_scope { background: var(--amber-bg); color: var(--amber); }
+.ev-duplicate_merged { background: var(--cyan-bg); color: var(--cyan); }
+.ev-fulltext_read, .ev-fulltext_added { background: var(--emerald-bg); color: var(--emerald); }
+.ev-code_found { background: var(--violet-bg); color: var(--violet); }
+.ev-verdict { background: var(--pink-bg); color: var(--pink); }
+.ev-facts_verified { background: var(--sky-bg); color: var(--sky); }

@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}Activity log · what the pipeline did each day · {{ site_name }}{% endblock %}
+{% block description %}A daily, downloadable log of the research pipeline: papers read, added, set aside, merged, upgraded from full text, matched to code and given verdicts.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Activity log</p>
+  <h1>What the pipeline did, day by day</h1>
+  <p class="lede">Every night the pipeline searches for new papers, sets aside the ones outside our scope, scores the rest, reads free full texts and looks for code. Everything it does is recorded here, and you can download it as a spreadsheet.</p>
+</section>
+
+{% if latest %}
+<section aria-labelledby="h-latest">
+<h2 class="sec-h" id="h-latest">Latest day: {{ latest.date }}</h2>
+<div class="act-cards">
+  <div class="act" style="--c:#6366f1"><b>{{ latest.today_added or 0 }}</b><span>papers added</span></div>
+  <div class="act" style="--c:#f59e0b"><b>{{ latest.today_rejected or 0 }}</b><span>read and set aside (out of scope)</span></div>
+  <div class="act" style="--c:#06b6d4"><b>{{ latest.today_duplicates or 0 }}</b><span>duplicates merged</span></div>
+  <div class="act" style="--c:#10b981"><b>{{ (latest.today_fulltext_read|int(0)) + (latest.today_fulltext_added|int(0)) }}</b><span>full texts read</span></div>
+  <div class="act" style="--c:#8b5cf6"><b>{{ latest.today_code_found or 0 }}</b><span>papers matched to code</span></div>
+  <div class="act" style="--c:#ec4899"><b>{{ latest.today_verdicts or 0 }}</b><span>verdicts</span></div>
+</div>
+{% if latest.note %}<p class="muted small">Note: {{ latest.note }}</p>{% endif %}
+
+<h2 class="sec-h">The catalog now</h2>
+<div class="act-cards">
+  <div class="act" style="--c:#6366f1"><b>{{ latest.papers_total }}</b><span>papers in the catalog ({{ latest.accepted }} confirmed in scope, {{ latest.scope_check }} awaiting a scope check)</span></div>
+  <div class="act" style="--c:#f59e0b"><b>{{ latest.rejected_total }}</b><span>set aside in total, each with its reason</span></div>
+  <div class="act" style="--c:#10b981"><b>{{ latest.graded }}</b><span>graded A–E ({{ latest.not_enough_info }} have too little information so far)</span></div>
+  <div class="act" style="--c:#06b6d4"><b>{{ latest.fulltext_read_total }}</b><span>re-scored from a full text</span></div>
+  <div class="act" style="--c:#8b5cf6"><b>{{ latest.code_found_total }}</b><span>with code found on GitHub</span></div>
+  <div class="act" style="--c:#ec4899"><b>{{ latest.verdicts_total }}</b><span>with a verdict ({{ latest.approve }} approve · {{ latest.conditional }} conditional · {{ latest.reject }} reject)</span></div>
+</div>
+</section>
+{% endif %}
+
+<section aria-labelledby="h-dl">
+<h2 class="sec-h" id="h-dl">Download the spreadsheets</h2>
+<div class="prose act-prose">
+<p>Plain CSV files: they open in Excel, Google Sheets or pandas (<code>pd.read_csv(url)</code>). They are updated every night and kept in the <a href="{{ repo_url }}/tree/main/catalog/metrics" rel="noopener">GitHub repository</a> too, so every past version is there.</p>
+<ul class="res-list">
+  <li><a href="{{ root }}data/daily.csv" download>daily.csv</a>: one row per day: catalog totals, grades, and that day's activity ({{ daily|length }} days so far).</li>
+  {% for f in event_files %}<li><a href="{{ root }}data/{{ f.name }}" download>{{ f.name }}</a>: one row per action on one paper, {{ f.month }} ({{ f.rows }} rows).</li>{% endfor %}
+</ul>
+</div>
+</section>
+
+<section aria-labelledby="h-days">
+<h2 class="sec-h" id="h-days">Day by day</h2>
+<div class="act-table-wrap">
+<table class="method act-table">
+  <caption class="sr">Daily totals and activity, newest first</caption>
+  <thead><tr><th scope="col">Date</th><th scope="col">Papers</th><th scope="col">Added</th><th scope="col">Set aside</th><th scope="col">Merged</th><th scope="col">Full texts</th><th scope="col">Code found</th><th scope="col">Verdicts</th><th scope="col">Graded / not enough info</th></tr></thead>
+  <tbody>
+  {% for r in daily|reverse %}
+  <tr><td>{{ r.date }}</td><td>{{ r.papers_total }}</td><td>{{ r.today_added or '–' }}</td><td>{{ r.today_rejected or '–' }}</td><td>{{ r.today_duplicates or '–' }}</td>
+      <td>{{ ((r.today_fulltext_read|int(0)) + (r.today_fulltext_added|int(0))) or '–' }}</td><td>{{ r.today_code_found or '–' }}</td><td>{{ r.today_verdicts or '–' }}</td>
+      <td>{% if r.graded %}{{ r.graded }} / {{ r.not_enough_info }}{% else %}–{% endif %}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="muted small">A dash means nothing happened, or that the day predates this log (the first days were rebuilt from the daily commit messages, which kept only the totals).</p>
+</section>
+
+<section aria-labelledby="h-recent">
+<h2 class="sec-h" id="h-recent">Latest actions on individual papers</h2>
+{% if recent %}
+<div class="act-table-wrap">
+<table class="method act-table act-events">
+  <caption class="sr">The most recent actions, newest first</caption>
+  <thead><tr><th scope="col">When (UTC)</th><th scope="col">Action</th><th scope="col">Paper</th><th scope="col">Grade</th><th scope="col">Detail</th></tr></thead>
+  <tbody>
+  {% for e in recent %}
+  <tr><td>{{ e.date }} {{ e.time_utc[:5] }}</td><td><span class="ev ev-{{ e.event }}">{{ e.event|replace('_', ' ') }}</span></td>
+      <td>{% if e.card_id and e.card_id in live_ids %}<a href="{{ root }}paper/{{ e.card_id }}.html">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</td>
+      <td>{{ (e.grade or '')|replace('NI', '?') }}</td><td class="small">{{ e.detail }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}<p>No actions logged yet.</p>{% endif %}
+</section>
+
+<section aria-labelledby="h-def" class="prose act-prose">
+<h2 id="h-def">What each action means</h2>
+<dl class="gloss">
+{% for k, v in event_defs.items() %}<dt><span class="ev ev-{{ k }}">{{ k|replace('_', ' ') }}</span></dt><dd>{{ v }}</dd>{% endfor %}
+</dl>
+<h2>Adding a paper you can read through your library</h2>
+<p>Open-access papers are read automatically. For a paywalled one you are licensed to read (for example through a university library), save its PDF and run <code>lepto add-fulltext &lt;paper-id&gt; paper.pdf</code>, or put several PDFs in one folder and run <code>lepto add-fulltext-dir &lt;folder&gt;</code>. The facts and short quotes are re-extracted and the card is re-scored. The PDF and its text are never stored or published, and the action appears in this log as <span class="ev ev-fulltext_added">fulltext added</span>.</p>
+</section>
+{% endblock %}

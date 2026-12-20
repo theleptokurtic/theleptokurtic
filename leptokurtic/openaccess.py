@@ -96,6 +96,7 @@ def run(catalog_dir: str = "catalog", limit: int = 25) -> list[dict]:
         if entry["status"] != "upgraded":
             card.verification = {**(card.verification or {}), "oa_checked_none": True}
             cat.save_card(card)
+            cat.event("fulltext_unavailable", card, detail=entry.get("last_error", "no open-access copy listed"))
         log.append(entry)
     return log
 

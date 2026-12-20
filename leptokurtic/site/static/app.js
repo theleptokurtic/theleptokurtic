@@ -19,13 +19,22 @@
       p.assets.join(" ")].join(" "));
   }
 
+  function badge(p) {
+    if (p.coverage < 0.5) {   // under half the checklist found: no letter (see Methodology)
+      const found = Math.round(p.coverage * 6);
+      const label = `Not enough information to grade yet: the text we could read shows ${found} of the 6 things we check (provisional score ${Math.round(p.score)} out of 100)`;
+      return `<div class="grade grade-ni" role="img" aria-label="${esc(label)}" title="${esc(label)}"><span class="g" aria-hidden="true">?</span><span class="n" aria-hidden="true">${found}/6 facts</span></div>`;
+    }
+    return `<div class="grade grade-${esc(p.grade)}" role="img" aria-label="Credibility grade ${esc(p.grade)}, ${Math.round(p.score)} out of 100"><span class="g" aria-hidden="true">${esc(p.grade)}</span><span class="n" aria-hidden="true">${Math.round(p.score)}</span></div>`;
+  }
+
   function render() {
     const terms = norm(els.q.value).split(/\s+/).filter(Boolean);
     const fam = els.fam.value, asset = els.asset.value, g = els.grade.value;
     let rows = papers.filter((p) =>
       (!fam || p.families.includes(fam)) &&
       (!asset || p.assets.includes(asset)) &&
-      (!g || GRADE_RANK[p.grade] >= GRADE_RANK[g]) &&
+      (!g || (g === "NI" ? p.coverage < 0.5 : p.coverage >= 0.5 && GRADE_RANK[p.grade] >= GRADE_RANK[g])) &&
       (!els.hide.checked || p.decision !== "review") &&
       terms.every((t) => p._h.includes(t)));
     const s = els.sort.value;
@@ -42,7 +51,7 @@
           <p class="r-chips">${p.families.slice(0, 3).map((f, i) => `<span class="chip h-${esc(p.hues[i] || "slate")}">${esc(L.families[f] || f)}</span>`).join("")}${p.assets.map((a) => `<span class="chip chip-a">${esc(L.assets[a] || a)}</span>`).join("")}${p.methods.filter((m) => ["deep_learning", "reinforcement_learning", "llm"].includes(m)).map((m) => `<span class="chip chip-m">${esc(L.methods[m] || m)}</span>`).join("")}<span class="chip chip-stage">${STAGE[p.stage] || p.stage}</span>${p.verified ? `<span class="vbadge vbadge-${esc(p.verified.split("-")[0])}">✔ ${esc(p.verified.replace("-", " "))}</span>` : ""}${p.fulltext ? '<span class="vbadge vbadge-full">📄 full text</span>' : ""}${p.decision === "review" ? '<span class="chip chip-stage">scope check</span>' : ""}</p>
           <p class="r-actions"><a href="paper/${esc(p.id)}.html">Details</a><a href="notebooks/${esc(p.id)}.ipynb" download>⬇ Python notebook</a><a href="${esc(p.url)}" rel="noopener">Paper</a></p>
         </div>
-        <div class="grade grade-${esc(p.grade)}${p.coverage < 0.5 ? " grade-prov" : ""}" role="img" aria-label="Credibility grade ${esc(p.grade)}, ${Math.round(p.score)} out of 100${p.coverage < 0.5 ? ", provisional" : ""}" title="Credibility ${p.score}/100 · ${Math.round(p.coverage * 100)}% of checklist verifiable"><span class="g" aria-hidden="true">${esc(p.grade)}</span><span class="n" aria-hidden="true">${Math.round(p.score)}</span></div>
+        ${badge(p)}
       </li>`).join("");
   }
 

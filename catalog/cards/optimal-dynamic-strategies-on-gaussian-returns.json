@@ -1,4 +1,7 @@
 {
+  "aliases": [
+    "doi:10.21314/jois.2020.118"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -22,12 +25,11 @@
     },
     "families": [
       "trend_following",
-      "mean_reversion"
+      "mean_reversion",
+      "allocation_portfolio"
     ],
     "instruments": [],
-    "methods": [
-      "econometric"
-    ],
+    "methods": [],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -99,10 +101,10 @@
       "q-fin.ST",
       "q-fin.TR"
     ],
-    "cited_by": null,
+    "cited_by": 4,
     "comment": "Accepted by Journal of Investment Strategies. arXiv admin note: text overlap with arXiv:1905.05023",
-    "doi": null,
-    "journal_ref": null,
+    "doi": "https://doi.org/10.21314/jois.2020.118",
+    "journal_ref": "The Journal of Investment Strategies (2020)",
     "pdf_url": "https://arxiv.org/pdf/1906.01427v1",
     "published": "2019-05-31",
     "source": "arxiv",
@@ -110,7 +112,12 @@
     "title": "Optimal Dynamic Strategies on Gaussian Returns",
     "url": "https://arxiv.org/abs/1906.01427v1",
     "venue": null,
-    "venue_lists": [],
+    "venue_lists": [
+      "cwts-core",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+    ],
     "venue_type": "repository"
   },
   "replication": null,
@@ -149,11 +156,11 @@
       {
         "max_points": 10.0,
         "name": "Peer review",
-        "points": 2.0,
-        "reason": "preprint, not peer reviewed"
+        "points": 5.0,
+        "reason": "preprint with later publication (The Journal of Investment Strategies (2020))"
       }
     ],
-    "coverage": 0.0,
+    "coverage": 0.167,
     "flags": [
       "abstract_only",
       "low_coverage",
@@ -162,7 +169,7 @@
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 5.0
   },
   "triage": {
     "asset_classes": [],

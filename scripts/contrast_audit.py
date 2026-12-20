@@ -86,12 +86,14 @@ STATES = [
 
 def pick_pages(site: Path) -> tuple[list[str], dict[str, str]]:
     pages = [p for p in ("index.html", "start.html", "reviews.html", "methodology.html", "about.html",
-                         "resources.html", "fulltext-wanted.html", "paper-to-python.html", "glossary/index.html",
+                         "resources.html", "fulltext-wanted.html", "paper-to-python.html", "activity.html", "404.html",
+                         "glossary/index.html",
                          "glossary/m.html", "glossary/new-in-research.html", "glossary/topic-risk.html")
              if (site / p).exists()]
     papers = sorted((site / "paper").glob("*.html"))
     found: dict[str, str] = {}
-    for needle in ("kt kt-new", 'class="kt', "vpanel", "vbadge", "improve", "grade-prov", "btn-soft", "code-actions"):
+    for needle in ("kt kt-new", 'class="kt', "vpanel", "vbadge", "improve", "grade-ni", "grade grade-lg grade-A",
+                   "grade grade-lg grade-B", "btn-soft", "code-actions"):
         for f in papers:
             if needle in f.read_text(encoding="utf-8"):
                 found[needle] = f"paper/{f.name}"

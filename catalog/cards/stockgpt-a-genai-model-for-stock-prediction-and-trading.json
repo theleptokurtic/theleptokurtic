@@ -1,4 +1,7 @@
 {
+  "aliases": [
+    "doi:10.3905/jfds.2025.1.202"
+  ],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,8 +24,7 @@
       "value": null
     },
     "families": [
-      "momentum",
-      "factor_investing"
+      "momentum"
     ],
     "instruments": [],
     "methods": [],
@@ -33,22 +35,22 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…edictive of future returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long-short portfolios…",
+      "snippet": "…edictive of future returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long–short portfolios…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…e returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long-short portfolios formed from Stock…",
+      "snippet": "…e returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long–short portfolios formed from Stock…",
       "value": 2023
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…e returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long-short portfolios formed from Stock…",
+      "snippet": "…e returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long–short portfolios formed from Stock…",
       "value": 2001
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…e returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long-short portfolios formed from Stock…",
+      "snippet": "…e returns via its attention mechanism. On a held-out test sample from 2001 to 2023, daily and monthly rebalanced long–short portfolios formed from Stock…",
       "value": 22.0
     },
     "sharpe": {
@@ -97,10 +99,10 @@
       "q-fin.PR",
       "q-fin.ST"
     ],
-    "cited_by": null,
+    "cited_by": 2,
     "comment": "26 pages, 3 figures, 8 tables",
-    "doi": null,
-    "journal_ref": null,
+    "doi": "https://doi.org/10.3905/jfds.2025.1.202",
+    "journal_ref": "The Journal of Financial Data Science (2025)",
     "pdf_url": "https://arxiv.org/pdf/2404.05101v3",
     "published": "2024-04-07",
     "source": "arxiv",
@@ -108,7 +110,13 @@
     "title": "StockGPT: A GenAI Model for Stock Prediction and Trading",
     "url": "https://arxiv.org/abs/2404.05101v3",
     "venue": null,
-    "venue_lists": [],
+    "venue_lists": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+    ],
     "venue_type": "repository"
   },
   "replication": null,
@@ -147,19 +155,18 @@
       {
         "max_points": 10.0,
         "name": "Peer review",
-        "points": 2.0,
-        "reason": "preprint, not peer reviewed"
+        "points": 5.0,
+        "reason": "preprint with later publication (The Journal of Financial Data Science (2025))"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage"
+      "abstract_only"
     ],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 30.0
+    "total": 33.0
   },
   "triage": {
     "asset_classes": [

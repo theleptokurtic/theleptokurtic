@@ -24,7 +24,7 @@ Every entry also gets a **beginner-friendly Jupyter notebook**: free data, a str
 ## Quick start
 
 ```bash
-git clone https://github.com/trbaluv30/theleptokurtic && cd theleptokurtic
+git clone https://github.com/trbaluv/theleptokurtic && cd theleptokurtic
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 

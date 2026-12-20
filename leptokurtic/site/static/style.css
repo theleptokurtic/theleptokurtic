@@ -489,7 +489,9 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 .wanted .acts { display: flex; flex-direction: column; gap: 4px; white-space: nowrap; }
 .prio { display: inline-block; min-width: 42px; text-align: center; font: 700 14px/1 var(--sans); padding: 6px 8px;
   border-radius: 8px; background: var(--tail-soft); color: var(--tail-ink); }
-.steps3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 22px 0; }
+.steps3 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 22px 0; }
+@media (max-width: 1000px) { .steps3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .steps3 { grid-template-columns: 1fr; } }
 .step3 { background: var(--card); border: 1px solid var(--rule); border-radius: var(--r); padding: 18px; box-shadow: var(--shadow); }
 .step3 .n { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
   background: var(--brand-fill); color: #fff; font: 700 15px/1 var(--sans); margin-bottom: 8px; }

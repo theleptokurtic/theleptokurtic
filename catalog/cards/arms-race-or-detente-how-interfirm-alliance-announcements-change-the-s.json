@@ -1,0 +1,186 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…alliances in the telecommunications and electronics industries during 1996–2004 provide evidence consistent with competition attenuation in some alli…",
+      "value": 2004
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…alliances in the telecommunications and electronics industries during 1996–2004 provide evidence consistent with competition attenuation in some alli…",
+      "value": 1996
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…alliances in the telecommunications and electronics industries during 1996–2004 provide evidence consistent with competition attenuation in some alli…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "arms-race-or-detente-how-interfirm-alliance-announcements-change-the-s",
+  "key": "doi:10.1287/mnsc.1090.1022",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Joanne E. Oxley",
+      "Rachelle C. Sampson",
+      "Brian S. Silverman"
+    ],
+    "categories": [],
+    "cited_by": 125,
+    "comment": null,
+    "doi": "https://doi.org/10.1287/mnsc.1090.1022",
+    "journal_ref": null,
+    "pdf_url": "https://utoronto.scholaris.ca/bitstreams/e2ed8904-ca65-4124-b8cf-2ce4cf3ea15c/download",
+    "published": "2009-06-02",
+    "source": "openalex",
+    "source_id": "W2163248085",
+    "title": "Arms Race or Détente? How Interfirm Alliance Announcements Change the Stock Market Valuation of Rivals",
+    "url": "https://doi.org/10.1287/mnsc.1090.1022",
+    "venue": "Management Science",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Management Science"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -1,0 +1,178 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…rrent performance measures for a recent sample period between January 1996 and December 2015. Furthermore, to test the robustness of our analysis and to determine…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…rrent performance measures for a recent sample period between January 1996 and December 2015. Furthermore, to test the robustness of our analysis and to determine…",
+      "value": 1996
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…rrent performance measures for a recent sample period between January 1996 and December 2015. Furthermore, to test the robustness of our analysis and to determine…",
+      "value": 19.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "sector-portfolio-performance-comparison-between-islamic-and-convention",
+  "key": "doi:10.3390/su11174618",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "María de la O González",
+      "Francisco Jareño",
+      "Camalea El Haddouti"
+    ],
+    "categories": [],
+    "cited_by": 27,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/su11174618",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/2071-1050/11/17/4618/pdf?version=1566723224",
+    "published": "2019-08-25",
+    "source": "openalex",
+    "source_id": "W2969642488",
+    "title": "Sector Portfolio Performance Comparison between Islamic and Conventional Stock Markets",
+    "url": "http://dx.doi.org/10.3390/su11174618",
+    "venue": "Sustainability",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "19 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Sustainability"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.48
+  },
+  "verification": null
+}

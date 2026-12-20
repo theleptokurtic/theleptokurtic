@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "econometric",
+      "stochastic_control"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…l terminal components, J. Soc. Indust. Appl. Math. Ser. A Control, 2 (1964), 295–316 (1965) MR0181517 Google Scholar[40] Haïm R. Brezis and , Guido Stampacchia,…",
+      "value": 1965
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…l terminal components, J. Soc. Indust. Appl. Math. Ser. A Control, 2 (1964), 295–316 (1965) MR0181517 Google Scholar[40] Haïm R. Brezis and , Guido Stampacchia,…",
+      "value": 1964
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…l terminal components, J. Soc. Indust. Appl. Math. Ser. A Control, 2 (1964), 295–316 (1965) MR0181517 Google Scholar[40] Haïm R. Brezis and , Guido Stampacchia,…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "optimal-continuous-parameter-stochastic-control",
+  "key": "doi:10.1137/1011086",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Wendell H. Fleming"
+    ],
+    "categories": [],
+    "cited_by": 125,
+    "comment": null,
+    "doi": "https://doi.org/10.1137/1011086",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "1969-10-01",
+    "source": "openalex",
+    "source_id": "W2039054801",
+    "title": "Optimal Continuous-Parameter Stochastic Control",
+    "url": "https://doi.org/10.1137/1011086",
+    "venue": "SIAM Review",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: SIAM Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "accept",
+    "reasons": [
+      "foundations: foundational topic; classic market-independent theory, kept regardless of region or era"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

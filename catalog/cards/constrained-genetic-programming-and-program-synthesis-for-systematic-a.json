@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…g computational search space inflation without sacrificing expressive capacity. Demonstrating the framework on historical hourly spot gold (XAU/USD)…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…the framework on historical hourly spot gold (XAU/USD) data spanning 2004 to 2026, we trace the bi-objective Pareto frontier trading off in-sample risk…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…the framework on historical hourly spot gold (XAU/USD) data spanning 2004 to 2026, we trace the bi-objective Pareto frontier trading off in-sample risk…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…the framework on historical hourly spot gold (XAU/USD) data spanning 2004 to 2026, we trace the bi-objective Pareto frontier trading off in-sample risk…",
+      "value": 22.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "constrained-genetic-programming-and-program-synthesis-for-systematic-a",
+  "key": "doi:10.2139/ssrn.7763298",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Talha Shahid",
+      "Faizan satti"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.2139/ssrn.7763298",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.7763298",
+    "published": "2026-12-07",
+    "source": "openalex",
+    "source_id": "W7247694566",
+    "title": "Constrained Genetic Programming and Program Synthesis for Systematic Alpha Discovery: A Review and Framework",
+    "url": "https://doi.org/10.2139/ssrn.7763298",
+    "venue": "SSRN Electronic Journal",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "22 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 27.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

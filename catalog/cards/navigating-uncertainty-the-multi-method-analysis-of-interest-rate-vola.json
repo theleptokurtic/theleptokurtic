@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ndia, China, Brazil, South Africa, Mexico, and Turkey over the period 2010–2025. Utilizing a comprehensive multi-method approach, the analysis combin…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ndia, China, Brazil, South Africa, Mexico, and Turkey over the period 2010–2025. Utilizing a comprehensive multi-method approach, the analysis combin…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ndia, China, Brazil, South Africa, Mexico, and Turkey over the period 2010–2025. Utilizing a comprehensive multi-method approach, the analysis combin…",
+      "value": 15.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "navigating-uncertainty-the-multi-method-analysis-of-interest-rate-vola",
+  "key": "doi:10.66348/jefa.26.v1.n1.a22",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Hafiza Jahan Tasnim"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.66348/jefa.26.v1.n1.a22",
+    "journal_ref": null,
+    "pdf_url": "https://spiderpublishing.com/jefa/article/download/jefa.26.v1.n1.a22/33",
+    "published": "2026-06-30",
+    "source": "openalex",
+    "source_id": "W7163137893",
+    "title": "Navigating Uncertainty: The Multi-Method Analysis of Interest Rate Volatility and Portfolio Performance Across Developed and Emerging Markets",
+    "url": "https://doi.org/10.66348/jefa.26.v1.n1.a22",
+    "venue": "Journal of Economics and Financial Affairs",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "15 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Economics and Financial Affairs"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.78",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.78
+  },
+  "verification": null
+}

@@ -1,0 +1,189 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "sentiment_text",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…d linear models in an expanding-window walk-forward design with 1,118 out-of-sample test days (2016–2020H1), and we validate the results on an independen…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…niverse of 354 U.S. equities. Using 330,145 FinBERT-scored headlines (2013–2020H1), we compare sentiment-only, quantitative-only and hybrid linear mo…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…niverse of 354 U.S. equities. Using 330,145 FinBERT-scored headlines (2013–2020H1), we compare sentiment-only, quantitative-only and hybrid linear mo…",
+      "value": 2013
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…niverse of 354 U.S. equities. Using 330,145 FinBERT-scored headlines (2013–2020H1), we compare sentiment-only, quantitative-only and hybrid linear mo…",
+      "value": 7.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…tility-regime dependence, the strategy is not profitable at realistic trading costs, and the main results do not replicate on the independent news source…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…ly, quantitative-only and hybrid linear models in an expanding-window walk-forward design with 1,118 out-of-sample test days (2016–2020H1), and we valid…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "feature-compatibility-in-news-conditioned-daily-u-s-equity-prediction",
+  "key": "doi:10.1016/j.jfds.2026.100212",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "László Sarusi-Kiss",
+      "András London"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.jfds.2026.100212",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2405918826000371/pdf",
+    "published": "2026-11-12",
+    "source": "openalex",
+    "source_id": "W7225802586",
+    "title": "Feature compatibility in news-conditioned daily U.S. equity prediction: News intensity, reversal exposure and the limits of external validity",
+    "url": "https://doi.org/10.1016/j.jfds.2026.100212",
+    "venue": "The Journal of Finance and Data Science",
+    "venue_lists": [
+      "abdc-b",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: The Journal of Finance and Data Science"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

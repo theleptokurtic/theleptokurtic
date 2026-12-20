@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "mean_reversion",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…rm dependencies, improves performance when considering returns net of transaction costs and naturally adapts to new market regimes, such as during the SARS-C…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "trading-with-the-momentum-transformer-an-intelligent-and-interpretable",
+  "key": "doi:10.48550/arxiv.2112.08534",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Kieran Wood",
+      "Sven Giegerich",
+      "Stephen Roberts",
+      "Stefan Zohren"
+    ],
+    "categories": [],
+    "cited_by": 44,
+    "comment": null,
+    "doi": "https://doi.org/10.48550/arxiv.2112.08534",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2112.08534",
+    "published": "2021-12-16",
+    "source": "openalex",
+    "source_id": "W4226483067",
+    "title": "Trading with the Momentum Transformer: An Intelligent and Interpretable Architecture",
+    "url": "http://arxiv.org/pdf/2112.08534",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.6
+  },
+  "verification": null
+}

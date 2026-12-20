@@ -1,0 +1,187 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…alized return of around 8.3% after transaction costs. The time‐series spanning test reveals that the abnormal return of the long‐short portfolio sorted b…",
+      "value": "factor-adjusted"
+    },
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…enerates a significant average annualized return of around 8.3% after transaction costs. The time‐series spanning test reveals that the abnormal return of th…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "news-sentiment-and-commodity-futures-investing",
+  "key": "doi:10.1002/fut.70019",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Yeguang Chi",
+      "Lina El‐Jahel",
+      "Vu Duy Thanh"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.70019",
+    "journal_ref": null,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/fut.70019",
+    "published": "2025-07-21",
+    "source": "openalex",
+    "source_id": "W4412510322",
+    "title": "News Sentiment and Commodity Futures Investing",
+    "url": "https://doi.org/10.1002/fut.70019",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 19.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.6
+  },
+  "verification": null
+}

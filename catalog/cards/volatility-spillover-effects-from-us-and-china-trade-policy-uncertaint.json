@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ation GARCH (DCC-GARCH) framework and monthly data ranging from April 2005 to May 2025. The findings reveal high persistence in the volatility of both TPU i…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ation GARCH (DCC-GARCH) framework and monthly data ranging from April 2005 to May 2025. The findings reveal high persistence in the volatility of both TPU i…",
+      "value": 2005
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ation GARCH (DCC-GARCH) framework and monthly data ranging from April 2005 to May 2025. The findings reveal high persistence in the volatility of both TPU i…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "volatility-spillover-effects-from-us-and-china-trade-policy-uncertaint",
+  "key": "doi:10.1080/23322039.2026.2639204",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Muhammadriyaj Faniband",
+      "Seema Singh"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/23322039.2026.2639204",
+    "journal_ref": null,
+    "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23322039.2026.2639204?needAccess=true",
+    "published": "2026-04-15",
+    "source": "openalex",
+    "source_id": "W7154475761",
+    "title": "Volatility spillover effects from US and China trade policy uncertainty to the stock market: evidence from an emerging economy",
+    "url": "https://doi.org/10.1080/23322039.2026.2639204",
+    "venue": "Cogent Economics & Finance",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Cogent Economics & Finance"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.42",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.42
+  },
+  "verification": null
+}

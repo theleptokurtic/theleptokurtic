@@ -1,0 +1,195 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "github-search",
+      "snippet": "README of liamwebsterxyz/cs198_finalproj cites 10.3390/jrfm12020051",
+      "value": "https://github.com/liamwebsterxyz/cs198_finalproj"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "stat_arb_pairs",
+      "factor_investing",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…es it to high-frequency data of the S&P 500 constituents from January 1998–December 2015. In particular, the established stock selection and trading framework…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…es it to high-frequency data of the S&P 500 constituents from January 1998–December 2015. In particular, the established stock selection and trading framework…",
+      "value": 1998
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…es it to high-frequency data of the S&P 500 constituents from January 1998–December 2015. In particular, the established stock selection and trading framework…",
+      "value": 17.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…onomically-significant returns of 51.47 percent p.a.and an annualized Sharpe ratio of 2.38 after transaction costs. We benchmarked our trading algorithm against…",
+      "value": 2.38
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…rns of 51.47 percent p.a.and an annualized Sharpe ratio of 2.38 after transaction costs. We benchmarked our trading algorithm against existing quantitative s…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "statistical-arbitrage-with-mean-reverting-overnight-price-gaps-on-high",
+  "key": "doi:10.3390/jrfm12020051",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Johannes Stübinger",
+      "Lucas Schneider"
+    ],
+    "categories": [],
+    "cited_by": 12,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jrfm12020051",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1911-8074/12/2/51/pdf?version=1554120247",
+    "published": "2019-04-01",
+    "source": "openalex",
+    "source_id": "W2928594987",
+    "title": "Statistical Arbitrage with Mean-Reverting Overnight Price Gaps on High-Frequency Data of the S&P 500",
+    "url": "http://dx.doi.org/10.3390/jrfm12020051",
+    "venue": "Journal of risk and financial management",
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 9.81: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "17 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of risk and financial management"
+      }
+    ],
+    "coverage": 0.833,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 61.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of liamwebsterxyz/cs198_finalproj cites 10.3390/jrfm12020051",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/liamwebsterxyz/cs198_finalproj"
+      },
+      {
+        "evidence": "QuantCodeAutomata/statistical-arbitrage-with-mean-reverting-overnight-price-gaps-on-high-freque-20261207-132205-989611 mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/QuantCodeAutomata/statistical-arbitrage-with-mean-reverting-overnight-price-gaps-on-high-freque-20261207-132205-989611"
+      }
+    ],
+    "code_checked": "2026-12-20"
+  }
+}

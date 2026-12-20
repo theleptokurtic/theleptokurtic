@@ -1,0 +1,184 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ong‐term mean level has a good fit to the market data between May 18, 2004, and August 17, 2007. The market price of volatility risk estimated from the 30‐day realiz…",
+      "value": 2007
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ong‐term mean level has a good fit to the market data between May 18, 2004, and August 17, 2007. The market price of volatility risk estimated from the 30‐day realiz…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ong‐term mean level has a good fit to the market data between May 18, 2004, and August 17, 2007. The market price of volatility risk estimated from the 30‐day realiz…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "the-cboe-s-p-500-threemonth-variance-futures",
+  "key": "doi:10.1002/fut.20400",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Jin E. Zhang",
+      "Yuqin Huang"
+    ],
+    "categories": [],
+    "cited_by": 59,
+    "comment": null,
+    "doi": "https://doi.org/10.1002/fut.20400",
+    "journal_ref": null,
+    "pdf_url": "https://hub.hku.hk/bitstream/10722/85518/1/Content.pdf",
+    "published": "2009-07-27",
+    "source": "openalex",
+    "source_id": "W3124229059",
+    "title": "The CBOE S&P 500 three‐month variance futures",
+    "url": "https://doi.org/10.1002/fut.20400",
+    "venue": "Journal of Futures Markets",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-3",
+      "jufo-2",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Futures Markets (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 12.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "in scope: equities, futures; region us; relevance 0.45"
+    ],
+    "region": "us",
+    "relevance": 0.45
+  },
+  "verification": null
+}

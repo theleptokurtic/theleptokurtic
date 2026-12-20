@@ -1,0 +1,177 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…rnerstone of the 60/40 portfolio, during the high inflation period of 2022-2023. The aim is to quantify the nature of the stock-bond correlation shif…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…rnerstone of the 60/40 portfolio, during the high inflation period of 2022-2023. The aim is to quantify the nature of the stock-bond correlation shif…",
+      "value": 2022
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…rnerstone of the 60/40 portfolio, during the high inflation period of 2022-2023. The aim is to quantify the nature of the stock-bond correlation shif…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "the-breakdown-of-the-classic-portfolio-hedge-a-markow-switching-analys",
+  "key": "doi:10.32676/n.11.1.7",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Luka Šikić"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.32676/n.11.1.7",
+    "journal_ref": null,
+    "pdf_url": "https://hrcak.srce.hr/file/492482",
+    "published": "2025-12-12",
+    "source": "openalex",
+    "source_id": "W4417315202",
+    "title": "The breakdown of the classic portfolio hedge: a Markow-Switching analysis of the US stock-bond correlation",
+    "url": "https://doi.org/10.32676/n.11.1.7",
+    "venue": "Notitia",
+    "venue_lists": [
+      "erih-plus",
+      "norway-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Notitia"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

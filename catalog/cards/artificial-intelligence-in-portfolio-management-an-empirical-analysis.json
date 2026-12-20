@@ -1,0 +1,174 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…servations and the 3-month U.S. Treasury constant maturity yield from FRED were used for this study. For benchmarking, a conventional portfolio…",
+      "value": true
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "classical_ml"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…s from in-sample fitting or black-box testing. This paper performs an out-of-sample test in order to examine an AI-enhanced portfolio management system u…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…portfolio management system using real data for the U.S. markets from 2020 to 2025. Night-end S&P 500 observations and the 3-month U.S. Treasury constan…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…portfolio management system using real data for the U.S. markets from 2020 to 2025. Night-end S&P 500 observations and the 3-month U.S. Treasury constan…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…portfolio management system using real data for the U.S. markets from 2020 to 2025. Night-end S&P 500 observations and the 3-month U.S. Treasury constan…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "artificial-intelligence-in-portfolio-management-an-empirical-analysis",
+  "key": "doi:10.56975/jaafr.v4i9.514635",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Vikash Kumar Singh"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.56975/jaafr.v4i9.514635",
+    "journal_ref": null,
+    "pdf_url": "https://rjwave.org/jaafr/papers/JAAFR2609244.pdf",
+    "published": "2026-09-01",
+    "source": "openalex",
+    "source_id": "W7213965419",
+    "title": "Artificial Intelligence in Portfolio Management: An Empirical Analysis of AIDriven Asset Allocation Risk OptimizationPredictive Analytics and Investment Performance",
+    "url": "https://doi.org/10.56975/jaafr.v4i9.514635",
+    "venue": "JOURNAL OF ADVANCE AND FUTURE RESEARCH",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: JOURNAL OF ADVANCE AND FUTURE RESEARCH"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

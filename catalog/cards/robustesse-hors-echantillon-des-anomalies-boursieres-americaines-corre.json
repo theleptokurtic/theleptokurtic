@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…2 American stock market anomalies (July 1963 – December 2024) using a Fama-French five-factor model augmented with momentum. The alphas are estimated with N…",
+      "value": "Fama-French 5"
+    },
+    "families": [
+      "momentum",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…orporate transaction costs. Key words: market anomalies; data mining; false discovery rate; out-of-sample validation; asset pricing",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…par le taux de fausses découvertes et validation combinée in-sample / out-of-sample. This study re-evaluates the empirical credibility of 212 American st…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…he empirical credibility of 212 American stock market anomalies (July 1963 – December 2024) using a Fama-French five-factor model augmented with momentum. The a…",
+      "value": 2024
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…he empirical credibility of 212 American stock market anomalies (July 1963 – December 2024) using a Fama-French five-factor model augmented with momentum. The a…",
+      "value": 1963
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…he empirical credibility of 212 American stock market anomalies (July 1963 – December 2024) using a Fama-French five-factor model augmented with momentum. The a…",
+      "value": 61.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…an ex-post selection of the signal universe, and does not incorporate transaction costs. Key words: market anomalies; data mining; false discovery rate; out-…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "robustesse-hors-echantillon-des-anomalies-boursieres-americaines-corre",
+  "key": "title:robustesse hors echantillon des anomalies boursieres americaines correction du biais de data mining par le taux de fausses decouvertes et validation combinee in sample out of sample",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Younes EL BAKKOUCHI",
+      "Mounir EL BAKKOUCHI"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://revues.imist.ma/index.php/AME/article/download/67224/35585",
+    "published": "2026-10-31",
+    "source": "openalex",
+    "source_id": "W7225139015",
+    "title": "Robustesse hors échantillon des anomalies boursières américaines : correction du biais de data-mining par le taux de fausses découvertes et validation combinée in-sample / out-of-sample.",
+    "url": "https://revues.imist.ma/index.php/AME/article/view/67224",
+    "venue": "Alternatives Managériales Economiques",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "61 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Alternatives Managériales Economiques"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "C",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 52.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-20"
+  }
+}

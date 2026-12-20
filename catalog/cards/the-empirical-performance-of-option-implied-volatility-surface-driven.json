@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…volatilities extracted through the two-step approach help improve the out-of-sample performance of minimum-variance portfolios. We find that, by using op…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ocks that have entered the Dow Jones Industrial Average Index between 2004 and 2016. We explore whether the implied volatilities extracted through the tw…",
+      "value": 2016
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ocks that have entered the Dow Jones Industrial Average Index between 2004 and 2016. We explore whether the implied volatilities extracted through the tw…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ocks that have entered the Dow Jones Industrial Average Index between 2004 and 2016. We explore whether the implied volatilities extracted through the tw…",
+      "value": 12.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…by an increase in portfolio turnover that may imply higher (implicit) transaction costs. We also apply shrinkage methods to both the sample covariance estima…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "the-empirical-performance-of-option-implied-volatility-surface-driven",
+  "key": "doi:10.1016/j.physa.2023.128496",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Massimo Guidolin",
+      "Kai Wang"
+    ],
+    "categories": [],
+    "cited_by": 6,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/j.physa.2023.128496",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0378437123000511/pdf",
+    "published": "2023-03-05",
+    "source": "openalex",
+    "source_id": "W4323257017",
+    "title": "The empirical performance of option implied volatility surface-driven optimal portfolios",
+    "url": "https://doi.org/10.1016/j.physa.2023.128496",
+    "venue": "Physica A Statistical Mechanics and its Applications",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "12 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Physica A Statistical Mechanics and its Applications"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 38.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "options"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.93"
+    ],
+    "region": "us",
+    "relevance": 0.93
+  },
+  "verification": null
+}

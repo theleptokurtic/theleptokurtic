@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "reinforcement_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…te this framework using daily historical trading data of the SPY ETF (2022–2023). Our results demonstratethat the PPO-based agent significantly outpe…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…te this framework using daily historical trading data of the SPY ETF (2022–2023). Our results demonstratethat the PPO-based agent significantly outpe…",
+      "value": 2022
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…te this framework using daily historical trading data of the SPY ETF (2022–2023). Our results demonstratethat the PPO-based agent significantly outpe…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…rforms conventional benchmarks, achieving a 14.32% total return and a 1.32Sharpe Ratio, while maintaining a superior risk profile with a 9.4% maximum…",
+      "value": 1.32
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "unveiling-the-black-box-counterfactual-analysis-for-transparent-and-ro",
+  "key": "doi:10.19139/soic-2310-5070-4109",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Abdelmounim Lefrayah",
+      "Badr Hirchoua",
+      "Mustapha Hain"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.19139/soic-2310-5070-4109",
+    "journal_ref": null,
+    "pdf_url": "https://iapress.org/index.php/soic/article/download/4109/2142",
+    "published": "2026-09-17",
+    "source": "openalex",
+    "source_id": "W7222847836",
+    "title": "Unveiling the Black Box: Counterfactual Analysis for Transparent and Robust Reinforcement Learning in Algorithmic Trading",
+    "url": "https://doi.org/10.19139/soic-2310-5070-4109",
+    "venue": "Statistics Optimization & Information Computing",
+    "venue_lists": [
+      "cwts-core",
+      "poland-20",
+      "russia-white-list-2"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 1.32: not statistically significant"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Statistics Optimization & Information Computing"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (reinforcement_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 0.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: etfs; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

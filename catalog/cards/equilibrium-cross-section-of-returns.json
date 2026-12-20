@@ -1,0 +1,194 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…ck returns in the model are completely characterized by a conditional capital asset pricing model (CAPM). Size and book-to-market are correlated with the true con- dit…",
+      "value": "CAPM"
+    },
+    "families": [
+      "factor_investing",
+      "mean_reversion",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…k returns. Second, by 1 Campbell, Lo, and MacKinlay (1997), Cochrane (1999), and Campbell (2000) review the related literature. Various competing interpretations of…",
+      "value": 2000
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…k returns. Second, by 1 Campbell, Lo, and MacKinlay (1997), Cochrane (1999), and Campbell (2000) review the related literature. Various competing interpretations of…",
+      "value": 1999
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…k returns. Second, by 1 Campbell, Lo, and MacKinlay (1997), Cochrane (1999), and Campbell (2000) review the related literature. Various competing interpretations of…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 84609,
+    "pages": 40,
+    "source": "open-access copy listed by OpenAlex: https://repository.upenn.edu/bitstreams/0f81aa35-51e1-40fd-bd89-ec791d5ed77d/download"
+  },
+  "id": "equilibrium-cross-section-of-returns",
+  "key": "doi:10.1086/375379",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "João F. Gomes",
+      "Leonid Kogan",
+      "Lu Zhang"
+    ],
+    "categories": [],
+    "cited_by": 754,
+    "comment": null,
+    "doi": "https://doi.org/10.1086/375379",
+    "journal_ref": null,
+    "pdf_url": "https://repository.upenn.edu/bitstreams/0f81aa35-51e1-40fd-bd89-ec791d5ed77d/download",
+    "published": "2003-08-01",
+    "source": "openalex",
+    "source_id": "W1536779365",
+    "title": "Equilibrium Cross Section of Returns",
+    "url": "https://doi.org/10.1086/375379",
+    "venue": "Journal of Political Economy",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Political Economy"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 9.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "reject",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.12)"
+    ],
+    "region": "unknown",
+    "relevance": 0.12
+  },
+  "verification": null
+}

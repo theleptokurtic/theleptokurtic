@@ -1,0 +1,195 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…m decile of NYSE stocks at the beginning of the holding period. Stock liquidity data are obtained from Joel Hasbrouck’s website. Among the various me…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…gression of monthly fund returns in the previous twelve months on the Carhart four factors and take the intercept as the fund alpha of the prior ye…",
+      "value": "Carhart 4"
+    },
+    "families": [
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "seasonality_calendar",
+      "sentiment_text",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "Sector ETFs",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…y story from the price pressure hypothesis. The ﬁrst and most straightforward test is to conduct a horse race between the variable that is supposed to c…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…t studies on the potential price impact of mutual fund ﬂows. Warther (1995), Edelen and Warner (2001), Gompers and Metrick (2001), Goetzmann and Massa (2003), Teo and Woo…",
+      "value": 2001
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…t studies on the potential price impact of mutual fund ﬂows. Warther (1995), Edelen and Warner (2001), Gompers and Metrick (2001), Goetzmann and Massa (2003), Teo and Woo…",
+      "value": 1995
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…t studies on the potential price impact of mutual fund ﬂows. Warther (1995), Edelen and Warner (2001), Gompers and Metrick (2001), Goetzmann and Massa (2003), Teo and Woo…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…aller positions absorb more of the capital ﬂows. I gauge the eﬀect of trading costs on the degree of partial scaling with the following panel regression,…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 82536,
+    "pages": 56,
+    "source": "open-access copy listed by OpenAlex: https://researchonline.lse.ac.uk/id/eprint/29310/1/A_Flow-Based_Explanation_for_Return_Predictability.pdf"
+  },
+  "id": "a-flow-based-explanation-for-return-predictability",
+  "key": "doi:10.1093/rfs/hhs103",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Dong Lou"
+    ],
+    "categories": [],
+    "cited_by": 796,
+    "comment": null,
+    "doi": "https://doi.org/10.1093/rfs/hhs103",
+    "journal_ref": null,
+    "pdf_url": "https://researchonline.lse.ac.uk/id/eprint/29310/1/A_Flow-Based_Explanation_for_Return_Predictability.pdf",
+    "published": "2012-10-08",
+    "source": "openalex",
+    "source_id": "W2235373759",
+    "title": "A Flow-Based Explanation for Return Predictability",
+    "url": "https://doi.org/10.1093/rfs/hhs103",
+    "venue": "Review of Financial Studies",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Review of Financial Studies"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 37.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "reject",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.24)"
+    ],
+    "region": "unknown",
+    "relevance": 0.24
+  },
+  "verification": null
+}

@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…“normal” days. Oil prices (case of Brent) for the period from January 2000 till the end of 2016 (for the trading robot analysis the period is 2014-2016) are analyzed…",
+      "value": 2016
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…“normal” days. Oil prices (case of Brent) for the period from January 2000 till the end of 2016 (for the trading robot analysis the period is 2014-2016) are analyzed…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…“normal” days. Oil prices (case of Brent) for the period from January 2000 till the end of 2016 (for the trading robot analysis the period is 2014-2016) are analyzed…",
+      "value": 16.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "volatility-explosions-and-price-prediction-case-of-oil-market",
+  "key": "doi:10.22495/jgr_v6_i2_p5",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Alex Plastun",
+      "Serhii Bashlai"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.22495/jgr_v6_i2_p5",
+    "journal_ref": null,
+    "pdf_url": "https://virtusinterpress.org/IMG/pdf/jgr_v6_i2_p5.pdf",
+    "published": "2017-07-29",
+    "source": "openalex",
+    "source_id": "W2726212890",
+    "title": "Volatility explosions and price prediction: case of oil market.",
+    "url": "https://doi.org/10.22495/jgr_v6_i2_p5",
+    "venue": "Journal of Governance and Regulation",
+    "venue_lists": [
+      "anvur-scientific",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-3"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "16 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Governance and Regulation"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.39
+  },
+  "verification": null
+}

@@ -6,9 +6,9 @@
       "value": null
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of jackywong1228/CTA-Quant-Papers cites 2308.11294",
+      "value": "https://github.com/jackywong1228/CTA-Quant-Papers"
     },
     "data_public": {
       "method": "heuristic",
@@ -142,8 +142,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -152,16 +152,15 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
       "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 47.0
+    "total": 53.0
   },
   "triage": {
     "asset_classes": [
@@ -177,5 +176,39 @@
     "region": "unknown",
     "relevance": 0.96
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of jackywong1228/CTA-Quant-Papers cites 2308.11294",
+        "match": "strong",
+        "stars": 77,
+        "url": "https://github.com/jackywong1228/CTA-Quant-Papers"
+      },
+      {
+        "evidence": "README of Macedo3/network_momentum cites 2308.11294",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/Macedo3/network_momentum"
+      },
+      {
+        "evidence": "README of jacquesjaguar/network-momentum-futures cites 2308.11294",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/jacquesjaguar/network-momentum-futures"
+      },
+      {
+        "evidence": "README of tiagonbc/AlfaMoney cites 2308.11294",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/tiagonbc/AlfaMoney"
+      },
+      {
+        "evidence": "README of sidjainnn/GNN cites 2308.11294",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/sidjainnn/GNN"
+      }
+    ],
+    "code_checked": "2026-12-20"
+  }
 }

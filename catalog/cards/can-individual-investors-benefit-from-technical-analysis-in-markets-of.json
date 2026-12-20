@@ -1,0 +1,176 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "technical_indicators"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ECHNICAL ANALYSIS IN MARKETS OF SOFT COMMODITIES? EMPIRICAL STUDY FOR 2010–2018 After the 2008 financial crisis, many investors diversified their por…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ECHNICAL ANALYSIS IN MARKETS OF SOFT COMMODITIES? EMPIRICAL STUDY FOR 2010–2018 After the 2008 financial crisis, many investors diversified their por…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ECHNICAL ANALYSIS IN MARKETS OF SOFT COMMODITIES? EMPIRICAL STUDY FOR 2010–2018 After the 2008 financial crisis, many investors diversified their por…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "can-individual-investors-benefit-from-technical-analysis-in-markets-of",
+  "key": "doi:10.22630/aspe.2020.19.2.14",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Anna Górska",
+      "Monika Krawiec"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.22630/aspe.2020.19.2.14",
+    "journal_ref": null,
+    "pdf_url": "https://aspe.sggw.edu.pl/article/download/.14/1900",
+    "published": "2020-06-26",
+    "source": "openalex",
+    "source_id": "W3041537163",
+    "title": "CAN INDIVIDUAL INVESTORS BENEFIT FROM TECHNICAL ANALYSIS IN MARKETS OF SOFT COMMODITIES? EMPIRICAL STUDY FOR 2010–2018",
+    "url": "https://doi.org/10.22630/aspe.2020.19.2.14",
+    "venue": "Acta Scientiarum Polonorum - Oeconomia",
+    "venue_lists": [
+      "anvur-scientific",
+      "doaj",
+      "poland-20"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Acta Scientiarum Polonorum - Oeconomia"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.81
+  },
+  "verification": null
+}

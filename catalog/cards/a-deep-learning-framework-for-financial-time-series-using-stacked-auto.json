@@ -1,0 +1,205 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "stat_arb_pairs",
+      "technical_indicators",
+      "trend_following"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ortal: Investing.com. It consists of around 8 years of data from Jul. 2008 to Sep. 2016. Our results show that WSAEs-LSTM outperforms the other three models…",
+      "value": 2016
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ortal: Investing.com. It consists of around 8 years of data from Jul. 2008 to Sep. 2016. Our results show that WSAEs-LSTM outperforms the other three models…",
+      "value": 2008
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ortal: Investing.com. It consists of around 8 years of data from Jul. 2008 to Sep. 2016. Our results show that WSAEs-LSTM outperforms the other three models…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…number of days for buying and selling, respectively. B and S are the transaction costs for buying and selling, respectively. Due to the difficulty in execut…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 59934,
+    "pages": 24,
+    "source": "open-access copy listed by OpenAlex: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0180944&type=printable"
+  },
+  "id": "a-deep-learning-framework-for-financial-time-series-using-stacked-auto",
+  "key": "doi:10.1371/journal.pone.0180944",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Wei Bao",
+      "Jun Yue",
+      "Yulei Rao"
+    ],
+    "categories": [],
+    "cited_by": 1600,
+    "comment": null,
+    "doi": "https://doi.org/10.1371/journal.pone.0180944",
+    "journal_ref": null,
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0180944&type=printable",
+    "published": "2017-07-14",
+    "source": "openalex",
+    "source_id": "W2734777338",
+    "title": "A deep learning framework for financial time series using stacked autoencoders and long-short term memory",
+    "url": "https://doi.org/10.1371/journal.pone.0180944",
+    "venue": "PLoS ONE",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: PLoS ONE"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "reject",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.12)"
+    ],
+    "region": "unknown",
+    "relevance": 0.12
+  },
+  "verification": null
+}

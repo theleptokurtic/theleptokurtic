@@ -1,0 +1,190 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…e fund returns than is usually found for mutual fund returns, is that liquidity in the hedge fund industry is severely restricted. While Berk and Gre…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…receives much attention in the literature (see, e.g. Gru- ber, 1996, Carhart, 1997, Agarwal and Naik, 2000, Boyson, 2003, Bollen and Busse, 2004).…",
+      "value": "Carhart 4"
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…t and lever up the portfolio (see, e.g., Fung and Hsieh, 1997, Liang, 2000). According to Brown and Goetzmann (2001), hedge funds are best de ned by their freedom from regulatory contro…",
+      "value": 2001
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…t and lever up the portfolio (see, e.g., Fung and Hsieh, 1997, Liang, 2000). According to Brown and Goetzmann (2001), hedge funds are best de ned by their freedom from regulatory contro…",
+      "value": 2000
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…t and lever up the portfolio (see, e.g., Fung and Hsieh, 1997, Liang, 2000). According to Brown and Goetzmann (2001), hedge funds are best de ned by their freedom from regulatory contro…",
+      "value": 1.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 70848,
+    "pages": 51,
+    "source": "open-access copy listed by OpenAlex: https://repub.eur.nl/pub/12614/SurvivalLookAhead(Authvers).pdf"
+  },
+  "id": "survival-look-ahead-bias-and-persistence-in-hedge-fund-performance",
+  "key": "doi:10.1017/s0022109000001848",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Guillermo Baquero",
+      "Jenke ter Horst",
+      "Marno Verbeek"
+    ],
+    "categories": [],
+    "cited_by": 205,
+    "comment": null,
+    "doi": "https://doi.org/10.1017/s0022109000001848",
+    "journal_ref": null,
+    "pdf_url": "https://repub.eur.nl/pub/12614/SurvivalLookAhead(Authvers).pdf",
+    "published": "2005-09-01",
+    "source": "openalex",
+    "source_id": "W2169434623",
+    "title": "Survival, Look-Ahead Bias, and Persistence in Hedge Fund Performance",
+    "url": "https://doi.org/10.1017/s0022109000001848",
+    "venue": "Journal of Financial and Quantitative Analysis",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1",
+      "ft50",
+      "jufo-3",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Financial and Quantitative Analysis"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 14.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "reject",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.12)"
+    ],
+    "region": "unknown",
+    "relevance": 0.12
+  },
+  "verification": null
+}

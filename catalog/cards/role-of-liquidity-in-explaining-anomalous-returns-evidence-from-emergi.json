@@ -1,0 +1,173 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "Role of Liquidity in Explaining Anomalous Returns: Evidence from Emerging Market This s…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…icient Market Hypothesis (EMH). For this purpose, Liquidity Augmented Capital Asset Pricing Models (LCAPM) proposed by (Acharya & Pederson, 2005) has been used. Result…",
+      "value": "CAPM"
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…n Pakistan Stock Exchange (PSX), Pakistan. Using firm level data from 1993 until 2015, it is identified that these anomalies offer 30% to 50% annual return…",
+      "value": 2015
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…n Pakistan Stock Exchange (PSX), Pakistan. Using firm level data from 1993 until 2015, it is identified that these anomalies offer 30% to 50% annual return…",
+      "value": 1993
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…n Pakistan Stock Exchange (PSX), Pakistan. Using firm level data from 1993 until 2015, it is identified that these anomalies offer 30% to 50% annual return…",
+      "value": 22.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "role-of-liquidity-in-explaining-anomalous-returns-evidence-from-emergi",
+  "key": "doi:10.22547/ber/9.3.1",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Mohsin Sadaqat",
+      "Hilal Anwar Butt"
+    ],
+    "categories": [],
+    "cited_by": 11,
+    "comment": null,
+    "doi": "https://doi.org/10.22547/ber/9.3.1",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.22547/ber/9.3.1",
+    "published": "2017-09-10",
+    "source": "openalex",
+    "source_id": "W2793339354",
+    "title": "Role of Liquidity in Explaining Anomalous Returns: Evidence from Emerging Market",
+    "url": "https://doi.org/10.22547/ber/9.3.1",
+    "venue": "Business & Economic Review",
+    "venue_lists": [
+      "cwts-core"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "22 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Business & Economic Review"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 31.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 0.93",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.93
+  },
+  "verification": null
+}

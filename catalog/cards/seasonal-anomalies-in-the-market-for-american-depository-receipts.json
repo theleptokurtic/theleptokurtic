@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "seasonality_calendar",
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ology/approach The paper examines four ADRs for the period from April 1999 to March 2017 to look for signs of eight important seasonal anomalies. The authors…",
+      "value": 2017
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ology/approach The paper examines four ADRs for the period from April 1999 to March 2017 to look for signs of eight important seasonal anomalies. The authors…",
+      "value": 1999
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ology/approach The paper examines four ADRs for the period from April 1999 to March 2017 to look for signs of eight important seasonal anomalies. The authors…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "seasonal-anomalies-in-the-market-for-american-depository-receipts",
+  "key": "doi:10.1108/jefas-09-2018-0088",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Júlio Lob�ão"
+    ],
+    "categories": [],
+    "cited_by": 29,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/jefas-09-2018-0088",
+    "journal_ref": null,
+    "pdf_url": "https://www.emerald.com/insight/content/doi/10.1108/JEFAS-09-2018-0088/full/pdf?title=seasonal-anomalies-in-the-market-for-american-depository-receipts",
+    "published": "2019-04-29",
+    "source": "openalex",
+    "source_id": "W2943226912",
+    "title": "Seasonal anomalies in the market for American depository receipts",
+    "url": "https://doi.org/10.1108/jefas-09-2018-0088",
+    "venue": "Journal of Economics Finance and Administrative Science",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "poland-70",
+      "russia-white-list-2",
+      "scielo"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Economics Finance and Administrative Science"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "in scope: equities; region us_and_intl; relevance 0.36",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.36
+  },
+  "verification": null
+}

@@ -1,0 +1,180 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…n this analysis are summarized as follows: (1) VECM produces the best out-of-sample price forecast of cryptocurrency prices; (2) cryptocurrencies are unl…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…cy forecast models. Design/methodology/approach Daily data from 12/31/2013 to 08/01/2020 (including the COVID-19 pandemic period) for the top six cryptocurren…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…cy forecast models. Design/methodology/approach Daily data from 12/31/2013 to 08/01/2020 (including the COVID-19 pandemic period) for the top six cryptocurren…",
+      "value": 2013
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…cy forecast models. Design/methodology/approach Daily data from 12/31/2013 to 08/01/2020 (including the COVID-19 pandemic period) for the top six cryptocurren…",
+      "value": 7.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "pro-forma-modeling-of-cryptocurrency-returns-volatilities-linkages-and",
+  "key": "doi:10.1108/cafr-02-2022-0001",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Rama K. Malladi"
+    ],
+    "categories": [],
+    "cited_by": 15,
+    "comment": null,
+    "doi": "https://doi.org/10.1108/cafr-02-2022-0001",
+    "journal_ref": null,
+    "pdf_url": "https://www.emerald.com/insight/content/doi/10.1108/CAFR-02-2022-0001/full/pdf?title=pro-forma-modeling-of-cryptocurrency-returns-volatilities-linkages-and-portfolio-characteristics",
+    "published": "2022-08-10",
+    "source": "openalex",
+    "source_id": "W4292400293",
+    "title": "Pro forma modeling of cryptocurrency returns, volatilities, linkages and portfolio characteristics",
+    "url": "https://doi.org/10.1108/cafr-02-2022-0001",
+    "venue": "China Accounting and Finance Review",
+    "venue_lists": [
+      "abdc-a",
+      "cwts-core",
+      "doaj"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "China Accounting and Finance Review (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 25.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "fx",
+      "crypto",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us_and_intl; relevance 1.00",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

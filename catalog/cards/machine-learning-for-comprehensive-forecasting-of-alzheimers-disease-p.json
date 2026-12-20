@@ -1,0 +1,218 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…tic nDKS. Differences that were significant at p < 0.05 and survive a Bonferroni multiple-testing correction44 are marked in red. A non-significant p-…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…plotting distributions over the test data). Every result shown is on out-of-sample test data. We generated two types of synthetic patient trajectories w…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…BM) to simulate detailed patient trajectories. We use data comprising 18-month trajectories of 44 clinical variables from 1909 patients with Mild co…",
+      "value": 1.5
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 48557,
+    "pages": 14,
+    "source": "open-access copy listed by OpenAlex: https://www.nature.com/articles/s41598-019-49656-2.pdf"
+  },
+  "id": "machine-learning-for-comprehensive-forecasting-of-alzheimers-disease-p",
+  "key": "doi:10.1038/s41598-019-49656-2",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Charles K. Fisher",
+      "Aaron M. Smith",
+      "Jonathan R. Walsh",
+      "Coalition Against Major Diseases",
+      "Adam J. Simon",
+      "Chris J. Edgar",
+      "Clifford R. Jack",
+      "David M. Holtzman",
+      "David Russell",
+      "David Hill",
+      "Donald G. Grosset",
+      "Fred Wood",
+      "Hugo Vanderstichele",
+      "John C. Morris",
+      "Kaj Blennow",
+      "Kenneth L. Marek",
+      "Leslie M. J. Shaw",
+      "Marilyn S. Albert",
+      "Michael Walter Weiner",
+      "Nick C. Fox",
+      "Paul S. S. Aisen",
+      "Patricia E. Cole",
+      "Ronald Carl Petersen",
+      "Todd Sherer",
+      "Wayne R. Kubick"
+    ],
+    "categories": [],
+    "cited_by": 275,
+    "comment": null,
+    "doi": "https://doi.org/10.1038/s41598-019-49656-2",
+    "journal_ref": null,
+    "pdf_url": "https://www.nature.com/articles/s41598-019-49656-2.pdf",
+    "published": "2019-09-20",
+    "source": "openalex",
+    "source_id": "W2974138729",
+    "title": "Machine learning for comprehensive forecasting of Alzheimer’s Disease progression",
+    "url": "https://doi.org/10.1038/s41598-019-49656-2",
+    "venue": "Scientific Reports",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "1.5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Scientific Reports"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "E",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 15.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "reject",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.00)"
+    ],
+    "region": "unknown",
+    "relevance": 0.0
+  },
+  "verification": null
+}

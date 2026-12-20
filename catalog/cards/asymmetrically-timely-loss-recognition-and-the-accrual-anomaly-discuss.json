@@ -1,0 +1,186 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "value_fundamental",
+      "factor_investing"
+    ],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks",
+      "100 stocks"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…missing earnings and earnings components over the 23-year period from 1989 to 2011. The Appendix summarizes the variables definitions. Table 1 reports d…",
+      "value": 2011
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…missing earnings and earnings components over the 23-year period from 1989 to 2011. The Appendix summarizes the variables definitions. Table 1 reports d…",
+      "value": 1989
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…missing earnings and earnings components over the 23-year period from 1989 to 2011. The Appendix summarizes the variables definitions. Table 1 reports d…",
+      "value": 22.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": "…ition in high accrual firms yields an average hedge return of 15.57% (t-statistic = 3.39, two-sided p-value = 0.003). 1 In summary, Table 2 provides significa…",
+      "value": 3.39
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "asymmetrically-timely-loss-recognition-and-the-accrual-anomaly-discuss",
+  "key": "doi:10.1111/abac.12063",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Panos N. Patatoukas"
+    ],
+    "categories": [],
+    "cited_by": 13,
+    "comment": null,
+    "doi": "https://doi.org/10.1111/abac.12063",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2016-03-01",
+    "source": "openalex",
+    "source_id": "W2484372234",
+    "title": "Asymmetrically Timely Loss Recognition and the Accrual Anomaly. Discussion of Konstantinidi et al.",
+    "url": "https://doi.org/10.1111/abac.12063",
+    "venue": "Abacus",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-2",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "t-stat = 3.39: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "22 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Abacus (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "C",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 54.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-20"
+  }
+}

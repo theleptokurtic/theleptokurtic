@@ -1,0 +1,181 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ing data on 6000 firms in the U.S. and twelve European countries from 1978 to 1990, we find evidence that countries share multiple risk factors. We test…",
+      "value": 1990
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ing data on 6000 firms in the U.S. and twelve European countries from 1978 to 1990, we find evidence that countries share multiple risk factors. We test…",
+      "value": 1978
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ing data on 6000 firms in the U.S. and twelve European countries from 1978 to 1990, we find evidence that countries share multiple risk factors. We test…",
+      "value": 12.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "the-structure-of-international-stock-returns-and-the-integration-of-ca",
+  "key": "doi:10.1016/0927-5398(95)00002-c",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Steven L. Heston",
+      "K. Geert Rouwenhorst",
+      "Roberto E. Wessels"
+    ],
+    "categories": [],
+    "cited_by": 141,
+    "comment": null,
+    "doi": "https://doi.org/10.1016/0927-5398(95)00002-c",
+    "journal_ref": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/092753989500002C/pdf",
+    "published": "1995-09-01",
+    "source": "openalex",
+    "source_id": "W1994686638",
+    "title": "The structure of international stock returns and the integration of capital markets",
+    "url": "https://doi.org/10.1016/0927-5398(95)00002-c",
+    "venue": "Journal of Empirical Finance",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-2",
+      "jufo-2",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "12 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Journal of Empirical Finance (ABDC A)"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 23.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.99"
+    ],
+    "region": "us",
+    "relevance": 0.99
+  },
+  "verification": null
+}

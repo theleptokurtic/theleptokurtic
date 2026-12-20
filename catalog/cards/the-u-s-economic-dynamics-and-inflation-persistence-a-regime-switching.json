@@ -1,0 +1,185 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…Regime-Switching Perspective Most comparative analyses explaining the 1970s and 1990s/2000s inflation performance, focusing on good/bad policy versus good…",
+      "value": 1990
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…Regime-Switching Perspective Most comparative analyses explaining the 1970s and 1990s/2000s inflation performance, focusing on good/bad policy versus good…",
+      "value": 1970
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…Regime-Switching Perspective Most comparative analyses explaining the 1970s and 1990s/2000s inflation performance, focusing on good/bad policy versus good…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "the-u-s-economic-dynamics-and-inflation-persistence-a-regime-switching",
+  "key": "doi:10.1093/jeea/jvag032",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Giuseppe Ciccarone",
+      "F. Giuli",
+      "Enrico Marchetti",
+      "Valeria Patella",
+      "Massimiliano Tancioni"
+    ],
+    "categories": [],
+    "cited_by": 2,
+    "comment": null,
+    "doi": "https://doi.org/10.1093/jeea/jvag032",
+    "journal_ref": null,
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7688CA6711615B76A2DC1460F7DACEE0/S1365100523000317a.pdf/div-class-title-undesired-monetary-policy-effects-in-a-bubbly-world-div.pdf",
+    "published": "2023-08-15",
+    "source": "openalex",
+    "source_id": "W4385838655",
+    "title": "The U.S. Economic Dynamics and Inflation Persistence: A Regime-Switching Perspective",
+    "url": "https://doi.org/10.1093/jeea/jvag032",
+    "venue": "Journal of the European Economic Association",
+    "venue_lists": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "jufo-3",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw",
+      "xinrui-top"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of the European Economic Association"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 26.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "us",
+    "relevance": 0.42
+  },
+  "verification": null
+}

@@ -1,0 +1,187 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…n both hedge fund returns and the S&P are measured contemporaneously. CAPM Betas are very low, measuring 0.231 for the hedge fund universe. The…",
+      "value": "CAPM"
+    },
+    "families": [
+      "momentum",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…edge funds have become an increasingly popular asset class during the 1990s and early 2000s. Amounts invested in global hedge funds have risen from approximatel…",
+      "value": 2000
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…edge funds have become an increasingly popular asset class during the 1990s and early 2000s. Amounts invested in global hedge funds have risen from approximatel…",
+      "value": 1990
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…edge funds have become an increasingly popular asset class during the 1990s and early 2000s. Amounts invested in global hedge funds have risen from approximatel…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…o ns, the average industry hedge fund return would be reduced by over 600 basis points per annum if the non-reported last month return was negative 50 percent f…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": {
+    "added": "2026-12-20",
+    "characters_read": 45465,
+    "pages": 49,
+    "source": "open-access copy listed by OpenAlex: https://gceps.princeton.edu/wp-content/uploads/2017/01/104malkiel.pdf"
+  },
+  "id": "hedge-funds-risk-and-return",
+  "key": "doi:10.2469/faj.v61.n6.2775",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Burton Gordon Malkiel",
+      "Atanu Saha"
+    ],
+    "categories": [],
+    "cited_by": 447,
+    "comment": null,
+    "doi": "https://doi.org/10.2469/faj.v61.n6.2775",
+    "journal_ref": null,
+    "pdf_url": "https://gceps.princeton.edu/wp-content/uploads/2017/01/104malkiel.pdf",
+    "published": "2005-11-01",
+    "source": "openalex",
+    "source_id": "W2106572203",
+    "title": "Hedge Funds: Risk and Return",
+    "url": "https://doi.org/10.2469/faj.v61.n6.2775",
+    "venue": "Financial Analysts Journal",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-2",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Financial Analysts Journal (ABDC A)"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 33.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "reject",
+    "reasons": [
+      "no sign of an empirical test on market data",
+      "low strategy relevance (0.12)"
+    ],
+    "region": "unknown",
+    "relevance": 0.12
+  },
+  "verification": null
+}

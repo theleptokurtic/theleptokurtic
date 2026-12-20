@@ -1,0 +1,183 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…nsumer surveys of the Irish health insurance market collected between 2009 and 2013 (N [Formula: see text] 1703) to examine consumer-reported benefits an…",
+      "value": 2013
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…nsumer surveys of the Irish health insurance market collected between 2009 and 2013 (N [Formula: see text] 1703) to examine consumer-reported benefits an…",
+      "value": 2009
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…nsumer surveys of the Irish health insurance market collected between 2009 and 2013 (N [Formula: see text] 1703) to examine consumer-reported benefits an…",
+      "value": 4.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ers in the Irish market mainly did so out of consideration for price. Transaction cost was the most common switching cost identified, reported by just under…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "switching-benefits-and-costs-in-the-irish-health-insurance-market-an-a",
+  "key": "doi:10.1007/s10754-018-9244-1",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Conor Keegan",
+      "Conor Teljeur",
+      "Brian J. Turner",
+      "Stephen Thomas"
+    ],
+    "categories": [],
+    "cited_by": 4,
+    "comment": null,
+    "doi": "https://doi.org/10.1007/s10754-018-9244-1",
+    "journal_ref": null,
+    "pdf_url": "https://cora.ucc.ie/bitstreams/eba3b3c8-2875-4d47-985c-3f9d7dd33f4f/download",
+    "published": "2018-05-10",
+    "source": "openalex",
+    "source_id": "W2801849453",
+    "title": "Switching benefits and costs in the Irish health insurance market: an analysis of consumer surveys",
+    "url": "https://doi.org/10.1007/s10754-018-9244-1",
+    "venue": "International Journal of Health Economics and Management",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "fnege-3",
+      "jufo-1",
+      "medline",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Health Economics and Management"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 19.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "no trading-strategy language (strategy, backtest, portfolio, returns...)",
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.3
+  },
+  "verification": null
+}

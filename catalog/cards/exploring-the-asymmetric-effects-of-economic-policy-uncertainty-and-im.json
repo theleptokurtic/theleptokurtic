@@ -1,0 +1,189 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…chnique were employed on daily data covering the period between April 2012 and March 2022. The findings evidenced asymmetries and heterogeneity in the causal e…",
+      "value": 2022
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…chnique were employed on daily data covering the period between April 2012 and March 2022. The findings evidenced asymmetries and heterogeneity in the causal e…",
+      "value": 2012
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…chnique were employed on daily data covering the period between April 2012 and March 2022. The findings evidenced asymmetries and heterogeneity in the causal e…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "exploring-the-asymmetric-effects-of-economic-policy-uncertainty-and-im",
+  "key": "doi:10.3846/jbem.2022.18282",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Ahmed Bossman",
+      "Ştefan Cristian Gherghina",
+      "Emmanuel Asafo‐Adjei",
+      "Anokye Mohammed Adam",
+      "Samuel Kwaku Agyei"
+    ],
+    "categories": [],
+    "cited_by": 21,
+    "comment": null,
+    "doi": "https://doi.org/10.3846/jbem.2022.18282",
+    "journal_ref": null,
+    "pdf_url": "https://journals.vilniustech.lt/index.php/JBEM/article/download/18282/11511",
+    "published": "2022-12-29",
+    "source": "openalex",
+    "source_id": "W4313580707",
+    "title": "EXPLORING THE ASYMMETRIC EFFECTS OF ECONOMIC POLICY UNCERTAINTY AND IMPLIED VOLATILITIES ON ENERGY FUTURES RETURNS: NOVEL INSIGHTS FROM QUANTILE-ON-QUANTILE REGRESSION",
+    "url": "https://doi.org/10.3846/jbem.2022.18282",
+    "venue": "Journal of Business Economics and Management",
+    "venue_lists": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "erih-plus",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of Business Economics and Management"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.81"
+    ],
+    "region": "us",
+    "relevance": 0.81
+  },
+  "verification": null
+}

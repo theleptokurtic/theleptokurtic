@@ -6,9 +6,9 @@
       "value": null
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of GrokRxiv/grokrxiv cites 2605.17307",
+      "value": "https://github.com/GrokRxiv/grokrxiv"
     },
     "data_public": {
       "method": "heuristic",
@@ -146,8 +146,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -156,14 +156,14 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.5,
+    "coverage": 0.667,
     "flags": [
       "abstract_only"
     ],
     "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 44.0
+    "total": 50.0
   },
   "triage": {
     "asset_classes": [
@@ -177,5 +177,21 @@
     "region": "us_and_intl",
     "relevance": 1.0
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of GrokRxiv/grokrxiv cites 2605.17307",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/GrokRxiv/grokrxiv"
+      },
+      {
+        "evidence": "README of sky-akash/spinaker_ai_in_investments cites 2605.17307",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/sky-akash/spinaker_ai_in_investments"
+      }
+    ],
+    "code_checked": "2026-12-20"
+  }
 }

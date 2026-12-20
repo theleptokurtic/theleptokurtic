@@ -1,0 +1,179 @@
+{
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…95 with passive short VIX futures, and index put-writing has 0.66. In spanning regressions on passive short volatility and the market, the largest Newey–West a…",
+      "value": "factor-adjusted"
+    },
+    "families": [
+      "mean_reversion",
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…exchange-traded products (ETPs) replace futures. No strategy clears a Bonferroni hurdle over an 81-configuration parameter grid. The Cboe S&P 500 Disp…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…IC, 0.48; t = 5.9 after controlling for VIX and trailing dispersion; out-of-sample R² gain of 12%). It does not, however, predict dispersion among secto…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…plied Correlation and the (Apparent) Decay of the Dispersion Premium, 2006–2026 Four strategies commonly sold as distinct forms of “volatility arbitr…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…plied Correlation and the (Apparent) Decay of the Dispersion Premium, 2006–2026 Four strategies commonly sold as distinct forms of “volatility arbitr…",
+      "value": 2006
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…plied Correlation and the (Apparent) Decay of the Dispersion Premium, 2006–2026 Four strategies commonly sold as distinct forms of “volatility arbitr…",
+      "value": 20.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…ty enhancements, only VIX-proportional sizing survives out of sample (Sharpe ratio 0.57 to 0.79), and it is still spanned by the plain premium after a multip…",
+      "value": 0.57
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-20",
+  "fulltext": null,
+  "id": "one-premium-in-four-disguises-volatility-arbitrage-implied-correlation",
+  "key": "doi:10.5281/zenodo.23355138",
+  "last_updated": "2026-12-20",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Nishath Akula"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.23355138",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/23355139/files/1791504701856_2%20-%20One%20Premium%20in%20Four%20Disguises%20-%20Akula%202026.pdf",
+    "published": "2026-10-14",
+    "source": "openalex",
+    "source_id": "W7221777201",
+    "title": "One Premium in Four Disguises: Volatility Arbitrage, Implied Correlation and the (Apparent) Decay of the Dispersion Premium, 2006–2026",
+    "url": "https://doi.org/10.5281/zenodo.23355138",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.55: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "20 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "C",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 50.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs, futures; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-20"
+  }
+}

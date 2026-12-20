@@ -37,18 +37,26 @@ TEXT:
 {text}"""
 
 
+def provider() -> str:
+    """LEPTO_LLM_PROVIDER if set; otherwise anthropic when only ANTHROPIC_API_KEY is present."""
+    prov = os.getenv("LEPTO_LLM_PROVIDER", "").strip().lower()
+    if not prov and os.getenv("ANTHROPIC_API_KEY"):
+        prov = "anthropic"
+    return prov
+
+
 def enabled() -> bool:
-    prov = os.getenv("LEPTO_LLM_PROVIDER", "").lower()
+    prov = provider()
     return (prov == "anthropic" and bool(os.getenv("ANTHROPIC_API_KEY"))) or (
         prov == "openai" and bool(os.getenv("OPENAI_API_KEY")))
 
 
-def _call(prompt: str) -> str:
-    prov = os.environ["LEPTO_LLM_PROVIDER"].lower()
+def _call(prompt: str, max_tokens: int = 1200) -> str:
+    prov = provider()
     model = os.getenv("LEPTO_LLM_MODEL", DEFAULT_MODELS[prov])
     if prov == "anthropic":
         url = os.getenv("ANTHROPIC_BASE_URL", "https://api.anthropic.com").rstrip("/") + "/v1/messages"
-        body = {"model": model, "max_tokens": 1200, "messages": [{"role": "user", "content": prompt}]}
+        body = {"model": model, "max_tokens": max_tokens, "messages": [{"role": "user", "content": prompt}]}
         headers = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01",
                    "content-type": "application/json"}
     else:

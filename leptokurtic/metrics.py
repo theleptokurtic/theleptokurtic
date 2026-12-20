@@ -37,6 +37,8 @@ EVENTS = {   # event name -> plain-English meaning (shown on the Activity page)
     "fulltext_unavailable": "Looked for a free legal full text and found none yet",
     "fulltext_added": "Full text added from a PDF you are licensed to read (the PDF itself is never stored)",
     "code_found": "Public code on GitHub that cites the paper was found",
+    "code_generated": "Python code was written from the paper's facts and passed the look-ahead and safety checks",
+    "code_rejected": "Code written from the paper failed the look-ahead or safety checks and was discarded",
     "verdict": "The validation harness gave an APPROVE / CONDITIONAL / REJECT verdict",
     "grade_changed": "The credibility grade changed after a rescore",
     "removed_out_of_scope": "A card was removed after the scope rules were tightened",

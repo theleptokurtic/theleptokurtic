@@ -166,3 +166,37 @@ def test_finance_subject_gate():
     # pre-2000 foundations are kept before the gate
     shiryaev = oa("On optimum methods in quickest detection problems", "Theory of Probability", year=1963)
     assert triage(shiryaev).reasons[0].startswith("foundations")
+
+
+def test_codegen_batch_names_match_runner(tmp_path, monkeypatch):
+    """Generated files use underscores; the verdict step must still find them by card id, and each paper is
+    tried only once."""
+    import shutil
+
+    from leptokurtic import cli, codegen, runner
+    from leptokurtic.catalog import Catalog
+    from leptokurtic.extract import llm
+
+    cat_dir = tmp_path / "catalog"
+    shutil.copytree("catalog", cat_dir, ignore=shutil.ignore_patterns("metrics", "rejected.jsonl"))
+    gen = tmp_path / "generated"
+    gen.mkdir()
+    monkeypatch.setattr(runner, "GENERATED", gen)
+    monkeypatch.delenv("LEPTO_LLM_PROVIDER", raising=False)
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "test-key")
+    assert llm.enabled() and llm.provider() == "anthropic"
+    code = ('```python\nimport pandas as pd\nfrom leptokurtic.strategy_base import BaseSignalGenerator\n\n'
+            'class S(BaseSignalGenerator):\n    name = "t"\n    params = {"n": 20}\n'
+            '    def calculate_indicators(self, df):\n        df["ma"] = df["close"].rolling(20).mean()\n'
+            '        return df\n    def generate_entry_signals(self, df):\n'
+            '        return (df["close"] > df["ma"]).astype(int)\n    def generate_exit_signals(self, df):\n'
+            '        return df["close"] < df["ma"]\n```')
+    monkeypatch.setattr(llm, "_call", lambda prompt, max_tokens=1200: code)
+    real_generate = codegen.generate
+    monkeypatch.setattr(codegen, "generate", lambda card: real_generate(card, out_dir=gen))
+    picks = codegen.candidates(Catalog(cat_dir), 2, generated_dir=gen)
+    assert picks, "expected at least one eligible paper"
+    cli.generate_code(str(cat_dir), 2)
+    found = runner.implemented({c.id for c in Catalog(cat_dir).cards})
+    assert {c.id for c in picks} <= set(found)
+    assert not ({c.id for c in picks} & {c.id for c in codegen.candidates(Catalog(cat_dir), 5, generated_dir=gen)})

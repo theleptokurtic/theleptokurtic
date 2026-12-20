@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from collections import Counter
 from pathlib import Path
@@ -246,14 +247,38 @@ def cmd_replicate(a) -> int:
     from leptokurtic import runner
 
     if a.card_id:
-        path = runner.GENERATED / f"{a.card_id}.py" if not a.strategy else Path(a.strategy)
+        path = Path(a.strategy) if a.strategy else runner.GENERATED / f"{a.card_id.replace('-', '_')}.py"
+        if not path.exists() and not a.strategy:
+            path = runner.GENERATED / f"{a.card_id}.py"
         r = runner.run_card(Catalog(a.catalog), a.card_id, path, a.label, a.ticker, n_sims=a.sims,
                             provider=a.provider)
         print(json.dumps(r))
         return 0
+    generate_code(a.catalog, a.generate)
     for e in runner.run_all(a.catalog, a.ticker, a.limit, provider=a.provider):
         print("  " + json.dumps(e))
     return 0
+
+
+def generate_code(catalog_dir: str, limit: int) -> None:
+    """Write code for the best eligible papers that have none yet (needs an AI key; skipped quietly without)."""
+    from leptokurtic import codegen
+    from leptokurtic.extract import llm
+
+    if limit <= 0 or not llm.enabled():
+        print("  code generation: off (no AI key set)" if limit > 0 else "  code generation: off")
+        return
+    cat = Catalog(catalog_dir)
+    for c in codegen.candidates(cat, limit):
+        try:
+            out, res = codegen.generate(c.model_dump(mode="json"))
+        except Exception as e:                       # network or provider error: try again another day
+            print(f"  code generation failed for {c.id}: {type(e).__name__}: {str(e)[:150]}")
+            continue
+        detail = "; ".join(res.errors)[:300] if not out else f"saved {out.name}"
+        codegen.record_attempt(catalog_dir, c.id, bool(out), detail)
+        cat.event("code_generated" if out else "code_rejected", c, detail=detail)
+        print(f"  {'generated' if out else 'rejected by checks'}: {c.id}  {detail}")
 
 
 def cmd_data_check(a) -> int:
@@ -385,10 +410,12 @@ def main(argv: list[str] | None = None) -> int:
     rp = sub.add_parser("replicate", help="run the validation harness and store APPROVE/CONDITIONAL/REJECT verdicts")
     rp.add_argument("card_id", nargs="?", help="one card; default: every card with strategies/generated/<id>.py")
     rp.add_argument("--strategy", help="path to a strategy file (default strategies/generated/<card_id>.py)")
-    rp.add_argument("--label", default="implementation of the paper's rules (generated, reviewed)")
+    rp.add_argument("--label", default="implementation of the paper's rules (generated, checked)")
     rp.add_argument("--ticker", default="SPY")
     rp.add_argument("--limit", type=int, default=20)
     rp.add_argument("--sims", type=int, default=1000)
+    rp.add_argument("--generate", type=int, default=int(os.getenv("LEPTO_CODEGEN_LIMIT", "3")),
+                    help="first write code for this many new papers (needs an AI key; default 3, 0 = off)")
     rp.add_argument("--provider", help="data source: yahoo (default), openbb, ... (or set LEPTO_DATA_PROVIDER)")
     rp.set_defaults(fn=cmd_replicate)
 

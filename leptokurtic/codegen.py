@@ -117,6 +117,8 @@ Write ONE Python module that defines a subclass of BaseSignalGenerator
 (from leptokurtic.strategy_base import BaseSignalGenerator).
 
 Rules:
+- The harness trades ONE US instrument (daily bars, e.g. SPY). Implement the paper's time-series rule
+  for that instrument; do not invent other assets or data.
 - Implement calculate_indicators(df), generate_entry_signals(df) -> pd.Series of +1/-1/0,
   generate_exit_signals(df) -> pd.Series of bool. df has columns open, high, low, close, volume.
 - Use ONLY information available at each bar's close: no negative shifts, no centered windows,
@@ -165,7 +167,7 @@ def generate(card: dict, out_dir: str | Path = "strategies/generated") -> tuple[
     if not llm.enabled():
         raise RuntimeError("set LEPTO_LLM_PROVIDER and an API key to generate code")
     card_id = card.get("id", "strategy")
-    code = extract_code(llm._call(PROMPT.format(card_id=card_id, card=card_brief(card))))
+    code = extract_code(llm._call(PROMPT.format(card_id=card_id, card=card_brief(card)), max_tokens=4000))
     res = static_check(code)
     if not res.ok:
         return None, res
@@ -176,3 +178,50 @@ def generate(card: dict, out_dir: str | Path = "strategies/generated") -> tuple[
               f"# validation harness. Warnings: {len(res.warnings)}. Review before use.\n")
     out.write_text(header + code, encoding="utf-8")
     return out, res
+
+
+# --- Daily batch: which papers get code ------------------------------------------------------------
+# The harness backtests one instrument, so only time-series strategy families are eligible.
+SINGLE_ASSET_FAMILIES = {"momentum", "trend_following", "mean_reversion", "volatility", "seasonality_calendar",
+                         "technical_indicators", "regime_macro"}
+# Families that need many assets at once (rank, pair, allocate) cannot be judged on one instrument.
+MULTI_ASSET_FAMILIES = {"factor_investing", "stat_arb_pairs", "allocation_portfolio", "value_fundamental",
+                        "carry_term_structure", "microstructure_execution"}
+ATTEMPTS = "codegen_attempts.jsonl"
+
+
+def attempted(catalog_dir: str | Path) -> set[str]:
+    f = Path(catalog_dir) / ATTEMPTS
+    if not f.exists():
+        return set()
+    import json
+    return {json.loads(line)["id"] for line in f.read_text(encoding="utf-8").splitlines() if line.strip()}
+
+
+def record_attempt(catalog_dir: str | Path, card_id: str, ok: bool, detail: str) -> None:
+    import json
+    with (Path(catalog_dir) / ATTEMPTS).open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps({"id": card_id, "date": date.today().isoformat(), "ok": ok, "detail": detail[:300]}) + "\n")
+
+
+def candidates(cat, limit: int = 3, generated_dir: str | Path = "strategies/generated") -> list:
+    """Best-scored accepted cards with enough facts, a single-instrument strategy family and US stocks/ETFs/
+    futures, that have no generated code yet and were not tried before. Highest score first."""
+    from leptokurtic.metrics import display_grade
+    done = attempted(cat.root) | {f.stem.replace("_", "-") for f in Path(generated_dir).glob("*.py")}
+    out = []
+    for c in cat.cards:
+        if c.id in done or c.triage.decision.value != "accept":
+            continue
+        if display_grade(c.score.grade, c.score.coverage) == "NI":
+            continue
+        fams = set(c.extraction.families)
+        if not SINGLE_ASSET_FAMILIES & fams or MULTI_ASSET_FAMILIES & fams:
+            continue
+        if re.search(r"cross[- ]section|portfolio|pairs?\b|long[- ]short", c.paper.title, re.I):
+            continue
+        if not {a.value for a in c.triage.asset_classes} & {"equities", "etfs", "futures"}:
+            continue
+        out.append(c)
+    out.sort(key=lambda c: c.score.total, reverse=True)
+    return out[:limit]

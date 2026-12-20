@@ -543,7 +543,8 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 .evt-rejected, .evt-removed_out_of_scope { background: var(--amber-bg); color: var(--amber); }
 .evt-duplicate_merged { background: var(--cyan-bg); color: var(--cyan); }
 .evt-fulltext_read, .evt-fulltext_added { background: var(--emerald-bg); color: var(--emerald); }
-.evt-code_found { background: var(--violet-bg); color: var(--violet); }
+.evt-code_found, .evt-code_generated { background: var(--violet-bg); color: var(--violet); }
+.evt-code_rejected { background: var(--slate-bg); color: var(--slate); }
 .evt-verdict { background: var(--pink-bg); color: var(--pink); }
 .evt-facts_verified { background: var(--sky-bg); color: var(--sky); }
 /* Overflow guards: grid/flex children may shrink below their content; long words and URLs wrap */

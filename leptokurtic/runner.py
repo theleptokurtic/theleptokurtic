@@ -35,8 +35,9 @@ def implemented(card_ids: set[str]) -> dict[str, tuple[Path, str]]:
     """card id -> (strategy file, implementation label)."""
     found = {}
     for f in sorted(GENERATED.glob("*.py")):
-        if f.stem in card_ids:
-            found[f.stem] = (f, "implementation of the paper's rules (generated, reviewed)")
+        cid = f.stem if f.stem in card_ids else f.stem.replace("_", "-")
+        if cid in card_ids:
+            found[cid] = (f, "implementation of the paper's rules (generated, checked)")
     return found
 
 

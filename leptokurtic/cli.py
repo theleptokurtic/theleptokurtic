@@ -40,9 +40,11 @@ def cmd_discover(a) -> int:
     cfg = _load_config(a.config)
     cat = Catalog(a.catalog)
     outcomes: Counter = Counter()
+    attempted = 0
     if a.source in ("arxiv", "all"):
         c = cfg["arxiv"]
         for q in c["queries"]:
+            attempted += 1
             print(f"[arxiv] {q}")
             try:
                 for p in arxiv.search(q, max_results=a.limit or c["max_results_per_query"]):
@@ -57,6 +59,7 @@ def cmd_discover(a) -> int:
             fy = c.get("from_year")
             if isinstance(q, dict):                      # per-query overrides, e.g. {q: ..., from_year: 1950}
                 q, fy = q["q"], q.get("from_year", fy)
+            attempted += 1
             print(f"[openalex] {q}")
             try:
                 for p in openalex.search(q, max_results=a.limit or c["max_results_per_query"], from_year=fy):
@@ -71,6 +74,7 @@ def cmd_discover(a) -> int:
                           ("institutions", "authorships.institutions.id:{id}"),
                           ("affiliations", "raw_affiliation_strings.search:{text}")):
             for s in src.get(kind, []):
+                attempted += 1
                 print(f"[openalex:{kind}] {s['name']}")
                 try:
                     for p in openalex.search(s.get("q"), max_results=a.limit or src.get("max_results", 100),
@@ -82,8 +86,8 @@ def cmd_discover(a) -> int:
                     print(f"  ! skipped: {type(e).__name__}: {e}")
                     outcomes["query_failed"] += 1
     _report(outcomes)
-    total = sum(c["queries"].__len__() for k, c in cfg.items() if k in ("arxiv", "openalex") and a.source in (k, "all"))
-    return 1 if total and outcomes["query_failed"] >= total else 0   # fail only if every query failed
+    # Fail the run only if every query failed (e.g. no network); one source being down is not fatal.
+    return 1 if attempted and outcomes["query_failed"] >= attempted else 0
 
 
 def cmd_ingest(a) -> int:

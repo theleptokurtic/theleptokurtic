@@ -11,6 +11,7 @@ polite pool.
 from __future__ import annotations
 
 import os
+import urllib.error
 from collections.abc import Iterator
 from datetime import date
 
@@ -55,6 +56,14 @@ def parse_work(w: dict) -> RawPaper:
     )
 
 
+_KEY_REJECTED = False
+
+
+def _key() -> str:
+    """The API key with stray spaces/newlines removed (pasted secrets often carry them)."""
+    return "" if _KEY_REJECTED else (os.getenv("OPENALEX_API_KEY") or "").strip()
+
+
 def search(query: str | None, max_results: int = 200, from_year: int | None = None,
            client: HttpClient | None = None, extra_filter: str | None = None,
            sort: str | None = None) -> Iterator[RawPaper]:
@@ -75,13 +84,28 @@ def search(query: str | None, max_results: int = 200, from_year: int | None = No
         params["search"] = query
     if sort:
         params["sort"] = sort
-    if os.getenv("OPENALEX_API_KEY"):
-        params["api_key"] = os.environ["OPENALEX_API_KEY"]
-    if os.getenv("LEPTO_CONTACT_EMAIL"):
-        params["mailto"] = os.environ["LEPTO_CONTACT_EMAIL"]
+    key = _key()
+    if key:
+        params["api_key"] = key
+    mail = (os.getenv("LEPTO_CONTACT_EMAIL") or "").strip()
+    if mail:
+        params["mailto"] = mail
     seen = 0
     while seen < max_results:
-        data = client.get_json(API, params)
+        try:
+            data = client.get_json(API, params)
+        except urllib.error.HTTPError as e:
+            if e.code != 401 or "api_key" not in params:
+                raise
+            # The key was refused (mistyped, not yet activated, or revoked). Say so once, then carry on
+            # with OpenAlex's small no-key allowance instead of losing the whole day's discovery.
+            global _KEY_REJECTED
+            if not _KEY_REJECTED:
+                print("  ! OpenAlex refused OPENALEX_API_KEY (HTTP 401): check the secret's value; "
+                      "continuing without a key")
+            _KEY_REJECTED = True
+            params.pop("api_key")
+            data = client.get_json(API, params)
         results = data.get("results", [])
         for w in results:
             yield parse_work(w)

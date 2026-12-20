@@ -50,3 +50,29 @@ def test_registry_and_env(monkeypatch):
     monkeypatch.setenv("LEPTO_OPENBB_PROVIDER", "FMP")
     p = get_provider()
     assert p.name == "openbb" and p.source == "fmp" and p.point_in_time is False
+
+
+def test_openalex_bad_key_falls_back_to_no_key(monkeypatch, capsys):
+    """A refused key must not lose the day's discovery: retry once without it, warn once."""
+    import io
+    import urllib.error
+
+    from leptokurtic.discover import openalex
+
+    monkeypatch.setenv("OPENALEX_API_KEY", "  bad-key\n")
+    monkeypatch.setattr(openalex, "_KEY_REJECTED", False)
+    calls = []
+
+    class FakeClient:
+        def get_json(self, url, params):
+            calls.append(dict(params))
+            if "api_key" in params:
+                raise urllib.error.HTTPError(url, 401, "Unauthorized", {}, io.BytesIO())
+            return {"results": [], "meta": {}}
+
+    assert list(openalex.search("momentum", client=FakeClient())) == []
+    assert calls[0]["api_key"] == "bad-key"            # whitespace stripped before sending
+    assert "api_key" not in calls[1]                    # retried without the key
+    assert "refused OPENALEX_API_KEY" in capsys.readouterr().out
+    list(openalex.search("value", client=FakeClient()))
+    assert "api_key" not in calls[2]                    # later queries skip the bad key straight away

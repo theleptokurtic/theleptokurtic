@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Costs & support · {{ site_name }}{% endblock %}
+{% block description %}What it costs to run The Leptokurtic, an open and free research catalog, and how to help cover those costs.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Costs & support</p>
+  <h1>Free and open, with real running costs</h1>
+  <p class="lede">Everything here is free to use: the catalog, the grades, the code and the data. Running it does cost money each month. Support, if you choose to give it, only covers these costs.</p>
+</section>
+
+<section aria-labelledby="h-costs">
+<h2 class="sec-h" id="h-costs">What it costs each month</h2>
+<div class="act-table-wrap">
+<table class="method costs-table">
+  <thead><tr><th>Item</th><th>What it is for</th><th class="num">Per month</th></tr></thead>
+  <tbody>
+  {% for i in costs["items"] %}
+  <tr><td>{{ i.name }}</td><td>{{ i.purpose }}{% if i.note %} <span class="muted">({{ i.note }})</span>{% endif %}</td>
+      <td class="num">{% if i.monthly is none %}<span class="muted">not listed yet</span>{% elif i.monthly == 0 %}$0{% else %}${{ '%.2f'|format(i.monthly) }}{% endif %}</td></tr>
+  {% endfor %}
+  </tbody>
+  <tfoot><tr><th colspan="2">Total of the amounts listed</th><th class="num">${{ '%.2f'|format(costs_total) }}</th></tr></tfoot>
+</table>
+</div>
+</section>
+
+<section aria-labelledby="h-support">
+<h2 class="sec-h" id="h-support">How to help</h2>
+{% if costs.github_sponsors or costs.open_collective %}
+<p class="support-links">
+  {% if costs.github_sponsors %}<a class="btn btn-primary" href="{{ costs.github_sponsors }}" rel="noopener">♥ Sponsor on GitHub</a>{% endif %}
+  {% if costs.open_collective %}<a class="btn btn-soft" href="{{ costs.open_collective }}" rel="noopener">Open Collective</a>{% endif %}
+</p>
+{% else %}
+<p>Donation links will appear here once they are set up. Until then, the best help is free:</p>
+{% endif %}
+<ul>
+  <li><strong>Share</strong> the site with someone learning quantitative trading.</li>
+  <li><strong>Correct a fact</strong> on any paper page (the "File a correction" link), or <strong>submit facts</strong> as an author or reader.</li>
+  <li><strong>Improve the code</strong> on <a href="{{ repo_url }}">GitHub</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="h-promise">
+<h2 class="sec-h" id="h-promise">Our promises</h2>
+<ul>
+  <li>Money received covers running costs only. Any surplus stays with the project for future costs.</li>
+  <li>No investment advice, ever: everything here is educational scientific research.</li>
+  <li>No email collection, no tracking scripts, no selling of data.</li>
+  <li>Sponsors, if any, will always be clearly labelled and will never influence a grade or a verdict.</li>
+</ul>
+</section>
+{% endblock %}

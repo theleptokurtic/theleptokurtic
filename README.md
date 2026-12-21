@@ -81,6 +81,14 @@ Most cards start from the abstract only. Three steps fill in the rest, without s
 2. **Author/reader-verified.** The *Submit facts* issue form (`.github/ISSUE_TEMPLATE/submit-facts.yml`) collects each number with its quote. `submissions.yml` checks the quotes, and a maintainer's `approved` label applies them and adds a badge.
 3. **Paper → Python.** `notebooks/paper_to_python.ipynb` runs in the reader's own Colab: upload a PDF, get facts, a grade, look-ahead-checked code and a backtest. Only facts the reader chooses to submit come back.
 
+## Following the site, and its costs
+
+- **What's new** (`whats-new.html`) and the **Atom feed** (`feed.xml`) summarise each completed week (Monday to Sunday):
+  papers added, best grades, code written from papers and verdicts. Readers follow it in a feed reader or through an
+  RSS-to-email service they choose; the project never collects email addresses.
+- **Costs & support** (`costs.html`) is generated from `config/costs.yaml`: fill in the monthly amounts and, once they
+  exist, the GitHub Sponsors / Open Collective links (empty links are not shown).
+
 ## Activity log
 
 `catalog/metrics/daily.csv` has one row per day (catalog totals, grades, and that day's activity) and

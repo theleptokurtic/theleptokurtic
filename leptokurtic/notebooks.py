@@ -174,7 +174,7 @@ NEXT_STEPS = """## Where to go next
 5. Sections 6 and 7 run the institutional battery and the factor check; read the
    [methodology](https://theleptokurtic.com/methodology.html) for how each number is computed.
 
-*Educational material, not investment advice. Backtests are hypothetical and designed with hindsight.*"""
+*Educational scientific research, not investment advice. Backtests are hypothetical and designed with hindsight.*"""
 
 # ----------------------------------------------------------------------------- family templates
 

@@ -15,6 +15,7 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
+import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 
@@ -24,6 +25,7 @@ from leptokurtic.chain import STAGE_HELP, STAGE_LABELS, STAGES, stage_of
 from leptokurtic.metrics import NI_COVERAGE, display_grade
 from leptokurtic.notebooks import build_notebook, write_notebook
 from leptokurtic.score import GRADES, RUBRIC_VERSION
+from leptokurtic.site.digest import atom_feed, weeks
 from leptokurtic.site.glossary import GLOSSARY, LEARNING_PATH
 
 HERE = Path(__file__).parent
@@ -408,7 +410,6 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     render("reviews.html", out / "reviews.html", page="reviews", root="", reviews=reviews)
     render("methodology.html", out / "methodology.html", page="methodology", root="")
     render("about.html", out / "about.html", page="about", root="")
-    import yaml
     res_path = Path(catalog_dir).resolve().parent / "config" / "resources.yaml"
     res = yaml.safe_load(res_path.read_text(encoding="utf-8")) if res_path.exists() else {"groups": []}
     render("resources.html", out / "resources.html", page="resources", root="", groups=res["groups"])
@@ -448,6 +449,15 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
                 if f.stem not in keep:
                     f.unlink()
     render("404.html", out / "404.html", page="404", root="/")
+    # Weekly digest page + Atom feed (readers follow without giving us an email address)
+    ws = weeks(cards, catalog_dir)
+    render("whats_new.html", out / "whats-new.html", page="whatsnew", root="", weeks=ws)
+    (out / "feed.xml").write_text(atom_feed(ws, ctx["base_url"], ctx["site_name"]), encoding="utf-8")
+    costs_path = Path(catalog_dir).resolve().parent / "config" / "costs.yaml"
+    costs = (yaml.safe_load(costs_path.read_text(encoding="utf-8")) if costs_path.exists() else None) or {}
+    costs.setdefault("items", [])
+    render("costs.html", out / "costs.html", page="costs", root="", costs=costs,
+           costs_total=sum(float(i.get("monthly") or 0) for i in costs["items"]))
     build_activity(render, out, Path(catalog_dir), {d["id"] for d in cards})
     # Old addresses of merged duplicate papers -> the kept card (Cloudflare reads site/_redirects)
     merged_path = Path(catalog_dir) / "merged.json"
@@ -469,6 +479,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         "/catalog-full.json\n  Access-Control-Allow-Origin: *\n"   # open data: readable by local tools
         "/data/*\n  Content-Type: text/csv; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/catalog.json\n  Access-Control-Allow-Origin: *\n"
+        "/feed.xml\n  Content-Type: application/atom+xml; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
         f"  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Content-Security-Policy: {CSP}\n"
         "  X-Frame-Options: SAMEORIGIN\n  Cross-Origin-Opener-Policy: same-origin\n"
@@ -477,14 +488,14 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
     urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html", "activity.html",
-             "fulltext-wanted.html", "paper-to-python.html"]
+             "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "costs.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages
             + [f"review/{r['id']}.html" for r in review_pages])
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{ctx['base_url']}/{u}</loc></url>\n" for u in urls) + "</urlset>\n",
         encoding="utf-8")
-    return 7 + len(cards) + len(review_pages) + len(glossary_pages)
+    return 9 + len(cards) + len(review_pages) + len(glossary_pages)
 
 
 # Security headers (served by Cloudflare from site/_headers). The site loads nothing from other hosts;

@@ -78,6 +78,7 @@
 <script src="static/app.js?v={{ asset_v }}" defer></script>
 <link rel="stylesheet" href="pagefind/pagefind-ui.css">
 <script src="pagefind/pagefind-ui.js" onerror="document.querySelector('.search').hidden=true"></script>
+{% include "_follow.html" %}
 <script>
 window.addEventListener("DOMContentLoaded", function () {
   if (!window.PagefindUI) { var s = document.querySelector(".search"); if (s) s.hidden = true; return; }

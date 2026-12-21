@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}What's new each week · {{ site_name }}{% endblock %}
+{% block description %}A weekly summary of new quantitative trading research in the catalog: papers added, best grades, code written from papers and validation verdicts.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">What's new</p>
+  <h1>This week in the catalog</h1>
+  <p class="lede">A short summary for each week, Monday to Sunday: new papers and their grades, code written from papers, and verdicts from the validation harness. Follow it below; no sign-up needed.</p>
+</section>
+
+{% for w in weeks %}
+<article class="week" id="w-{{ w.start.isoformat() }}" aria-labelledby="h-{{ w.start.isoformat() }}">
+  <h2 class="sec-h" id="h-{{ w.start.isoformat() }}">{{ w.label }}{% if not w.complete %} <span class="wk-live">in progress</span>{% endif %}</h2>
+  <div class="act-cards">
+    <div class="act" style="--c:#6366f1"><b>{{ w.added }}</b><span>papers added ({{ w.graded }} graded)</span></div>
+    <div class="act" style="--c:#f59e0b"><b>{{ w.set_aside }}</b><span>set aside as out of scope</span></div>
+    <div class="act" style="--c:#10b981"><b>{{ w.fulltext }}</b><span>full texts read</span></div>
+    <div class="act" style="--c:#8b5cf6"><b>{{ w.code_written|length }}</b><span>papers turned into code</span></div>
+    <div class="act" style="--c:#ec4899"><b>{{ w.verdicts|length }}</b><span>verdicts</span></div>
+  </div>
+  {% if w.verdicts %}
+  <h3>New verdicts</h3>
+  <ul class="wk-list">{% for v in w.verdicts %}<li>{% if v.live %}<a href="paper/{{ v.id }}.html">{{ v.title }}</a>{% else %}{{ v.title }}{% endif %} <span class="muted">{{ v.detail }}</span></li>{% endfor %}</ul>
+  {% endif %}
+  {% if w.code_written %}
+  <h3>New code from papers</h3>
+  <ul class="wk-list">{% for v in w.code_written %}<li>{% if v.live %}<a href="paper/{{ v.id }}.html">{{ v.title }}</a>{% else %}{{ v.title }}{% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+  {% if w.top %}
+  <h3>Best-graded new papers</h3>
+  <ol class="wk-list">{% for t in w.top %}<li><a href="paper/{{ t.id }}.html">{{ t.title }}</a> <span class="muted">grade {{ t.grade }} · {{ t.score }}/100</span></li>{% endfor %}</ol>
+  {% endif %}
+  {% if w.feature %}
+  <div class="plain wk-feature">
+    <h3>💡 Explained: <a href="paper/{{ w.feature.id }}.html">{{ w.feature.title }}</a></h3>
+    {% for x in w.feature.plain %}<p>{{ x }}</p>{% endfor %}
+  </div>
+  {% endif %}
+</article>
+{% else %}
+<p>No activity yet.</p>
+{% endfor %}
+
+{% include "_follow.html" %}
+<p class="muted small">Educational scientific research, not investment advice. The full day-by-day record is in the <a href="activity.html">Activity log</a>.</p>
+{% endblock %}

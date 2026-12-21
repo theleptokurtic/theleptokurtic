@@ -210,3 +210,23 @@ def test_key_alone_does_not_switch_on_per_paper_ai(monkeypatch):
     assert llm.enabled() and not llm.extraction_enabled()      # capped code step only
     monkeypatch.setenv("LEPTO_LLM_PROVIDER", "anthropic")
     assert llm.extraction_enabled()                           # explicit opt-in
+
+
+def test_weekly_digest_feed_has_only_complete_weeks():
+    import xml.dom.minidom
+    from datetime import date
+
+    from leptokurtic.catalog import Catalog
+    from leptokurtic.site.digest import atom_feed, weeks
+
+    cards = [c.public_dict() for c in Catalog("catalog").cards]
+    for d in cards:
+        d["plain"] = []
+    ws = weeks(cards, "catalog", today=date(2026, 12, 20))          # Sunday: the week is still running
+    assert ws and not ws[0]["complete"]
+    assert "<entry>" not in atom_feed(ws, "https://example.org", "T")
+    ws = weeks(cards, "catalog", today=date(2026, 12, 21))
+    feed = atom_feed(ws, "https://example.org", "T")
+    xml.dom.minidom.parseString(feed)                                # well-formed
+    assert feed.count("<entry>") == sum(w["complete"] for w in ws) >= 1
+    assert "@" not in feed.split("<entry>")[0].replace("http", "")   # no email addresses anywhere in the header

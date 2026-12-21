@@ -13,6 +13,10 @@
       <p>Paste the feed address into a free RSS-to-email service such as <a href="https://blogtrottr.com" rel="noopener">Blogtrottr</a> or <a href="https://feedrabbit.com" rel="noopener">Feedrabbit</a>. You sign up with <em>them</em>, so your address stays with you and the service; we never see it. You can stop at any time on their site.</p>
     </div>
     <div class="fw">
+      <h3>📣 On social media</h3>
+      <p>Daily picks and new verdicts are shared on {% for s in social %}<a href="{{ s.url }}" rel="me noopener">{{ s.name }}</a>{% if not loop.last %} and {% endif %}{% endfor %}.</p>
+    </div>
+    <div class="fw">
       <h3>🐙 On GitHub</h3>
       <p>Developers can <a href="{{ repo_url }}">watch or star the repository</a> to follow the code and data as they change.</p>
     </div>

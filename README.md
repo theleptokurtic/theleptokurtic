@@ -21,6 +21,13 @@ It also hosts an **interactive A–Z glossary of 1,616 quant and hedge fund term
 
 Every entry also gets a **beginner-friendly Jupyter notebook**: free data, a strategy written against one simple interface, a backtest after costs, an equity curve, a look-ahead truncation test and an out-of-sample check. The site has *Copy code*, *Download .ipynb* and *Open in Colab* buttons on every page, a ten-minute learning path, and hover definitions for every technical term.
 
+## Follow
+
+- Website: [theleptokurtic.com](https://theleptokurtic.com) · [Today's 3 papers](https://theleptokurtic.com/today.html) · [weekly summary](https://theleptokurtic.com/whats-new.html)
+- Feeds: [daily picks](https://theleptokurtic.com/daily.xml) · [weekly](https://theleptokurtic.com/feed.xml) (no sign-up, no email collected)
+- [LinkedIn](https://www.linkedin.com/company/theleptokurtic) · [X](https://x.com/theleptokurtic)
+- Suggest a paper: [open the form](https://github.com/theleptokurtic/theleptokurtic/issues/new?template=suggest-paper.yml) (a link or DOI is enough)
+
 ## Quick start
 
 ```bash

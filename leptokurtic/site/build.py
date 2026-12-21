@@ -383,6 +383,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         grade_counts=Counter(r["dg"] for r in rows), n_ni=sum(1 for r in rows if r["dg"] == "NI"),
         family_labels=FAMILY_LABELS, method_labels=METHOD_LABELS, asset_labels=ASSET_LABELS,
         family_hues=FAMILY_HUES, glossary=GLOSSARY, learning_path=LEARNING_PATH,
+        social=SOCIAL,
     )
     repo_url = ctx["repo_url"]
 
@@ -506,6 +507,12 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         encoding="utf-8")
     return 10 + len(cards) + len(review_pages) + len(glossary_pages)
 
+
+# Official project accounts (shown in the Follow box and the footer)
+SOCIAL = [
+    {"name": "LinkedIn", "url": "https://www.linkedin.com/company/theleptokurtic"},
+    {"name": "X", "url": "https://x.com/theleptokurtic"},
+]
 
 # Security headers (served by Cloudflare from site/_headers). The site loads nothing from other hosts;
 # inline scripts/styles are needed by the page config, Pagefind UI and KaTeX; Pagefind search needs WebAssembly.

@@ -90,9 +90,15 @@ def verify(value, snippet: str | None, text: str) -> bool:
     return True
 
 
+def extraction_enabled() -> bool:
+    """AI reading of every new paper costs far more than code writing (dozens to hundreds of papers a day),
+    so it needs an explicit LEPTO_LLM_PROVIDER; an API key alone only switches on the capped code step."""
+    return bool(os.getenv("LEPTO_LLM_PROVIDER", "").strip()) and enabled()
+
+
 def refine(p: RawPaper, base: Extraction) -> Extraction:
     """Merge verified LLM facts over the heuristic extraction. Heuristic values win ties."""
-    if not enabled():
+    if not extraction_enabled():
         return base
     text = paper_text(p)
     try:

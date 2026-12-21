@@ -200,3 +200,13 @@ def test_codegen_batch_names_match_runner(tmp_path, monkeypatch):
     found = runner.implemented({c.id for c in Catalog(cat_dir).cards})
     assert {c.id for c in picks} <= set(found)
     assert not ({c.id for c in picks} & {c.id for c in codegen.candidates(Catalog(cat_dir), 5, generated_dir=gen)})
+
+
+def test_key_alone_does_not_switch_on_per_paper_ai(monkeypatch):
+    from leptokurtic.extract import llm
+
+    monkeypatch.delenv("LEPTO_LLM_PROVIDER", raising=False)
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "k")
+    assert llm.enabled() and not llm.extraction_enabled()      # capped code step only
+    monkeypatch.setenv("LEPTO_LLM_PROVIDER", "anthropic")
+    assert llm.extraction_enabled()                           # explicit opt-in

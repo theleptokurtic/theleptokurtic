@@ -45,11 +45,12 @@ def _is_citation(text: str, s: int, e: int) -> bool:
     return False
 
 
-def _about_cited_work(text: str, m: re.Match) -> bool:
-    """True when the sentence holding the match, up to the match, cites another paper, as in
+def _about_cited_work(text: str, m: re.Match | int) -> bool:
+    """True when the sentence holding the match (or position), up to that point, cites another paper, as in
     "McLean and Pontiff (2016) report that returns decline out of sample": that fact belongs to the cited work."""
-    start = max(text.rfind(". ", 0, m.start()), text.rfind("\n", 0, m.start()), m.start() - 300, 0)
-    return bool(_CITE.search(text[start:m.start()]))
+    pos = m if isinstance(m, int) else m.start()
+    start = max(text.rfind(". ", 0, pos), text.rfind("\n", 0, pos), pos - 300, 0)
+    return bool(_CITE.search(text[start:pos]))
 
 
 def _first(text: str, patterns: list[str]) -> Evidence:
@@ -113,7 +114,8 @@ def extract_sample(text: str, published: date | None) -> tuple[Evidence, Evidenc
         # allow date tails like "/01/01" or "-08" after the first year, month names / day numbers before the second
         tail = re.sub(r"^[/.-]\d{1,2}([/.-]\d{1,2})?", "", between)
         if re.search(r"\b(to|through|thru|until|till|and)\b|[-–−]", tail, re.I) and not re.search(r"[;:]|\bin\b", tail):
-            pairs.append((s0, e1, y0, y1))
+            if len(text) < 8000 or not _about_cited_work(text, s0):   # "Bernard and Thomas [1989] ... 1971 to 1980"
+                pairs.append((s0, e1, y0, y1))
     # Prefer a range introduced by sample wording ("our sample spans", "data from", "period"); a full paper has
     # many incidental ranges (cited studies' periods, crisis episodes). An abstract usually opens with its main
     # sample and then names sub-periods, so there the first range stands.

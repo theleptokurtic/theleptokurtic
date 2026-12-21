@@ -28,7 +28,7 @@ def _snippet(text: str, m: re.Match) -> str:
 
 
 _MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*"
-_NAME = r"[A-Z][A-Za-z'’\-]+"
+_NAME = r"[A-Z][^\s()\[\],;.]{1,30}"            # author surname, incl. accents PDFs split off ("Latan´e")
 _CITE = re.compile(rf"(?:{_NAME}|et al\.?)\s*[(\[]\s*{_YEAR}[a-z]?\s*[)\];,]|\(\s*(?:{_NAME}[^()]{{0,60}}?),?\s+{_YEAR}[a-z]?\s*[);]")
 
 

@@ -114,15 +114,26 @@ def extract_sample(text: str, published: date | None) -> tuple[Evidence, Evidenc
         # allow date tails like "/01/01" or "-08" after the first year, month names / day numbers before the second
         tail = re.sub(r"^[/.-]\d{1,2}([/.-]\d{1,2})?", "", between)
         if re.search(r"\b(to|through|thru|until|till|and)\b|[-–−]", tail, re.I) and not re.search(r"[;:]|\bin\b", tail):
-            if len(text) < 8000 or not _about_cited_work(text, s0):   # "Bernard and Thomas [1989] ... 1971 to 1980"
-                pairs.append((s0, e1, y0, y1))
-    # Prefer a range introduced by sample wording ("our sample spans", "data from", "period"); a full paper has
-    # many incidental ranges (cited studies' periods, crisis episodes). An abstract usually opens with its main
-    # sample and then names sub-periods, so there the first range stands.
-    cue = re.compile(r"\b(sample|period|data|dataset|from|span|spans|spanning|cover|covers|covering|between|"
-                     r"monthly|daily|quarterly|weekly|observations?|returns)\b", re.I)
-    first = pairs[0] if pairs else None
-    pick = first if len(text) < 8000 else next((p for p in pairs if cue.search(text[max(0, p[0] - 80):p[0]])), first)
+            pairs.append((s0, e1, y0, y1))
+    # An abstract usually opens with its main sample and then names sub-periods, so there the first range stands.
+    # A full paper has many incidental ranges (cited studies' periods, crisis episodes, robustness windows), so
+    # there each range is ranked by its own sentence: own-sample wording raises it, a citation sinks it.
+    pick = pairs[0] if pairs else None
+    if len(text) >= 8000 and pairs:
+        def rank(p):
+            a = max(text.rfind(". ", 0, p[0]), p[0] - 300, 0)
+            b = text.find(". ", p[1])
+            b = min(b if b != -1 else len(text), p[1] + 300)
+            sent = text[a:b]
+            r = 0
+            r += 3 * bool(re.search(r"\b(our|we|this paper'?s?)\b", sent, re.I))
+            r += 3 * bool(re.search(r"sample period|(sample|data|dataset)\s+(covers?|spans?|runs?|consists|includes?|"
+                                    r"is from|starts?|begins?|extends?)|(period|sample) (is|runs|extends) from", sent, re.I))
+            r += 1 * bool(re.search(r"\b(sample|period|data|monthly|daily|quarterly|observations?)\b", sent, re.I))
+            r -= 5 * bool(_CITE.search(sent))
+            return r
+        best = max(pairs, key=lambda p: (rank(p), -p[0]))
+        pick = best if rank(best) > 0 else None
     if pick:
         s0, e1, y0, y1 = pick
         snip = _span_snippet(text, s0, e1)

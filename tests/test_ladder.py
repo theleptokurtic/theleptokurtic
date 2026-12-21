@@ -245,7 +245,8 @@ def test_full_text_extraction_ignores_citations_and_cited_results():
     text = ("We exclude the Pastor and Stambaugh (2003) liquidity beta and the Acharya and Pedersen (2005) betas. "
             "McLean and Pontiff (2016) report that anomaly returns decline out of sample. "
             "Bernard and Thomas [1989] document drift from 1971 to 1980. "
-            "Rendleman, Jones, and Latan´e [1982] examine returns from 1971 to 1980; Foster [1984] too. " + filler +
+            "Rendleman, Jones, and Latan´e [1982] examine returns from 1971 to 1980; Foster [1984] too. "
+            "Others use data for 178 firms for 1976 to 1986, Abarbanell and Bernard [1992] find drift. " + filler +
             "Our monthly sample runs from January 1967 to December 2014. Markets are efficient with respect to "
             "publicly available accounting information.")
     start, end, _ = extract_sample(text, date(2019, 1, 1))

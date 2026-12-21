@@ -13,7 +13,7 @@ About 20 minutes, all in a web browser. You need a GitHub account and your Cloud
    git init -b main
    git add .
    git commit -m "The Leptokurtic v0.1"
-   git remote add origin https://github.com/trbaluv/theleptokurtic.git
+   git remote add origin https://github.com/theleptokurtic/theleptokurtic.git
    git push -u origin main
    ```
    No terminal? Install **GitHub Desktop**, choose *File → Add local repository*, pick the folder, then **Publish repository** (untick "Keep this code private").
@@ -39,7 +39,7 @@ About 20 minutes, all in a web browser. You need a GitHub account and your Cloud
    |---|---|
    | `PYTHON_VERSION` | `3.12` |
    | `NODE_VERSION` | `22` |
-   | `LEPTO_REPO` | `trbaluv/theleptokurtic` (makes the Colab and correction links point at your repo) |
+   | `LEPTO_REPO` | `theleptokurtic/theleptokurtic` (makes the Colab and correction links point at your repo) |
 4. Click **Save and Deploy**. When it finishes you get a preview address like `theleptokurtic.pages.dev`. Open it and check the site.
 5. From now on, every commit (yours, or the daily bot's) rebuilds and republishes automatically.
 
@@ -52,7 +52,7 @@ About 20 minutes, all in a web browser. You need a GitHub account and your Cloud
 ## Step 4: Check Open in Colab
 
 1. On any paper or review page, click **▶ Open in Colab**. The link has the form
-   `https://colab.research.google.com/github/trbaluv/theleptokurtic/blob/main/notebooks/<entry>.ipynb`
+   `https://colab.research.google.com/github/theleptokurtic/theleptokurtic/blob/main/notebooks/<entry>.ipynb`
    and works because the repo is public and the daily job commits `notebooks/`.
 2. In Colab: **Runtime → Run all**. The first cell installs `yfinance`. Sign in with any Google account if asked.
 3. If a Colab link shows "not found", the notebooks folder hasn't been committed yet. Run **Actions → Daily refresh → Run workflow** once.

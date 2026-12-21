@@ -21,7 +21,7 @@ import re
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-REPO = os.environ.get("LEPTO_REPO") or os.environ.get("GITHUB_REPOSITORY") or "trbaluv/theleptokurtic"
+REPO = os.environ.get("LEPTO_REPO") or os.environ.get("GITHUB_REPOSITORY") or "theleptokurtic/theleptokurtic"
 
 # ----------------------------------------------------------------------------- shared cells
 

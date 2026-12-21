@@ -24,7 +24,7 @@ Every entry also gets a **beginner-friendly Jupyter notebook**: free data, a str
 ## Quick start
 
 ```bash
-git clone https://github.com/trbaluv/theleptokurtic && cd theleptokurtic
+git clone https://github.com/theleptokurtic/theleptokurtic && cd theleptokurtic
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
@@ -39,7 +39,7 @@ lepto dedupe                                 # merge cards that are the same pap
 lepto fulltext-oa --limit 25                 # read legal open-access copies (arXiv, OpenAlex, Unpaywall)
 lepto find-code --limit 30                   # find GitHub repos that cite each paper
 python -m http.server -d site 8000           # open http://localhost:8000
-pytest -q                                    # 56 tests
+pytest -q                                    # run the tests
 ```
 
 Paper → code (needs an LLM key, see below):

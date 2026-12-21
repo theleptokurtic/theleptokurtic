@@ -372,7 +372,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     ctx = dict(
         site_name="The Leptokurtic", base_url=base_url.rstrip("/"), version=__version__,
         repo_url="https://github.com/" + (repo or os.getenv("LEPTO_REPO") or os.getenv("GITHUB_REPOSITORY")
-                                          or "trbaluv/theleptokurtic"),
+                                          or "theleptokurtic/theleptokurtic"),
         built=date.today().isoformat(), rubric_version=RUBRIC_VERSION, grades=GRADES,
         asset_v=_asset_version(),
         stages=STAGES, stage_labels=STAGE_LABELS, stage_help=STAGE_HELP, reached=reached,

@@ -87,7 +87,9 @@ def weeks(cards: list[dict], catalog_dir: str | Path, today: date | None = None)
         feature = None
         if graded:
             f = graded[0]
-            feature = {"id": f["id"], "title": f["paper"]["title"], "plain": f.get("plain", [])}
+            # the paper page's closing line points to "the notebook below"; here the notebook is a link away
+            plain = [x.replace("The notebook below gives you", "The paper's page has") for x in f.get("plain", [])]
+            feature = {"id": f["id"], "title": f["paper"]["title"], "plain": plain}
 
         def listed(kind: str, evs: list[dict] = evs) -> list[dict]:
             seen, rows = set(), []

@@ -1,0 +1,176 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": "…–2026 Sharpe 0.85). Complete zero-dependency Python replication code: https://github.com/Tomsabay/overnight-gap-reversal-sector-alpha",
+      "value": "https://github.com/Tomsabay/overnight-gap-reversal-sector-alpha"
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…ong-Short -OVN(126d) sector portfolio earns +5.84%/yr CAGR (+4.44%/yr CAPM alpha, beta = +0.02, Monte Carlo permutation p = 0.0345), beating cla…",
+      "value": "CAPM"
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "seasonality_calendar",
+      "factor_investing",
+      "allocation_portfolio",
+      "regime_macro",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…15.69% maximum drawdown (vs. -55.19% SPY and -29.92% 60/40), and zero out-of-sample decay across two 11-year halves (2005–2015 Sharpe 0.87 vs. 2016–2026…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…acro Risk Parity + 200-day Trend core (SPY/TLT/GLD) yields a 22-year (2005–2026) net Sharpe ratio of 0.858 (Newey-West t = 4.01), +6.11%/yr CAPM alph…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…acro Risk Parity + 200-day Trend core (SPY/TLT/GLD) yields a 22-year (2005–2026) net Sharpe ratio of 0.858 (Newey-West t = 4.01), +6.11%/yr CAPM alph…",
+      "value": 2005
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…acro Risk Parity + 200-day Trend core (SPY/TLT/GLD) yields a 22-year (2005–2026) net Sharpe ratio of 0.858 (Newey-West t = 4.01), +6.11%/yr CAPM alph…",
+      "value": 21.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…y + 200-day Trend core (SPY/TLT/GLD) yields a 22-year (2005–2026) net Sharpe ratio of 0.858 (Newey-West t = 4.01), +6.11%/yr CAPM alpha (t = 3.65), -15.69% maxim…",
+      "value": 0.858
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…to 252 trading days. After strict 1-day execution lags and 10 bps/way transaction costs, a market-neutral Long-Short -OVN(126d) sector portfolio earns +5.84%…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-21",
+  "fulltext": null,
+  "id": "the-overnight-gap-reversal-anomaly-in-us-equity-sectors-microstructure",
+  "key": "doi:10.5281/zenodo.25434509",
+  "last_updated": "2026-12-21",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Shaofeng Zhao"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.25434509",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.5281/zenodo.25434509",
+    "published": "2026-12-20",
+    "source": "openalex",
+    "source_id": "W7253679606",
+    "title": "The Overnight Gap Reversal Anomaly in US Equity Sectors: Microstructure Evidence, Multi-Factor Alpha, and Portable Alpha Integration with Multi-Asset Risk Parity (2000–2026)",
+    "url": "https://doi.org/10.5281/zenodo.25434509",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 3.93: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 20.0,
+        "reason": "21 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 6.0,
+        "reason": "code available"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 1.0,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "A",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 71.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,9 +21,17 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "factor_investing",
+      "momentum",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,23 +44,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ﬁnancial ratios for a wide array of 6211 European companies over the 2005–2019 period. The ESG disclosure effect on company performance is measured…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ﬁnancial ratios for a wide array of 6211 European companies over the 2005–2019 period. The ESG disclosure effect on company performance is measured…",
+      "value": 2005
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ﬁnancial ratios for a wide array of 6211 European companies over the 2005–2019 period. The ESG disclosure effect on company performance is measured…",
+      "value": 14.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…% 1.051% 2.171% Standard Deviation 31.94% 31.37% 32.83% 31.65% 31.85% Sharpe Ratio 3.49% 2.93% 0.99% 3.32% 6.82% T-Stat 4.517 1.891 0.639 2.146 4.404 This ta…",
+      "value": 3.49
     },
     "simulation_only": {
       "method": "heuristic",
@@ -61,14 +70,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…1.37% 32.83% 31.65% 31.85% Sharpe Ratio 3.49% 2.93% 0.99% 3.32% 6.82% T-Stat 4.517 1.891 0.639 2.146 4.404 This table presents mean premiums, standard d…",
+      "value": 4.517
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y package not seen before in European history. Moreover, the European Commission has proposed the ﬁrst European Climate Law aiming to write into law t…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-21",
+    "characters_read": 48199,
+    "pages": 14,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-9091/9/10/172/pdf?version=1632465179"
+  },
   "id": "esg-disclosure-and-portfolio-performance",
   "key": "doi:10.3390/risks9100172",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -119,14 +133,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 4.52: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "14 years of data"
       },
       {
         "max_points": 20.0,
@@ -137,8 +151,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -153,16 +167,14 @@
         "reason": "journal: Risks"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 55.0
   },
   "triage": {
     "asset_classes": [
@@ -175,5 +187,8 @@
     "region": "unknown",
     "relevance": 0.66
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-21"
+  }
 }

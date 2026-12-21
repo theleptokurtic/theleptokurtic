@@ -257,3 +257,16 @@ def test_daily_picks_rules(tmp_path):
                            "https://theleptokurtic.com/today.html")
     assert len(text) - len("https://theleptokurtic.com/today.html") + 23 <= picks.X_LIMIT
     assert "not advice" in text
+
+
+def test_asset_version_changes_when_css_changes(tmp_path, monkeypatch):
+    import shutil
+
+    from leptokurtic.site import build
+
+    static = tmp_path / "static"
+    shutil.copytree(build.HERE / "static", static)
+    monkeypatch.setattr(build, "HERE", tmp_path)
+    before = build._asset_version()
+    (static / "style.css").write_text((static / "style.css").read_text() + "\n/* changed */\n")
+    assert build._asset_version() != before

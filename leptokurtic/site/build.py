@@ -332,7 +332,8 @@ def _asset_version() -> str:
     import hashlib
 
     h = hashlib.sha256()
-    for f in sorted((HERE / "static").glob("*.[cj]s")):
+    # every stylesheet and script ("*.[cj]s" used to miss style.css, so CSS changes kept the old ?v= tag)
+    for f in sorted([*(HERE / "static").glob("*.css"), *(HERE / "static").glob("*.js")]):
         h.update(f.read_bytes())
     return h.hexdigest()[:10]
 

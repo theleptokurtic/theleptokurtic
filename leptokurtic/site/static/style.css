@@ -47,7 +47,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 var(
 a { color: var(--brand-ink); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 a:hover { color: var(--tail-ink); }
 :focus-visible { outline: 3px solid var(--tail); outline-offset: 2px; border-radius: 4px; }
-.wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 24px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: 12px; top: -60px; background: var(--ink); color: var(--bg); padding: 10px 14px; border-radius: 8px; z-index: 20; }
 .skip:focus { top: 12px; }
@@ -111,10 +111,10 @@ a:hover { color: var(--tail-ink); }
 .hero h1 { color: #fff; }
 .hero .lede { color: #f1f2ff; }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-.page-hero { padding: 44px 0 18px; max-width: 860px; }
+.page-hero { padding: 44px 0 18px; max-width: 1000px; }
 .kicker { font: 700 12.5px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--tail-ink); margin: 0 0 14px; }
 h1 { font: 500 clamp(32px, 5vw, 54px)/1.08 var(--serif); margin: 0 0 18px; letter-spacing: -.5px; }
-.lede { font-size: 19px; color: var(--ink-2); margin: 0; max-width: 740px; }
+.lede { font-size: 19px; color: var(--ink-2); margin: 0; max-width: 860px; }
 
 /* ---------- buttons ---------- */
 .btn { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--sans); padding: 12px 18px;
@@ -303,7 +303,9 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 .gloss dd { margin: 2px 0 0; color: var(--ink-2); }
 
 /* ---------- prose pages ---------- */
-.prose { max-width: 840px; margin-bottom: 60px; font-size: 17px; }
+.prose { margin-bottom: 60px; font-size: 17px; }
+/* text stays at a comfortable reading width; boxes, steps, tables and cards use the full page width */
+.prose > p, .prose > ul, .prose > ol, .prose > h2, .prose > h3, .prose > blockquote { max-width: 860px; }
 .prose h3 { font: 700 18px var(--sans); margin: 24px 0 8px; }
 .prose li { margin-bottom: 6px; }
 .method { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--card); border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow); }
@@ -314,7 +316,7 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 
 /* ---------- footer ---------- */
 .footer { border-top: 1px solid var(--rule); background: var(--bg-2); padding: 26px 0 34px; font-size: 14px; color: var(--muted); }
-.footer p { margin: 4px 0; } .fine { max-width: 920px; }
+.footer p { margin: 4px 0; } .fine { max-width: 1100px; }
 
 /* ---------- responsive ---------- */
 /* ---------- about: gaps + built with Claude ---------- */
@@ -582,3 +584,7 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 .pick-links { font-family: var(--sans); font-size: 15px; }
 .picks-past .pick { padding: 12px 16px; box-shadow: none; }
 .picks-past h3 { font-size: 15.5px; }
+.privacy p { margin: 0 0 8px; } .privacy p:last-child { margin-bottom: 0; }
+.privacy ul { margin: 4px 0 0; padding-left: 22px; } .privacy li { margin: 4px 0; }
+.privacy a { color: inherit; font-weight: 600; }
+@media (min-width: 700px) { .prose table th, .prose table td, .method th, .method td { overflow-wrap: normal; word-break: normal; } }

@@ -1,0 +1,41 @@
+name: "Suggest a paper"
+description: "Share a trading-research paper you think belongs in the catalog. A link or DOI is enough."
+title: "Paper: "
+labels: ["paper-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing. **A link or DOI is all we need**: the nightly pipeline reads open-access copies itself.
+        Please **do not attach PDFs you do not own** (journal or library copies are licensed to you, not to us).
+        Authors may link their own preprint. Scope: US equities, ETFs and futures, or US-versus-international studies.
+  - type: input
+    id: link
+    attributes:
+      label: Link or DOI
+      description: "arXiv, SSRN, journal page or DOI, e.g. https://arxiv.org/abs/2103.02016 or 10.1080/1350486X.2021.2007146"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is worth adding (optional)
+      description: "One or two sentences: the strategy, the market, what makes it interesting or doubtful."
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your relationship to the paper
+      options:
+        - I am an author
+        - I read it and found it useful
+        - I read it and doubt its results
+        - Other
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you submit
+      options:
+        - label: I am sharing a link or DOI, not an uploaded copy of a paper I do not own.
+          required: true

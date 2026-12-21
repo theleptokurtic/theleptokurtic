@@ -17,7 +17,14 @@
 {% block content %}
 
 <div class="prose" data-pagefind-body><span data-pagefind-filter="type:Guide"></span>
-<p class="privacy"><b>🔒 Your PDF is never uploaded to us.</b> It goes only into <em>your</em> Colab session, which Google runs under your account and deletes when you close it. The Leptokurtic has no server that receives papers. If you choose to add your own AI key (optional), the paper's text goes to that provider under your account, exactly as if you used it yourself.</p>
+<div class="privacy">
+<p><b>🔒 Your PDF is never uploaded to us.</b> It goes only into <em>your</em> Colab session, which Google runs under your account and deletes when you close it. The Leptokurtic has no server that receives papers. If you choose to add your own AI key (optional), the paper's text goes to that provider under your account, exactly as if you used it yourself.</p>
+<p><b>Want to share with others?</b> Everything above stays private unless you choose to share. Two ways, both through GitHub and both optional:</p>
+<ul>
+  <li><a href="{{ repo_url }}/issues/new?template=submit-facts.yml">Share your findings</a>: the key numbers of a paper, each with its quote, so its card improves for everyone. The last notebook cell fills this form in for you.</li>
+  <li><a href="{{ repo_url }}/issues/new?template=suggest-paper.yml">Suggest a paper</a>: a link or DOI to a paper you think belongs in the catalog. Please share links, not PDFs you don't own.</li>
+</ul>
+</div>
 
 <h2>How it works</h2>
 <div class="steps3">

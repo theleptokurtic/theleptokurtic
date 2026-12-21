@@ -47,6 +47,26 @@ def test_add_fulltext_upgrades_and_stores_no_text(cat):
     assert r["grade"] in "ABCDE"
 
 
+def test_fulltext_dir_reads_a_paper_and_its_supplement_together(cat, tmp_path, monkeypatch):
+    """A supplement matched to the same paper must add to the main text, not replace it (it used to overwrite)."""
+    from leptokurtic import fulltext
+
+    card = _abstract_card(cat)
+    folder = tmp_path / "inbox"
+    folder.mkdir()
+    (folder / "main.pdf").write_bytes(b"x")
+    (folder / "supplement.pdf").write_bytes(b"x")
+    supplement = "Online appendix. Table A1 reports robustness checks for alternative windows. " * 40
+    texts = {"main.pdf": (FULL_TEXT, 30), "supplement.pdf": (supplement, 12)}
+    monkeypatch.setattr(fulltext, "pdf_text", lambda p: texts[p.name])
+    monkeypatch.setattr(fulltext, "match_card", lambda c, text, name="": (card, "test"))
+    log = fulltext.add_fulltext_dir(cat, folder)
+    assert len(log) == 1 and log[0]["files"] == 2 and log[0]["status"] == "added"
+    after = next(c for c in Catalog(cat.root).cards if c.id == card.id)
+    assert after.extraction.sharpe.value == 0.85          # the main paper's facts survive
+    assert after.fulltext["pages"] == 42
+
+
 def test_openaccess_run_upgrades_or_marks_checked(cat, monkeypatch):
     cards = [c for c in cat.cards if c.extraction.text_basis == "abstract"][:2]
     good, bad = cards[0].id, cards[1].id

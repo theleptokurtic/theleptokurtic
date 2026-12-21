@@ -126,6 +126,8 @@ def add_fulltext_dir(cat: Catalog, folder: str | Path, dry_run: bool = False) ->
     """Re-assess every catalog paper whose PDF is in `folder` (PDFs you are licensed to read, any file names).
     Reads each PDF locally; stores and publishes nothing but the extracted facts and short quotes."""
     log = []
+    groups: dict[str, list] = {}          # card id -> [(pdf, text, pages, how)]; a paper and its supplement go together
+    cards = {}
     for pdf in sorted(Path(folder).glob("*.pdf")):
         try:
             text, pages = pdf_text(pdf)
@@ -136,13 +138,22 @@ def add_fulltext_dir(cat: Catalog, folder: str | Path, dry_run: bool = False) ->
         if card is None:
             log.append({"file": pdf.name, "status": "no match", "why": how})
             continue
-        entry = {"file": pdf.name, "id": card.id, "matched_by": how, "before": card.score.grade,
-                 "before_coverage": card.score.coverage}
+        cards[card.id] = card
+        groups.setdefault(card.id, []).append((pdf, text, pages, how))
+    for cid, files in groups.items():
+        card = cards[cid]
+        files.sort(key=lambda f: -len(f[1]))   # main paper (longest text) first, then appendices / supplements
+        names = " + ".join(f[0].name for f in files)
+        entry = {"file": names, "id": cid, "matched_by": files[0][3], "before": card.score.grade,
+                 "before_coverage": card.score.coverage, "files": len(files)}
         if dry_run:
             log.append({**entry, "status": "would add"})
             continue
+        # Each file's references are cut separately, so a supplement's bibliography cannot hide the main text.
+        text = "\n\n".join(strip_references(f[1]) for f in files)
+        pages = sum(f[2] or 0 for f in files) or None
         try:
-            r = add_fulltext(cat, card.id, None, text=text, pages=pages)
+            r = add_fulltext(cat, cid, None, text=text, pages=pages)
             log.append({**entry, "status": "added", "after": r["grade"], "after_coverage": r["coverage"],
                         "score": r["score"]})
         except Exception as e:

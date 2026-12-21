@@ -210,8 +210,9 @@ def cmd_fulltext_dir(a) -> int:
             print(f"  {e['status']:9} {e['file']}  =  {e['id']}  [matched by {e['matched_by']}]  {before}{after}")
         else:
             print(f"  {e['status']:9} {e['file']}  {e.get('why', '')}")
-    ok = sum(e["status"] == "added" for e in log)
-    print(f"  {ok} of {len(log)} PDF(s) added" + (" (dry run: nothing changed)" if a.dry_run else "")
+    ok = sum(e.get("files", 1) for e in log if e["status"] == "added")
+    total = sum(e.get("files", 1) for e in log)
+    print(f"  {ok} of {total} PDF(s) added" + (" (dry run: nothing changed)" if a.dry_run else "")
           + ". The PDFs were only read, never copied or stored.")
     return 0
 

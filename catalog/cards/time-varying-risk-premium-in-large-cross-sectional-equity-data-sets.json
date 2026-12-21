@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,20 +13,27 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…portfolio returns, and portfolio characteristics from the website of Kenneth French. 4.2. Estimation Results for Time-Invariant Specifications We first p…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…folios. The asset pricing restrictions are rejected for a conditional four-factor model capturing market, size, value, and momentum effects. Keywords: Large…",
+      "value": "Carhart 4"
     },
     "families": [
-      "momentum",
+      "allocation_portfolio",
+      "carry_term_structure",
       "factor_investing",
-      "regime_macro"
+      "momentum",
+      "regime_macro",
+      "value_fundamental"
     ],
-    "instruments": [],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks",
+      "987 stocks"
+    ],
     "methods": [
       "econometric"
     ],
@@ -41,17 +49,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…rical analysis on returns for about ten thousands US stocks from July 1964 to December 2009 shows that risk premia are large and volatile in crisis periods. They…",
+      "snippet": "…et comprises about ten thousand stocks with monthly returns from July 1964 to December 2009. We look at factor models popular in the empirical finance literature…",
       "value": 2009
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…rical analysis on returns for about ten thousands US stocks from July 1964 to December 2009 shows that risk premia are large and volatile in crisis periods. They…",
+      "snippet": "…et comprises about ten thousand stocks with monthly returns from July 1964 to December 2009. We look at factor models popular in the empirical finance literature…",
       "value": 1964
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…rical analysis on returns for about ten thousands US stocks from July 1964 to December 2009 shows that risk premia are large and volatile in crisis periods. They…",
+      "snippet": "…et comprises about ten thousand stocks with monthly returns from July 1964 to December 2009. We look at factor models popular in the empirical finance literature…",
       "value": 45.0
     },
     "sharpe": {
@@ -70,11 +78,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ctors are tradable in theory. In practice, their implementation faces transaction costs due to rebalancing and short sell- ing. A nonzero v might capture the…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -83,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-21",
+    "characters_read": 260152,
+    "pages": 121,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "time-varying-risk-premium-in-large-cross-sectional-equity-data-sets",
   "key": "doi:10.3982/ecta11069",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -148,14 +161,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -164,15 +177,12 @@
         "reason": "journal: Econometrica"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "D",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 40.0
   },
   "triage": {
     "asset_classes": [

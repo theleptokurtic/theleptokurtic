@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,10 +21,20 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "momentum",
+      "regime_macro",
+      "trend_following"
+    ],
+    "instruments": [
+      "CRSP stocks"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -32,8 +43,8 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…(higher variance and/or higher bias)? Answer: We prove that expected out-of-sample forecast accuracy and port- folio performance are strictly increasing…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -47,13 +58,13 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e nature of our forecasts. Returns are standardized by their trailing 12-month return standard deviation (to capture their comparatively fast-moving…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rmance amid longer training windows. For T = 120, the linear strategy Sharpe ratio is 0.49 for z = 103 (the alpha versus the market is insigniﬁcant, however). T…",
+      "value": 0.49
     },
     "simulation_only": {
       "method": "heuristic",
@@ -63,10 +74,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s of 60 and 120 months, where we ﬁnd similar IRs of roughly 0.25 with t-statistics above 2.0 for high-complexity models. What do market timing strategies look lik…",
+      "value": 2.0
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -74,15 +85,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al volatility).34 In con- trast, predictors are standardized using an expanding window historical stan- dard deviation (given the much higher persistence of…",
+      "value": true
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-21",
+    "characters_read": 126979,
+    "pages": 45,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "the-virtue-of-complexity-in-return-prediction",
   "key": "doi:10.1111/jofi.13298",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -126,20 +142,20 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "t-stat = 2.00: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -160,15 +176,19 @@
         "reason": "journal: The Journal of Finance"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.667,
+    "flags": [],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 23.0
   },
   "triage": {
     "asset_classes": [

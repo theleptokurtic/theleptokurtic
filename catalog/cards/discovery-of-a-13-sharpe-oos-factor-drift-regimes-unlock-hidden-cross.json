@@ -3,13 +3,13 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…onal price discovery becomes systematically exploitable. Conservative capacity estimates indicate deployable capital of 100 to 500 million dollars b…",
+      "snippet": "…discovery mechanisms produce exploitable inefficiencies. Conservative capacity analysis suggests deployable capital of $100–500 million before mater…",
       "value": true
     },
     "code_url": {
-      "method": "github-search",
-      "snippet": "README of thamikhethulwazi-maker/Multi-Strat-Portfolio cites 2511.12490",
-      "value": "https://github.com/thamikhethulwazi-maker/Multi-Strat-Portfolio"
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
     },
     "data_public": {
       "method": "heuristic",
@@ -18,13 +18,16 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…financial theory (Fama and French, 1993; Jegadeesh and Titman, 1993; Carhart, 1997; Asness et al., 2013; Harvey et al., 2016) for half a century,…",
+      "value": "Carhart 4"
     },
     "families": [
+      "factor_investing",
       "mean_reversion",
+      "microstructure_execution",
+      "momentum",
       "regime_macro",
-      "microstructure_execution"
+      "volatility"
     ],
     "instruments": [
       "S&P 500"
@@ -37,27 +40,27 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…ocument a high-performing cross-sectional equity factor that achieves out-of-sample Sharpe ratios above 13 through regime-conditional signal activation.…",
+      "snippet": "…Abstract We document an high cross-sectional equity factor achieving out-of-sample Sharpe ra- tios exceeding 13 through regime-conditional signal activa…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…ing rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmark…",
+      "snippet": "…h rigorous walk-forward validation spanning 20 years of S&P 500 data (2004–2024), we demonstrate performance approximately 13 times superior to marke…",
       "value": 2024
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…ing rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmark…",
+      "snippet": "…h rigorous walk-forward validation spanning 20 years of S&P 500 data (2004–2024), we demonstrate performance approximately 13 times superior to marke…",
       "value": 2004
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…ing rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmark…",
+      "snippet": "…h rigorous walk-forward validation spanning 20 years of S&P 500 data (2004–2024), we demonstrate performance approximately 13 times superior to marke…",
       "value": 20.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": "…g 1,000 randomization trials with p-values below 0.001, and maintains Sharpe ratios above 7 even under 30 percent parameter perturbations. Exposure to standard r…",
+      "snippet": "…1,000 randomiza- tion trials yielding p-values below 0.001, maintains Sharpe ratios above 7 across 30% parameter variations, and exhibits virtually zero exposure…",
       "value": 7.0
     },
     "simulation_only": {
@@ -71,23 +74,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…random stock assignment, (iii) 50bp daily return noise, (iv) doubled transaction costs, (v) 10bp ad- verse execution slippage, and (vi) a 2008-style liquidi…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": "…latility and a maximum drawdown of minus 11.9 percent. Using rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show pe…",
+      "snippet": "…ith 12.0% volatility and maximum drawdown of −11.9%. Through rigorous walk-forward validation spanning 20 years of S&P 500 data (2004–2024), we demonstr…",
       "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-21",
+    "characters_read": 27983,
+    "pages": 17,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "discovery-of-a-13-sharpe-oos-factor-drift-regimes-unlock-hidden-cross",
   "key": "arxiv:2511.12490",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "paper": {
     "abstract": "We document a high-performing cross-sectional equity factor that achieves out-of-sample Sharpe ratios above 13 through regime-conditional signal activation. The strategy combines value and short-term reversal signals only during stock-specific drift regimes, defined as periods when individual stocks show more than 60 percent positive days in trailing 63-day windows. Under these conditions, the factor delivers annualized returns of 158.6 percent with 12.0 percent volatility and a maximum drawdown of minus 11.9 percent. Using rigorous walk-forward validation across 20 years of S&P 500 data (2004 to 2024), we show performance roughly 13 times stronger than market benchmarks on a risk-adjusted basis, produced entirely out-of-sample with frozen parameters. The factor passes extensive robustness tests, including 1,000 randomization trials with p-values below 0.001, and maintains Sharpe ratios above 7 even under 30 percent parameter perturbations. Exposure to standard risk factors is negligible, with total R-squared values below 3 percent. We provide mechanistic evidence that drift regimes reshape market microstructure by amplifying behavioral biases, altering liquidity patterns, and creating conditions where cross-sectional price discovery becomes systematically exploitable. Conservative capacity estimates indicate deployable capital of 100 to 500 million dollars before noticeable performance degradation.",
     "abstract_license": "CC0",
@@ -137,14 +145,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 5.0,
-        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 6.0,
-        "reason": "code available"
+        "points": 0.0,
+        "reason": "no code or public-data statement"
       },
       {
         "max_points": 10.0,
@@ -154,13 +162,11 @@
       }
     ],
     "coverage": 0.667,
-    "flags": [
-      "abstract_only"
-    ],
+    "flags": [],
     "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 70.0
+    "total": 74.0
   },
   "triage": {
     "asset_classes": [

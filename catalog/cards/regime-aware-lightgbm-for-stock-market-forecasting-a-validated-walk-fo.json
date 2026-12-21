@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -117,7 +118,98 @@
     ],
     "venue_type": "journal"
   },
-  "replication": null,
+  "replication": {
+    "bootstrap": {
+      "ci_high": 0.4797443028742857,
+      "ci_low": -0.03803013611951057,
+      "p_value": 0.08791208791208792,
+      "sharpe": 0.20273825360010406
+    },
+    "critical_flags": [],
+    "data": {
+      "provider": "yahoo",
+      "survivorship_risk": true,
+      "ticker": "SPY"
+    },
+    "data_provider": "yahoo",
+    "deflated_sharpe": null,
+    "dsr_detail": {
+      "dsr": null,
+      "kurtosis": 434.1317346041465,
+      "skew": 1.9642028250977082,
+      "sr_benchmark_ann": null
+    },
+    "harness_version": "1.0",
+    "implementation": "implementation of the paper's rules (generated, checked)",
+    "is_sharpe": 0.02021818680496161,
+    "look_ahead_detected": false,
+    "max_drawdown": -0.055107045013091605,
+    "mc_p_value": 0.08791208791208792,
+    "monitoring": [],
+    "oos_sharpe": 0.7118922098842303,
+    "orthogonality": {
+      "alpha_ann": -0.016911049564394022,
+      "alpha_t": -6.694850436684655,
+      "beta_t": {
+        "CMA": 0.8195189069456384,
+        "HML": -1.4387125096244169,
+        "Mkt-RF": 2.358362863735197,
+        "Mom": -0.7853320840151309,
+        "RMW": 1.6457043789916863,
+        "SMB": 1.0843048294044852
+      },
+      "betas": {
+        "CMA": 0.0017762114401345878,
+        "HML": -0.005933120231751786,
+        "Mkt-RF": 0.007232649669288666,
+        "Mom": -0.0009787475630803524,
+        "RMW": 0.005046997841605342,
+        "SMB": 0.0015580911914804133
+      },
+      "information_ratio": -1.0786437906734643,
+      "n_days": 6748,
+      "r2": 0.008338108895010188,
+      "reading": "Largely orthogonal: known factors explain only 1% of the variation (no large factor exposure). The alpha left after factors is -1.7% a year and not significant (t = -6.7)."
+    },
+    "pbo": 0.41872571872571873,
+    "pbo_detail": {
+      "degradation_slope": -1.279248699393573,
+      "n_splits": 12870,
+      "n_variants": 27,
+      "pbo": 0.41872571872571873
+    },
+    "period_end": "2026-12-18",
+    "period_start": "2000-01-03",
+    "permutation": {
+      "p_value": 0.17882117882117882,
+      "perm_mean": 0.06861113023695682,
+      "sharpe": 0.24194492668901557
+    },
+    "reality_check": {
+      "n_variants": 27,
+      "p_value": 0.25074925074925075
+    },
+    "red_flags": [
+      "strategy is almost never invested (<2% of days)",
+      "permutation test: signal timing adds nothing over random timing"
+    ],
+    "run_date": "2026-12-21",
+    "split": "train 2000-01-03 → 2016-03-07 (4069 bars) | validation 2016-03-08 → 2021-07-26 (1356 bars) | test 2021-07-27 → 2026-12-18 (1357 bars)",
+    "status": "replicated",
+    "strategy_file": "strategies/generated/regime_aware_lightgbm_for_stock_market_forecasting_a_validated_walk_fo.py",
+    "universe": "SPY",
+    "verdict": "REJECT",
+    "verdict_reasons": [
+      "walk-forward efficiency 0.13 < 0.3"
+    ],
+    "walk_forward": {
+      "oos_sharpe_stitched": 0.10828526945243741,
+      "wfe": 0.12601610398559987,
+      "win_rate": 0.15584415584415584,
+      "windows": 308
+    },
+    "walk_forward_efficiency": 0.12601610398559987
+  },
   "score": {
     "components": [
       {
@@ -180,6 +272,6 @@
   },
   "verification": {
     "code_candidates": [],
-    "code_checked": "2026-12-20"
+    "code_checked": "2026-12-21"
   }
 }

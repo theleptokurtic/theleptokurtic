@@ -7,9 +7,9 @@
       "value": true
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of thamikhethulwazi-maker/Multi-Strat-Portfolio cites 2511.12490",
+      "value": "https://github.com/thamikhethulwazi-maker/Multi-Strat-Portfolio"
     },
     "data_public": {
       "method": "heuristic",
@@ -151,8 +151,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -161,12 +161,12 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.667,
+    "coverage": 0.833,
     "flags": [],
     "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 74.0
+    "total": 80.0
   },
   "triage": {
     "asset_classes": [
@@ -188,6 +188,12 @@
         "url": "https://github.com/thamikhethulwazi-maker/Multi-Strat-Portfolio"
       },
       {
+        "evidence": "README of ishaanseth/tickforge cites 2511.12490",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/ishaanseth/tickforge"
+      },
+      {
         "evidence": "stephenmcmahon83/13-Sharpe mentions the paper's title",
         "match": "title",
         "stars": 0,
@@ -204,14 +210,8 @@
         "match": "title",
         "stars": 0,
         "url": "https://github.com/JoshGutierrez56/unicorn-edge-reproduction"
-      },
-      {
-        "evidence": "dimatolsto/13-Sharpe-replication mentions the paper's title",
-        "match": "title",
-        "stars": 0,
-        "url": "https://github.com/dimatolsto/13-Sharpe-replication"
       }
     ],
-    "code_checked": "2026-12-18"
+    "code_checked": "2026-12-21"
   }
 }

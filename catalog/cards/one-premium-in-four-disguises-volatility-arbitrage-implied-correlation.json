@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -110,7 +111,95 @@
     "venue_lists": [],
     "venue_type": "repository"
   },
-  "replication": null,
+  "replication": {
+    "bootstrap": {
+      "ci_high": 0.9275352313103806,
+      "ci_low": 0.21650066677888338,
+      "p_value": 0.000999000999000999,
+      "sharpe": 0.5594716259534834
+    },
+    "critical_flags": [],
+    "data": {
+      "provider": "yahoo",
+      "survivorship_risk": true,
+      "ticker": "SPY"
+    },
+    "data_provider": "yahoo",
+    "deflated_sharpe": 0.5598075119360173,
+    "dsr_detail": {
+      "dsr": 0.5598075119360173,
+      "kurtosis": 7.804919105387047,
+      "skew": -0.17288859137660031,
+      "sr_benchmark_ann": 0.5303436462243365
+    },
+    "harness_version": "1.0",
+    "implementation": "implementation of the paper's rules (generated, checked)",
+    "is_sharpe": 0.31401193646949066,
+    "look_ahead_detected": false,
+    "max_drawdown": -0.45435920998693746,
+    "mc_p_value": 0.000999000999000999,
+    "monitoring": [],
+    "oos_sharpe": 0.6109263543120206,
+    "orthogonality": {
+      "alpha_ann": 0.0197866317998804,
+      "alpha_t": 1.124019500587768,
+      "beta_t": {
+        "CMA": 1.2199537127531408,
+        "HML": -0.6159949244704168,
+        "Mkt-RF": 10.425117251518168,
+        "Mom": -3.342768527772233,
+        "RMW": 0.3054587945670667,
+        "SMB": 1.347274909961333
+      },
+      "betas": {
+        "CMA": 0.051962607762248016,
+        "HML": -0.02485563652207861,
+        "Mkt-RF": 0.5554050835285655,
+        "Mom": -0.07397995956906063,
+        "RMW": 0.012659628844803154,
+        "SMB": 0.03637663920577697
+      },
+      "information_ratio": 0.20905172739978245,
+      "n_days": 6748,
+      "r2": 0.579613081433892,
+      "reading": "Partly known factors: 58% of the variation is explained (market (+0.56)). The alpha left after factors is 2.0% a year and not significant (t = 1.1)."
+    },
+    "pbo": 0.4302253302253302,
+    "pbo_detail": {
+      "degradation_slope": -1.0476977726608887,
+      "n_splits": 12870,
+      "n_variants": 27,
+      "pbo": 0.4302253302253302
+    },
+    "period_end": "2026-12-18",
+    "period_start": "2000-01-03",
+    "permutation": {
+      "p_value": 0.02097902097902098,
+      "perm_mean": 0.462578482758586,
+      "sharpe": 0.6197283987856124
+    },
+    "reality_check": {
+      "n_variants": 27,
+      "p_value": 0.000999000999000999
+    },
+    "red_flags": [],
+    "run_date": "2026-12-21",
+    "split": "train 2000-01-03 → 2016-03-07 (4069 bars) | validation 2016-03-08 → 2021-07-26 (1356 bars) | test 2021-07-27 → 2026-12-18 (1357 bars)",
+    "status": "replicated",
+    "strategy_file": "strategies/generated/one_premium_in_four_disguises_volatility_arbitrage_implied_correlation.py",
+    "universe": "SPY",
+    "verdict": "REJECT",
+    "verdict_reasons": [
+      "max drawdown -45% worse than -40%"
+    ],
+    "walk_forward": {
+      "oos_sharpe_stitched": 0.45412387138842086,
+      "wfe": 0.4524387284324858,
+      "win_rate": 0.6428571428571429,
+      "windows": 308
+    },
+    "walk_forward_efficiency": 0.4524387284324858
+  },
   "score": {
     "components": [
       {

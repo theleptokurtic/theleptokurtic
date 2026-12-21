@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,17 +13,29 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Dee Weber from CISDM for providing access to the hedge fund data and Kenneth French for providing the data on passive portfolio. Georges Hübner thanks De…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…in previous studies, successively proposed by Fama and French (1993), Carhart (1997), Agarwal and Naik (2004) and Capocci and Hiibner (2004). This…",
+      "value": "Carhart 4"
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "Nasdaq",
+      "Russell"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,18 +48,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ions for the whole period and for two subperiods 1994-03: 2000 and 04:2000-2002. In Panel A of Table 4a, we report the yearly returns of all funds, s…",
+      "value": 2002
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ions for the whole period and for two subperiods 1994-03: 2000 and 04:2000-2002. In Panel A of Table 4a, we report the yearly returns of all funds, s…",
+      "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ions for the whole period and for two subperiods 1994-03: 2000 and 04:2000-2002. In Panel A of Table 4a, we report the yearly returns of all funds, s…",
+      "value": 2.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,11 +77,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nce difference between surviving funds and all funds. All returns are net of fees. Numbers in the table are yearly percentage unless otherwise indicate…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-21",
+    "characters_read": 92595,
+    "pages": 31,
+    "source": "open-access copy listed by OpenAlex: https://orbi.uliege.be/bitstream/2268/33519/1/Cappoci_D_2005_EJF_11_361.pdf"
+  },
   "id": "hedge-fund-performance-and-persistence-in-bull-and-bear-markets",
   "key": "doi:10.1080/1351847042000286676",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -127,8 +145,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "2 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -139,14 +157,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -155,16 +173,14 @@
         "reason": "European Journal of Finance (ABDC A)"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 17.0
+    "total": 34.0
   },
   "triage": {
     "asset_classes": [],

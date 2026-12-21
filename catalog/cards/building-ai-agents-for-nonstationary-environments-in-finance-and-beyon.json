@@ -1,0 +1,173 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-21",
+  "fulltext": null,
+  "id": "building-ai-agents-for-nonstationary-environments-in-finance-and-beyon",
+  "key": "arxiv:2612.30728",
+  "last_updated": "2026-12-21",
+  "paper": {
+    "abstract": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+    "abstract_license": "CC0",
+    "authors": [
+      "Irene Aldridge"
+    ],
+    "categories": [
+      "econ.EM",
+      "cs.GT",
+      "eess.SY",
+      "q-fin.PM"
+    ],
+    "cited_by": null,
+    "comment": "17 pages",
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.30728v1",
+    "published": "2026-12-18",
+    "source": "arxiv",
+    "source_id": "2612.30728v1",
+    "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+    "url": "https://arxiv.org/abs/2612.30728v1",
+    "venue": null,
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 0.0,
+        "reason": "test period not stated"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.0,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 2.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.39"
+    ],
+    "region": "us",
+    "relevance": 0.39
+  },
+  "verification": null
+}

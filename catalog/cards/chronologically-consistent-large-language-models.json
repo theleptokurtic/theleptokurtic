@@ -5,18 +5,18 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…larger and potentially biased Llama model. Our results demonstrate a scalable, practical framework to mitigate training leakage, ensuring more cr…",
+      "snippet": "…, indicating that lookahead bias is modest. Our results demonstrate a scalable, practical framework to mitigate training leakage, ensuring more cr…",
       "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ataset. 3We thank the authors for providing their pretraining code at https://github.com/mosaicml/ examples/tree/main/examples/benchmarks/bert and https://github.com/An…",
+      "value": "https://github.com/mosaicml/"
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ttings. For this purpose, we make our ChronoBERT and ChronoGPT models publicly available at: https://huggingface.co/manelalab. Another avenue would be developing…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -24,9 +24,15 @@
       "value": null
     },
     "families": [
+      "carry_term_structure",
+      "factor_investing",
+      "regime_macro",
       "sentiment_text"
     ],
-    "instruments": [],
+    "instruments": [
+      "Dow Jones",
+      "CRSP stocks"
+    ],
     "methods": [
       "llm",
       "econometric"
@@ -38,28 +44,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…he embedding of all news for firm i on day t. To construct real- time out-of-sample forecasts, in month m′, we use an average of forecasts over all previ…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…me available textual data. Our dataset covers the period from January 2007 to July 2023. The first year serves as a burn-in period to estimate the initial re…",
+      "value": 2023
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…me available textual data. Our dataset covers the period from January 2007 to July 2023. The first year serves as a burn-in period to estimate the initial re…",
+      "value": 2007
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…me available textual data. Our dataset covers the period from January 2007 to July 2023. The first year serves as a burn-in period to estimate the initial re…",
+      "value": 16.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rovide, their best- performing model generates a long-short portfolio Sharpe ratio of 3.45 from 2017 to 2023, significantly underperforming ChronoGPT and Chrono…",
+      "value": 3.45
     },
     "simulation_only": {
       "method": "heuristic",
@@ -72,7 +78,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -85,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-21",
+    "characters_read": 63108,
+    "pages": 43,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2502.21206v3"
+  },
   "id": "chronologically-consistent-large-language-models",
   "key": "arxiv:2502.21206",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "paper": {
     "abstract": "Large language models are increasingly used in social sciences, but their training data can introduce lookahead bias and training leakage. A good chronologically consistent language model requires efficient use of training data to maintain accuracy despite time-restricted data. Here, we overcome this challenge by training a suite of chronologically consistent large language models, ChronoBERT and ChronoGPT, which incorporate only the text data that would have been available at each point in time. Despite this strict temporal constraint, our models achieve strong performance on natural language processing benchmarks, outperforming or matching widely used models (e.g., BERT), and remain competitive with larger open-weight models. Lookahead bias is model and application-specific because even if a chronologically consistent language model has poorer language comprehension, a regression or prediction model applied on top of the language model can compensate. In an asset pricing application predicting next-day stock returns from financial news, we find that ChronoBERT and ChronoGPT's real-time outputs achieve Sharpe ratios comparable to a much larger Llama model, indicating that lookahead bias is modest. Our results demonstrate a scalable, practical framework to mitigate training leakage, ensuring more credible backtests and predictions across finance and other social science domains.",
     "abstract_license": "CC0",
@@ -135,20 +146,20 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 13.80: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "16 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -159,8 +170,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 10.0,
+        "reason": "code available; public data"
       },
       {
         "max_points": 10.0,
@@ -169,23 +180,14 @@
         "reason": "preprint with later publication (Journal of Financial Economics (2026))"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
-    "penalties": [
-      {
-        "max_points": 0.0,
-        "name": "Overfitting risk",
-        "points": -10.0,
-        "reason": "flexible model (llm) on a short or unstated sample"
-      }
-    ],
+    "grade": "B",
+    "penalties": [],
     "rubric_version": "1.0",
-    "total": 0.0
+    "total": 67.0
   },
   "triage": {
     "asset_classes": [

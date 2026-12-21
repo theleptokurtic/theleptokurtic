@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…firm characteristics, particularly as they relate to the “absorptive capacity” of rivals (Cohen & Levinthal, 1990). Thus in models 2 and 5 of Table…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,17 +13,25 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e therefore checked all announcement dates against multiple 8 The SDC database is compiled from publicly available sources such as SEC filings, news reports, as well as industry and tr…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "sentiment_text"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,17 +44,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…alliances in the telecommunications and electronics industries during 1996–2004 provide evidence consistent with competition attenuation in some alli…",
+      "snippet": "…ven 4-digit SICs within SICs 366 and 367) announced during the period 1996 to 2004. We find that the abnormal returns accruing to rivals of the particip…",
       "value": 2004
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…alliances in the telecommunications and electronics industries during 1996–2004 provide evidence consistent with competition attenuation in some alli…",
+      "snippet": "…ven 4-digit SICs within SICs 366 and 367) announced during the period 1996 to 2004. We find that the abnormal returns accruing to rivals of the particip…",
       "value": 1996
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…alliances in the telecommunications and electronics industries during 1996–2004 provide evidence consistent with competition attenuation in some alli…",
+      "snippet": "…ven 4-digit SICs within SICs 366 and 367) announced during the period 1996 to 2004. We find that the abnormal returns accruing to rivals of the particip…",
       "value": 8.0
     },
     "sharpe": {
@@ -64,7 +73,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-21",
+    "characters_read": 67717,
+    "pages": 38,
+    "source": "open-access copy listed by OpenAlex: https://utoronto.scholaris.ca/bitstreams/e2ed8904-ca65-4124-b8cf-2ce4cf3ea15c/download"
+  },
   "id": "arms-race-or-detente-how-interfirm-alliance-announcements-change-the-s",
   "key": "doi:10.1287/mnsc.1090.1022",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -144,14 +158,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -160,16 +174,14 @@
         "reason": "journal: Management Science"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 14.0
+    "total": 23.0
   },
   "triage": {
     "asset_classes": [

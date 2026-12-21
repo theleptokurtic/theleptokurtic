@@ -230,3 +230,30 @@ def test_weekly_digest_feed_has_only_complete_weeks():
     xml.dom.minidom.parseString(feed)                                # well-formed
     assert feed.count("<entry>") == sum(w["complete"] for w in ws) >= 1
     assert "@" not in feed.split("<entry>")[0].replace("http", "")   # no email addresses anywhere in the header
+
+
+def test_daily_picks_rules(tmp_path):
+    import shutil
+    from datetime import date
+
+    from leptokurtic import picks
+    from leptokurtic.catalog import Catalog
+
+    cat_dir = tmp_path / "catalog"
+    shutil.copytree("catalog", cat_dir, ignore=shutil.ignore_patterns("metrics", "daily_picks.json"))
+    cards = [c.public_dict() for c in Catalog(cat_dir).cards]
+    seen: set[str] = set()
+    for day in range(21, 31):                                   # ten days in a row
+        ids = picks.ensure_day(cat_dir, cards, date(2026, 12, day))
+        assert 1 <= len(ids) <= 3 and not (set(ids) & seen)     # never repeats
+        seen |= set(ids)
+        chosen = [d for d in cards if d["id"] in ids]
+        assert all(picks.eligible(d) for d in chosen)           # in scope and letter-graded only
+        fams = [(d["extraction"]["families"] or ["other"])[0] for d in chosen]
+        assert len(set(fams)) == len(fams)                      # one per family when possible
+    again = picks.ensure_day(cat_dir, cards, date(2026, 12, 21))
+    assert again == picks.load(cat_dir)["2026-12-21"]           # stored once, stable afterwards
+    text = picks.post_text(date(2026, 12, 21), [d for d in cards if d["id"] in again],
+                           "https://theleptokurtic.com/today.html")
+    assert len(text) - len("https://theleptokurtic.com/today.html") + 23 <= picks.X_LIMIT
+    assert "not advice" in text

@@ -168,3 +168,39 @@ def atom_feed(ws: list[dict], base: str, site_name: str) -> str:
             f'  <link rel="alternate" type="text/html" href="{base}/whats-new.html"/>\n'
             f"  <id>{base}/feed.xml</id>\n  <updated>{updated}</updated>\n"
             f"  <author><name>{escape(site_name)}</name></author>\n" + "".join(entries) + "</feed>\n")
+
+
+def daily_feed(days: list[dict], base: str, site_name: str) -> str:
+    """Atom feed with one entry per day of picks (newest 30)."""
+    host = base.split("//", 1)[-1]
+    entries = []
+    for day in days[:30]:
+        dt = day["date"]
+        items = "".join(
+            f'<li><a href="{base}/paper/{d["id"]}.html">{escape(d["paper"]["title"])}</a> '
+            f'(grade {d["score"]["grade"]}, {d["score"]["total"]:.0f}/100)'
+            + (f"<br>{escape(d['plain'][0])}" if d.get("plain") else "") + "</li>"
+            for d in day["papers"])
+        html = (f"<ol>{items}</ol><p><a href=\"{base}/today.html\">Today's papers</a> · "
+                f"<a href=\"{base}/whats-new.html\">Weekly summary</a></p><p><small>Educational scientific research, "
+                "not investment advice.</small></p>")
+        titles = "; ".join(d["paper"]["title"] for d in day["papers"])
+        entries.append(
+            "  <entry>\n"
+            f"    <title>{escape(site_name)}: {len(day['papers'])} papers for {dt:%b} {dt.day}, {dt.year}</title>\n"
+            f'    <link rel="alternate" type="text/html" href="{base}/today.html#d-{dt.isoformat()}"/>\n'
+            f"    <id>tag:{host},{dt.isoformat()}:picks</id>\n"
+            f"    <updated>{dt.isoformat()}T09:00:00Z</updated>\n"
+            f"    <summary>{escape(titles[:300])}</summary>\n"
+            f'    <content type="html">{escape(html)}</content>\n'
+            "  </entry>\n")
+    updated = (f"{days[0]['date'].isoformat()}T09:00:00Z" if days
+               else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    return ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
+            f"  <title>{escape(site_name)}: three papers a day</title>\n"
+            "  <subtitle>Three trading-research papers a day, picked by credibility grade and variety. Educational "
+            "scientific research, not investment advice.</subtitle>\n"
+            f'  <link rel="self" type="application/atom+xml" href="{base}/daily.xml"/>\n'
+            f'  <link rel="alternate" type="text/html" href="{base}/today.html"/>\n'
+            f"  <id>{base}/daily.xml</id>\n  <updated>{updated}</updated>\n"
+            f"  <author><name>{escape(site_name)}</name></author>\n" + "".join(entries) + "</feed>\n")

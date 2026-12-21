@@ -24,8 +24,9 @@ from leptokurtic.catalog import Catalog
 from leptokurtic.chain import STAGE_HELP, STAGE_LABELS, STAGES, stage_of
 from leptokurtic.metrics import NI_COVERAGE, display_grade
 from leptokurtic.notebooks import build_notebook, write_notebook
+from leptokurtic.picks import recent_days
 from leptokurtic.score import GRADES, RUBRIC_VERSION
-from leptokurtic.site.digest import atom_feed, weeks
+from leptokurtic.site.digest import atom_feed, daily_feed, weeks
 from leptokurtic.site.glossary import GLOSSARY, LEARNING_PATH
 
 HERE = Path(__file__).parent
@@ -453,6 +454,13 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     ws = weeks(cards, catalog_dir)
     render("whats_new.html", out / "whats-new.html", page="whatsnew", root="", weeks=ws)
     (out / "feed.xml").write_text(atom_feed(ws, ctx["base_url"], ctx["site_name"]), encoding="utf-8")
+    # Today's 3 papers (picked by the nightly job, stored in catalog/daily_picks.json) + daily feed
+    pick_days = recent_days(catalog_dir, cards)
+    for day in pick_days:       # copies, so the paper pages keep their own wording
+        day["papers"] = [{**d, "plain": [x.replace("The notebook below gives you", "The paper's page has")
+                                         for x in d["plain"]]} for d in day["papers"]]
+    render("today.html", out / "today.html", page="today", root="", days=pick_days)
+    (out / "daily.xml").write_text(daily_feed(pick_days, ctx["base_url"], ctx["site_name"]), encoding="utf-8")
     costs_path = Path(catalog_dir).resolve().parent / "config" / "costs.yaml"
     costs = (yaml.safe_load(costs_path.read_text(encoding="utf-8")) if costs_path.exists() else None) or {}
     costs.setdefault("items", [])
@@ -480,6 +488,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         "/data/*\n  Content-Type: text/csv; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/catalog.json\n  Access-Control-Allow-Origin: *\n"
         "/feed.xml\n  Content-Type: application/atom+xml; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
+        "/daily.xml\n  Content-Type: application/atom+xml; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
         f"  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Content-Security-Policy: {CSP}\n"
         "  X-Frame-Options: SAMEORIGIN\n  Cross-Origin-Opener-Policy: same-origin\n"
@@ -488,14 +497,14 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
     urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html", "activity.html",
-             "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "costs.html"]
+             "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "today.html", "costs.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages
             + [f"review/{r['id']}.html" for r in review_pages])
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{ctx['base_url']}/{u}</loc></url>\n" for u in urls) + "</urlset>\n",
         encoding="utf-8")
-    return 9 + len(cards) + len(review_pages) + len(glossary_pages)
+    return 10 + len(cards) + len(review_pages) + len(glossary_pages)
 
 
 # Security headers (served by Cloudflare from site/_headers). The site loads nothing from other hosts;

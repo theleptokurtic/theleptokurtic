@@ -131,6 +131,11 @@ def cmd_build_site(a) -> int:
         # so both land in the same commit (the workflow file itself needs no change)
         pairs = Catalog(a.catalog).merge_duplicates(a.notebooks_dir)
         row = metrics.record_day(a.catalog)
+        from datetime import date as _date
+
+        from leptokurtic import picks
+        today = picks.ensure_day(a.catalog, [c.public_dict() for c in Catalog(a.catalog).cards], _date.today())
+        print(f"  today's picks: {', '.join(today) or 'none qualified'}")
         print(f"  activity log: {len(pairs)} duplicate(s) merged; today added {row['today_added']}, "
               f"rejected {row['today_rejected']}, full texts read {row['today_fulltext_read']}")
     n = build(catalog_dir=a.catalog, out_dir=a.out, base_url=a.base_url, repo=a.repo,
@@ -281,6 +286,30 @@ def generate_code(catalog_dir: str, limit: int) -> None:
         print(f"  {'generated' if out else 'rejected by checks'}: {c.id}  {detail}")
 
 
+def cmd_picks(a) -> int:
+    """Show (and, with --make, store) a day's three papers, plus ready-to-post text for X and Bluesky."""
+    from datetime import date as _date
+
+    from leptokurtic import picks
+
+    day = _date.fromisoformat(a.date) if a.date else _date.today()
+    cards = [c.public_dict() for c in Catalog(a.catalog).cards]
+    ids = picks.ensure_day(a.catalog, cards, day) if a.make else picks.load(a.catalog).get(day.isoformat(), [])
+    live = {d["id"]: d for d in cards}
+    papers = [live[i] for i in ids if i in live]
+    if not papers:
+        print(f"  no picks stored for {day} (use --make)")
+        return 1
+    for d in papers:
+        print(f"  [{d['score']['grade']} {d['score']['total']:.0f}] {d['paper']['title']}  ({d['id']})")
+    url = a.base_url.rstrip("/") + "/today.html"
+    for name, limit, link_len in (("X", picks.X_LIMIT, 23), ("Bluesky", picks.BLUESKY_LIMIT, None)):
+        text = picks.post_text(day, papers, url, limit, link_len)
+        counted = len(text) - len(url) + link_len if link_len else len(text)
+        print(f"\n--- {name} post ({counted} of {limit} characters as {name} counts them) ---\n{text}")
+    return 0
+
+
 def cmd_data_check(a) -> int:
     """Fetch a few bars to prove a data source works on this machine (prints no prices to share)."""
     from datetime import date, timedelta
@@ -407,6 +436,11 @@ def main(argv: list[str] | None = None) -> int:
     rt = sub.add_parser("retriage", help="re-apply the scope rules to every card; remove ones now out of scope")
     rt.set_defaults(fn=cmd_retriage)
 
+    pk = sub.add_parser("picks", help="today's three papers and ready-to-post text (X, Bluesky)")
+    pk.add_argument("--date", help="YYYY-MM-DD (default today)")
+    pk.add_argument("--make", action="store_true", help="choose and store the picks if the day has none yet")
+    pk.add_argument("--base-url", default="https://theleptokurtic.com")
+    pk.set_defaults(fn=cmd_picks)
     rp = sub.add_parser("replicate", help="run the validation harness and store APPROVE/CONDITIONAL/REJECT verdicts")
     rp.add_argument("card_id", nargs="?", help="one card; default: every card with strategies/generated/<id>.py")
     rp.add_argument("--strategy", help="path to a strategy file (default strategies/generated/<card_id>.py)")

@@ -86,7 +86,7 @@ STATES = [
 
 def pick_pages(site: Path) -> tuple[list[str], dict[str, str]]:
     pages = [p for p in ("index.html", "start.html", "reviews.html", "methodology.html", "about.html",
-                         "resources.html", "fulltext-wanted.html", "paper-to-python.html", "activity.html", "whats-new.html", "costs.html", "404.html",
+                         "resources.html", "fulltext-wanted.html", "paper-to-python.html", "activity.html", "whats-new.html", "today.html", "costs.html", "404.html",
                          "glossary/index.html",
                          "glossary/m.html", "glossary/new-in-research.html", "glossary/topic-risk.html")
              if (site / p).exists()]

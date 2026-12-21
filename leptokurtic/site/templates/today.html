@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% from "_macros.html" import fam_chip %}
+{% block title %}Today's 3 papers · {{ site_name }}{% endblock %}
+{% block description %}Three trading-research papers a day, picked by credibility grade and variety, each explained in plain English with runnable Python.{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Today's 3 papers</p>
+  <h1>{% if days %}{{ days[0].date.strftime('%B') }} {{ days[0].date.day }}, {{ days[0].date.year }}{% else %}Three papers a day{% endif %}</h1>
+  <p class="lede">Every day we pick up to three papers: confirmed in scope, graded on enough evidence, newest first, and from different strategy families. A paper is never picked twice. Fewer than three means fewer qualified that day.</p>
+</section>
+
+{% for day in days %}
+{% set first_day = loop.first %}
+<section class="pick-day" id="d-{{ day.date.isoformat() }}" aria-labelledby="h-{{ day.date.isoformat() }}">
+  {% if not loop.first %}<h2 class="sec-h" id="h-{{ day.date.isoformat() }}">{{ day.date.strftime('%B') }} {{ day.date.day }}, {{ day.date.year }}</h2>
+  {% else %}<h2 class="sr" id="h-{{ day.date.isoformat() }}">Picks for {{ day.date.isoformat() }}</h2>{% endif %}
+  <div class="picks{% if not loop.first %} picks-past{% endif %}">
+  {% for d in day.papers %}
+    <article class="pick">
+      <div class="pick-top">
+        {{ grade_badge(d.score) }}
+        <div>
+          <h3><a href="paper/{{ d.id }}.html">{{ d.paper.title }}</a></h3>
+          <p class="muted small">{{ (d.paper.authors or [])[:3]|join(', ') }}{% if (d.paper.authors or [])|length > 3 %} et al.{% endif %}{% if d.paper.published %} · {{ d.paper.published[:4] }}{% endif %}</p>
+        </div>
+      </div>
+      {% if first_day %}
+      <p class="pick-fams">{% for f in d.extraction.families[:3] %}{{ fam_chip(f) }}{% endfor %}</p>
+      {% for x in d.plain if not x.startswith("Treat it") %}{% if loop.index <= 3 %}<p>{{ x }}</p>{% endif %}{% endfor %}
+      <p class="pick-links"><a href="paper/{{ d.id }}.html">Read the card →</a>{% if d.nb %} · <a href="{{ d.nb.colab }}" rel="noopener">Open the code in Colab</a>{% endif %}</p>
+      {% endif %}
+    </article>
+  {% endfor %}
+  </div>
+</section>
+{% else %}
+<p>The first picks appear after the next nightly run.</p>
+{% endfor %}
+
+<p class="muted small">Follow the picks in any feed reader: <a href="daily.xml">daily feed</a> (one entry a day) or the <a href="whats-new.html">weekly summary</a>. Educational scientific research, not investment advice.</p>
+{% include "_follow.html" %}
+{% endblock %}

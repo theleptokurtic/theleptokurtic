@@ -566,3 +566,19 @@ pre.code .kw { color: #c4b5fd; } pre.code .str { color: #86efac; } pre.code .com
 .costs-table { width: 100%; } .costs-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .support-links { display: flex; flex-wrap: wrap; gap: 10px; }
 .costs-table td, .costs-table th, .costs-table td:nth-child(2) { font-family: var(--sans); } .costs-table td:nth-child(2) { font-weight: 400; color: var(--ink-2); }
+/* Today's 3 papers */
+.today-strip { margin: 0 0 26px; }
+.today-strip a { display: block; padding: 14px 18px; border-radius: var(--r); background: var(--brand-soft); color: var(--brand-ink);
+  border: 1px solid var(--rule); text-decoration: none; font-family: var(--sans); }
+.today-strip a:hover, .today-strip a:focus-visible { border-color: var(--brand); }
+.picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 0 0 30px; }
+@media (max-width: 960px) { .picks { grid-template-columns: 1fr; } }
+.pick { background: var(--card); border: 1px solid var(--rule); border-radius: var(--r); box-shadow: var(--shadow); padding: 18px 20px; overflow-wrap: anywhere; }
+.pick p { margin: 8px 0; font-size: 15.5px; }
+.pick-top { display: flex; gap: 14px; align-items: flex-start; }
+.pick-top .grade { flex: none; }
+.pick h3 { font: 700 17px/1.35 var(--sans); margin: 0 0 4px; }
+.pick-fams { display: flex; flex-wrap: wrap; gap: 6px; }
+.pick-links { font-family: var(--sans); font-size: 15px; }
+.picks-past .pick { padding: 12px 16px; box-shadow: none; }
+.picks-past h3 { font-size: 15.5px; }

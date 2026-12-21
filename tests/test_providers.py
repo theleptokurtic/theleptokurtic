@@ -270,3 +270,18 @@ def test_asset_version_changes_when_css_changes(tmp_path, monkeypatch):
     before = build._asset_version()
     (static / "style.css").write_text((static / "style.css").read_text() + "\n/* changed */\n")
     assert build._asset_version() != before
+
+
+def test_codegen_reads_fenced_replies_and_skips_papers_our_data_cannot_test():
+    from leptokurtic import codegen
+
+    assert codegen.extract_code("Here you go:\n```py\nx = 1\n```\nDone.") == "x = 1\n"
+    assert codegen.extract_code("```\nx = 1\n```") == "x = 1\n"
+    assert codegen.extract_code("```python\nx = 1\ny = 2") == "x = 1\ny = 2\n"     # cut off before closing fence
+    assert codegen.extract_code("x = 1") == "x = 1\n"
+    assert codegen.NEEDS_OTHER_DATA.search("implied correlation and the dispersion premium")
+    assert codegen.NEEDS_OTHER_DATA.search("Harvesting the volatility risk premium with options")
+    assert not codegen.NEEDS_OTHER_DATA.search("Time-series momentum on the S&P 500")
+    assert codegen.NOT_SPY.search("Factor Momentum in Commodity Futures Markets")
+    assert codegen.NOT_SPY.search("Duration Rotation in U.S. Treasury Fixed-Income ETFs")
+    assert not codegen.NOT_SPY.search("Performance of Time-series Momentum Strategy: US Evidence")

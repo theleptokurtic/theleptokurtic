@@ -56,6 +56,15 @@ def run_card(cat: Catalog, card_id: str, path: Path, label: str, ticker: str = "
     for c in ("open", "high", "low", "close"):
         df[c] = df[c] * ratio
     rep = validate(cls, df, universe=ticker, n_sims=n_sims)
+    if any("almost never invested" in f for f in rep.red_flags):
+        # Code that barely trades says more about the code than the paper: no verdict, and the card says why.
+        card.replication = {"status": "implementation_failed", "run_date": date.today().isoformat(),
+                            "implementation": label, "strategy_file": str(path.relative_to(REPO_ROOT)),
+                            "reason": "the generated code was invested on fewer than 2% of days, so it does not "
+                                      "implement the paper's rules; no verdict was given"}
+        cat.save_card(card)
+        cat.event("code_rejected", card, detail="harness: almost never invested; no verdict")
+        return {"id": card_id, "verdict": None, "status": "implementation_failed"}
     try:
         from leptokurtic.validation import strategy_returns
         ortho = factor_regression(strategy_returns(cls(), df)[0], load_french_factors())

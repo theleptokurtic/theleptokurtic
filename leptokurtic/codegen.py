@@ -156,7 +156,12 @@ def card_brief(card: dict) -> str:
 
 
 def extract_code(text: str) -> str:
-    m = re.search(r"```python\s*(.*?)```", text, re.S)
+    """The Python inside a model reply: a ```python / ```py / bare ``` block, or a reply cut off before its closing
+    fence (it hit the token limit). Without this a reply wrapped in fences fails as "syntax error, line 1"."""
+    m = re.search(r"```[ \t]*(?:python3?|py)?[ \t]*\n(.*?)```", text, re.S | re.I)
+    if m:
+        return m.group(1).strip() + "\n"
+    m = re.search(r"```[ \t]*(?:python3?|py)?[ \t]*\n(.*)", text, re.S | re.I)     # opening fence, no closing one
     return (m.group(1) if m else text).strip() + "\n"
 
 
@@ -187,6 +192,17 @@ SINGLE_ASSET_FAMILIES = {"momentum", "trend_following", "mean_reversion", "volat
 # Families that need many assets at once (rank, pair, allocate) cannot be judged on one instrument.
 MULTI_ASSET_FAMILIES = {"factor_investing", "stat_arb_pairs", "allocation_portfolio", "value_fundamental",
                         "carry_term_structure", "microstructure_execution"}
+# Strategies whose signal needs data the harness does not have (it has daily OHLCV of one instrument). Testing a
+# price-only stand-in would give the paper a verdict for a strategy it never proposed.
+NEEDS_OTHER_DATA = re.compile(
+    r"\b(options?|implied vol\w*|implied correlation|dispersion|volatility surface|skew|vix|variance swaps?|"
+    r"intraday|high[- ]frequency|minute|tick data|order[- ]?book|limit order|news|sentiment|text(ual)?|twitter|"
+    r"earnings|fundamentals?|accounting|analysts?|crypto\w*|bitcoin|perpetual|funding rate)\b", re.I)
+# The harness tests on SPY (US large-cap equity). A paper about another market, or one that rotates or ranks
+# several assets, would be judged on the wrong instrument, so it waits until the harness can load that market.
+NOT_SPY = re.compile(r"\b(commodit\w*|treasur\w*|bonds?|fixed[- ]income|credit|currenc\w*|forex|fx|rates?|"
+                     r"rotation|factors?|sectors?|industr\w*|stocks? (selection|picking)|small[- ]cap|emerging|"
+                     r"international|global|europe\w*|china|chinese|japan\w*|india\w*)\b", re.I)
 ATTEMPTS = "codegen_attempts.jsonl"
 
 
@@ -218,7 +234,14 @@ def candidates(cat, limit: int = 3, generated_dir: str | Path = "strategies/gene
         fams = set(c.extraction.families)
         if not SINGLE_ASSET_FAMILIES & fams or MULTI_ASSET_FAMILIES & fams:
             continue
-        if re.search(r"cross[- ]section|portfolio|pairs?\b|long[- ]short", c.paper.title, re.I):
+        if c.score.total < 25:                             # grade E: too little evidence to be worth testing yet
+            continue
+        if re.search(r"cross[- ]section|portfolio|pairs?\b|long[- ]short|rank\w*|screen\w*|holdings|13f|"
+                     r"overreaction|stock (prediction|selection|picking)|risk premium", c.paper.title, re.I):
+            continue
+        if NEEDS_OTHER_DATA.search(" ".join([c.paper.title, c.extraction.summary or "", c.paper.abstract or ""])):
+            continue                                       # daily prices of one instrument cannot test it
+        if NOT_SPY.search(c.paper.title):
             continue
         if not {a.value for a in c.triage.asset_classes} & {"equities", "etfs", "futures"}:
             continue

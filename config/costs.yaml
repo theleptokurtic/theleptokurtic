@@ -1,32 +1,34 @@
 # What it costs to run The Leptokurtic, shown on the "Costs & support" page (costs.html).
 # Edit the amounts (US dollars per month; leave empty to show "not listed yet") and the links below.
-# The page totals only the amounts that are filled in.
+# The page totals only the amounts that are filled in. List only what is actually paid today.
 items:
   - name: Domain name (theleptokurtic.com)
     purpose: The web address, renewed once a year
-    monthly:            # e.g. 1.0 for a $12/year domain
+    monthly: 1.25
+    note: $15 a year including tax
   - name: Website hosting (Cloudflare)
-    purpose: Serves the pages worldwide
+    purpose: Serves the pages worldwide, with DDoS protection and HTTPS
     monthly: 0
-    note: free plan
+    note: free plan; upgrade if traffic or attacks require it
   - name: Code, data and nightly runs (GitHub)
     purpose: Stores everything openly and runs the daily refresh
     monthly: 0
     note: free for public projects
   - name: AI key (Anthropic API)
     purpose: Writes code from papers each night so they can be tested
-    monthly:            # about 3 to 5; hard limit set at 10
-    note: capped by a monthly spending limit
+    monthly: 5          # update to the real amount after the first month (console: Usage)
+    note: capped by a $20 monthly spending limit
   - name: Claude subscription
     purpose: Used to build, review and maintain the site and its code
-    monthly:
+    monthly: 4
+    note: share of the monthly plan used for this project
   - name: Internet
     purpose: The share of the home connection used for the project
-    monthly:
+    monthly: 20
   - name: Market data (planned)
     purpose: Survivorship-free historical data for more reliable tests
     monthly:
-    note: not bought yet
+    note: planned, about $70 a month once bought
 
 # Donation links: leave empty until the accounts exist; the page shows them only when filled in.
 github_sponsors: ""     # e.g. https://github.com/sponsors/trbaluv

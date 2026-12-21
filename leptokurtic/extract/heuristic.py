@@ -18,16 +18,45 @@ _YEAR = r"(?:19[5-9]\d|20[0-4]\d)"
 _SNIP = 70
 
 
-def _snippet(text: str, m: re.Match) -> str:
-    a, b = max(0, m.start() - _SNIP), min(len(text), m.end() + _SNIP)
+def _span_snippet(text: str, start: int, end: int) -> str:
+    a, b = max(0, start - _SNIP), min(len(text), end + _SNIP)
     return ("…" if a else "") + text[a:b].strip() + ("…" if b < len(text) else "")
+
+
+def _snippet(text: str, m: re.Match) -> str:
+    return _span_snippet(text, m.start(), m.end())
+
+
+_MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*"
+_NAME = r"[A-Z][A-Za-z'’\-]+"
+_CITE = re.compile(rf"(?:{_NAME}|et al\.?)\s*[(\[]\s*{_YEAR}[a-z]?\s*[)\];,]|\(\s*(?:{_NAME}[^()]{{0,60}}?),?\s+{_YEAR}[a-z]?\s*[);]")
+
+
+def _is_citation(text: str, s: int, e: int) -> bool:
+    """Is the year at text[s:e] a reference to another paper ("Stambaugh (2003)", "Mendenhall [1992]",
+    "(Fama and French, 2008)", "(Benjamini and Hochberg 1995;") rather than a date in this paper's data?"""
+    before, after = text[max(0, s - 60):s], text[e:e + 3]
+    m = re.search(rf"({_NAME}|et al\.?)\s*[(\[]\s*$", before)
+    if m and not re.fullmatch(_MONTHS, m.group(1), re.I):
+        return True
+    if re.match(r"[a-z]?\s*[)\];]", after) and re.search(rf"\(\s*{_NAME}[^()]{{0,60}}$", before):
+        tail = re.search(rf"({_NAME}|et al\.?),?\s*$", before)
+        return bool(tail and not re.fullmatch(_MONTHS, tail.group(1), re.I))
+    return False
+
+
+def _about_cited_work(text: str, m: re.Match) -> bool:
+    """True when the sentence holding the match, up to the match, cites another paper, as in
+    "McLean and Pontiff (2016) report that returns decline out of sample": that fact belongs to the cited work."""
+    start = max(text.rfind(". ", 0, m.start()), text.rfind("\n", 0, m.start()), m.start() - 300, 0)
+    return bool(_CITE.search(text[start:m.start()]))
 
 
 def _first(text: str, patterns: list[str]) -> Evidence:
     for p in patterns:
-        m = re.search(p, text, flags=re.I)
-        if m:
-            return Evidence(value=True, snippet=_snippet(text, m))
+        for m in re.finditer(p, text, flags=re.I):
+            if not _about_cited_work(text, m):
+                return Evidence(value=True, snippet=_snippet(text, m))
     return Evidence()
 
 
@@ -52,15 +81,15 @@ def extract_sharpe(text: str) -> Evidence:
     for p in pats:
         for m in re.finditer(p, text, flags=re.I):
             v = float(m.group(1))
-            if -3 < v < 10:                      # reject years, percentages, etc.
+            if -3 < v < 10 and not _about_cited_work(text, m):   # reject years, percentages, others' results
                 return Evidence(value=v, snippet=_snippet(text, m))
     return Evidence()
 
 
 def extract_t_stat(text: str) -> Evidence:
-    m = re.search(r"t[- ]?stat(?:istic)?s?(?: of| =| above| exceeding)?\s*(-?\d+(?:\.\d+)?)", text, re.I)
-    if m and abs(float(m.group(1))) < 50:
-        return Evidence(value=float(m.group(1)), snippet=_snippet(text, m))
+    for m in re.finditer(r"t[- ]?stat(?:istic)?s?(?: of| =| above| exceeding)?\s*(-?\d+(?:\.\d+)?)", text, re.I):
+        if abs(float(m.group(1))) < 50 and not _about_cited_work(text, m):
+            return Evidence(value=float(m.group(1)), snippet=_snippet(text, m))
     return Evidence()
 
 
@@ -74,7 +103,9 @@ def extract_sample(text: str, published: date | None) -> tuple[Evidence, Evidenc
     "(1980/01/01−2015/07/31)". Falls back to "N years / two decades / 65 months".
     """
     max_year = date.today().year            # data can run past v1 of a revised preprint
-    years = [(m.start(), m.end(), int(m.group(0))) for m in re.finditer(rf"(?<!\d){_YEAR}(?!\d)", text)]
+    years = [(m.start(), m.end(), int(m.group(0))) for m in re.finditer(rf"(?<!\d){_YEAR}(?!\d)", text)
+             if not _is_citation(text, m.start(), m.end())]       # "Stambaugh (2003)" is not a sample date
+    pairs = []
     for (s0, e0, y0), (s1, e1, y1) in zip(years, years[1:], strict=False):
         between = text[e0:s1]
         if s1 - e0 > 45 or not (y0 < y1 <= max_year) or y1 - y0 > 120:
@@ -82,10 +113,19 @@ def extract_sample(text: str, published: date | None) -> tuple[Evidence, Evidenc
         # allow date tails like "/01/01" or "-08" after the first year, month names / day numbers before the second
         tail = re.sub(r"^[/.-]\d{1,2}([/.-]\d{1,2})?", "", between)
         if re.search(r"\b(to|through|thru|until|till|and)\b|[-–−]", tail, re.I) and not re.search(r"[;:]|\bin\b", tail):
-            m = re.search(re.escape(text[s0:e1]), text)
-            snip = _snippet(text, m)
-            return (Evidence(value=y0, snippet=snip), Evidence(value=y1, snippet=snip),
-                    Evidence(value=float(y1 - y0), snippet=snip))
+            pairs.append((s0, e1, y0, y1))
+    # Prefer a range introduced by sample wording ("our sample spans", "data from", "period"); a full paper has
+    # many incidental ranges (cited studies' periods, crisis episodes). An abstract usually opens with its main
+    # sample and then names sub-periods, so there the first range stands.
+    cue = re.compile(r"\b(sample|period|data|dataset|from|span|spans|spanning|cover|covers|covering|between|"
+                     r"monthly|daily|quarterly|weekly|observations?|returns)\b", re.I)
+    first = pairs[0] if pairs else None
+    pick = first if len(text) < 8000 else next((p for p in pairs if cue.search(text[max(0, p[0] - 80):p[0]])), first)
+    if pick:
+        s0, e1, y0, y1 = pick
+        snip = _span_snippet(text, s0, e1)
+        return (Evidence(value=y0, snippet=snip), Evidence(value=y1, snippet=snip),
+                Evidence(value=float(y1 - y0), snippet=snip))
     m = re.search(rf"(?:since |from )?({_YEAR})\s*(?:\)\s*)?(?:onwards|onward|to date|to (?:the )?present|-present|–present)",
                   text, re.I)
     if m:

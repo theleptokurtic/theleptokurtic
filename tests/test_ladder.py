@@ -232,3 +232,23 @@ def test_paper_to_python_cells_parse_and_never_upload():
     code = "\n".join(s for c, s in zip(nb["cells"], src, strict=True) if c["cell_type"] == "code")
     assert "requests.post" not in code and "urlopen" not in code      # nothing is sent anywhere by us
     assert "getpass" in code and "me/theleptokurtic" in code
+
+
+def test_full_text_extraction_ignores_citations_and_cited_results():
+    """Full papers are full of other papers' years and findings; those must not become this paper's facts."""
+    from datetime import date
+
+    from leptokurtic import taxonomy as tx
+    from leptokurtic.extract.heuristic import _first, extract_sample
+
+    filler = "We describe the construction of the anomaly portfolios in detail. " * 130     # make it full-text length
+    text = ("We exclude the Pastor and Stambaugh (2003) liquidity beta and the Acharya and Pedersen (2005) betas. "
+            "McLean and Pontiff (2016) report that anomaly returns decline out of sample. " + filler +
+            "Our monthly sample runs from January 1967 to December 2014. Markets are efficient with respect to "
+            "publicly available accounting information.")
+    start, end, _ = extract_sample(text, date(2019, 1, 1))
+    assert (start.value, end.value) == (1967, 2014)
+    assert _first(text, tx.OOS_PATTERNS).value is None              # that finding is McLean and Pontiff's
+    assert _first(text, tx.DATA_PUBLIC_PATTERNS).value is None      # efficiency wording, not open data
+    s2, e2, _ = extract_sample("Related work (Hongler (2018), Song (2019)) studies kernels.", None)
+    assert s2.value is None and e2.value is None

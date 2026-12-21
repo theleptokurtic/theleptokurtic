@@ -132,7 +132,8 @@ COST_PATTERNS = [r"transaction costs?", r"trading costs?", r"\bcommissions?\b", 
                  r"bid[- ]ask", r"net of (fees|costs)", r"after (transaction |trading )?costs", r"market impact",
                  r"costs? of \d", r"\d+\s*(bps|basis points) (per|round|one-way)"]
 CAPACITY_PATTERNS = [r"\bcapacity\b", r"\bliquidity\b", r"\bliquid\b", r"market impact", r"\bscalab"]
-DATA_PUBLIC_PATTERNS = [r"publicly available", r"open data", r"freely (available|downloadable)",
+DATA_PUBLIC_PATTERNS = [r"(data|dataset|database|series|returns|prices|code)\b[^.]{0,40}\b(publicly|freely) available",
+                        r"publicly available (data|dataset|database|sources?|from|at|on)\b", r"open data", r"freely (available|downloadable)",
                         r"yahoo finance", r"kenneth french", r"\bfred\b", r"common crawl"]
 
 

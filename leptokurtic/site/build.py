@@ -151,7 +151,8 @@ def screener_rows(cards: list[dict], reviews: list[dict]) -> list[dict]:
         cands = (d.get("verification") or {}).get("code_candidates") or []
         rows.append({
             "k": "p", "id": d["id"], "t": p["title"], "y": (p["published"] or "")[:4],
-            "fam": x["families"][:4], "a": [a for a in d["triage"]["asset_classes"] if a in ("equities", "etfs", "futures")],
+            "fam": x["families"][:4],
+            "a": [a for a in d["triage"]["asset_classes"] if a in ("equities", "etfs", "futures")],
             "r": d["triage"]["region"], "g": display_grade(s["grade"], s["coverage"]), "s": round(s["total"]),
             "sh": v(x, "sharpe"), "ts": v(x, "t_stat"), "yr": v(x, "sample_years"),
             "y0": v(x, "sample_start"), "y1": v(x, "sample_end"),
@@ -165,7 +166,8 @@ def screener_rows(cards: list[dict], reviews: list[dict]) -> list[dict]:
         if r.get("section") == "data":
             continue
         rows.append({
-            "k": "r", "id": r["id"], "t": r["title"], "y": str(r.get("data_end") or ""), "fam": r.get("families", [])[:4],
+            "k": "r", "id": r["id"], "t": r["title"], "y": str(r.get("data_end") or ""),
+            "fam": r.get("families", [])[:4],
             "a": ["futures"] if "futures" in (r.get("portfolio") or "").lower() else ["equities"]
             if re.search(r"stock|equit|s&p|etf", r.get("portfolio") or "", re.I) else [],
             "r": "us", "g": f"R{r['rating']}" if r.get("rating") else "R?", "s": None,

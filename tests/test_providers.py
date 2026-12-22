@@ -169,6 +169,7 @@ def test_finance_subject_gate():
 
 
 def test_codegen_batch_names_match_runner(tmp_path, monkeypatch):
+    monkeypatch.setenv("LEPTO_ALLOW_UNSANDBOXED_CODEGEN", "1")      # what the sandboxed job will set
     """Generated files use underscores; the verdict step must still find them by card id, and each paper is
     tried only once."""
     import shutil
@@ -311,3 +312,15 @@ def test_codegen_refuses_proxies_and_retries_cut_off_replies(monkeypatch, tmp_pa
             assert any("proxy" in e for e in res.errors)
     assert codegen.NEEDS_MODEL.search("Regime-Aware LightGBM for Stock Market Forecasting")
     assert not codegen.NEEDS_MODEL.search("Performance of Time-series Momentum Strategy: US Evidence")
+
+
+def test_generated_code_is_off_by_default(monkeypatch, tmp_path):
+    """Audit F1: without the explicit sandbox flag, nothing AI-written is generated or executed."""
+    from leptokurtic import runner
+
+    monkeypatch.delenv("LEPTO_ALLOW_UNSANDBOXED_CODEGEN", raising=False)
+    gen = tmp_path / "generated"
+    gen.mkdir()
+    (gen / "some_card.py").write_text("raise SystemExit('must not run')\n")
+    monkeypatch.setattr(runner, "GENERATED", gen)
+    assert runner.implemented({"some-card", "some_card"}) == {}

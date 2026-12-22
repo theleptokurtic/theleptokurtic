@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import importlib.util
 import inspect
+import os
 from datetime import date
 from pathlib import Path
 
@@ -34,7 +35,10 @@ def load_strategy_class(path: Path):
 def implemented(card_ids: set[str]) -> dict[str, tuple[Path, str]]:
     """card id -> (strategy file, implementation label)."""
     found = {}
-    for f in sorted(GENERATED.glob("*.py")):
+    # SECURITY (audit F1): AI-written files are executed in-process, so they run only where explicitly allowed
+    # (a job with no secrets and no push rights). Hand-written strategies under strategies/ are unaffected.
+    generated = sorted(GENERATED.glob("*.py")) if os.getenv("LEPTO_ALLOW_UNSANDBOXED_CODEGEN") == "1" else []
+    for f in generated:
         cid = f.stem if f.stem in card_ids else f.stem.replace("_", "-")
         if cid in card_ids:
             found[cid] = (f, "implementation of the paper's rules (generated, checked)")

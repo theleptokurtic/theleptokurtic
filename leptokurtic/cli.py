@@ -452,8 +452,11 @@ def main(argv: list[str] | None = None) -> int:
     rp.add_argument("--ticker", default="SPY")
     rp.add_argument("--limit", type=int, default=20)
     rp.add_argument("--sims", type=int, default=1000)
-    rp.add_argument("--generate", type=int, default=int(os.getenv("LEPTO_CODEGEN_LIMIT", "3")),
-                    help="first write code for this many new papers (needs an AI key; default 3, 0 = off)")
+    # SECURITY (audit F1, 2026-12-22): AI-written code must not be written or run in a job that holds secrets
+    # and push rights. Off unless LEPTO_ALLOW_UNSANDBOXED_CODEGEN=1, which only a sandboxed job may set.
+    _cg_default = int(os.getenv("LEPTO_CODEGEN_LIMIT", "3")) if os.getenv("LEPTO_ALLOW_UNSANDBOXED_CODEGEN") == "1" else 0
+    rp.add_argument("--generate", type=int, default=_cg_default,
+                    help="first write code for this many new papers (off by default until the sandboxed job exists)")
     rp.add_argument("--provider", help="data source: yahoo (default), openbb, ... (or set LEPTO_DATA_PROVIDER)")
     rp.set_defaults(fn=cmd_replicate)
 

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…the entire 2001 to 2019 test sample. This design is due primarily to capacity in computational resources. Adopting a rolling window and repeatedly…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,12 +22,24 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
       "momentum",
-      "mean_reversion"
+      "seasonality_calendar",
+      "technical_indicators"
     ],
-    "instruments": [],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks",
+      "500 stocks"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -35,28 +48,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e-day), medium (20-day), and long (60-day) horizons. We use CNN-based out-of-sample predictions as signals in a number of asset pricing analyses. Our mai…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…P for all ﬁrms listed on NYSE, AMEX, and NASDAQ. Our sample runs from 1993 to 2019 based on the fact that daily opening, high, and low prices ﬁrst becom…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…P for all ﬁrms listed on NYSE, AMEX, and NASDAQ. Our sample runs from 1993 to 2019 based on the fact that daily opening, high, and low prices ﬁrst becom…",
+      "value": 1993
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…P for all ﬁrms listed on NYSE, AMEX, and NASDAQ. Our sample runs from 1993 to 2019 based on the fact that daily opening, high, and low prices ﬁrst becom…",
+      "value": 26.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of 1.8 across CNN models. Long-short H-L strategies earn an- nualized Sharpe ratios of 7.2, 6.8, and 4.9 for CNN models based on 5-, 20-, and 60-day images, res…",
+      "value": 7.2
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,11 +82,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…not appear attributable to differences in limits to arbitrage such as trading costs. Image-based CNN strategies have portfolio turnover that is nearly id…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 149003,
+    "pages": 57,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "re-imag-in-ing-price-trends",
   "key": "doi:10.1111/jofi.13268",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -129,26 +147,26 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 36.71: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "26 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -163,15 +181,12 @@
         "reason": "journal: The Journal of Finance"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 74.0
   },
   "triage": {
     "asset_classes": [

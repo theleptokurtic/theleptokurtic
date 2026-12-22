@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,12 +18,21 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…side their local market or globally (international funds). We use the Carhart (1997) four-factor model to measure risk-adjusted performance, but we…",
+      "value": "Carhart 4"
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "factor_investing",
+      "momentum",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "Nasdaq",
+      "Sector ETFs"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,18 +45,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of 16,316 open–end actively managed equity funds in 27 countries over 1997–2007. We focus on the sample of funds that invest in their local market (d…",
+      "value": 2007
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of 16,316 open–end actively managed equity funds in 27 countries over 1997–2007. We focus on the sample of funds that invest in their local market (d…",
+      "value": 1997
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of 16,316 open–end actively managed equity funds in 27 countries over 1997–2007. We focus on the sample of funds that invest in their local market (d…",
+      "value": 10.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -61,14 +71,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…and statistically signiﬁcant effect (the coefﬁcient is 0.0517 with a t-statistic of 4.58) on performance in the sample of non-US funds. A one-standard deviati…",
+      "value": 4.58
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…untry- level trading costs in basis points. We use the annual average transaction cost (including commissions, fees, and price impact) from the Global Unive…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 112518,
+    "pages": 43,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "the-determinants-of-mutual-fund-performance-a-cross-country-study",
   "key": "doi:10.1093/rof/rfs013",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -116,14 +131,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 4.58: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "10 years of data"
       },
       {
         "max_points": 20.0,
@@ -134,8 +149,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 5.0,
-        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -150,15 +165,12 @@
         "reason": "journal: European Finance Review"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 11.0
+    "total": 60.0
   },
   "triage": {
     "asset_classes": [

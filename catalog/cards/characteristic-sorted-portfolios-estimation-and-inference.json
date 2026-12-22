@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,19 +18,27 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…M., and Linton, O. (2012), “Eﬃcient Semiparametric Estimation of the Fama-French Model and Extensions,” Econometrica, 80, 713–754. Conrad, J. S., Cooper, M.…",
+      "value": "Fama-French 3"
     },
     "families": [
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
       "momentum",
-      "factor_investing"
+      "sentiment_text"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…cial Economics, 96, 175–194. Lo, A. W., and MacKinlay, A. C. (1990), “Data-snooping Biases in Tests of Financial Asset Pricing Models,” Review of Financi…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
@@ -38,18 +47,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…thods and is robust to diﬀerent sub-periods including the period from 1980–2015. Moreover, this conclusion would not be reached with the ad-hoc, yet…",
+      "value": 2015
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…thods and is robust to diﬀerent sub-periods including the period from 1980–2015. Moreover, this conclusion would not be reached with the ad-hoc, yet…",
+      "value": 1980
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…thods and is robust to diﬀerent sub-periods including the period from 1980–2015. Moreover, this conclusion would not be reached with the ad-hoc, yet…",
+      "value": 35.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -67,7 +76,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 93829,
+    "pages": 46,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1809.03584"
+  },
   "id": "characteristic-sorted-portfolios-estimation-and-inference",
   "key": "doi:10.1162/rest_a_00883",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -130,14 +144,14 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "35 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
       },
       {
         "max_points": 15.0,
@@ -158,16 +172,15 @@
         "reason": "journal: The Review of Economics and Statistics"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 34.0
   },
   "triage": {
     "asset_classes": [],

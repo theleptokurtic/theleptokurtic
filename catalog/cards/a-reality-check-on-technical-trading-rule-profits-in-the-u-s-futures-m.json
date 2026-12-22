@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,41 +22,49 @@
       "value": null
     },
     "families": [
-      "technical_indicators"
+      "factor_investing",
+      "momentum",
+      "technical_indicators",
+      "trend_following"
     ],
     "instruments": [
-      "17 futures markets"
+      "S&P 500",
+      "Dow Jones",
+      "Commodity futures",
+      "17 futures contracts"
     ],
-    "methods": [],
+    "methods": [
+      "deep_learning"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": "A reality check on technical trading rule profits in the U.S. futures markets This ar…",
+      "snippet": "A reality check on technical trading rule profits in the U.S. futures markets A Reali…",
       "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…families” of trading systems, markets, in- sample estimation periods, out-of-sample periods, and trading model assumptions including performance criteria…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…y of technical trading rules in U.S. futures markets during the years 1985–2004. Statistical significance of performance across the trading rules is…",
+      "snippet": "…ofitability of technical trading rules in US futures markets over the 1985-2004 period. To account for data snooping biases, we evaluate statistical…",
       "value": 2004
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…y of technical trading rules in U.S. futures markets during the years 1985–2004. Statistical significance of performance across the trading rules is…",
+      "snippet": "…ofitability of technical trading rules in US futures markets over the 1985-2004 period. To account for data snooping biases, we evaluate statistical…",
       "value": 1985
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…y of technical trading rules in U.S. futures markets during the years 1985–2004. Statistical significance of performance across the trading rules is…",
+      "snippet": "…ofitability of technical trading rules in US futures markets over the 1985-2004 period. To account for data snooping biases, we evaluate statistical…",
       "value": 19.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…the 17 contracts, the best rule produces a statistically significant Sharpe ratio of 1.23. Even with lower transaction costs of $50, the best rules produce sta…",
+      "value": 1.23
     },
     "simulation_only": {
       "method": "heuristic",
@@ -68,11 +77,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ods, and trading model assumptions including performance criteria and transaction costs. For example, a researcher may investigate a number of in-sample opti…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 61506,
+    "pages": 41,
+    "source": "open-access copy listed by OpenAlex: https://ageconsearch.umn.edu/record/19039/files/cp05pa01.pdf"
+  },
   "id": "a-reality-check-on-technical-trading-rule-profits-in-the-u-s-futures-m",
   "key": "doi:10.1002/fut.20435",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,8 +138,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 5.36: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -136,14 +150,14 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -158,15 +172,12 @@
         "reason": "Journal of Futures Markets (ABDC A)"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "D",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 31.0
+    "total": 74.0
   },
   "triage": {
     "asset_classes": [
@@ -179,5 +190,8 @@
     "region": "us",
     "relevance": 0.81
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-22"
+  }
 }

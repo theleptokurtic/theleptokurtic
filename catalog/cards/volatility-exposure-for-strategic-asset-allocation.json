@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…reviously underlined for the volatility strategies: the LV strategy's capacity to reduce risks, the VRP strategy's capacity to boost returns, and th…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,14 +18,21 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ity1. Qualitatively, the variance risk premium is consistent with the Capital Asset Pricing Model (CAPM) framework and the well documented negative correlation between…",
+      "value": "CAPM"
     },
     "families": [
-      "volatility",
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "momentum",
+      "sentiment_text",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -33,28 +41,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…exposure to volatility strategies, and the second is used to measure out-of-sample performances. Moreover, we also controlled for the stability of our r…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…d the VIX index, estimated econometrically over the period from March 2004 to August 2008. Finally, we consider a rolling 1-month investment in VIX futures, on…",
+      "value": 2008
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…d the VIX index, estimated econometrically over the period from March 2004 to August 2008. Finally, we consider a rolling 1-month investment in VIX futures, on…",
+      "value": 2004
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…d the VIX index, estimated econometrically over the period from March 2004 to August 2008. Finally, we consider a rolling 1-month investment in VIX futures, on…",
+      "value": 4.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…le, the VRP strategy appears to be the most attractive, with a global Sharpe ratio of 2.3 and an annualized return of 37.1%. Equities (0.4 and 7.9%) and LV str…",
+      "value": 2.3
     },
     "simulation_only": {
       "method": "heuristic",
@@ -67,11 +75,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e exposed to measurement errors due to the no- price jump hypothesis, bid-ask spreads and state dependencies. Carr and Wu (2009) conducted a large…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -80,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 40367,
+    "pages": 34,
+    "source": "open-access copy listed by OpenAlex: https://dipot.ulb.ac.be/dspace/bitstream/2013/54307/1/RePEc_sol_wpaper_08-034.pdf"
+  },
   "id": "volatility-exposure-for-strategic-asset-allocation",
   "key": "doi:10.3905/jpm.2010.36.3.105",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,26 +137,26 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 4.60: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -158,16 +171,14 @@
         "reason": "The Journal of Portfolio Management (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 60.0
   },
   "triage": {
     "asset_classes": [
@@ -182,5 +193,8 @@
     "region": "unknown",
     "relevance": 0.48
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-22"
+  }
 }

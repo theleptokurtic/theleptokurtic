@@ -1,32 +1,45 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ice is motivated by market eﬃciency, computational fea- sibility, and liquidity. The S&P 500 contains the leading 500 companies of the U.S. stock mar…",
+      "value": true
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of cran/partialCI cites 10.1080/14697688.2017.1370122",
+      "value": "https://github.com/cran/partialCI"
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…commercial purposes, to exhibit the documents publicly, to make them publicly available on the internet, or to distribute or otherwise use the documents in publ…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hird, we deploy the recently developed Fama- French ﬁve-factor model (FF5), in line with Fama and French (2015). It nests the three- factor mod…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "stat_arb_pairs"
+      "allocation_portfolio",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "stat_arb_pairs",
+      "value_fundamental"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "Dow Jones",
+      "CRSP stocks",
+      "20 stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,23 +52,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data-set of the S&P 500 constituents. We fin…",
+      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data set of the S&P 500 constituents. We ﬁnd…",
       "value": 2015
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data-set of the S&P 500 constituents. We fin…",
+      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data set of the S&P 500 constituents. We ﬁnd…",
       "value": 1990
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data-set of the S&P 500 constituents. We fin…",
+      "snippet": "…l cointegration against several classical pairs trading variants from 1990 until 2015, on a survivor bias free data set of the S&P 500 constituents. We ﬁnd…",
       "value": 25.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…at approximately half the standard deviation, leading to a favorable Sharpe ratio of 1.1 after transaction costs. Interestingly enough, this tendency is even…",
+      "value": 1.1
     },
     "simulation_only": {
       "method": "heuristic",
@@ -65,13 +78,13 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tion costs - which is large in an economical and a statistical sense (t-statistic = 5.67). This picture barely changes with the inclusion of transaction costs…",
+      "value": 5.67
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…P 500 constituents. We find annualized returns of more than 12% after transaction costs. These results can only partially be explained by common sources of s…",
+      "snippet": "…constituents. We ﬁnd annualized returns of more than 12 percent after transaction costs. These results can only partially be explained by common sources of s…",
       "value": true
     },
     "walk_forward": {
@@ -81,10 +94,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 72217,
+    "pages": 43,
+    "source": "open-access copy listed by OpenAlex: https://www.econstor.eu/bitstream/10419/140632/1/858609614.pdf"
+  },
   "id": "pairs-trading-with-partial-cointegration",
   "key": "doi:10.1080/14697688.2017.1370122",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,8 +143,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 5.67: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -143,14 +161,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 10.0,
+        "reason": "code available; public data"
       },
       {
         "max_points": 10.0,
@@ -159,14 +177,12 @@
         "reason": "Quantitative Finance (ABDC A)"
       }
     ],
-    "coverage": 0.5,
-    "flags": [
-      "abstract_only"
-    ],
-    "grade": "D",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 39.0
+    "total": 79.0
   },
   "triage": {
     "asset_classes": [
@@ -179,5 +195,39 @@
     "region": "us",
     "relevance": 0.81
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of cran/partialCI cites 10.1080/14697688.2017.1370122",
+        "match": "strong",
+        "stars": 4,
+        "url": "https://github.com/cran/partialCI"
+      },
+      {
+        "evidence": "financialnoob/pairs_trading mentions the paper's title",
+        "match": "title",
+        "stars": 350,
+        "url": "https://github.com/financialnoob/pairs_trading"
+      },
+      {
+        "evidence": "Arijit2175/QuantPair mentions the paper's title",
+        "match": "title",
+        "stars": 2,
+        "url": "https://github.com/Arijit2175/QuantPair"
+      },
+      {
+        "evidence": "Louphi/Partial-Cointegration mentions the paper's title",
+        "match": "title",
+        "stars": 1,
+        "url": "https://github.com/Louphi/Partial-Cointegration"
+      },
+      {
+        "evidence": "ard714/ugp_kalman_filter mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/ard714/ugp_kalman_filter"
+      }
+    ],
+    "code_checked": "2026-12-22"
+  }
 }

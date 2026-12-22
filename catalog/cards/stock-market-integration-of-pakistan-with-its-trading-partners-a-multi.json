@@ -3,7 +3,7 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…lopments in stock market integration have increased the stability and liquidity of markets, and decreased the diversification benefits for investors.…",
+      "snippet": "…lopments in stock market integration have increased the stability and liquidity of markets, and decreased the diversiﬁcation beneﬁts for investors. I…",
       "value": true
     },
     "code_url": {
@@ -21,7 +21,12 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
+      "stat_arb_pairs"
+    ],
     "instruments": [],
     "methods": [
       "econometric"
@@ -67,7 +72,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 65066,
+    "pages": 23,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2071-1050/11/2/303/pdf?version=1547025893"
+  },
   "id": "stock-market-integration-of-pakistan-with-its-trading-partners-a-multi",
   "key": "doi:10.3390/su11020303",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -155,7 +165,6 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],

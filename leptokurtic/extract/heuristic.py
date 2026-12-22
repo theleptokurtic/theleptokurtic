@@ -123,8 +123,13 @@ def _not_own_value(text: str, m: re.Match) -> bool:
                  text[max(0, m.start() - 40):m.start(1)], re.I):        # "a hurdle of Sharpe above 3.0"
         return True
     # only a benchmark named right before "Sharpe" in the same clause: "the benchmark has a Sharpe ratio of 0.4"
-    return bool(re.search(r"\b(benchmark|buy[- ]and[- ]hold|passive|the market'?s?|the index'?s?)\b[^,;.]{0,25}$",
-                          before, re.I))
+    if re.search(r"\b(benchmark|buy[- ]and[- ]hold|passive|the market'?s?|the index'?s?)\b[^,;.]{0,25}$",
+                 before, re.I):
+        return True
+    # or a sentence about rivals: "the closest competitors ... are TREND and WSTR, which achieve Sharpe ratios of 2.9"
+    sent = text[max(text.rfind(". ", 0, m.start()), m.start() - 250, 0):m.start()]
+    return bool(re.search(r"\b(competitors?|rivals?|baselines?|benchmark (strateg\w+|models?|portfolios?))\b",
+                          sent, re.I))
 
 
 def extract_t_stat(text: str) -> Evidence:

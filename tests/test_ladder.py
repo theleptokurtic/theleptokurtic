@@ -274,3 +274,12 @@ def test_extraction_skips_negated_claims_and_numbers_that_are_not_the_papers_sha
     assert extract_sharpe("an equal-market Sharpe ratio of 1.33").value == 1.33
     assert extract_t_stat("a t-statistic above 4 against the Fama-French model").value == 4.0
     assert extract_t_stat("we require a t-statistic above 3.0 for a factor").value is None
+
+
+def test_a_competitors_sharpe_is_not_the_papers():
+    from leptokurtic.extract.heuristic import extract_sharpe
+
+    t = ("The closest competitors to image-based forecasts are TREND and WSTR, which achieve Sharpe ratios of 2.9. "
+         "Long-short H-L strategies earn annualized Sharpe ratios of 7.2 for CNN models.")
+    assert extract_sharpe(t).value == 7.2
+    assert extract_sharpe("a Sharpe ratio of 2.51 versus -0.61 for momentum").value == 2.51

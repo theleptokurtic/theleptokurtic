@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Strategy screener · {{ site_name }}{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <p class="kicker">Screener · {{ n_papers_scr }} papers + {{ n_reviews_scr }} practitioner reviews · all free</p>
+  <h1>Strategy screener</h1>
+  <p class="lede">Every strategy paper in the catalog in one table. Filter by family, market, grade and the
+    facts each paper reports, then sort any column. Every number comes from the paper itself (its quote is on the
+    paper's page) or from our own re-test. Educational scientific research, not investment advice.</p>
+</section>
+
+<section class="scr" aria-label="Screener">
+  <form class="scr-bar" id="scr-form" onsubmit="return false">
+    <label class="scr-q"><span class="sr-only">Search titles</span>
+      <input type="search" id="f-q" placeholder="Search titles…" autocomplete="off"></label>
+    <label>Family <select id="f-fam"><option value="">All</option>
+      {% for k, lbl in family_labels.items() %}<option value="{{ k }}">{{ lbl }}</option>{% endfor %}</select></label>
+    <label>Market <select id="f-a"><option value="">All</option>
+      {% for k, lbl in asset_labels.items() %}<option value="{{ k }}">{{ lbl }}</option>{% endfor %}</select></label>
+    <label>Grade <select id="f-g"><option value="">All</option>
+      <option value="A">A</option><option value="B">B</option><option value="AB">A or B</option>
+      <option value="C">C</option><option value="D">D</option><option value="E">E</option>
+      <option value="NI">Not enough info</option><option value="R">Practitioner reviews</option></select></label>
+    <label>Source <select id="f-k"><option value="">Papers and reviews</option>
+      <option value="p">Papers only</option><option value="r">Practitioner reviews only</option></select></label>
+    <label>Min test years <input type="number" id="f-yr" min="0" max="100" step="1" inputmode="numeric" placeholder="any"></label>
+    <fieldset class="scr-checks"><legend class="sr-only">Must report</legend>
+      <label><input type="checkbox" id="f-sh"> Sharpe reported</label>
+      <label><input type="checkbox" id="f-oos"> Out-of-sample test</label>
+      <label><input type="checkbox" id="f-tc"> Costs included</label>
+      <label><input type="checkbox" id="f-code"> Code available</label>
+      <label><input type="checkbox" id="f-v"> Our verdict</label>
+    </fieldset>
+    <div class="scr-actions">
+      <button type="button" id="f-reset" class="scr-btn">Reset</button>
+      <button type="button" id="f-csv" class="scr-btn">⬇ Download CSV</button>
+    </div>
+  </form>
+  <p class="scr-count" id="scr-count" aria-live="polite">Loading…</p>
+  <div class="act-table-wrap">
+    <table class="scr-table" id="scr-table">
+      <thead><tr>
+        <th data-k="t" aria-sort="none"><button type="button">Strategy</button></th>
+        <th data-k="y" aria-sort="none"><button type="button">Year</button></th>
+        <th data-k="fam"><span>Family</span></th>
+        <th data-k="a"><span>Market</span></th>
+        <th data-k="g" aria-sort="none"><button type="button" title="Our credibility grade (A best). R = practitioner review rating.">Grade</button></th>
+        <th data-k="sh" aria-sort="none"><button type="button" title="Sharpe ratio reported by the paper">Paper Sharpe</button></th>
+        <th data-k="ts" aria-sort="none"><button type="button" title="t-statistic reported by the paper">t-stat</button></th>
+        <th data-k="yr" aria-sort="none"><button type="button" title="Length of the test period in years">Test period</button></th>
+        <th data-k="chk"><span title="OOS = out-of-sample test, WF = walk-forward, Costs = trading costs included, MT = multiple-testing correction">Checks</span></th>
+        <th data-k="v" aria-sort="none"><button type="button" title="Our independent re-test: APPROVE / CONDITIONAL / REJECT">Our verdict</button></th>
+      </tr></thead>
+      <tbody id="scr-body"><tr><td colspan="10" class="empty">Loading the screener…</td></tr></tbody>
+    </table>
+  </div>
+  <p class="scr-more"><button type="button" id="scr-more" class="scr-btn" hidden>Show 100 more</button></p>
+  <p class="fine">Paper Sharpe and t-stat are the authors' own numbers, before our checks, often in-sample and
+    sometimes before costs. They are not comparable across papers without reading how each was measured. A blank
+    means the paper (or the part we could read) does not state it. The data behind this page is open:
+    <a href="{{ root }}screener.json">screener.json</a>.</p>
+</section>
+<script src="{{ root }}static/screener.js?v={{ asset_v }}" defer></script>
+{% endblock %}

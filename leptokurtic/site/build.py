@@ -137,6 +137,45 @@ def _index_row(d: dict) -> dict:
     }
 
 
+def screener_rows(cards: list[dict], reviews: list[dict]) -> list[dict]:
+    """Compact rows for the screener (one table of papers and practitioner reviews). Short keys keep the file
+    small; every value is a fact already shown on the paper's page, with its quote there."""
+    def v(x, k):
+        val = (x.get(k) or {}).get("value")
+        return None if val in (None, "", False) else val
+
+    rows = []
+    for d in cards:
+        p, x, s = d["paper"], d["extraction"], d["score"]
+        rep = d.get("replication") or {}
+        cands = (d.get("verification") or {}).get("code_candidates") or []
+        rows.append({
+            "k": "p", "id": d["id"], "t": p["title"], "y": (p["published"] or "")[:4],
+            "fam": x["families"][:4], "a": [a for a in d["triage"]["asset_classes"] if a in ("equities", "etfs", "futures")],
+            "r": d["triage"]["region"], "g": display_grade(s["grade"], s["coverage"]), "s": round(s["total"]),
+            "sh": v(x, "sharpe"), "ts": v(x, "t_stat"), "yr": v(x, "sample_years"),
+            "y0": v(x, "sample_start"), "y1": v(x, "sample_end"),
+            "oos": bool(v(x, "out_of_sample")), "wf": bool(v(x, "walk_forward")), "tc": bool(v(x, "transaction_costs")),
+            "mt": bool(v(x, "multiple_testing")), "ft": bool(d.get("fulltext")),
+            "code": bool(v(x, "code_url")) or bool(cands),
+            "v": rep.get("verdict"), "osr": rep.get("oos_sharpe") if rep.get("verdict") else None,
+            "st": stage_of(d),
+        })
+    for r in reviews:
+        if r.get("section") == "data":
+            continue
+        rows.append({
+            "k": "r", "id": r["id"], "t": r["title"], "y": str(r.get("data_end") or ""), "fam": r.get("families", [])[:4],
+            "a": ["futures"] if "futures" in (r.get("portfolio") or "").lower() else ["equities"]
+            if re.search(r"stock|equit|s&p|etf", r.get("portfolio") or "", re.I) else [],
+            "r": "us", "g": f"R{r['rating']}" if r.get("rating") else "R?", "s": None,
+            "sh": None, "ts": None, "yr": r.get("data_years"), "y0": r.get("data_start"), "y1": r.get("data_end"),
+            "oos": bool(r.get("oos_reported")), "wf": False, "tc": bool(r.get("costs_tested")), "mt": False,
+            "ft": True, "code": False, "v": None, "osr": None, "st": "replicated", "src": r.get("provider"),
+        })
+    return rows
+
+
 def fulltext_priority(d: dict) -> float:
     """Rank abstract-only cards by how much a full text would help (higher first).
 
@@ -464,6 +503,12 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         day["papers"] = [{**d, "plain": [x.replace("The notebook below gives you", "The paper's page has")
                                          for x in d["plain"]]} for d in day["papers"]]
     render("today.html", out / "today.html", page="today", root="", days=pick_days)
+    scr = screener_rows(cards, reviews)
+    (out / "screener.json").write_text(json.dumps({"generated": ctx["built"], "rows": scr}, ensure_ascii=False,
+                                                  separators=(",", ":")), encoding="utf-8")
+    render("screener.html", out / "screener.html", page="screener", root="",
+           n_rows=len(scr), n_papers_scr=sum(1 for r in scr if r["k"] == "p"),
+           n_reviews_scr=sum(1 for r in scr if r["k"] == "r"))
     (out / "daily.xml").write_text(daily_feed(pick_days, ctx["base_url"], ctx["site_name"]), encoding="utf-8")
     costs_path = Path(catalog_dir).resolve().parent / "config" / "costs.yaml"
     costs = (yaml.safe_load(costs_path.read_text(encoding="utf-8")) if costs_path.exists() else None) or {}
@@ -491,6 +536,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         "/catalog-full.json\n  Access-Control-Allow-Origin: *\n"   # open data: readable by local tools
         "/data/*\n  Content-Type: text/csv; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/catalog.json\n  Access-Control-Allow-Origin: *\n"
+        "/screener.json\n  Access-Control-Allow-Origin: *\n"
         "/feed.xml\n  Content-Type: application/atom+xml; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/daily.xml\n  Content-Type: application/atom+xml; charset=utf-8\n  Access-Control-Allow-Origin: *\n"
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
@@ -501,7 +547,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
     urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html", "activity.html",
-             "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "today.html", "costs.html"]
+             "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "today.html", "costs.html",
+             "screener.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages
             + [f"review/{r['id']}.html" for r in review_pages])
     (out / "sitemap.xml").write_text(

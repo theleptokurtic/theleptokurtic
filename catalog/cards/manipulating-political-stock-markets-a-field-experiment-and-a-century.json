@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…for public information. This would call into question the predictive capacity of prediction market. Section C. Information-Based Manipulation This…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -20,9 +21,15 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text"
+    ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,18 +42,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…have operated on Wall Street (1880-1944), the Iowa Electronic Market (1988-present), and TradeSports (2001-present). Proponents claim such markets efficiently aggregate informa…",
-      "value": 2001
+      "snippet": "…have operated on Wall Street (1880-1944), the Iowa Electronic Market (1988-present), and TradeSports (2001-present). Proponents claim such markets effic… [end = publication year]",
+      "value": 2006
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…have operated on Wall Street (1880-1944), the Iowa Electronic Market (1988-present), and TradeSports (2001-present). Proponents claim such markets efficiently aggregate informa…",
+      "snippet": "…have operated on Wall Street (1880-1944), the Iowa Electronic Market (1988-present), and TradeSports (2001-present). Proponents claim such markets effic…",
       "value": 1988
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…have operated on Wall Street (1880-1944), the Iowa Electronic Market (1988-present), and TradeSports (2001-present). Proponents claim such markets efficiently aggregate informa…",
-      "value": 13.0
+      "snippet": "…have operated on Wall Street (1880-1944), the Iowa Electronic Market (1988-present), and TradeSports (2001-present). Proponents claim such markets effic…",
+      "value": 18.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,11 +71,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…akes (or signed agreements) of both parties and charge a five percent commission on the winnings. Our information about these markets comes from artic…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +84,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-22",
+    "characters_read": 95752,
+    "pages": 59,
+    "source": "open-access copy listed by OpenAlex: https://s3.amazonaws.com/fieldexperiments-papers2/papers/00325.pdf"
+  },
   "id": "manipulating-political-stock-markets-a-field-experiment-and-a-century",
   "key": "title:manipulating political stock markets a field experiment and a century of observational data",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -116,7 +128,7 @@
         "max_points": 20.0,
         "name": "Sample length",
         "points": 14.0,
-        "reason": "13 years of data"
+        "reason": "18 years of data"
       },
       {
         "max_points": 20.0,
@@ -127,8 +139,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -143,15 +155,12 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 16.0
+    "total": 31.0
   },
   "triage": {
     "asset_classes": [

@@ -20,7 +20,16 @@ from pathlib import Path
 
 ALLOWED_IMPORTS = {"numpy", "pandas", "math", "typing", "dataclasses", "leptokurtic.strategy_base", "__future__"}
 FORBIDDEN_CALLS = {"open", "exec", "eval", "compile", "__import__", "input", "globals", "locals", "setattr",
-                   "getattr", "delattr", "breakpoint"}
+                   "getattr", "delattr", "breakpoint", "vars", "dir", "type", "object", "memoryview", "help",
+                   "exit", "quit"}
+# Audit F1: numpy / pandas reach files, the network and code evaluation through methods, not imports.
+# Any attribute matching this is refused, whatever object it hangs off.
+IO_ATTRS = re.compile(r"^(to_\w+|read_\w+|from_\w+|fromfile|tofile|load|loads|save|savez\w*|savetxt|loadtxt|"
+                      r"genfromtxt|memmap|fromregex|frombuffer|DataSource|eval|query|pipe|system|popen|ctypes|"
+                      r"ctypeslib|lib|testing|f2py|distutils|os|sys|io|builtins|compat|util|api|plotting|"
+                      r"style|ExcelWriter|HDFStore|options|set_option)$")
+# Audit F3: operations that look into later bars.
+FUTURE_ATTRS = {"bfill", "backfill", "roll"}
 FORBIDDEN_NAMES = {"os", "sys", "subprocess", "socket", "requests", "urllib", "shutil", "pathlib", "pickle"}
 WINDOW_METHODS = {"rolling", "expanding", "ewm", "groupby", "resample"}
 FULL_SAMPLE_STATS = {"mean", "std", "var", "median", "quantile", "max", "min", "sum", "rank", "zscore"}
@@ -59,6 +68,15 @@ def _receiver_chain(node: ast.AST) -> list[str]:
     return names
 
 
+def _is_params_ref(node: ast.AST) -> bool:
+    """self.params["k"] or p["k"] (with p = self.params), optionally wrapped in int()."""
+    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "int" and node.args:
+        node = node.args[0]
+    return isinstance(node, ast.Subscript) and isinstance(node.slice, ast.Constant) and (
+        (isinstance(node.value, ast.Attribute) and node.value.attr == "params")
+        or (isinstance(node.value, ast.Name) and node.value.id in ("p", "params")))
+
+
 def static_check(code: str) -> CheckResult:
     res = CheckResult()
     try:
@@ -80,33 +98,55 @@ def static_check(code: str) -> CheckResult:
             mod = node.module or ""
             if mod not in ALLOWED_IMPORTS and mod.split(".")[0] not in {"numpy", "pandas", "math", "typing"}:
                 res.errors.append(f"line {node.lineno}: import from '{mod}' is not allowed")
-        elif isinstance(node, ast.Name) and node.id in FORBIDDEN_NAMES:
+        elif isinstance(node, ast.Name) and (node.id in FORBIDDEN_NAMES or node.id.startswith("__")):
             res.errors.append(f"line {node.lineno}: use of '{node.id}' is not allowed")
+        elif isinstance(node, ast.Attribute) and node.attr.startswith("__") and not (
+                node.attr == "__init__" and isinstance(node.value, ast.Call)
+                and isinstance(node.value.func, ast.Name) and node.value.func.id == "super"):
+            res.errors.append(f"line {node.lineno}: dunder attribute '.{node.attr}' is not allowed")
+        elif isinstance(node, ast.Attribute) and (IO_ATTRS.match(node.attr) or node.attr in FORBIDDEN_NAMES):
+            res.errors.append(f"line {node.lineno}: '.{node.attr}' (file, network or code access) is not allowed")
+        elif isinstance(node, ast.Attribute) and node.attr in FUTURE_ATTRS:
+            res.errors.append(f"line {node.lineno}: '.{node.attr}' uses later bars")
         elif isinstance(node, ast.Call):
             f = node.func
             if isinstance(f, ast.Name) and f.id in FORBIDDEN_CALLS:
                 res.errors.append(f"line {node.lineno}: call to '{f.id}' is not allowed")
             if isinstance(f, ast.Attribute):
-                if f.attr == "shift":
+                if f.attr in ("shift", "pct_change", "diff"):
                     args = list(node.args) + [k.value for k in node.keywords if k.arg in ("periods",)]
-                    lag = _const_number(args[0]) if args else 1.0
-                    if lag is not None and lag < 0:
-                        res.errors.append(f"line {node.lineno}: shift({lag:g}) looks into the future")
-                if f.attr == "rolling" and any(k.arg == "center" and getattr(k.value, "value", False) is True
-                                               for k in node.keywords):
-                    res.errors.append(f"line {node.lineno}: rolling(center=True) uses future bars")
+                    a0 = args[0] if args else None
+                    lag = _const_number(a0) if a0 is not None else 1.0
+                    if isinstance(a0, ast.UnaryOp) and isinstance(a0.op, ast.USub):
+                        res.errors.append(f"line {node.lineno}: {f.attr}(-...) looks into the future")
+                    elif lag is not None and lag < 0:
+                        res.errors.append(f"line {node.lineno}: {f.attr}({lag:g}) looks into the future")
+                    elif a0 is not None and lag is None and not _is_params_ref(a0):
+                        res.errors.append(f"line {node.lineno}: {f.attr}() periods must be a literal or a "
+                                          "self.params value, so the check can see it is not negative")
+                if f.attr == "fillna" and any(k.arg == "method" for k in node.keywords):
+                    res.errors.append(f"line {node.lineno}: fillna(method=...) can back-fill from later bars")
+                if f.attr in ("rolling", "expanding", "ewm") and any(
+                        k.arg == "center" and not (isinstance(k.value, ast.Constant) and k.value.value is False)
+                        for k in node.keywords):
+                    res.errors.append(f"line {node.lineno}: {f.attr}(center=...) can use future bars")
                 if f.attr in FULL_SAMPLE_STATS:
                     chain = _receiver_chain(f.value)
                     axis1 = any(k.arg == "axis" and getattr(k.value, "value", None) in (1, "columns")
                                 for k in node.keywords)
                     if not (set(chain) & WINDOW_METHODS) and not axis1:
-                        res.warnings.append(
+                        res.errors.append(
                             f"line {node.lineno}: .{f.attr}() over the whole sample can leak future information; "
                             "use rolling/expanding windows")
-        elif isinstance(node, ast.Subscript) and isinstance(node.value, ast.Attribute) and node.value.attr == "iloc":
+        elif isinstance(node, ast.Subscript):
             sl = node.slice
-            if isinstance(sl, ast.BinOp) and isinstance(sl.op, ast.Add):
-                res.warnings.append(f"line {node.lineno}: iloc[i + k] may read a future bar")
+            if isinstance(sl, ast.Slice) and sl.step is not None:
+                res.errors.append(f"line {node.lineno}: stepped or reversed slicing ([::-1]) is not allowed")
+            elif isinstance(sl, ast.Slice) and sl.lower is not None and not (
+                    isinstance(sl.lower, ast.UnaryOp) and isinstance(sl.lower.op, ast.USub)):
+                res.errors.append(f"line {node.lineno}: slicing from a later start ([k:]) misaligns bars")
+            elif isinstance(sl, ast.BinOp) and isinstance(sl.op, ast.Add):
+                res.errors.append(f"line {node.lineno}: [i + k] indexing may read a future bar")
     if not has_subclass:
         res.errors.append("no class subclassing BaseSignalGenerator found")
     return res
@@ -122,7 +162,10 @@ Rules:
 - Implement calculate_indicators(df), generate_entry_signals(df) -> pd.Series of +1/-1/0,
   generate_exit_signals(df) -> pd.Series of bool. df has columns open, high, low, close, volume.
 - Use ONLY information available at each bar's close: no negative shifts, no centered windows,
-  no statistics over the whole sample. Do NOT shift for execution: the base class does that.
+  no statistics over the whole sample, no bfill, no slicing like [1:] or [::-1]. Lags must be literals or
+  self.params values. Do NOT shift for execution: the base class does that.
+- Positions: +1 opens a long, -1 a short; an entry opposite to the open position reverses it; an entry in
+  the same direction while already in that position is ignored; the exit signal closes to flat.
 - Imports: numpy, pandas, math, typing only. No files, network, or randomness.
 - Put every tunable number in the class attribute `params` with the value stated in the source.
   If the source does not state a value, choose a conventional default and mark it "# ASSUMED".

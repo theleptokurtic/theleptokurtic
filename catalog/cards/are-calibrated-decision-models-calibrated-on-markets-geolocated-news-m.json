@@ -38,8 +38,8 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…or shift to the historical base rate, which uses no outcomes from the test period, lowers the ECE to 0.015. In contrast, Platt scaling, isotonic regres…",
-      "value": true
+      "snippet": null,
+      "value": null
     },
     "sample_end": {
       "method": "heuristic",
@@ -132,8 +132,8 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "out-of-sample test; no multiple-testing control"
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -154,15 +154,15 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.167,
     "flags": [
       "abstract_only",
       "low_coverage"
     ],
-    "grade": "D",
+    "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 30.0
+    "total": 22.0
   },
   "triage": {
     "asset_classes": [

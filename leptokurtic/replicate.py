@@ -35,6 +35,9 @@ class ReplicationResult(BaseModel):
     mc_p_value: float | None = None
     pbo: float | None = None                  # probability of backtest overfitting
     deflated_sharpe: float | None = None
+    permutation_p: float | None = None        # signal timing vs random timing with the same exposure
+    benchmark_oos_sharpe: float | None = None  # buy-and-hold of the same instrument, same test period
+    wfe_undefined_loss: bool = False          # walk-forward in-sample windows lost money on average
     look_ahead_detected: bool = False
     critical_flags: list[str] = Field(default_factory=list)
     verdict: Verdict | None = None
@@ -57,6 +60,8 @@ def decide(r: ReplicationResult) -> tuple[Verdict, list[str]]:
         reject.append(f"max drawdown {r.max_drawdown:.0%} worse than -40%")
     if r.walk_forward_efficiency is not None and r.walk_forward_efficiency < 0.3:
         reject.append(f"walk-forward efficiency {r.walk_forward_efficiency:.2f} < 0.3")
+    if r.wfe_undefined_loss:
+        reject.append("walk-forward: the strategy lost money on average even in its training windows")
     if r.mc_p_value is not None and r.mc_p_value > 0.10:
         reject.append(f"Monte Carlo p-value {r.mc_p_value:.3f} > 0.10")
     if r.look_ahead_detected:
@@ -72,6 +77,17 @@ def decide(r: ReplicationResult) -> tuple[Verdict, list[str]]:
         "WFE > 0.5": r.walk_forward_efficiency is not None and r.walk_forward_efficiency > 0.5,
         "MC p < 0.05": r.mc_p_value is not None and r.mc_p_value < 0.05,
     }
+    if r.status == "replicated":
+        # Audit F2 (2026-12-22): our own tests must also show the edge is the paper's signal, not market
+        # exposure or a lucky parameter pick. Each of these, when not met, blocks APPROVE (never REJECT alone).
+        checks.update({
+            "permutation p < 0.05 (timing beats random timing)": r.permutation_p is not None and r.permutation_p < 0.05,
+            "OOS Sharpe above buy-and-hold": (r.oos_sharpe is not None and r.benchmark_oos_sharpe is not None
+                                              and r.oos_sharpe > r.benchmark_oos_sharpe),
+            "PBO <= 50%": r.pbo is not None and r.pbo <= 0.5,
+            "deflated Sharpe >= 0.95": r.deflated_sharpe is not None and r.deflated_sharpe >= 0.95,
+            "OOS Sharpe >= half in-sample": r.degradation_ratio is None or r.degradation_ratio >= 0.5,
+        })
     if all(checks.values()):
         return "APPROVE", [f"passes: {k}" for k in checks]
     missing = [k for k, ok in checks.items() if not ok]

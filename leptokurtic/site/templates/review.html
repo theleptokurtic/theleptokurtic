@@ -12,7 +12,7 @@
     <div>
       <h1>{{ r.title }}</h1>
       <p class="cd-meta">{% if r.test %}Test: {{ r.test }} · {% endif %}Independent review by {{ r.provider }}</p>
-      <p class="cd-links"><a href="{{ r.url }}" rel="noopener">Read the full review, charts and specification on oxfordstrat.com</a></p>
+      <p class="cd-links"><a href="{{ r.url|safe_url }}" rel="noopener">Read the full review, charts and specification on oxfordstrat.com</a></p>
     </div>
     <div class="grade grade-{{ r.rating or 'E' }} grade-lg" title="Rating published by {{ r.provider }}"><span class="g">{{ r.rating or '–' }}</span><span class="n">provider</span></div>
   </header>

@@ -99,7 +99,15 @@ def run_all(catalog_dir: str = "catalog", ticker: str = "SPY", limit: int = 20,
     cat = Catalog(catalog_dir)
     todo = implemented({c.id for c in cat.cards})
     log = []
-    for cid, (path, label) in list(todo.items())[:limit]:
+    # Audit F7: oldest result first (never-run first), so every strategy gets its turn when there are more
+    # than `limit`; previously the first 20 alphabetically were re-run forever and the rest never.
+    by_id = {c.id: c for c in cat.cards}
+    def last_run(cid):
+        r = by_id[cid].replication or {}
+        return r.get("run_date") or ""
+    order = sorted(todo, key=lambda cid: (last_run(cid), cid))
+    for cid in order[:limit]:
+        path, label = todo[cid]
         try:
             log.append(run_card(cat, cid, path, label, ticker, provider=provider))
         except Exception as e:                     # one broken strategy must not stop the others

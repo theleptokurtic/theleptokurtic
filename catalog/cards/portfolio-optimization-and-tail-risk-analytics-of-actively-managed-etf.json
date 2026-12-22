@@ -40,17 +40,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…30 actively managed investment funds using daily Bloomberg data from 2020 to 2025. The study compares buy-and-hold, mean–variance, conditional value-at…",
+      "snippet": "…stment funds. Using daily Bloomberg data for 30 funds from 4 December 2020 to 24 December 2025, the study evaluates buy-and-hold, mean--variance, CVaR-based, and ta…",
       "value": 2025
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…30 actively managed investment funds using daily Bloomberg data from 2020 to 2025. The study compares buy-and-hold, mean–variance, conditional value-at…",
+      "snippet": "…stment funds. Using daily Bloomberg data for 30 funds from 4 December 2020 to 24 December 2025, the study evaluates buy-and-hold, mean--variance, CVaR-based, and ta…",
       "value": 2020
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…30 actively managed investment funds using daily Bloomberg data from 2020 to 2025. The study compares buy-and-hold, mean–variance, conditional value-at…",
+      "snippet": "…stment funds. Using daily Bloomberg data for 30 funds from 4 December 2020 to 24 December 2025, the study evaluates buy-and-hold, mean--variance, CVaR-based, and ta…",
       "value": 5.0
     },
     "sharpe": {
@@ -72,8 +72,8 @@
     "text_basis": "abstract",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…y TC95 and TC99, but these strategies are more sensitive to turnover, transaction costs, and implementation frictions, especially under long–short constraint…",
-      "value": true
+      "snippet": null,
+      "value": null
     },
     "walk_forward": {
       "method": "heuristic",
@@ -146,8 +146,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
       },
       {
         "max_points": 10.0,
@@ -162,15 +162,16 @@
         "reason": "preprint with later publication (Journal of risk and financial management (2026))"
       }
     ],
-    "coverage": 0.5,
+    "coverage": 0.333,
     "flags": [
       "abstract_only",
+      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 23.0
+    "total": 13.0
   },
   "triage": {
     "asset_classes": [

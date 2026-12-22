@@ -57,7 +57,9 @@ class CostModel:
         if "volume" in df.columns and self.impact_coef:
             adv = (df["close"] * df["volume"]).rolling(20, min_periods=5).mean().shift(1)   # known before trading
             vol = df["close"].pct_change().rolling(20, min_periods=5).std().shift(1)
-            part = (self.aum * turnover / adv).clip(lower=0).fillna(0)
+            no_liquidity = adv.notna() & (adv <= 0)     # audit F10: zero volume gave an infinite cost
+            part = (self.aum * turnover / adv.where(adv > 0)).clip(lower=0, upper=1.0).fillna(0)
+            part = part.mask(no_liquidity & (turnover > 0), 1.0)   # no volume: charge the capped maximum
             impact = (self.impact_coef * vol.fillna(0) * np.sqrt(part)).fillna(0)
         return turnover * (fixed + slip + impact)
 
@@ -135,7 +137,10 @@ def auto_grid(params: dict, max_variants: int = 27) -> list[dict]:
         if isinstance(v, bool) or not isinstance(v, (int, float)):
             axes.append([(k, v)])
             continue
-        vals = sorted({type(v)(max(1, round(v * m))) if isinstance(v, int) else round(v * m, 4) for m in (0.5, 1, 1.5)})
+        if v <= 0 or (isinstance(v, int) and v < 2):     # signs, offsets, flags (-1, 0, 1): keep exactly as given
+            axes.append([(k, v)])
+            continue
+        vals = sorted({max(1, round(v * m)) if isinstance(v, int) else round(v * m, 4) for m in (0.5, 1, 1.5)})
         axes.append([(k, x) for x in vals])
     grid = [dict(c) for c in itertools.product(*axes)]
     if len(grid) > max_variants:            # keep the base point, then an even spread
@@ -190,7 +195,7 @@ def walk_forward(strategy_cls, df: pd.DataFrame, grid: list[dict], train: int = 
         vals = [p[k] for p in table["params"] if isinstance(p.get(k), (int, float))]
         if vals and np.mean(vals):
             stab[k] = float(np.std(vals) / abs(np.mean(vals)))
-    return table, stitched, {"windows": len(table), "wfe": float(wfe),
+    return table, stitched, {"windows": len(table), "wfe": float(wfe), "is_mean": float(is_mean),
                              "win_rate": float((table["oos_ann_return"] > 0).mean()),
                              "oos_sharpe_stitched": sharpe(stitched), "param_cv": stab}
 
@@ -316,7 +321,7 @@ def whites_reality_check(R: pd.DataFrame, block: int = 21, n_sims: int = 1000, s
 
 # ----------------------------------------------------------------------------- look-ahead
 
-def lookahead_check(strategy, df: pd.DataFrame, n_cuts: int = 12, seed: int = 5) -> list[str]:
+def lookahead_check(strategy, df: pd.DataFrame, n_cuts: int = 40, seed: int = 5) -> list[str]:
     """Perturbation test for look-ahead bias.
 
     For several cut points k, keep bars 0..k-1 unchanged and replace bar k with scrambled prices. The
@@ -329,10 +334,22 @@ def lookahead_check(strategy, df: pd.DataFrame, n_cuts: int = 12, seed: int = 5)
     rng = np.random.default_rng(seed)
     lo = max(60, len(df) // 10)
     problems = []
-    for k in sorted(set(rng.integers(lo, len(df) - 1, size=n_cuts).tolist())):
+    cuts = set(rng.integers(lo, len(df) - 1, size=n_cuts).tolist())
+    # Audit F3: a peek that happens only on calendar boundaries (month-ends, Fridays) slips past random cuts,
+    # so also test a sample of bars that END a month or a week, i.e. the bar before a boundary.
+    idx = pd.DatetimeIndex(df.index)
+    pos = np.arange(len(idx))
+    for mask, n in ((idx.to_period("M") != idx.to_period("M").to_series().shift(-1).to_numpy(), 24),
+                    (idx.to_period("W") != idx.to_period("W").to_series().shift(-1).to_numpy(), 12)):
+        ends = pos[(mask) & (pos >= lo) & (pos < len(idx) - 1)]
+        if len(ends):
+            cuts |= set(rng.choice(ends, size=min(n, len(ends)), replace=False).tolist())
+    # the scrambled bar is the one AFTER a boundary bar, so a strategy reading tomorrow at month-end changes
+    cuts = {min(k + 1, len(df) - 2) for k in cuts} | cuts
+    for k in sorted(cuts):
         d = df.iloc[:k + 1].copy()
         shock = float(rng.choice([0.6, 0.75, 1.3, 1.6]))
-        for c in ("open", "high", "low", "close"):
+        for c in ("open", "high", "low", "close", "volume"):        # volume too (audit F3)
             if c in d.columns:
                 d.iloc[-1, d.columns.get_loc(c)] = df[c].iloc[k] * shock
         part = strategy.positions(d).to_numpy()
@@ -430,6 +447,9 @@ def validate(strategy_cls, df: pd.DataFrame, params: dict | None = None, grid: l
         period_start=net.index[0].date(), period_end=net.index[-1].date(),
         oos_sharpe=oos_s.get("sharpe"), is_sharpe=is_s.get("sharpe"), max_drawdown=full.get("max_drawdown"),
         walk_forward_efficiency=wf.get("wfe") if wf.get("wfe") == wf.get("wfe") else None,
+        wfe_undefined_loss=bool(wf.get("windows")) and wf.get("is_mean", 1.0) <= 0,
+        permutation_p=perm.get("p_value") if perm else None,
+        benchmark_oos_sharpe=perf_stats(df["close"].pct_change().reindex(sp.test).fillna(0)).get("sharpe"),
         mc_p_value=boot.get("p_value"), pbo=pbo.get("pbo"), deflated_sharpe=dsr.get("dsr"),
         look_ahead_detected=bool(la), critical_flags=critical)
     verdict, reasons = decide(result)

@@ -55,8 +55,9 @@ class BaseSignalGenerator(ABC):
                 held += 1
                 if exit_.iat[i] or (max_hold is not None and held >= max_hold):
                     cur, held = 0, 0
-            if cur == 0 and entry.iat[i] != 0:
-                cur, held = int(entry.iat[i]), 0
+            sig = int(entry.iat[i])
+            if sig != 0 and (cur == 0 or (sig > 0) != (cur > 0)):
+                cur, held = sig, 0          # open when flat, or reverse on an opposite entry (audit F6)
             pos.iat[i] = cur
         return pos.shift(1).fillna(0).astype(int)     # the one and only execution lag
 

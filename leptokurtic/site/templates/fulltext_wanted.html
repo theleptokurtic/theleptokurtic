@@ -29,7 +29,7 @@
     <td class="num hide-sm">{{ w.cited_by if w.cited_by is not none else '–' }}</td>
     <td><div class="acts">
       <a href="{{ repo_url }}/issues/new?template=submit-facts.yml&amp;title=Facts:%20{{ w.id }}&amp;card_id={{ w.id }}" rel="noopener">✍️ Submit facts</a>
-      <a href="{{ w.url }}" rel="noopener">📄 Find the paper</a>
+      <a href="{{ w.url|safe_url }}" rel="noopener">📄 Find the paper</a>
     </div></td>
   </tr>
   {% endfor %}

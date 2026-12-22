@@ -29,7 +29,7 @@
         {% if r.sensitivity_points %}<span>Grid: {{ '{:,}'.format(r.sensitivity_points) }} settings</span>{% endif %}
         {% if r.platform %}<span>{{ r.platform }}</span>{% endif %}
       </p>{% endif %}
-      <p class="r-actions"><a href="review/{{ r.id }}.html">Details &amp; Python notebook</a><a href="notebooks/{{ r.id }}.ipynb" download>⬇ .ipynb</a><a href="{{ r.url }}" rel="noopener">Full review on oxfordstrat.com</a></p>
+      <p class="r-actions"><a href="review/{{ r.id }}.html">Details &amp; Python notebook</a><a href="notebooks/{{ r.id }}.ipynb" download>⬇ .ipynb</a><a href="{{ r.url|safe_url }}" rel="noopener">Full review on oxfordstrat.com</a></p>
       <p class="rv-copy">{{ r.copyright }}</p>
     </div>
     <div class="rv-grade grade grade-{{ r.rating or 'E' }}" role="img" aria-label="Provider rating {{ r.rating or 'none' }}"><span class="g" aria-hidden="true">{{ r.rating or '–' }}</span><span class="n" aria-hidden="true">provider</span></div>

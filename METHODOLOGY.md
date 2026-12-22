@@ -20,3 +20,16 @@ the checklist that could be verified. Grades are shown as *provisional* when cov
 The verdict rule for replications (`leptokurtic/replicate.py`): APPROVE if OOS Sharpe > 0.5, max drawdown > −25%,
 walk-forward efficiency > 0.5, Monte Carlo p < 0.05 and no critical flags. REJECT if OOS Sharpe < 0, drawdown
 < −40%, WFE < 0.3, p > 0.10, look-ahead detected or critical flags. Otherwise CONDITIONAL.
+
+Since 22 December 2026 (after an independent code audit), a strategy re-tested by our own harness also needs all
+of the following for APPROVE; missing any one gives CONDITIONAL, never REJECT on its own:
+the permutation test p < 0.05 (its timing beats random timing with the same time in the market), an
+out-of-sample Sharpe above buy-and-hold of the same instrument over the same test period, PBO ≤ 50%,
+deflated Sharpe ≥ 0.95, and an out-of-sample Sharpe at least half the in-sample one. These stop plain market
+exposure or a lucky parameter choice from being approved as the paper's edge. A strategy that loses money on
+average in its walk-forward training windows is REJECTED (walk-forward efficiency is undefined there).
+
+Costs: 10 bps commission per unit traded, half of a 5 bps quoted spread on each trade (so a round trip pays the
+full spread), a random slippage averaging 2 bps, and square-root market impact (capped at 100% participation;
+a day with no volume is charged the cap). A signal uses data up to a bar's close and the trade is assumed to fill at
+that same close, a common but slightly optimistic convention; filling at the next open is a planned option.

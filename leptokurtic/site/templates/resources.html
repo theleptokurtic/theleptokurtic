@@ -14,7 +14,7 @@
 {% if g.note %}<p>{{ g.note }}</p>{% endif %}
 <ul class="res-list">
 {% for it in g["items"] %}
-  <li>{% if it.url %}<a href="{{ it.url }}" rel="noopener">{{ it.name }}</a>{% else %}<b>{{ it.name }}</b>{% endif %}: {{ it.why }}</li>
+  <li>{% if it.url %}<a href="{{ it.url|safe_url }}" rel="noopener">{{ it.name }}</a>{% else %}<b>{{ it.name }}</b>{% endif %}: {{ it.why }}</li>
 {% endfor %}
 </ul>
 {% endfor %}

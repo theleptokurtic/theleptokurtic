@@ -29,7 +29,9 @@ def _snippet(text: str, m: re.Match) -> str:
 
 _MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*"
 _NAME = r"[A-Z][^\s()\[\],;.]{1,30}"            # author surname, incl. accents PDFs split off ("Latan´e")
-_CITE = re.compile(rf"(?:{_NAME}|et al\.?)\s*[(\[]\s*{_YEAR}[a-z]?\s*[)\];,]|\(\s*(?:{_NAME}[^()]{{0,60}}?),?\s+{_YEAR}[a-z]?\s*[);]")
+_NOT_MONTH = r"(?!(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\b)"
+_CITE = re.compile(rf"(?:{_NOT_MONTH}{_NAME}|et al\.?)\s*[(\[]\s*{_YEAR}[a-z]?\s*[)\];,]"
+                   rf"|\(\s*(?:{_NOT_MONTH}{_NAME}[^()]{{0,60}}?),?\s+{_YEAR}[a-z]?\s*[);]")
 
 
 def _is_citation(text: str, s: int, e: int) -> bool:
@@ -53,10 +55,27 @@ def _about_cited_work(text: str, m: re.Match | int) -> bool:
     return bool(_CITE.search(text[start:pos]))
 
 
+_NEG_BEFORE = re.compile(r"\b(not|no|never|without|neither|nor|ignor\w*|neglect\w*|omit\w*|lack\w*|absent|"
+                         r"abstract\w* from|leave|left|beyond the scope|unable|may suffer from|"
+                         r"prone to|vulnerable to|susceptible to|risk of)\b[^.;]{0,50}$", re.I)
+_NEG_AFTER = re.compile(r"^[^.;]{0,80}\b(future (work|research)|left for|is not|are not|was not|were not|"
+                        r"not (considered|included|addressed|accounted))\b", re.I)
+
+
+def _negated(text: str, m: re.Match) -> bool:
+    """Audit F5: "we do not account for transaction costs" or "out-of-sample testing is left to future work"
+    mentions the practice without doing it, so it is not evidence that the paper did it."""
+    start = max(text.rfind(". ", 0, m.start()), text.rfind("; ", 0, m.start()), m.start() - 120, 0)
+    before = text[start:m.start()]
+    if re.search(r"surviv\w*|pass\w*|withstand\w*|robust to", before, re.I):
+        return False          # "no strategy survives a deflated Sharpe ratio": the test WAS run, nothing passed
+    return bool(_NEG_BEFORE.search(before) or _NEG_AFTER.search(text[m.end():m.end() + 100]))
+
+
 def _first(text: str, patterns: list[str]) -> Evidence:
     for p in patterns:
         for m in re.finditer(p, text, flags=re.I):
-            if not _about_cited_work(text, m):
+            if not _about_cited_work(text, m) and not _negated(text, m):
                 return Evidence(value=True, snippet=_snippet(text, m))
     return Evidence()
 
@@ -76,20 +95,43 @@ def extract_factor_model(text: str) -> Evidence:
 
 def extract_sharpe(text: str) -> Evidence:
     pats = [
-        r"sharpe(?: ratio)?s?(?: of| is| was| equals| equal to| =| reaches| reaching| around| about| above| near)?\s*(?:approximately |about |roughly |~)?(-?\d+(?:\.\d+)?)",
-        r"(-?\d+(?:\.\d+)?)\s*(?:annuali[sz]ed )?sharpe",
+        # same line only ([ \t], not \s): "Sharpe ratio\n4 Empirical results" is a section number
+        r"sharpe(?: ratio)?s?(?: of| is| was| equals| equal to| =| reaches| reaching| around| about| above| near)?"
+        r"[ \t]*(?:approximately |about |roughly |~)?(-?\d+(?:\.\d+)?)",
+        r"(-?\d+(?:\.\d+)?)[ \t]*(?:annuali[sz]ed )?sharpe",
     ]
     for p in pats:
         for m in re.finditer(p, text, flags=re.I):
             v = float(m.group(1))
-            if -3 < v < 10 and not _about_cited_work(text, m):   # reject years, percentages, others' results
-                return Evidence(value=v, snippet=_snippet(text, m))
+            if not (-3 < v < 10) or _about_cited_work(text, m) or _not_own_value(text, m):
+                continue                                  # years, percentages, others' results, labels
+            return Evidence(value=v, snippet=_snippet(text, m))
     return Evidence()
 
 
+def _not_own_value(text: str, m: re.Match) -> bool:
+    """Audit F5: a number next to "Sharpe" that is not this strategy's ratio: a multiple ("2 times higher"),
+    a table/figure/section label, a hurdle ("above 3.0"), or a benchmark's value."""
+    before, after = text[max(0, m.start() - 60):m.start()], text[m.end():m.end() + 25]
+    if re.match(r"\s*(x\b|×|times|-fold|fold)", after, re.I):
+        return True
+    if re.search(r"\b(table|figure|fig\.|panel|section|appendix|eq\.|equation)\s*$", before, re.I):
+        return True
+    if re.search(r"\b(table|figure|panel)\s+\d", text[max(0, m.start() - 15):m.end()], re.I):
+        return True
+    if re.search(r"\b(threshold|hurdle|cut-?off|requir\w*|must|should)\b[^.;]{0,30}$",
+                 text[max(0, m.start() - 40):m.start(1)], re.I):        # "a hurdle of Sharpe above 3.0"
+        return True
+    # only a benchmark named right before "Sharpe" in the same clause: "the benchmark has a Sharpe ratio of 0.4"
+    return bool(re.search(r"\b(benchmark|buy[- ]and[- ]hold|passive|the market'?s?|the index'?s?)\b[^,;.]{0,25}$",
+                          before, re.I))
+
+
 def extract_t_stat(text: str) -> Evidence:
-    for m in re.finditer(r"t[- ]?stat(?:istic)?s?(?: of| =| above| exceeding)?\s*(-?\d+(?:\.\d+)?)", text, re.I):
-        if abs(float(m.group(1))) < 50 and not _about_cited_work(text, m):
+    for m in re.finditer(r"t[- ]?stat(?:istic)?s?(?: of| =| above| exceeding)?[ \t]*(-?\d+(?:\.\d+)?)", text, re.I):
+        hurdle = re.search(r"\b(threshold|hurdle|cut-?off|requir\w*|must|should)\b[^.;]{0,30}$",
+                           text[max(0, m.start() - 40):m.start()], re.I)
+        if abs(float(m.group(1))) < 50 and not hurdle and not _about_cited_work(text, m):
             return Evidence(value=float(m.group(1)), snippet=_snippet(text, m))
     return Evidence()
 

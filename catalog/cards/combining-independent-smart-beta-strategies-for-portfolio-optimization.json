@@ -56,8 +56,8 @@
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": "…d returns than high-volatility stocks. Working off a market benchmark Sharpe Ratio of 0.42, we find that the market neutral component achieves a ratio of 0.61,…",
-      "value": 0.42
+      "snippet": "…0.96. In six months of live trading, the combined strategy achieved a Sharpe Ratio of 1.35. These results reinforce the effectiveness of smart beta strategies,…",
+      "value": 1.35
     },
     "simulation_only": {
       "method": "heuristic",
@@ -119,7 +119,7 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 6.0,
-        "reason": "Sharpe 0.42 reported, but no sample length or t-stat to judge significance"
+        "reason": "Sharpe 1.35 reported, but no sample length or t-stat to judge significance"
       },
       {
         "max_points": 20.0,

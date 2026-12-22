@@ -11,6 +11,8 @@
   let papers = [];
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // audit F11: only http(s) links; a javascript: or data: URL in the catalog becomes a dead link
+  const safeUrl = (u) => (/^https?:\/\//i.test(String(u || "")) ? u : "#");
   const norm = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
 
   function haystack(p) {
@@ -48,8 +50,8 @@
           <h3><a href="paper/${esc(p.id)}.html">${esc(p.title)}</a></h3>
           <p class="r-meta">${esc(p.authors.slice(0, 4).join(", "))}${p.authors.length > 4 ? " et al." : ""}${p.year ? " · " + esc(p.year) : ""} · ${esc(p.venue)}</p>
           ${p.summary ? `<p class="r-sum">${esc(p.summary)}</p>` : ""}
-          <p class="r-chips">${p.families.slice(0, 3).map((f, i) => `<span class="chip h-${esc(p.hues[i] || "slate")}">${esc(L.families[f] || f)}</span>`).join("")}${p.assets.map((a) => `<span class="chip chip-a">${esc(L.assets[a] || a)}</span>`).join("")}${p.methods.filter((m) => ["deep_learning", "reinforcement_learning", "llm"].includes(m)).map((m) => `<span class="chip chip-m">${esc(L.methods[m] || m)}</span>`).join("")}<span class="chip chip-stage">${STAGE[p.stage] || p.stage}</span>${p.verified ? `<span class="vbadge vbadge-${esc(p.verified.split("-")[0])}">✔ ${esc(p.verified.replace("-", " "))}</span>` : ""}${p.fulltext ? '<span class="vbadge vbadge-full">📄 full text</span>' : ""}${p.decision === "review" ? '<span class="chip chip-stage">scope check</span>' : ""}</p>
-          <p class="r-actions"><a href="paper/${esc(p.id)}.html">Details</a><a href="notebooks/${esc(p.id)}.ipynb" download>⬇ Python notebook</a><a href="${esc(p.url)}" rel="noopener">Paper</a></p>
+          <p class="r-chips">${p.families.slice(0, 3).map((f, i) => `<span class="chip h-${esc(p.hues[i] || "slate")}">${esc(L.families[f] || f)}</span>`).join("")}${p.assets.map((a) => `<span class="chip chip-a">${esc(L.assets[a] || a)}</span>`).join("")}${p.methods.filter((m) => ["deep_learning", "reinforcement_learning", "llm"].includes(m)).map((m) => `<span class="chip chip-m">${esc(L.methods[m] || m)}</span>`).join("")}<span class="chip chip-stage">${esc(STAGE[p.stage] || p.stage)}</span>${p.verified ? `<span class="vbadge vbadge-${esc(p.verified.split("-")[0])}">✔ ${esc(p.verified.replace("-", " "))}</span>` : ""}${p.fulltext ? '<span class="vbadge vbadge-full">📄 full text</span>' : ""}${p.decision === "review" ? '<span class="chip chip-stage">scope check</span>' : ""}</p>
+          <p class="r-actions"><a href="paper/${esc(p.id)}.html">Details</a><a href="notebooks/${esc(p.id)}.ipynb" download>⬇ Python notebook</a><a href="${esc(safeUrl(p.url))}" rel="noopener">Paper</a></p>
         </div>
         ${badge(p)}
       </li>`).join("");

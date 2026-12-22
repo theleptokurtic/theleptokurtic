@@ -255,3 +255,22 @@ def test_full_text_extraction_ignores_citations_and_cited_results():
     assert _first(text, tx.DATA_PUBLIC_PATTERNS).value is None      # efficiency wording, not open data
     s2, e2, _ = extract_sample("Related work (Hongler (2018), Song (2019)) studies kernels.", None)
     assert s2.value is None and e2.value is None
+
+
+def test_extraction_skips_negated_claims_and_numbers_that_are_not_the_papers_sharpe():
+    """Audit F5: mentioning a practice is not doing it, and not every number next to "Sharpe" is the result."""
+    from leptokurtic import taxonomy as tx
+    from leptokurtic.extract.heuristic import _first, extract_sharpe, extract_t_stat
+
+    neg = ("We do not account for transaction costs and leave out-of-sample and walk-forward testing to future "
+           "work. Our results may suffer from data-snooping bias.")
+    for pats in (tx.OOS_PATTERNS, tx.MULTIPLE_TESTING_PATTERNS):
+        assert _first(neg, pats).value is None
+    assert _first("No strategy survives a deflated Sharpe ratio.", tx.MULTIPLE_TESTING_PATTERNS).value is True
+    for text in ("the annualised Sharpe ratio\n4 Empirical results", "a Sharpe ratio 2 times higher than",
+                 "Table 3 Sharpe ratios by decile", "the benchmark has a Sharpe ratio of 0.4 while ours"):
+        assert extract_sharpe(text).value is None, text
+    assert extract_sharpe("returns 7% on S&P 500 with Sharpe ratios of 1.62").value == 1.62
+    assert extract_sharpe("an equal-market Sharpe ratio of 1.33").value == 1.33
+    assert extract_t_stat("a t-statistic above 4 against the Fama-French model").value == 4.0
+    assert extract_t_stat("we require a t-statistic above 3.0 for a factor").value is None

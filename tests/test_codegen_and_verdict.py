@@ -36,9 +36,31 @@ def test_look_ahead_and_sandbox_violations_fail(bad, msg):
     assert not res.ok and any(msg in e for e in res.errors)
 
 
-def test_full_sample_statistic_is_warned():
+def test_full_sample_statistic_is_refused():
+    """Audit F3: whole-sample statistics leak the future, so they are errors now, not warnings."""
     res = static_check(GOOD.replace('df["close"].rolling(20).mean()', 'df["close"] - df["close"].mean()'))
-    assert res.ok and any("whole sample" in w for w in res.warnings)
+    assert not res.ok and any("whole sample" in e for e in res.errors)
+
+
+def test_sandbox_escapes_and_hidden_lookahead_are_refused():
+    """Audit F1/F3 reproductions: each snippet must fail the static check."""
+    bad = {
+        "dunder walk": "x = ().__class__.__base__.__subclasses__()",
+        "pandas file write": 'pd.DataFrame({"a": [1]}).to_csv("leak.csv")',
+        "numpy file read": 'np.fromfile(".git/config")',
+        "pandas eval": 'df.eval("a + b")',
+        "shift via variable": 'k = -1\ns = df["close"].shift(k)',
+        "negative param shift": 's = df["close"].shift(-self.params["k"])',
+        "np.roll": 's = np.roll(df["close"].values, -1)',
+        "bfill": 's = df["close"].bfill()',
+        "slice [1:]": 's = df["close"].iloc[1:]',
+        "reversed": 's = df["close"][::-1].rolling(5).mean()',
+        "pct_change(-1)": 's = df["close"].pct_change(-1)',
+        "center var": 'c = True\ns = df["close"].rolling(5, center=c).mean()',
+    }
+    for name, snippet in bad.items():
+        code = GOOD + "\n\ndef _x(self, df):\n" + "\n".join("    " + ln for ln in snippet.split("\n")) + "\n"
+        assert not static_check(code).ok, name
 
 
 def test_example_strategy_passes_and_has_no_look_ahead():
@@ -68,3 +90,26 @@ def test_verdict_rules():
     assert decide(ok.model_copy(update={"walk_forward_efficiency": 0.4}))[0] == "CONDITIONAL"
     assert decide(ok.model_copy(update={"look_ahead_detected": True}))[0] == "REJECT"
     assert decide(ReplicationResult())[0] == "CONDITIONAL"     # missing metrics never approve
+
+
+def test_opposite_entry_reverses_the_position():
+    """Audit F6: a long/short rule must flip, not stay long forever."""
+    pd = pytest.importorskip("pandas")
+    from leptokurtic.strategy_base import BaseSignalGenerator
+
+    class Flip(BaseSignalGenerator):
+        name = source_card = "flip"
+        params = {}
+
+        def calculate_indicators(self, df):
+            return df
+
+        def generate_entry_signals(self, df):
+            return pd.Series([1, 0, -1, 0, 1, 0], index=df.index)
+
+        def generate_exit_signals(self, df):
+            return pd.Series(False, index=df.index)
+
+    idx = pd.date_range("2020-01-01", periods=6, freq="B")
+    df = pd.DataFrame({c: [1.0] * 6 for c in ("open", "high", "low", "close")} | {"volume": [1] * 6}, index=idx)
+    assert Flip().positions(df).tolist() == [0, 1, 1, -1, -1, 1]

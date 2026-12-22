@@ -33,6 +33,7 @@ EVENTS = {   # event name -> plain-English meaning (shown on the Activity page)
     "added": "New paper accepted into the catalog (or held for a scope check) and scored",
     "rejected": "Paper read and set aside, with the reason (out of scope, not a strategy study...)",
     "duplicate_merged": "Same paper found twice (e.g. preprint and journal version) and merged into one card",
+    "facts_corrected": "A fact on a card was re-read after the fact extractor was fixed (the card says which)",
     "fulltext_read": "A legal open-access full text was read and the card re-scored from it",
     "fulltext_unavailable": "Looked for a free legal full text and found none yet",
     "fulltext_added": "Full text added from a PDF you are licensed to read (the PDF itself is never stored)",

@@ -22,7 +22,7 @@
         {% if v.status %}<span class="vbadge vbadge-{{ v.status.split('-')[0] }}" title="Facts confirmed with quotes in issue #{{ v.issue }} on {{ v.date }}">✔ {{ v.status|replace('-', ' ')|capitalize }}</span>{% endif %}
         {% if c.fulltext %}<span class="vbadge vbadge-full" title="{{ c.fulltext.source }}">📄 Full text read</span>{% endif %}
       </p>{% endif %}
-      <p class="cd-links"><a href="{{ p.url }}" rel="noopener">Read the paper</a>{% if p.pdf_url %} · <a href="{{ p.pdf_url }}" rel="noopener">PDF</a>{% endif %} · <a href="#code-{{ c.id }}">Get the code ↓</a></p>
+      <p class="cd-links"><a href="{{ p.url|safe_url }}" rel="noopener">Read the paper</a>{% if p.pdf_url %} · <a href="{{ p.pdf_url|safe_url }}" rel="noopener">PDF</a>{% endif %} · <a href="#code-{{ c.id }}">Get the code ↓</a></p>
     </div>
     {{ grade_badge(s, "lg") }}
   </header>
@@ -128,7 +128,7 @@
     </div>
     {% set cands = v.code_candidates or [] %}
     {% if cands %}<h3>Code found on GitHub</h3><ul class="code-cands">
-      {% for h in cands %}<li><a href="{{ h.url }}" rel="noopener nofollow">{{ h.url.split('github.com/')[-1] }}</a>
+      {% for h in cands %}<li><a href="{{ h.url|safe_url }}" rel="noopener nofollow">{{ h.url.split('github.com/')[-1] }}</a>
         <span class="tag {{ 'tag-ok' if h.match == 'strong' else 'tag-warn' }}">{{ 'cites this paper' if h.match == 'strong' else 'possible match, unconfirmed' }}</span>
         <span class="muted small">★ {{ h.stars }}</span></li>{% endfor %}</ul>
     {% elif v.code_checked %}<p class="muted small">Searched GitHub for code on {{ v.code_checked }}: nothing cites this paper yet.</p>{% endif %}

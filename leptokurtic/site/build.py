@@ -354,6 +354,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     env.filters["method"] = lambda k: METHOD_LABELS.get(k, k.replace("_", " ").title())
     env.filters["asset"] = lambda k: ASSET_LABELS.get(k, k)
     env.filters["famkey"] = lambda k: FAMILY_HUES.get(k, "slate")
+    # audit F11: outside links come from paper metadata and code search; only http(s) may become a link
+    env.filters["safe_url"] = lambda u: u if re.match(r"https?://", str(u or ""), re.I) else "#"
     env.filters["letterfile"] = letter_file
     env.globals["grade_badge"] = grade_badge
 

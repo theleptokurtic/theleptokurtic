@@ -127,7 +127,12 @@ Rules:
 - Put every tunable number in the class attribute `params` with the value stated in the source.
   If the source does not state a value, choose a conventional default and mark it "# ASSUMED".
 - Set `name` and `source_card` = "{card_id}". Add a docstring that lists which rules come from the
-  source and which are ASSUMED. Return only the code in one ```python block.
+  source and which are ASSUMED. Return only the code in one ```python block, under about 150 lines.
+- FIDELITY COMES FIRST. If the paper's signal cannot be implemented faithfully as a rule on one instrument's
+  daily OHLCV with numpy/pandas (for example it needs a trained machine-learning model, several assets,
+  options, fundamentals, news, or rules that the card does not state), do NOT write a proxy, stand-in or
+  "inspired by" strategy. Reply with exactly one line instead:
+  CANNOT_IMPLEMENT: <one-sentence reason>
 
 STRATEGY CARD (facts extracted from the source, with quotes):
 {card}
@@ -172,8 +177,16 @@ def generate(card: dict, out_dir: str | Path = "strategies/generated") -> tuple[
     if not llm.enabled():
         raise RuntimeError("set LEPTO_LLM_PROVIDER and an API key to generate code")
     card_id = card.get("id", "strategy")
-    code = extract_code(llm._call(PROMPT.format(card_id=card_id, card=card_brief(card)), max_tokens=4000))
+    reply, stop = llm.call_with_stop(PROMPT.format(card_id=card_id, card=card_brief(card)), max_tokens=8000)
+    m = re.search(r"CANNOT_IMPLEMENT:\s*(.+)", reply)
+    if m and "class " not in reply:
+        return None, CheckResult(errors=[f"not implementable faithfully: {m.group(1).strip()[:200]}"])
+    if stop == "max_tokens":
+        return None, CheckResult(errors=[TRUNCATED])
+    code = extract_code(reply)
     res = static_check(code)
+    if PROXY_WORDS.search(code):
+        res.errors.append("the code describes itself as a proxy or stand-in, not the paper's rules")
     if not res.ok:
         return None, res
     out = Path(out_dir) / f"{card_id.replace('-', '_')}.py"
@@ -203,6 +216,13 @@ NEEDS_OTHER_DATA = re.compile(
 NOT_SPY = re.compile(r"\b(commodit\w*|treasur\w*|bonds?|fixed[- ]income|credit|currenc\w*|forex|fx|rates?|"
                      r"rotation|factors?|sectors?|industr\w*|stocks? (selection|picking)|small[- ]cap|emerging|"
                      r"international|global|europe\w*|china|chinese|japan\w*|india\w*)\b", re.I)
+# Papers whose signal is a trained model. The sandbox allows numpy/pandas only, so the code could only be a
+# proxy, and a proxy's verdict would be wrongly credited to the paper.
+NEEDS_MODEL = re.compile(r"\b(lightgbm|xgboost|catboost|gradient boost\w*|random forest|neural|deep|lstm|gru|cnn|"
+                         r"transformers?|attention|reinforcement|marl|llm|gpt\w*|genai|language models?|"
+                         r"machine learning|wavelet|jepa|diffusion|autoencoder)\b", re.I)
+PROXY_WORDS = re.compile(r"\b(proxy|stand-in|not a replication|inspired by|approximat\w+ the (paper|model))\b", re.I)
+TRUNCATED = "reply cut off at the length limit (will be retried)"
 ATTEMPTS = "codegen_attempts.jsonl"
 
 
@@ -241,7 +261,7 @@ def candidates(cat, limit: int = 3, generated_dir: str | Path = "strategies/gene
             continue
         if NEEDS_OTHER_DATA.search(" ".join([c.paper.title, c.extraction.summary or "", c.paper.abstract or ""])):
             continue                                       # daily prices of one instrument cannot test it
-        if NOT_SPY.search(c.paper.title):
+        if NOT_SPY.search(c.paper.title) or NEEDS_MODEL.search(c.paper.title):
             continue
         if not {a.value for a in c.triage.asset_classes} & {"equities", "etfs", "futures"}:
             continue

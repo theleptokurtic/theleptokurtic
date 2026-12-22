@@ -191,7 +191,7 @@ def test_codegen_batch_names_match_runner(tmp_path, monkeypatch):
             '        return df\n    def generate_entry_signals(self, df):\n'
             '        return (df["close"] > df["ma"]).astype(int)\n    def generate_exit_signals(self, df):\n'
             '        return df["close"] < df["ma"]\n```')
-    monkeypatch.setattr(llm, "_call", lambda prompt, max_tokens=1200: code)
+    monkeypatch.setattr(llm, "call_with_stop", lambda prompt, max_tokens=1200: (code, "end_turn"))
     real_generate = codegen.generate
     monkeypatch.setattr(codegen, "generate", lambda card: real_generate(card, out_dir=gen))
     picks = codegen.candidates(Catalog(cat_dir), 2, generated_dir=gen)
@@ -285,3 +285,29 @@ def test_codegen_reads_fenced_replies_and_skips_papers_our_data_cannot_test():
     assert codegen.NOT_SPY.search("Factor Momentum in Commodity Futures Markets")
     assert codegen.NOT_SPY.search("Duration Rotation in U.S. Treasury Fixed-Income ETFs")
     assert not codegen.NOT_SPY.search("Performance of Time-series Momentum Strategy: US Evidence")
+
+
+def test_codegen_refuses_proxies_and_retries_cut_off_replies(monkeypatch, tmp_path):
+    from leptokurtic import codegen
+    from leptokurtic.extract import llm
+
+    monkeypatch.setattr(llm, "enabled", lambda: True)
+    card = {"id": "x-paper", "paper": {"title": "X"}, "extraction": {}}
+    replies = {
+        "cannot": ("CANNOT_IMPLEMENT: needs a trained LightGBM model on 51 stocks", "end_turn"),
+        "cut": ("```python\nclass A(\n", "max_tokens"),
+        "proxy": ('```python\n"""A rule-based proxy for the model."""\nimport numpy as np\nx = 1\n```',
+                  "end_turn"),
+    }
+    for key, (text, stop) in replies.items():
+        monkeypatch.setattr(llm, "call_with_stop", lambda prompt, max_tokens=0, t=text, s=stop: (t, s))
+        out, res = codegen.generate(card, out_dir=tmp_path)
+        assert out is None, key
+        if key == "cannot":
+            assert res.errors[0].startswith("not implementable faithfully")
+        if key == "cut":
+            assert res.errors == [codegen.TRUNCATED]
+        if key == "proxy":
+            assert any("proxy" in e for e in res.errors)
+    assert codegen.NEEDS_MODEL.search("Regime-Aware LightGBM for Stock Market Forecasting")
+    assert not codegen.NEEDS_MODEL.search("Performance of Time-series Momentum Strategy: US Evidence")

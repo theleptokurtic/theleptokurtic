@@ -52,6 +52,11 @@ def enabled() -> bool:
 
 
 def _call(prompt: str, max_tokens: int = 1200) -> str:
+    return call_with_stop(prompt, max_tokens)[0]
+
+
+def call_with_stop(prompt: str, max_tokens: int = 1200) -> tuple[str, str | None]:
+    """Reply text and why it stopped ("max_tokens" means it was cut off at the length limit)."""
     prov = provider()
     model = os.getenv("LEPTO_LLM_MODEL", DEFAULT_MODELS[prov])
     if prov == "anthropic":
@@ -68,8 +73,9 @@ def _call(prompt: str, max_tokens: int = 1200) -> str:
     with urllib.request.urlopen(req, timeout=90) as r:
         data = json.loads(r.read())
     if prov == "anthropic":
-        return "".join(b.get("text", "") for b in data.get("content", []))
-    return data["choices"][0]["message"]["content"]
+        return "".join(b.get("text", "") for b in data.get("content", [])), data.get("stop_reason")
+    ch = data["choices"][0]
+    return ch["message"]["content"], ("max_tokens" if ch.get("finish_reason") == "length" else ch.get("finish_reason"))
 
 
 def _norm(s: str) -> str:

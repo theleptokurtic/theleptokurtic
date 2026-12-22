@@ -282,6 +282,9 @@ def generate_code(catalog_dir: str, limit: int) -> None:
             print(f"  code generation failed for {c.id}: {type(e).__name__}: {str(e)[:150]}")
             continue
         detail = "; ".join(res.errors)[:300] if not out else f"saved {out.name}"
+        if not out and codegen.TRUNCATED in res.errors:
+            print(f"  cut off at the length limit, will retry: {c.id}")      # not recorded, so it is tried again
+            continue
         codegen.record_attempt(catalog_dir, c.id, bool(out), detail)
         cat.event("code_generated" if out else "code_rejected", c, detail=detail)
         print(f"  {'generated' if out else 'rejected by checks'}: {c.id}  {detail}")

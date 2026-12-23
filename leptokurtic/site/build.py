@@ -549,7 +549,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
-    urls = (["", "research.html", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html", "activity.html",
+    urls = (["", "research.html", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html",
+             "activity.html",
              "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "today.html", "costs.html",
              "screener.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages

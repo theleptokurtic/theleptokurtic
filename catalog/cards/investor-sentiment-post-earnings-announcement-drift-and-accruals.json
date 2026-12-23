@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…the benchmark returns for the size and B/M portfolios from Professor Kenneth French’s data library, which classifies the market into six (two size and th…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,12 +22,19 @@
       "value": null
     },
     "families": [
-      "value_fundamental",
       "event_driven",
-      "sentiment_text"
+      "factor_investing",
+      "mean_reversion",
+      "seasonality_calendar",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +47,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…entiment categories (low, neutral and high sentiment) using data from 1987 – 2005. Our proxy for investor sentiment is based on the Baker and Wurgler (…",
+      "value": 2005
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…entiment categories (low, neutral and high sentiment) using data from 1987 – 2005. Our proxy for investor sentiment is based on the Baker and Wurgler (…",
+      "value": 1987
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…entiment categories (low, neutral and high sentiment) using data from 1987 – 2005. Our proxy for investor sentiment is based on the Baker and Wurgler (…",
+      "value": 18.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,11 +76,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rection of the earnings surprise following the earnings announcement. Transaction costs, failure to properly control for risk, and methodological issues are…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 43487,
+    "pages": 14,
+    "source": "open-access copy listed by OpenAlex: https://articlegateway.com/index.php/JABE/article/download/2590/2460"
+  },
   "id": "investor-sentiment-post-earnings-announcement-drift-and-accruals",
   "key": "doi:10.33423/jabe.v21i8.2590",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -123,8 +136,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "18 years of data"
       },
       {
         "max_points": 20.0,
@@ -135,14 +148,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -151,16 +164,14 @@
         "reason": "journal: Journal of Applied Business and Economics"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 34.0
   },
   "triage": {
     "asset_classes": [

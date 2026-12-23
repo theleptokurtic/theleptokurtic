@@ -7,9 +7,9 @@
       "value": true
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of Hugo3094/Price-trend-dl cites 10.1111/jofi.13268",
+      "value": "https://github.com/Hugo3094/Price-trend-dl"
     },
     "data_public": {
       "method": "heuristic",
@@ -171,8 +171,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -181,12 +181,12 @@
         "reason": "journal: The Journal of Finance"
       }
     ],
-    "coverage": 0.833,
+    "coverage": 1.0,
     "flags": [],
     "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 74.0
+    "total": 80.0
   },
   "triage": {
     "asset_classes": [
@@ -200,6 +200,39 @@
     "relevance": 0.63
   },
   "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of Hugo3094/Price-trend-dl cites 10.1111/jofi.13268",
+        "match": "strong",
+        "stars": 1,
+        "url": "https://github.com/Hugo3094/Price-trend-dl"
+      },
+      {
+        "evidence": "README of George-hardworking/reimaging-price-trends-replication-and-extension cites 10.1111/jofi.13268",
+        "match": "strong",
+        "stars": 1,
+        "url": "https://github.com/George-hardworking/reimaging-price-trends-replication-and-extension"
+      },
+      {
+        "evidence": "README of Sven-LI-sankyuu/risk-return-data-and-py cites 10.1111/jofi.13268",
+        "match": "strong",
+        "stars": 1,
+        "url": "https://github.com/Sven-LI-sankyuu/risk-return-data-and-py"
+      },
+      {
+        "evidence": "README of postnubilaphoebus/financial_forecasting cites 10.1111/jofi.13268",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/postnubilaphoebus/financial_forecasting"
+      },
+      {
+        "evidence": "README of TigerRui/cnn-stock-trend-replication cites 10.1111/jofi.13268",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/TigerRui/cnn-stock-trend-replication"
+      }
+    ],
+    "code_checked": "2026-12-23",
     "oa_checked_none": true
   }
 }

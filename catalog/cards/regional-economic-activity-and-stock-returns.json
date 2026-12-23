@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,21 +13,31 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ading strategy is based on state-speciﬁc economic indicators that are publicly available at the time of portfolio formation. Further tests show that the stock ma…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n risk factors MKTRF, SMB, HML, UMD, and LIQ (Fama and French (1993), Carhart (1997), and Pástor and Stambaugh (2003)). Percentile Variable Mean SD…",
+      "value": "Carhart 4"
     },
     "families": [
-      "sentiment_text",
+      "event_driven",
       "factor_investing",
-      "regime_macro"
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "trend_following",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +50,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ocks listed on the NYSE, AMEX, and NASDAQ during the period from July 1995 to June 2014. The average number of ﬁrms per month is around 4,100.15 Finally, I o…",
+      "value": 2014
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ocks listed on the NYSE, AMEX, and NASDAQ during the period from July 1995 to June 2014. The average number of ﬁrms per month is around 4,100.15 Finally, I o…",
+      "value": 1995
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ocks listed on the NYSE, AMEX, and NASDAQ during the period from July 1995 to June 2014. The average number of ﬁrms per month is around 4,100.15 Finally, I o…",
+      "value": 19.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -65,14 +76,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…creases to 0.381, but is highly signiﬁcant at the level of 1%, with a t-statistic of 4.31. Thus, the effect of regional activity is robust to common ﬁrm and st…",
+      "value": 4.31
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s, and Retrieval (EDGAR) database of the U.S. Securities and Exchange Commission (SEC). Besides bal- ance sheets, income statements and ﬁnancial footn…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +92,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 98776,
+    "pages": 32,
+    "source": "open-access copy listed by OpenAlex: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/814EBCA9357DEE2CCE65B62184963E28/S0022109018001126a.pdf/div-class-title-regional-economic-activity-and-stock-returns-div.pdf"
+  },
   "id": "regional-economic-activity-and-stock-returns",
   "key": "doi:10.1017/s0022109018001126",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,14 +141,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 4.31: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "19 years of data"
       },
       {
         "max_points": 20.0,
@@ -143,14 +159,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -159,15 +175,12 @@
         "reason": "journal: Journal of Financial and Quantitative Analysis"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 59.0
   },
   "triage": {
     "asset_classes": [
@@ -181,5 +194,8 @@
     "region": "us",
     "relevance": 0.36
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-23"
+  }
 }

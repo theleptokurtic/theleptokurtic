@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…le. We apply the distance and cointegration methods to a basket of 26 liquid cryptocurrencies traded on the Binance exchange, specifically at 5-mi…",
+      "snippet": "…nd it subsequently performs much better in bear markets, during which liquidity is known to decrease [10], [11], [25]. However, a big part of literat…",
       "value": true
     },
     "code_url": {
@@ -17,16 +18,24 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s might ﬁnd pairs based on fundamental factors such as those from the Fama-French three-factor model [38] rather than directly relying on statistical arbitra…",
+      "value": "Fama-French 3"
     },
     "families": [
+      "factor_investing",
       "mean_reversion",
+      "microstructure_execution",
+      "sentiment_text",
       "stat_arb_pairs",
-      "microstructure_execution"
+      "technical_indicators",
+      "trend_following"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "classical_ml",
+      "econometric",
+      "stochastic_control"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,23 +48,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…1 cryptocurren- cies and proceed with those that were traded from Jan 2018 to Sept 2019, meaning that any cryptocurrency that was listed or delisted at some…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…1 cryptocurren- cies and proceed with those that were traded from Jan 2018 to Sept 2019, meaning that any cryptocurrency that was listed or delisted at some…",
+      "value": 2018
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…1 cryptocurren- cies and proceed with those that were traded from Jan 2018 to Sept 2019, meaning that any cryptocurrency that was listed or delisted at some…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r the hourly frequency and an 11.6% proﬁt for the 5-minute data, with Sharpe ratios of 4.1 and 22, respectively. The other metrics have also greatly improved. T…",
+      "value": 4.1
     },
     "simulation_only": {
       "method": "heuristic",
@@ -68,10 +77,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…re quite sensitive to parameter settings and external factors such as transaction costs or execution windows. Higher-frequency trading delivers significantly…",
+      "snippet": "…re quite sensitive to parameter settings and external factors such as transaction costs or execution windows. Higher-frequency trading delivers signiﬁcantly…",
       "value": true
     },
     "walk_forward": {
@@ -81,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 29573,
+    "pages": 8,
+    "source": "open-access copy listed by OpenAlex: https://ieeexplore.ieee.org/ielx7/6287639/8948470/09200323.pdf"
+  },
   "id": "pairs-trading-in-cryptocurrency-markets",
   "key": "doi:10.1109/access.2020.3024619",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,14 +138,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 4.10: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -158,16 +172,14 @@
         "reason": "journal: IEEE Access"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 21.0
+    "total": 49.0
   },
   "triage": {
     "asset_classes": [

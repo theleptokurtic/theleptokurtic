@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,17 +18,26 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…uthors), we ﬁnd that the same comparisons hold for Fama–French (1992) 3-factor model alphas as well as for the returns ad- justed for size and book-to-mar…",
+      "value": "Fama-French 3"
     },
     "families": [
-      "momentum",
       "event_driven",
+      "factor_investing",
+      "momentum",
+      "seasonality_calendar",
       "sentiment_text",
-      "factor_investing"
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "CRSP stocks",
+      "135 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -40,18 +50,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al equity holding data, our sample period is from the ﬁrst quarter of 1980 through the fourth quarter of 2013. Institutional equity holding and trading data are obtained from the…",
+      "value": 2013
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al equity holding data, our sample period is from the ﬁrst quarter of 1980 through the fourth quarter of 2013. Institutional equity holding and trading data are obtained from the…",
+      "value": 1980
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al equity holding data, our sample period is from the ﬁrst quarter of 1980 through the fourth quarter of 2013. Institutional equity holding and trading data are obtained from the…",
+      "value": 33.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -69,11 +79,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ed to ﬁle quarterly 13F reports with the U.S. Securities and Exchange Commission (SEC) that list their equity positions greater than 10,000 shares or…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +92,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 85658,
+    "pages": 25,
+    "source": "open-access copy listed by OpenAlex: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A4D2ECA903980CB2306DF7F593B2B430/S0022109017000102a.pdf/div-class-title-institutional-investment-constraints-and-stock-prices-div.pdf"
+  },
   "id": "institutional-investment-constraints-and-stock-prices",
   "key": "doi:10.1017/s0022109017000102",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -135,8 +150,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "33 years of data"
       },
       {
         "max_points": 20.0,
@@ -147,8 +162,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -163,16 +178,14 @@
         "reason": "journal: Journal of Financial and Quantitative Analysis"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 36.0
   },
   "triage": {
     "asset_classes": [

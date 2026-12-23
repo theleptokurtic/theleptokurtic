@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…can enhance a neural network’s performance to its max- imum learning capacity, adjusting the complexity involves either tweaking the net- work’s st…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,18 +18,27 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…a–French five-factor model with momentum (FF5F+M) and the Fama–French six-factor model (FF6), which includes a volatility factor, as sug- gested by Harvey e…",
+      "value": "Fama-French 6"
     },
     "families": [
-      "sentiment_text",
       "factor_investing",
-      "regime_macro"
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "CRSP stocks"
+    ],
     "methods": [
       "deep_learning",
-      "classical_ml"
+      "reinforcement_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -37,28 +47,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…almost equal to their per- formance in predicting excess returns. The out-of-sample R-squared value in the test- ing dataset for predicting abnormal retu…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…focuses exclusively on the US stock market and covers the period from 1971 to 2021. This study employs 49 stock characteristic variables to capture stoc…",
+      "value": 2021
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…focuses exclusively on the US stock market and covers the period from 1971 to 2021. This study employs 49 stock characteristic variables to capture stoc…",
+      "value": 1971
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…focuses exclusively on the US stock market and covers the period from 1971 to 2021. This study employs 49 stock characteristic variables to capture stoc…",
+      "value": 50.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…os display an average monthly return exceeding 0.1%, with the highest Sharpe ratio reaching 0.035. This observation aligns with the findings in Fig. 7, where certain f…",
+      "value": 0.035
     },
     "simulation_only": {
       "method": "heuristic",
@@ -71,11 +81,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…(Mom12m) and long-run reversal (LRreversal) receive monthly updates. Transaction costs are an important consideration, referring to Avramov et al. (2023) an…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -84,10 +94,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 91290,
+    "pages": 34,
+    "source": "open-access copy listed by OpenAlex: https://jfin-swufe.springeropen.com/counter/pdf/10.1186/s40854-023-00608-w"
+  },
   "id": "stock-return-prediction-with-multiple-measures-using-neural-network-mo",
   "key": "doi:10.1186/s40854-023-00608-w",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,25 +143,25 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.25: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "50 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -161,23 +176,14 @@
         "reason": "journal: Financial Innovation"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
-    "penalties": [
-      {
-        "max_points": 0.0,
-        "name": "Overfitting risk",
-        "points": -10.0,
-        "reason": "flexible model (deep_learning) on a short or unstated sample"
-      }
-    ],
+    "grade": "C",
+    "penalties": [],
     "rubric_version": "1.0",
-    "total": 0.0
+    "total": 49.0
   },
   "triage": {
     "asset_classes": [

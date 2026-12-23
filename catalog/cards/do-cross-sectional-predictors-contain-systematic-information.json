@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,18 +18,28 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n be aggregated to predict market returns, and several studies (e.g., Hou, Xue, and Zhang (2015)) find that factor models with an investment factor can explain…",
+      "value": "q-factor model"
     },
     "families": [
-      "factor_investing"
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "sentiment_text",
+      "technical_indicators",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ucture of the p-values across all considered models. In contrast, the Bonferroni, Dunn (1961) and Holm (1979) approaches assume the worst-case depende…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
@@ -37,18 +48,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hted predictors exhibits strong return predictability over the period 1999–2017, before adjusting for multiple testing. However, if we estimate the P…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hted predictors exhibits strong return predictability over the period 1999–2017, before adjusting for multiple testing. However, if we estimate the P…",
+      "value": 1999
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hted predictors exhibits strong return predictability over the period 1999–2017, before adjusting for multiple testing. However, if we estimate the P…",
+      "value": 18.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -63,10 +74,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…raph C. 6 Month Graph D. 12 Month Time-series t-statisticsTime-series t-statistics 19Specifically, we resample the original data using a stationary block b…",
+      "value": 19.0
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 105123,
+    "pages": 30,
+    "source": "open-access copy listed by OpenAlex: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C842FFBA1F84B696CDAFCE4F615C7339/S0022109022000266a.pdf/div-class-title-do-cross-sectional-predictors-contain-systematic-information-div.pdf"
+  },
   "id": "do-cross-sectional-predictors-contain-systematic-information",
   "key": "doi:10.1017/s0022109022000266",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -126,20 +142,20 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 19.00: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "18 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "out-of-sample test; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
@@ -160,16 +176,14 @@
         "reason": "journal: Journal of Financial and Quantitative Analysis"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 14.0
+    "total": 61.0
   },
   "triage": {
     "asset_classes": [
@@ -182,5 +196,8 @@
     "region": "unknown",
     "relevance": 0.39
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-23"
+  }
 }

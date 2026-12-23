@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,9 +21,13 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "microstructure_execution"
+    ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "deep_learning"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -64,11 +69,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…band are determined by the Malaysian communica- tions and multimedia commission (MCMC) licensed frequency band allotment. The fre- quency spectral ba…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +82,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 96737,
+    "pages": 38,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2079-9292/11/6/959/pdf?version=1647843461"
+  },
   "id": "harvesting-systems-for-rf-energy-trends-challenges-techniques-and-trad",
   "key": "doi:10.3390/electronics11060959",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -142,8 +152,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -158,14 +168,20 @@
         "reason": "journal: Electronics"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
     "total": 6.0
   },

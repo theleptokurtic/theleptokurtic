@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y Statement: The authors have declared that this research is based on publicly available data. Conﬂicts of Interest: The authors have declared that there is no con…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,11 +22,20 @@
       "value": null
     },
     "families": [
-      "volatility",
-      "regime_macro"
+      "mean_reversion",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "technical_indicators",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "VIX futures"
+    ],
     "methods": [
+      "deep_learning",
       "classical_ml",
       "econometric"
     ],
@@ -70,7 +80,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -83,10 +93,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 65552,
+    "pages": 25,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/15/3/126/pdf?version=1646646222"
+  },
   "id": "the-impact-of-the-u-s-macroeconomic-variables-on-the-cboe-vix-index",
   "key": "doi:10.3390/jrfm15030126",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -146,8 +161,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -156,15 +171,12 @@
         "reason": "journal: Journal of risk and financial management"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 24.0
   },
   "triage": {
     "asset_classes": [

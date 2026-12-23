@@ -3,8 +3,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…oaches by limiting portfolio turnover or focusing on stocks with high liquidity. In addition to these practical considerations essential for the effe…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -18,46 +18,54 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ive-factor models of Fama and French (1992) (FF-3 and FF-5), both the Q-factor model and the augmented Q-factor, and the mispricing factor model of Stamba…",
+      "value": "q-factor model"
     },
     "families": [
-      "factor_investing"
+      "allocation_portfolio",
+      "factor_investing",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "4058 stocks"
+    ],
     "methods": [
       "deep_learning",
-      "classical_ml"
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ility is 171 basis points per month. While we are mindful of reducing data snooping risk, the question is to what extent current factor models explain th…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…obe We identify the characteristics and specifications that drive the out-of-sample performance of machine-learning models across an international data s…",
+      "snippet": "…act We identify the characteristics and specifications that drive the out-of-sample performance of machine-learning models across an international data s…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…ta sample of nearly 1.9 billion stock-month-anomaly observations from 1980 to 2019. We demonstrate significant monthly value-weighted (long-short) retur…",
+      "snippet": "…hms in a static window\". Comparing the full sample period from August 1980 to June 2019 and the period starting in August 2003 of an equally-weighted baselin…",
       "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…ta sample of nearly 1.9 billion stock-month-anomaly observations from 1980 to 2019. We demonstrate significant monthly value-weighted (long-short) retur…",
+      "snippet": "…hms in a static window\". Comparing the full sample period from August 1980 to June 2019 and the period starting in August 2003 of an equally-weighted baselin…",
       "value": 1980
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…ta sample of nearly 1.9 billion stock-month-anomaly observations from 1980 to 2019. We demonstrate significant monthly value-weighted (long-short) retur…",
+      "snippet": "…hms in a static window\". Comparing the full sample period from August 1980 to June 2019 and the period starting in August 2003 of an equally-weighted baselin…",
       "value": 39.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…mate stock returns. The results show that their model yields a yearly Sharpe ratio of 2.6, which surpasses the linear spe- cial case of their model, which repo…",
+      "value": 2.6
     },
     "simulation_only": {
       "method": "heuristic",
@@ -67,10 +75,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of-sam- ple data, we find an average return of 0.35% per month with a t-statistic of 3.10. At the minimum t-statistic hurdle rate of 1.96, 167 signals show sig…",
+      "value": 3.1
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…g have long-short portfolio returns that remain significant even with transaction costs up to 300 basis points. By comparing 46 variations of machine-learnin…",
@@ -83,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 92242,
+    "pages": 23,
+    "source": "open-access copy listed by OpenAlex: https://link.springer.com/content/pdf/10.1057/s41260-023-00318-z.pdf"
+  },
   "id": "stock-market-anomalies-and-machine-learning-across-the-globe",
   "key": "doi:10.1057/s41260-023-00318-z",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -126,8 +139,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 3.10: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -138,14 +151,14 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "out-of-sample test; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -160,15 +173,14 @@
         "reason": "journal: Journal of Asset Management"
       }
     ],
-    "coverage": 0.667,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
       "scope_review"
     ],
-    "grade": "C",
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 44.0
+    "total": 82.0
   },
   "triage": {
     "asset_classes": [
@@ -183,6 +195,6 @@
   },
   "verification": {
     "code_candidates": [],
-    "code_checked": "2026-12-21"
+    "code_checked": "2026-12-23"
   }
 }

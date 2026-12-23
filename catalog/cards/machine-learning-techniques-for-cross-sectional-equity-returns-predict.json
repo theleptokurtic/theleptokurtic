@@ -1,29 +1,37 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ms, however, follow different dynamics in terms of their covariances, liquidity, and expected returns (cf. Kelly et al. 2019). More specifically, Hou…",
+      "value": true
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of tmro98/machine-learning-in-asset-pricing cites 10.1007/s00291-022-00693-w",
+      "value": "https://github.com/tmro98/machine-learning-in-asset-pricing"
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ulative market return. The market return for Europe is retrieved from Kenneth French’s website.15 Note that all models outperform the market index and Tab…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…, the Carhart (1997) four-factor model and the Fama and French (2015) five-factor model. Second, the treatment of missing data is another potential problem a…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "factor_investing"
+      "factor_investing",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
+    "instruments": [
+      "Nasdaq",
+      "900 stocks"
+    ],
     "methods": [
       "deep_learning",
       "classical_ml",
@@ -31,13 +39,13 @@
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…et al. (2016) outline three ways to deal with the bias introduced by multiple testing: (1) using out-of-sample validation, (2) using a statistical framewor…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ry replication makes a contri- bution when extending existing studies out of sample (see, e.g., Harvey 2017; Hou et al. 2018). Second, a disproportionate…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -56,8 +64,8 @@
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…annualized), while GBRTs provide the best risk-return-tradeoff with a Sharpe ratio of 0.56 per month (1.94 annualized). Even if SVR exhibits a negligible improv…",
+      "value": 0.56
     },
     "simulation_only": {
       "method": "heuristic",
@@ -67,14 +75,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "….g., Harvey et al. 2016) argues for a higher statistical thresh- old (t-statistic of 3 rather than 2) in empirical studies on the U.S. stock market (22) DM…",
+      "value": 3.0
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…30 129 142 140 127 314 C. Fieberg et al. 1 3 6 Additional results 6.1 Transaction costs Transaction costs impair the profitability of any investment. Higher…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -83,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 85837,
+    "pages": 35,
+    "source": "open-access copy listed by OpenAlex: https://link.springer.com/content/pdf/10.1007/s00291-022-00693-w.pdf"
+  },
   "id": "machine-learning-techniques-for-cross-sectional-equity-returns-predict",
   "key": "doi:10.1007/s00291-022-00693-w",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,8 +141,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 3.00: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -140,20 +153,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 10.0,
+        "reason": "code available; public data"
       },
       {
         "max_points": 10.0,
@@ -162,16 +175,14 @@
         "reason": "journal: OR Spectrum"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "D",
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 92.0
   },
   "triage": {
     "asset_classes": [
@@ -184,5 +195,27 @@
     "region": "unknown",
     "relevance": 0.96
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of tmro98/machine-learning-in-asset-pricing cites 10.1007/s00291-022-00693-w",
+        "match": "strong",
+        "stars": 18,
+        "url": "https://github.com/tmro98/machine-learning-in-asset-pricing"
+      },
+      {
+        "evidence": "saikarthik0809/CrossSectional_MachineLearning-for-Equity_Return_Prediction-and-Portfolio_Optimization mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/saikarthik0809/CrossSectional_MachineLearning-for-Equity_Return_Prediction-and-Portfolio_Optimization"
+      },
+      {
+        "evidence": "notsoweebafterall/financial-ml-research mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/notsoweebafterall/financial-ml-research"
+      }
+    ],
+    "code_checked": "2026-12-23"
+  }
 }

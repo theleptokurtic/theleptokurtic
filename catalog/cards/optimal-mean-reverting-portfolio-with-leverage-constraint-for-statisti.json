@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,10 +22,14 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
       "mean_reversion",
       "stat_arb_pairs"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -67,7 +72,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 18391,
+    "pages": 12,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1803.02974"
+  },
   "id": "optimal-mean-reverting-portfolio-with-leverage-constraint-for-statisti",
   "key": "doi:10.1109/tsp.2019.2893862",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -160,7 +170,6 @@
     ],
     "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],

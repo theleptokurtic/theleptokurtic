@@ -5,8 +5,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ented the proﬁtability of the strategy in trading nearly 60 different liquid instruments individually over 25 years. This has prompted numerous su…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -24,11 +24,22 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "microstructure_execution",
       "momentum",
-      "allocation_portfolio"
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "CRSP stocks",
+      "100 stocks"
+    ],
     "methods": [
+      "deep_learning",
       "classical_ml",
       "econometric"
     ],
@@ -39,28 +50,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ure across securities produces better ranking and consequently better out-of-sample strategy performance. B. Learning to Rank in Finance Learning to Rank…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…es) [43]. Our universe comprises of actively traded ﬁrms on NYSE from 1980 to 2019 with a CRSP share code of 10 and 11. At each rebalancing interval, we…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…es) [43]. Our universe comprises of actively traded ﬁrms on NYSE from 1980 to 2019 with a CRSP share code of 10 and 11. At each rebalancing interval, we…",
+      "value": 1980
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…es) [43]. Our universe comprises of actively traded ﬁrms on NYSE from 1980 to 2019 with a CRSP share code of 10 and 11. At each rebalancing interval, we…",
+      "value": 39.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…306 0.260 Volatility 0.156 0.167 0.161 0.165 0.162 0.166 *0.155 0.162 Sharpe 0.155 0.551 0.696 0.265 1.502 *2.156 1.970 1.611 Downside Dev. 0.106 0.106…",
+      "value": 0.155
     },
     "simulation_only": {
       "method": "heuristic",
@@ -73,11 +84,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…trading rule for security i. We rebalance monthly to avoid excessive transaction costs that comes with trading at higher frequencies, daily for example. We…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -86,10 +97,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 34952,
+    "pages": 12,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2012.07149v1"
+  },
   "id": "building-cross-sectional-systematic-strategies-by-learning-to-rank",
   "key": "arxiv:2012.07149",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "The success of a cross-sectional systematic strategy depends critically on accurately ranking assets prior to portfolio construction. Contemporary techniques perform this ranking step either with simple heuristics or by sorting outputs from standard regression or classification models, which have been demonstrated to be sub-optimal for ranking in other domains (e.g. information retrieval). To address this deficiency, we propose a framework to enhance cross-sectional portfolios by incorporating learning-to-rank algorithms, which lead to improvements of ranking accuracy by learning pairwise and listwise structures across instruments. Using cross-sectional momentum as a demonstrative case study, we show that the use of modern machine learning ranking algorithms can substantially improve the trading performance of cross-sectional strategies -- providing approximately threefold boosting of Sharpe Ratios compared to traditional approaches.",
     "abstract_license": "CC0",
@@ -132,25 +148,25 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.97: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "39 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -165,16 +181,14 @@
         "reason": "preprint with later publication (The Journal of Financial Data Science (2021))"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 5.0
+    "total": 48.0
   },
   "triage": {
     "asset_classes": [],

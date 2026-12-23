@@ -4,7 +4,7 @@
 {% block title %}{{ p.title }} · {{ site_name }}{% endblock %}
 {% block description %}{% if s.coverage < 0.5 %}Not graded yet (abstract only).{% else %}Credibility {{ s.grade }} ({{ s.total|round|int }}/100).{% endif %} {{ c.plain[0][:150] }}{% endblock %}
 {% block content %}
-<p class="crumbs" data-pagefind-ignore><a href="../index.html">Research</a> / paper</p>
+<p class="crumbs" data-pagefind-ignore><a href="../research.html">Research</a> / paper</p>
 <article class="card-detail" data-pagefind-body>
   <span data-pagefind-filter="type:Research paper"></span><span data-pagefind-filter="credibility grade:{% if s.coverage < 0.5 %}Not enough info yet{% else %}{{ s.grade }}{% endif %}"></span>
   {% for f in x.families %}<span data-pagefind-filter="family:{{ f|family }}"></span>{% endfor %}

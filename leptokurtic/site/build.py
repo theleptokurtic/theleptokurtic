@@ -450,7 +450,8 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         if r.get("section") != "data":
             attach_notebook(r, "review")
 
-    render("index.html", out / "index.html", page="index", root="")
+    render("research.html", out / "research.html", page="research", root="")
+    render("home.html", out / "index.html", page="home", root="", n_papers_home=len(cards))
     render("start.html", out / "start.html", page="start", root="")
     glossary_pages, paper_terms = build_glossary(env, out, catalog_dir, render, cards)
     render("reviews.html", out / "reviews.html", page="reviews", root="", reviews=reviews)
@@ -548,7 +549,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
         encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ctx['base_url']}/sitemap.xml\n",
                                     encoding="utf-8")
-    urls = (["", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html", "activity.html",
+    urls = (["", "research.html", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html", "activity.html",
              "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "today.html", "costs.html",
              "screener.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages

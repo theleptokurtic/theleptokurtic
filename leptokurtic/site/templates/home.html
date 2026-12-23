@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ site_name }} · Trading research, tested{% endblock %}
+{% block band %}
+<script>
+  // Links shared before the research hub moved (…/?q=…, …/#browse-h) still open the right place.
+  (function () {
+    var s = location.search, h = location.hash;
+    if (s || /^#(search|browse|results|f-)/.test(h)) location.replace("research.html" + s + h);
+  })();
+</script>
+<section class="home-band">
+  <div class="wrap">
+    <div class="home">
+      <h1>Trading research, tested.</h1>
+      <p class="home-lede">
+        Thousands of papers claim to beat the market, and most are never checked.
+        We read them, pull out every key fact with a quote, and grade how far to trust each one.
+        Then we re-test the rules on fresh data, publish the code and give a verdict: free, open, and never
+        investment advice.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="today.html">Today's 3 papers</a>
+        <a class="btn btn-ghost" href="research.html">Search the research</a>
+        <a class="btn btn-ghost" href="start.html">New to quant? Start here →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

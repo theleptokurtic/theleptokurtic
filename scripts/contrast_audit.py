@@ -76,7 +76,7 @@ PAGE_JS = r"""
 # (page, element to hover/focus); a page given as "paper:<needle>" means the first paper containing it
 STATES = [
     ("index.html", ".nav-dock a"), ("index.html", ".nav-cta"), ("index.html", ".btn-primary"),
-    ("index.html", ".btn-ghost"), ("index.html", ".result h3 a"), ("about.html", ".btn-line"),
+    ("index.html", ".btn-ghost"), ("research.html", ".result h3 a"), ("about.html", ".btn-line"),
     ("reviews.html", ".review h3 a"), ("resources.html", ".res-list a"),
     ("glossary/index.html", ".gl-card"), ("glossary/index.html", ".gl-letter"),
     ("glossary/m.html", ".az a"), ("glossary/m.html", ".gl-entry > summary"), ("glossary/m.html", ".gl-copy"),
@@ -85,7 +85,7 @@ STATES = [
 
 
 def pick_pages(site: Path) -> tuple[list[str], dict[str, str]]:
-    pages = [p for p in ("index.html", "start.html", "reviews.html", "methodology.html", "about.html",
+    pages = [p for p in ("index.html", "research.html", "start.html", "reviews.html", "methodology.html", "about.html",
                          "resources.html", "fulltext-wanted.html", "paper-to-python.html", "activity.html", "whats-new.html", "today.html", "costs.html", "screener.html", "404.html",
                          "glossary/index.html",
                          "glossary/m.html", "glossary/new-in-research.html", "glossary/topic-risk.html")

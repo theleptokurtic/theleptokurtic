@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e = long bias Europe, long dollar protection; Illiquidity = long less liquid stocks, long credit; Credit = long credit sensitive equities; Market…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,25 +13,38 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…m. We obtained the risk data for this and subsequent equa- tions from Kenneth French’s website and data library (http://mba. tuck.dartmouth.edu/pages/facu…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…score; CS x DCS = the interaction effect between CS and DCS. TABLE 5 Five-Factor Model Results Fama–French Five-Factor CAPM Winsorized (95%) Fama–French Fiv…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "mean_reversion"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq",
+      "Russell",
+      "500 stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…bias is eliminated (Black 1993; Lo and MacKinlay 1990; Merton 1987). Data snooping refers to the reuse of data for model testing. For example, trying ou…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
@@ -39,17 +53,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…et. The recorded cumulative returns were 518% over the years studied (2000–2014), compared with a 31% increase for the S&P 500. Similar results using…",
+      "snippet": "…ything but equal to market returns. For the full 15-year time period (2000–2014), the model-free audited cumulative gross returns on customer sat- is…",
       "value": 2014
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…et. The recorded cumulative returns were 518% over the years studied (2000–2014), compared with a 31% increase for the S&P 500. Similar results using…",
+      "snippet": "…ything but equal to market returns. For the full 15-year time period (2000–2014), the model-free audited cumulative gross returns on customer sat- is…",
       "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…et. The recorded cumulative returns were 518% over the years studied (2000–2014), compared with a 31% increase for the S&P 500. Similar results using…",
+      "snippet": "…ything but equal to market returns. For the full 15-year time period (2000–2014), the model-free audited cumulative gross returns on customer sat- is…",
       "value": 14.0
     },
     "sharpe": {
@@ -68,7 +82,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 76576,
+    "pages": 16,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "stock-returns-on-customer-satisfaction-do-beat-the-market-gauging-the",
   "key": "doi:10.1509/jm.15.0229",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -140,20 +159,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -162,15 +181,12 @@
         "reason": "journal: Journal of Marketing"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 37.0
   },
   "triage": {
     "asset_classes": [

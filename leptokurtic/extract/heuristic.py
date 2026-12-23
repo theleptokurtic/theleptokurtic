@@ -69,7 +69,11 @@ def _negated(text: str, m: re.Match) -> bool:
     before = text[start:m.start()]
     if re.search(r"surviv\w*|pass\w*|withstand\w*|robust to", before, re.I):
         return False          # "no strategy survives a deflated Sharpe ratio": the test WAS run, nothing passed
-    return bool(_NEG_BEFORE.search(before) or _NEG_AFTER.search(text[m.end():m.end() + 100]))
+    after = text[m.end():m.end() + 100]
+    excluded = re.match(r"\W{0,3}(excluded|ignored|omitted)\b", after, re.I)
+    if excluded or re.search(r"\b(excluding|gross of|before)\s+$", before, re.I):
+        return True           # "returns (trading costs excluded)", "gross of transaction costs"
+    return bool(_NEG_BEFORE.search(before) or _NEG_AFTER.search(after))
 
 
 def _first(text: str, patterns: list[str]) -> Evidence:

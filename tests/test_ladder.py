@@ -303,3 +303,13 @@ def test_full_text_sample_prefers_years_studied_merges_subperiods_and_skips_cuto
     assert _first("lower transaction costs (Anderson, Fornell, and Lehmann 1994).", tx.COST_PATTERNS).value is None
     assert _first("walk-forward across 65 out-of-sample months (August 2020 to December 2025).",
                   tx.OOS_PATTERNS).value is True
+
+
+def test_costs_excluded_is_not_costs_included():
+    from leptokurtic import taxonomy as tx
+    from leptokurtic.extract.heuristic import _first
+
+    for t in ("returns (trading costs excluded)", "returns gross of transaction costs", "returns before transaction costs"):
+        assert _first(t, tx.COST_PATTERNS).value is None, t
+    for t in ("returns before and after transaction costs", "net of transaction costs of 10 bps"):
+        assert _first(t, tx.COST_PATTERNS).value is True, t

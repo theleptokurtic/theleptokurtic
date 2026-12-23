@@ -75,7 +75,7 @@ def _negated(text: str, m: re.Match) -> bool:
 def _first(text: str, patterns: list[str]) -> Evidence:
     for p in patterns:
         for m in re.finditer(p, text, flags=re.I):
-            credited = re.match(rf"[^.;]{{0,30}}\((?:see |e\.g\.,? )?{_NOT_MONTH}[A-Z][^()]{{0,60}}?\b(19|20)\d\d",
+            credited = re.match(rf"[^.;]{{0,60}}\((?:see |e\.g\.,? )?{_NOT_MONTH}[A-Z][^()]{{0,60}}?\b(19|20)\d\d",
                                 text[m.end():m.end() + 100])
             if not _about_cited_work(text, m) and not _negated(text, m) and not credited:
                 return Evidence(value=True, snippet=_snippet(text, m))

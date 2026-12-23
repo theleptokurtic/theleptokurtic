@@ -296,7 +296,8 @@ def test_full_text_sample_prefers_years_studied_merges_subperiods_and_skips_cuto
          " Returns were 518% over the years studied (2000–2014).")
     s, e, _ = extract_sample(t, date(2016, 1, 1))
     assert (s.value, e.value) == (2000, 2014)
-    s, e, _ = extract_sample(pad + " Two subperiods, namely, 1975 to 1989 and 1990 to 2002. ", date(2007, 1, 1))
+    s, e, _ = extract_sample(pad + " We split the sample into two subperiods, namely, 1975 to 1989 and 1990 to 2002. ",
+                             date(2007, 1, 1))
     assert (s.value, e.value) == (1975, 2002)
     assert extract_t_stat("t-statistics above 1.96 are generally significant").value is None
     assert _first("lower transaction costs (Anderson, Fornell, and Lehmann 1994).", tx.COST_PATTERNS).value is None

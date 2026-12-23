@@ -283,3 +283,22 @@ def test_a_competitors_sharpe_is_not_the_papers():
          "Long-short H-L strategies earn annualized Sharpe ratios of 7.2 for CNN models.")
     assert extract_sharpe(t).value == 7.2
     assert extract_sharpe("a Sharpe ratio of 2.51 versus -0.61 for momentum").value == 2.51
+
+
+def test_full_text_sample_prefers_years_studied_merges_subperiods_and_skips_cutoffs():
+    from datetime import date
+
+    from leptokurtic import taxonomy as tx
+    from leptokurtic.extract.heuristic import _first, extract_sample, extract_t_stat
+
+    pad = " Filler about the method." * 400
+    t = ("As our data demonstrate, in 2012–2013 there was a period of underperformance." + pad +
+         " Returns were 518% over the years studied (2000–2014).")
+    s, e, _ = extract_sample(t, date(2016, 1, 1))
+    assert (s.value, e.value) == (2000, 2014)
+    s, e, _ = extract_sample(pad + " Two subperiods, namely, 1975 to 1989 and 1990 to 2002. ", date(2007, 1, 1))
+    assert (s.value, e.value) == (1975, 2002)
+    assert extract_t_stat("t-statistics above 1.96 are generally significant").value is None
+    assert _first("lower transaction costs (Anderson, Fornell, and Lehmann 1994).", tx.COST_PATTERNS).value is None
+    assert _first("walk-forward across 65 out-of-sample months (August 2020 to December 2025).",
+                  tx.OOS_PATTERNS).value is True

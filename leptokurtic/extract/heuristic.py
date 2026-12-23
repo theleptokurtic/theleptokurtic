@@ -75,7 +75,9 @@ def _negated(text: str, m: re.Match) -> bool:
 def _first(text: str, patterns: list[str]) -> Evidence:
     for p in patterns:
         for m in re.finditer(p, text, flags=re.I):
-            if not _about_cited_work(text, m) and not _negated(text, m):
+            credited = re.match(rf"[^.;]{{0,30}}\((?:see |e\.g\.,? )?{_NOT_MONTH}[A-Z][^()]{{0,60}}?\b(19|20)\d\d",
+                                text[m.end():m.end() + 100])
+            if not _about_cited_work(text, m) and not _negated(text, m) and not credited:
                 return Evidence(value=True, snippet=_snippet(text, m))
     return Evidence()
 
@@ -133,7 +135,11 @@ def _not_own_value(text: str, m: re.Match) -> bool:
 
 
 def extract_t_stat(text: str) -> Evidence:
+    crit = {1.645, 1.65, 1.96, 2.0, 2.33, 2.576, 2.58, 3.0}
     for m in re.finditer(r"t[- ]?stat(?:istic)?s?(?: of| =| above| exceeding)?[ \t]*(-?\d+(?:\.\d+)?)", text, re.I):
+        if float(m.group(1)) in crit and re.search(r"(above|exceed\w*|greater than|beyond|larger than)[ \t]*$",
+                                                   text[m.start():m.start(1)], re.I):
+            continue          # "t-statistics above 1.96 are significant": the textbook cut-off, not a result
         hurdle = re.search(r"\b(threshold|hurdle|cut-?off|requir\w*|must|should)\b[^.;]{0,30}$",
                            text[max(0, m.start() - 40):m.start()], re.I)
         if abs(float(m.group(1))) < 50 and not hurdle and not _about_cited_work(text, m):
@@ -178,11 +184,22 @@ def extract_sample(text: str, published: date | None) -> tuple[Evidence, Evidenc
                                     r"is from|starts?|begins?|extends?)|(period|sample) (is|runs|extends) from", sent, re.I))
             r += 1 * bool(re.search(r"\b(sample|period|data|monthly|daily|quarterly|observations?)\b", sent, re.I))
             r -= 5 * bool(_CITE.search(sent))
+            # "the years studied (2000–2014)", "the full 15-year period": the paper naming its whole sample
+            r += 4 * bool(re.search(r"\b(years|period|sample)\s+(studied|examined|analy[sz]ed|under study)|"
+                                    r"\bfull[- ](sample|\d+-year)|\b(whole|entire) sample", sent, re.I))
+            # "in 2012–2013 there was a period…", "during the 12-month 2011–2012 period": an episode, not the sample
+            r -= 3 * bool(re.search(r"\b(in|during)\s+(the\s+)?(\d+-month\s+)?$", text[max(0, p[0] - 25):p[0]], re.I))
             return r
         best = max(pairs, key=lambda p: (rank(p), -p[0]))
         pick = best if rank(best) > 0 else None
     if pick:
         s0, e1, y0, y1 = pick
+        # sub-periods listed together ("1975 to 1989 and 1990 to 2002") make up the full sample
+        while True:
+            nxt = re.match(rf"\s*(?:,|and|,\s*and)\s*({_YEAR})\s*(?:to|through|–|-)\s*({_YEAR})", text[e1:e1 + 40])
+            if not (nxt and int(nxt.group(1)) in (y1, y1 + 1) and y1 < int(nxt.group(2)) <= max_year):
+                break
+            y1, e1 = int(nxt.group(2)), e1 + nxt.end()
         snip = _span_snippet(text, s0, e1)
         return (Evidence(value=y0, snippet=snip), Evidence(value=y1, snippet=snip),
                 Evidence(value=float(y1 - y0), snippet=snip))

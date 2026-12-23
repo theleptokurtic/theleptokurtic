@@ -309,7 +309,8 @@ def test_costs_excluded_is_not_costs_included():
     from leptokurtic import taxonomy as tx
     from leptokurtic.extract.heuristic import _first
 
-    for t in ("returns (trading costs excluded)", "returns gross of transaction costs", "returns before transaction costs"):
+    for t in ("returns (trading costs excluded)", "returns gross of transaction costs",
+              "returns before transaction costs"):
         assert _first(t, tx.COST_PATTERNS).value is None, t
     for t in ("returns before and after transaction costs", "net of transaction costs of 10 bps"):
         assert _first(t, tx.COST_PATTERNS).value is True, t

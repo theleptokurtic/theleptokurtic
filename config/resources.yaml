@@ -27,6 +27,12 @@ groups:
       - {name: "PyPortfolioOpt", url: "https://github.com/robertmartin8/PyPortfolioOpt", why: "Classic mean-variance, Black-Litterman and HRP."}
       - {name: "arch (Kevin Sheppard)", url: "https://github.com/bashtage/arch", why: "GARCH models plus bootstrap tools, including the Stationary bootstrap and SPA test."}
       - {name: "ta", url: "https://github.com/bukosabino/ta", why: "Technical indicators on pandas, for CMT-style signal code."}
+  - title: "Pricing models and replicable research"
+    items:
+      - {name: "QuantLib", url: "https://github.com/lballabio/QuantLib", why: "The standard open-source library for pricing bonds, swaps and options (C++, with a Python version). BSD licence."}
+      - {name: "QuantLib reference manual, by topic", url: "https://www.quantlib.org/reference/topics.html", why: "The official technical reference for the C++ library. For developers; start with the Guide below if you are new."}
+      - {name: "A QuantLib Guide (Luigi Ballabio)", url: "https://www.quantlibguide.com", why: "Free to read online, by QuantLib's co-founder: yield curves, bonds, inflation-linked bonds, credit curves and duration risk, with worked Python. All rights reserved, so read it there rather than copying it."}
+      - {name: "The software side of replication (Luigi Ballabio)", url: "https://implementingquantlib.substack.com/p/the-software-side-of-replication", why: "How authors can make a paper easy to re-run: share code and data, choose a licence, fix software versions. Good background for our Replicated step."}
   - title: "From the firms themselves"
     note: "What AQR, Two Sigma, Jane Street, Man Group and Renaissance actually publish in the open. Their papers also flow into our daily discovery (by journal and by author affiliation)."
     items:

@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -25,9 +26,7 @@
       "regime_macro"
     ],
     "instruments": [],
-    "methods": [
-      "stochastic_control"
-    ],
+    "methods": [],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -69,7 +68,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -82,10 +81,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 29584,
+    "pages": 18,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "on-stochastic-processes-defined-by-differential-equations-with-a-small",
   "key": "doi:10.1137/1111018",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -158,7 +162,6 @@
     ],
     "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
     "grade": "E",

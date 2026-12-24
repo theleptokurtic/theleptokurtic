@@ -75,8 +75,8 @@
     "text_basis": "abstract",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…iciency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, t…",
-      "value": true
+      "snippet": null,
+      "value": null
     },
     "walk_forward": {
       "method": "heuristic",
@@ -88,7 +88,7 @@
   "fulltext": null,
   "id": "the-consensus-trap-llm-driven-algorithmic-trading-crowding-and-fragili",
   "key": "arxiv:2612.05866",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.",
     "abstract_license": "CC0",
@@ -137,8 +137,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 15.0,
-        "reason": "transaction costs considered; liquidity/capacity discussed"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -153,7 +153,7 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.167,
     "flags": [
       "abstract_only",
       "low_coverage",
@@ -169,7 +169,7 @@
       }
     ],
     "rubric_version": "1.0",
-    "total": 15.0
+    "total": 5.0
   },
   "triage": {
     "asset_classes": [],

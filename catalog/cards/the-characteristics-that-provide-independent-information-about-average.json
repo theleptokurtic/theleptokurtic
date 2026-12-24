@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -7,8 +8,8 @@
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…and the 2014 Jacobs Levy Quantitative Financial Research Conference. Our SAS programs are available online at https://sites.google.com/site/jeremiahrgreenacctg/home. Sup…",
+      "value": true
     },
     "data_public": {
       "method": "heuristic",
@@ -17,23 +18,34 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…aracteristics out of the 90–91 tested on the Carhart, ﬁve-factor, and q-factor models using VWLS on all stocks, and 17, 4, and 4 signiﬁcant characteristic…",
+      "value": "q-factor model"
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "allocation_portfolio",
+      "event_driven",
+      "factor_investing",
+      "momentum",
+      "seasonality_calendar",
+      "sentiment_text",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks"
+    ],
     "methods": [
       "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": "…MacBeth regressions that avoid overweighting microcaps and adjust for data-snooping bias. We find that while 12 characteristics are reliably independent…",
+      "snippet": "…sidered statistically signiﬁcant. The DFDR procedure controls for the false discovery rate by assuming there is some expected proportion of test statistics…",
       "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n the original research. In addition, we note that while in our quasi out-of-sample tests we have sought to avoid using data that were unavailable in rea…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -63,10 +75,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…acteristics falls from 1.9% (t-statistic = 4.4) before 2003 to 0.5% ( t-statistic = 1.1) after 2003 in the value-weighted all-stocks hedge portfolio, and fro…",
+      "value": 1.1
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 150128,
+    "pages": 48,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "the-characteristics-that-provide-independent-information-about-average",
   "key": "doi:10.1093/rfs/hhx019",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,7 +145,7 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = 1.10: not statistically significant"
       },
       {
         "max_points": 20.0,
@@ -139,8 +156,8 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "no out-of-sample test mentioned; controls for multiple testing"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
@@ -151,8 +168,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -161,15 +178,12 @@
         "reason": "journal: Review of Financial Studies"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "D",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 34.0
+    "total": 48.0
   },
   "triage": {
     "asset_classes": [

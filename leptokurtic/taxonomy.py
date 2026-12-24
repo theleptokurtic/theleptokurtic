@@ -128,10 +128,11 @@ MULTIPLE_TESTING_PATTERNS = [r"deflated sharpe", r"probability of backtest overf
                              r"reality check", r"\bspa test\b", r"superior predictive ability", r"bonferroni",
                              r"false discovery", r"multiple (hypothesis )?testing", r"data[- ]snooping",
                              r"data[- ]mining (bias|adjust)"]
-COST_PATTERNS = [r"transaction costs?", r"trading costs?", r"\bcommissions?\b", r"\bslippage\b",
+COST_PATTERNS = [r"transaction costs?", r"trading costs?", r"\bcommissions?\b", r"(?<!such )\bslippage\b",
                  r"bid[- ]ask", r"net of (fees|costs)", r"after (transaction |trading )?costs", r"market impact",
                  r"costs? of \d", r"\d+\s*(bps|basis points) (per|round|one-way)"]
-CAPACITY_PATTERNS = [r"\bcapacity\b", r"\bliquidity\b", r"\bliquid\b", r"market impact", r"\bscalab"]
+CAPACITY_PATTERNS = [r"(?<!debt )(?<!types and )\bcapacity\b", r"(?<!olatility of )\bliquidity\b", r"\bliquid\b",
+                     r"market impact", r"\bscalab"]
 DATA_PUBLIC_PATTERNS = [r"(data|dataset|database|series|returns|prices|code)\b[^.]{0,40}\b(publicly|freely) available",
                         r"publicly available (data|dataset|database|sources?|from|at|on)\b", r"open data", r"freely (available|downloadable)",
                         r"yahoo finance", r"kenneth french", r"\bfred\b", r"common crawl"]

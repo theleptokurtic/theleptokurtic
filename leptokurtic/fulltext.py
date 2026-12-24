@@ -101,6 +101,12 @@ def match_card(cat: Catalog, text: str, filename: str = ""):
     for c in cat.cards:
         for k in [c.key, *c.aliases]:
             keys[k] = c
+    # Journals often name the file after the end of the DOI ("1176991887.pdf" = 10.1214/aop/1176991887)
+    if len(stem) >= 6 and re.search(r"\d{3}", stem):
+        ends = {c.id: c for k, c in keys.items()
+                if k.startswith("doi:") and re.search(rf"[/.]{re.escape(stem.lower())}$", k)}
+        if len(ends) == 1:
+            return next(iter(ends.values())), f"file name = end of DOI ({stem})"
     head = text[:15000]
     for m in DOI_RE.finditer(head):
         doi = normalize_doi(m.group(1).rstrip(".,;)]"))

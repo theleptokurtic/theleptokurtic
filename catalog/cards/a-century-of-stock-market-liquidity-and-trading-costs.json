@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "A Century of Stock Market Liquidity and Trading Costs I assemble and examine an annual time series of bid…",
+      "snippet": "A Century of Stock Market Liquidity and Trading Costs Financial Management ORIGINAL ARTICLE A Century of…",
       "value": true
     },
     "code_url": {
@@ -17,14 +18,27 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r’s zero-investment portfolio returns in the Fama and French ( 1993 ) three-factor model. Neither the liquidity nor the traditional predictor variables have a…",
+      "value": "Fama-French 3"
     },
-    "families": [],
-    "instruments": [
-      "Dow Jones"
+    "families": [
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "value_fundamental"
     ],
-    "methods": [],
+    "instruments": [
+      "Dow Jones",
+      "Nasdaq",
+      "CRSP stocks",
+      "30 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,18 +51,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ine an annual time series of bid–ask spreads on Dow Jones stocks from 1900 to 2000 and average commission rates for trading NYSE stocks since 1925. Spre…",
+      "value": 2000
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ine an annual time series of bid–ask spreads on Dow Jones stocks from 1900 to 2000 and average commission rates for trading NYSE stocks since 1925. Spre…",
+      "value": 1900
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…urnover), which serve as a proxy for liquidity, predict stock returns 1 year or more ahead and dominate traditional measures such as the dividend…",
-      "value": 1.0
+      "snippet": "…ine an annual time series of bid–ask spreads on Dow Jones stocks from 1900 to 2000 and average commission rates for trading NYSE stocks since 1925. Spre…",
+      "value": 100.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,10 +80,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…lower today than it was early in the 1900's. Finally, I find that the transaction cost measures (spreads and turnover), which serve as a proxy for liquidity…",
+      "snippet": "…lower today than it was early in the 1900’s. Finally, I find that the transaction cost measures (spreads and turnover), which serve as a proxy for liquidity…",
       "value": true
     },
     "walk_forward": {
@@ -79,10 +93,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 92632,
+    "pages": 22,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "a-century-of-stock-market-liquidity-and-trading-costs",
   "key": "doi:10.1111/fima.70074",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,8 +147,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 3.0,
-        "reason": "1 years of data (short: few regimes covered)"
+        "points": 20.0,
+        "reason": "100 years of data"
       },
       {
         "max_points": 20.0,
@@ -157,13 +176,11 @@
       }
     ],
     "coverage": 0.5,
-    "flags": [
-      "abstract_only"
-    ],
-    "grade": "E",
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 24.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [

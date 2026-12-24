@@ -14,7 +14,7 @@ from leptokurtic import taxonomy as tx
 from leptokurtic.schema import Evidence, Extraction, RawPaper
 from leptokurtic.triage import paper_text
 
-_YEAR = r"(?:19[5-9]\d|20[0-4]\d)"
+_YEAR = r"(?:1[89]\d\d|20[0-4]\d)"
 _SNIP = 70
 
 
@@ -76,14 +76,42 @@ def _negated(text: str, m: re.Match) -> bool:
     return bool(_NEG_BEFORE.search(before) or _NEG_AFTER.search(after))
 
 
+def _in_reference_title(text: str, m: re.Match) -> bool:
+    """Inside a bibliography entry: "Thompson, R. 2004. The impact of fair disclosure: Trading costs and ..."."""
+    return bool(re.search(r"(?:\b[A-Z]\.|[A-Z][a-z]+|[—–-]+)[,.]?\s+\(?(?:19|20)\d\d[a-z]?\)?\.\s+(?:[A-Z][^.]{0,120})?$",
+                          text[max(0, m.start() - 170):m.start()]))
+
+
 def _first(text: str, patterns: list[str]) -> Evidence:
     for p in patterns:
         for m in re.finditer(p, text, flags=re.I):
             credited = re.match(rf"[^.;]{{0,60}}\((?:see |e\.g\.,? )?{_NOT_MONTH}[A-Z][^()]{{0,60}}?\b(19|20)\d\d",
                                 text[m.end():m.end() + 100])
-            if not _about_cited_work(text, m) and not _negated(text, m) and not credited:
+            if not _about_cited_work(text, m) and not _negated(text, m) and not credited \
+                    and not _in_reference_title(text, m):
                 return Evidence(value=True, snippet=_snippet(text, m))
     return Evidence()
+
+
+# Trading costs named as a property of stocks or markets, or as a caveat, not as something charged to the returns
+_COSTS_NOT_CHARGED = re.compile(r"trade-?offs? between|expos\w+ (?:\w+ ){0,2}to|(?:stocks|firms|securities) with|"
+                                r"\breduced (?:effective )?(?:bid-ask )?spreads", re.I)
+
+
+def extract_costs(text: str) -> Evidence:
+    """Trading costs the paper accounts for (Hand and Zhang 2017 only warns that costs could erase the returns)."""
+    skip = []
+    for p in tx.COST_PATTERNS:
+        for m in re.finditer(p, text, flags=re.I):
+            start = max(text.rfind(". ", 0, m.start()), m.start() - 120, 0)
+            near = text[max(0, m.start() - 80):m.end() + 80]
+            # "bid-ask spread" alone is often just a stock characteristic in a list of predictors
+            bare_spread = p.startswith("bid") and not re.search(r"\bcosts?\b|\bnet of\b|\bpay|execut|slippage", near, re.I)
+            if bare_spread or _COSTS_NOT_CHARGED.search(text[start:m.start()]):
+                skip.append((m.start(), m.end()))
+    for a, b in skip:
+        text = text[:a] + "\x00" * (b - a) + text[b:]          # same length, so positions stay aligned
+    return _first(text, tx.COST_PATTERNS)
 
 
 def _tags(text: str, vocab: dict[str, list[str]]) -> list[str]:
@@ -93,9 +121,13 @@ def _tags(text: str, vocab: dict[str, list[str]]) -> list[str]:
 def extract_factor_model(text: str) -> Evidence:
     """Which factor model the paper's alpha is measured against, if any (most specific match wins)."""
     for label, pat in tx.FACTOR_MODELS:
-        m = re.search(pat, text, flags=re.I)
-        if m:
-            return Evidence(value=label, snippet=_snippet(text, m))
+        hits = list(re.finditer(pat, text, flags=re.I))
+        if hits:
+            # Quote the paper using the model, not a bare "(Hou, Xue, and Zhang 2016)" in its literature review
+            named = next((m for m in hits if re.search(r"model|factors?|alpha|capm|carhart|ff5", m.group(0), re.I)), None)
+            if named is None and all(_CITE.search(text[max(0, m.start() - 60):m.end() + 12]) for m in hits):
+                continue
+            return Evidence(value=label, snippet=_snippet(text, named or hits[0]))
     return Evidence()
 
 
@@ -144,6 +176,9 @@ def extract_t_stat(text: str) -> Evidence:
         if float(m.group(1)) in crit and re.search(r"(above|exceed\w*|greater than|beyond|larger than)[ \t]*$",
                                                    text[m.start():m.start(1)], re.I):
             continue          # "t-statistics above 1.96 are significant": the textbook cut-off, not a result
+        # "falls from 1.9% (t = 4.4) before 2003 to 0.5% (t = 1.1) after 2003": the faded half is not the result
+        if re.match(rf"\s*\)?\s*(?:before|until|prior to|pre-)\s*{_YEAR}\b[^.;]{{0,60}}\bto\b", text[m.end():m.end() + 100], re.I):
+            continue
         hurdle = re.search(r"\b(threshold|hurdle|cut-?off|requir\w*|must|should)\b[^.;]{0,30}$",
                            text[max(0, m.start() - 40):m.start()], re.I)
         if abs(float(m.group(1))) < 50 and not hurdle and not _about_cited_work(text, m):
@@ -183,11 +218,18 @@ def extract_sample(text: str, published: date | None) -> tuple[Evidence, Evidenc
             b = min(b if b != -1 else len(text), p[1] + 300)
             sent = text[a:b]
             r = 0
-            r += 3 * bool(re.search(r"\b(our|we|this paper'?s?)\b", sent, re.I))
+            r += 3 * bool(re.search(r"\b(our|we|this paper'?s?)\b", sent, re.I)
+                          or re.search(r"\bI (?:also )?[a-z]{3,}", sent))      # sole author: "I assemble ... 1900 to 2000"
+            # "from 1991 to 1993 versus an estimate in this paper of 0.24%": the other study's period
+            r -= 3 * bool(re.search(r"\b(versus|vs\.?|compared (?:with|to))\s+(?:an?|the|our|my)\s+estimate", sent, re.I))
             r += 3 * bool(re.search(r"sample period|(sample|data|dataset)\s+(covers?|spans?|runs?|consists|includes?|"
                                     r"is from|starts?|begins?|extends?)|(period|sample) (is|runs|extends) from", sent, re.I))
             r += 1 * bool(re.search(r"\b(sample|period|data|monthly|daily|quarterly|observations?)\b", sent, re.I))
+            r += 2 * bool(re.search(r"\b(?:annual|monthly|weekly|daily) time series\b", sent, re.I))
             r -= 5 * bool(_CITE.search(sent))
+            r += 2 * (p[0] < 3500)                         # the abstract states the main sample, not a sub-step's
+            # "I use their 1980-1986 data": borrowed data that fills a gap
+            r -= 5 * bool(re.search(r"\btheir\s+$", text[max(0, p[0] - 10):p[0]], re.I))
             # "the years studied (2000–2014)", "the full 15-year period": the paper naming its whole sample
             r += 4 * bool(re.search(r"\b(years|period|sample)\s+(studied|examined|analy[sz]ed|under study)|"
                                     r"\bfull[- ](sample|\d+-year)|\b(whole|entire) sample", sent, re.I))
@@ -231,7 +273,7 @@ def extract_code_url(p: RawPaper, text: str) -> Evidence:
     m = re.search(r"https?://(?:www\.)?(?:github\.com|gitlab\.com|bitbucket\.org)/[\w./-]+", text)
     if m:
         return Evidence(value=m.group(0).rstrip("."), snippet=_snippet(text, m))
-    m = re.search(r"(code|replication files?)\s+(is|are)\s+(publicly |freely )?available", text, re.I)
+    m = re.search(r"(code|replication files?|\bour (?:\w+ )?programs?)\s+(is|are)\s+(publicly |freely )?available", text, re.I)
     if m:
         return Evidence(value=True, snippet=_snippet(text, m))
     return Evidence()
@@ -270,7 +312,7 @@ def extract(p: RawPaper) -> Extraction:
         out_of_sample=_first(text, tx.OOS_PATTERNS),
         walk_forward=_first(text, tx.WALK_FORWARD_PATTERNS),
         multiple_testing=_first(text, tx.MULTIPLE_TESTING_PATTERNS),
-        transaction_costs=_first(text, tx.COST_PATTERNS),
+        transaction_costs=extract_costs(text),
         capacity=_first(text, tx.CAPACITY_PATTERNS),
         code_url=extract_code_url(p, text),
         data_public=_first(text, tx.DATA_PUBLIC_PATTERNS),

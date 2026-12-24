@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -37,18 +38,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…omentum Crashes? Pre-registered Evidence from US Industry Portfolios, 1926–2026",
+      "value": 2026
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…omentum Crashes? Pre-registered Evidence from US Industry Portfolios, 1926–2026",
+      "value": 1926
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…omentum Crashes? Pre-registered Evidence from US Industry Portfolios, 1926–2026",
+      "value": 100.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -82,7 +83,7 @@
   "fulltext": null,
   "id": "does-filter-shape-matter-for-momentum-crashes-pre-registered-evidence",
   "key": "doi:10.5281/zenodo.23766209",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -116,8 +117,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "100 years of data"
       },
       {
         "max_points": 20.0,
@@ -144,16 +145,15 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
       "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 26.0
   },
   "triage": {
     "asset_classes": [],

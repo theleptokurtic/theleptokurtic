@@ -72,8 +72,8 @@
     "text_basis": "abstract",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…owards this end, in addition to the MM agents that provide continuous bid-ask quotes, we have designed two new agents with increasingly richer acti…",
-      "value": true
+      "snippet": null,
+      "value": null
     },
     "walk_forward": {
       "method": "heuristic",
@@ -85,7 +85,7 @@
   "fulltext": null,
   "id": "robust-market-making-to-quote-or-not-to-quote",
   "key": "doi:10.1145/3604237.3626858",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "Market making is a popular trading strategy, which aims to generate profit from the spread between the quotes posted at either side of the market. It has been shown that training market makers (MMs) with adversarial reinforcement learning allows to overcome the risks due to changing market conditions and to lead to robust performances. Prior work assumes, however, that MMs keep quoting throughout the trading process, but in practice this is not required, even for ``registered'' MMs (that only need to satisfy quoting ratios defined by the market rules). In this paper, we build on this line of work and enrich the strategy space of the MM by allowing to occasionally not quote or provide single-sided quotes. Towards this end, in addition to the MM agents that provide continuous bid-ask quotes, we have designed two new agents with increasingly richer action spaces. The first has the option to provide bid-ask quotes or refuse to quote. The second has the option to provide bid-ask quotes, refuse to quote, or only provide single-sided ask or bid quotes. We employ a model-driven approach to empirically compare the performance of the continuously quoting MM with the two agents above in various types of adversarial environments. We demonstrate how occasional refusal to provide bid-ask quotes improves returns and/or Sharpe ratios. The quoting ratios of well-trained MMs can basically meet any market requirements, reaching up to 99.9$\\%$ in some cases.",
     "abstract_license": "CC0",
@@ -137,8 +137,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
       },
       {
         "max_points": 10.0,
@@ -153,7 +153,7 @@
         "reason": "preprint with later publication (ICAIF '23: Proceedings of the Fourth ACM International Conference on AI in Finance, November 27--29, 2023, Brooklyn, NY, USA)"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.167,
     "flags": [
       "abstract_only",
       "low_coverage",
@@ -169,7 +169,7 @@
       }
     ],
     "rubric_version": "1.0",
-    "total": 5.0
+    "total": 0.0
   },
   "triage": {
     "asset_classes": [],

@@ -26,9 +26,13 @@
       "volatility"
     ],
     "instruments": [
-      "VIX futures"
+      "S&P 500",
+      "VIX futures",
+      "Commodity futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -36,23 +40,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…fall into 95% conﬁdence interval of model-predicted prices, although out-of-sample performance is slightly worse than in-the-sample fit. The null hypoth…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…empirical study covers the period of almost ﬁve years from March 26, 2004 to February 13, 2009, within which there were 63 contract months trad- ed all together and…",
+      "value": 2009
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…empirical study covers the period of almost ﬁve years from March 26, 2004 to February 13, 2009, within which there were 63 contract months trad- ed all together and…",
+      "value": 2004
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…empirical study covers the period of almost ﬁve years from March 26, 2004 to February 13, 2009, within which there were 63 contract months trad- ed all together and…",
+      "value": 5.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -70,7 +74,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -83,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-23",
+    "characters_read": 61227,
+    "pages": 25,
+    "source": "PDF provided by a licensed reader"
+  },
   "id": "the-new-market-for-volatility-trading",
   "key": "doi:10.1002/fut.20448",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -133,14 +142,14 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -161,15 +170,12 @@
         "reason": "Journal of Futures Markets (ABDC A)"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 25.0
   },
   "triage": {
     "asset_classes": [

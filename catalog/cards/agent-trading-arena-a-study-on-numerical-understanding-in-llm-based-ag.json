@@ -74,8 +74,8 @@
     "text_basis": "abstract",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…t trading and directly impact price dynamics. By simulating realistic bid-ask interactions, our platform enables training in scenarios that closely…",
-      "value": true
+      "snippet": null,
+      "value": null
     },
     "walk_forward": {
       "method": "heuristic",
@@ -87,7 +87,7 @@
   "fulltext": null,
   "id": "agent-trading-arena-a-study-on-numerical-understanding-in-llm-based-ag",
   "key": "arxiv:2502.17967",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-23",
   "paper": {
     "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities in natural language tasks, yet their performance in dynamic, real-world financial environments remains underexplored. Existing approaches are limited to historical backtesting, where trading actions cannot influence market prices and agents train only on static data. To address this limitation, we present the Agent Trading Arena, a virtual zero-sum stock market in which LLM-based agents engage in competitive multi-agent trading and directly impact price dynamics. By simulating realistic bid-ask interactions, our platform enables training in scenarios that closely mirror live markets, thereby narrowing the gap between training and evaluation. Experiments reveal that LLMs struggle with numerical reasoning when given plain-text data, often overfitting to local patterns and recent values. In contrast, chart-based visualizations significantly enhance both numerical reasoning and trading performance. Furthermore, incorporating a reflection module yields additional improvements, especially with visual inputs. Evaluations on NASDAQ and CSI datasets demonstrate the superiority of our method, particularly under high volatility. All code and data are available at https://github.com/wekjsdvnm/Agent-Trading-Arena.",
     "abstract_license": "CC0",
@@ -145,8 +145,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
       },
       {
         "max_points": 10.0,
@@ -161,7 +161,7 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.167,
     "flags": [
       "abstract_only",
       "low_coverage"
@@ -176,7 +176,7 @@
       }
     ],
     "rubric_version": "1.0",
-    "total": 8.0
+    "total": 0.0
   },
   "triage": {
     "asset_classes": [

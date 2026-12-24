@@ -314,3 +314,33 @@ def test_costs_excluded_is_not_costs_included():
         assert _first(t, tx.COST_PATTERNS).value is None, t
     for t in ("returns before and after transaction costs", "net of transaction costs of 10 bps"):
         assert _first(t, tx.COST_PATTERNS).value is True, t
+
+
+def test_full_text_facts_from_dec_24_papers():
+    from leptokurtic.extract import heuristic as h
+    pad = " Filler sentence about nothing in particular." * 200
+    text = ("I assemble an annual time series of spreads on Dow Jones stocks from 1900 to 2000 and commissions." + pad
+            + " Stoll and Reinganum (1993) collect data for 1980-1989. I use their 1980-1986 data to bridge the gap."
+            + " He finds 0.31% for trades from January 1991 to March 1993 versus an estimate in this paper of 0.24%.")
+    start, end, _ = h.extract_sample(text, None)
+    assert (start.value, end.value) == (1900, 2000)
+    caveat = ("We view it as a trade-off between the lower trading costs of longer horizons and timeliness. "
+              "The hedge portfolios would expose investors to high trading costs in microcaps. "
+              "Thompson, R. 2004. The impact of fair disclosure: Trading costs and information asymmetry.")
+    assert h.extract_costs(caveat).value is None
+    assert h.extract_costs("Returns are reported net of trading costs of 10 bps per side.").value is True
+    assert h._first("Debt capacity and firm tangibility", h.tx.CAPACITY_PATTERNS).value is None
+    faded = "The return falls from 1.9% (t-statistic = 4.4) before 2003 to 0.5% (t-statistic = 1.1) after 2003."
+    assert h.extract_t_stat(faded).value == 1.1
+    fm = h.extract_factor_model("The literature (Hou, Xue, and Zhang 2016) grows. We test the q-factor model here.")
+    assert "q-factor" in fm.snippet
+
+
+def test_pdf_named_after_end_of_doi_matches():
+    from types import SimpleNamespace as NS
+
+    from leptokurtic.fulltext import match_card
+    a = NS(id="kurtz", key="doi:10.1214/aop/1176991887", aliases=[], paper=NS(title="Unique characterization"))
+    b = NS(id="other", key="doi:10.1137/9111018", aliases=[], paper=NS(title="Something else entirely"))
+    assert match_card(NS(cards=[a, b]), "scanned", "1176991887.pdf")[0] is a
+    assert match_card(NS(cards=[a, b]), "scanned", "1111018.pdf")[0] is not b      # part of a number is not a match

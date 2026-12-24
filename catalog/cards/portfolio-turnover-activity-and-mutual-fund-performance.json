@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,11 +18,20 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…use managers trade on noisy information (e.g. see Elton et al., 1993; Carhart, 1997 and Edelen, Evans and Kadlec, 2013). Overall, the empirical evi…",
+      "value": "Carhart 4"
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "factor_investing",
+      "momentum",
+      "value_fundamental",
+      "volatility"
+    ],
+    "instruments": [
+      "Sector ETFs",
+      "CRSP stocks",
+      "10 stocks"
+    ],
     "methods": [
       "econometric"
     ],
@@ -37,17 +47,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…s for a sample of 2,856 actively managed mutual funds over the period 1991-2012. The authors provide numerical examples to illustrate how the suggest…",
+      "snippet": "…erly portfolio holdings data for 2856 diversified equity funds 5 from 1991 to 2012, we test whether MT predicts future fund performance. We find a negat…",
       "value": 2012
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…s for a sample of 2,856 actively managed mutual funds over the period 1991-2012. The authors provide numerical examples to illustrate how the suggest…",
+      "snippet": "…erly portfolio holdings data for 2856 diversified equity funds 5 from 1991 to 2012, we test whether MT predicts future fund performance. We find a negat…",
       "value": 1991
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…s for a sample of 2,856 actively managed mutual funds over the period 1991-2012. The authors provide numerical examples to illustrate how the suggest…",
+      "snippet": "…erly portfolio holdings data for 2856 diversified equity funds 5 from 1991 to 2012, we test whether MT predicts future fund performance. We find a negat…",
       "value": 21.0
     },
     "sharpe": {
@@ -63,14 +73,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…between the top and bottom PTR-sorted portfolios is equal to -1.31% (t-statistic = -1.56) and to -1.17% (t- statistic = -1.39) when we consider gross returns.…",
+      "value": -1.56
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ndicating that a high level of portfolio trading goes along with high trading costs. ****Insert Table 2 about here**** Next, we investigate the determina…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 55528,
+    "pages": 53,
+    "source": "open-access copy listed by OpenAlex: https://uwo.scholaris.ca/bitstreams/0222d5b3-a8a1-4147-b812-9109829b72e3/download"
+  },
   "id": "portfolio-turnover-activity-and-mutual-fund-performance",
   "key": "doi:10.1108/mf-01-2017-0003",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -123,7 +138,7 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = -1.56: not statistically significant"
       },
       {
         "max_points": 20.0,
@@ -140,8 +155,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -156,16 +171,14 @@
         "reason": "journal: Managerial Finance"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 36.0
   },
   "triage": {
     "asset_classes": [

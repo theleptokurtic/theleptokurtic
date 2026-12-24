@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,20 +21,34 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
+      "microstructure_execution",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "Nasdaq"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "reinforcement_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of Computational Finance. Bailey, D.H. and De Prado, M.L., 2014. The deflated Sharpe ratio: correcting for selection bias, backtest overfitting, and non-n…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…neral emphasis on predictive performance. Machine learning focuses on out-of-sample prediction quality because when the model describes the data well it…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -66,7 +81,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +94,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 125613,
+    "pages": 34,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2103.00366"
+  },
   "id": "confronting-machine-learning-with-financial-research",
   "key": "doi:10.3905/jfds.2021.1.068",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -130,8 +150,8 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
@@ -152,16 +172,22 @@
         "reason": "journal: The Journal of Financial Data Science"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning, reinforcement_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 12.0
   },
   "triage": {
     "asset_classes": [],

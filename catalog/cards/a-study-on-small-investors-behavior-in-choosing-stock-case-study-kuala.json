@@ -22,7 +22,10 @@
       "value": null
     },
     "families": [
-      "factor_investing"
+      "factor_investing",
+      "regime_macro",
+      "sentiment_text",
+      "value_fundamental"
     ],
     "instruments": [],
     "methods": [],
@@ -48,8 +51,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r of years experienced by informants to buy stock includes a range of one year (17%), two years (25%), three years (8%), four years (25%) and over 5…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -67,7 +70,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-22",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 47581,
+    "pages": 11,
+    "source": "open-access copy listed by OpenAlex: https://academicjournals.org/journal/AJBM/article-full-text-pdf/E4E770617583"
+  },
   "id": "a-study-on-small-investors-behavior-in-choosing-stock-case-study-kuala",
   "key": "doi:10.5897/ajbm11.832",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -120,8 +128,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -148,16 +156,15 @@
         "reason": "journal: African Journal of Business Management"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 9.0
   },
   "triage": {
     "asset_classes": [

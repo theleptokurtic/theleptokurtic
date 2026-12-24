@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…ation in the stock market, utilizing the perspectives of return rate, liquidity, volatility, market sentiment, closing price and firm governance. Add…",
+      "snippet": "…− ACj − ∑N i=1 hGi ) < 0 , (13) where AICi is the available installed capacity, ACj is the available capacity, and hGi denotes the hourly generation…",
       "value": true
     },
     "code_url": {
@@ -21,10 +22,20 @@
       "value": null
     },
     "families": [
-      "sentiment_text"
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "deep_learning",
+      "reinforcement_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,18 +48,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ipulation Cases, Examples In Hong Kong, during the period 4 September 2007–17 January 2008, 3 accounts were used to complete 128 transactions in VST Holdings Li…",
+      "value": 2008
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ipulation Cases, Examples In Hong Kong, during the period 4 September 2007–17 January 2008, 3 accounts were used to complete 128 transactions in VST Holdings Li…",
+      "value": 2007
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ipulation Cases, Examples In Hong Kong, during the period 4 September 2007–17 January 2008, 3 accounts were used to complete 128 transactions in VST Holdings Li…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,11 +77,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ve investment quoting strategies and ultimately wider spreads, making trading costs higher. In short, market liquidity rises signiﬁcantly at the time of…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 83808,
+    "pages": 28,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1996-1073/16/4/1894/pdf?version=1677047930"
+  },
   "id": "market-manipulation-in-stock-and-power-markets-a-study-of-indicator-ba",
   "key": "doi:10.3390/en16041894",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,8 +144,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -140,8 +156,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 5.0,
-        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -156,15 +172,19 @@
         "reason": "journal: Energies"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning, reinforcement_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 11.0
+    "total": 14.0
   },
   "triage": {
     "asset_classes": [

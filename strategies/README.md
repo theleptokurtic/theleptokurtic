@@ -2,7 +2,8 @@
 
 - `examples/`: hand-written, verified implementations. They pass `lepto check-strategy` and the truncation
   (look-ahead) test, and their docstrings list every simplification versus the source.
-- `generated/`: output of `lepto codegen <card-id>`. **UNVERIFIED** until the validation harness replicates them.
+- `generated/`: AI-written code, tested by the *Locked strategy tests* workflow and read by a person before merging.
+  Never run by the nightly job. See `leptokurtic/lockbox.py`.
   Each file carries a provenance header.
 
 All strategies subclass `leptokurtic.strategy_base.BaseSignalGenerator`:

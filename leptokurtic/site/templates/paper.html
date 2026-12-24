@@ -84,6 +84,7 @@
           <span class="muted small">harness v{{ R.harness_version }} · {{ R.universe }} · {{ R.period_start }} → {{ R.period_end }} · run {{ R.run_date }}</span></p>
         <p class="small"><b>What was tested:</b> {{ R.implementation }} (<a href="{{ repo_url }}/blob/main/{{ R.strategy_file }}" rel="noopener">code</a>), after 10 bps commission, 5 bps spread, square-root impact and 2 bps slippage.</p>
         <p class="small muted"><b>Data:</b> {{ R.data.provider if R.data else "Yahoo Finance (yfinance)" }}{% if not R.data or R.data.survivorship_risk %} · live tickers only, so results may carry survivorship bias{% endif %}. Only statistics are shown here; raw prices are not redistributed.</p>
+        {% if R.versions %}<p class="small muted"><b>Re-run it:</b> tested with Python {{ R.versions.python }}, NumPy {{ R.versions.numpy }} and pandas {{ R.versions.pandas }}; every version is locked in <a href="{{ repo_url }}/blob/main/sandbox/requirements.lock" rel="noopener">requirements.lock</a>.</p>{% endif %}
         <ul class="vreasons">{% for x in R.verdict_reasons %}<li>{{ x }}</li>{% endfor %}</ul>
         <table class="vtable"><tbody>
           <tr><th>Out-of-sample Sharpe (last 20%)</th><td>{{ '%.2f'|format(R.oos_sharpe) if R.oos_sharpe is not none else '–' }}</td><td class="muted">target &gt; 0.5</td></tr>
@@ -98,6 +99,7 @@
         {% if R.orthogonality and R.orthogonality.reading %}<p class="small"><b>Orthogonality:</b> {{ R.orthogonality.reading }}</p>{% endif %}
         {% if R.red_flags %}<p class="small"><b>Red flags:</b></p><ul class="vflags">{% for f in R.red_flags %}<li>⚠ {{ f }}</li>{% endfor %}</ul>{% endif %}
       </div>
+      {% elif c.replication and c.replication.status == "implementation_failed" %}<p class="muted">Tried, no verdict: {{ c.replication.reason }}. This says something about our code, not about the paper.</p>
       {% else %}<p class="muted">Not yet replicated. Entries go through the validation harness ({{ term('walk_forward', 'walk-forward', '../') }}, Monte Carlo, {{ term('pbo', 'PBO', '../') }}) in order of score and data availability.</p>{% endif %}
       <h2>Why it's in the catalog</h2>
       <ul class="reasons">{% for r in t.reasons %}<li>{{ r }}</li>{% endfor %}</ul>

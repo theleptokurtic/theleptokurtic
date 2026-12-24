@@ -260,6 +260,10 @@ def cmd_replicate(a) -> int:
                             provider=a.provider)
         print(json.dumps(r))
         return 0
+    from leptokurtic.lockbox import fold_verdicts
+
+    for e in fold_verdicts(a.catalog):               # merged results of the locked job; runs no generated code
+        print("  locked result: " + json.dumps(e))
     generate_code(a.catalog, a.generate)
     for e in runner.run_all(a.catalog, a.ticker, a.limit, provider=a.provider):
         print("  " + json.dumps(e))
@@ -288,6 +292,21 @@ def generate_code(catalog_dir: str, limit: int) -> None:
         codegen.record_attempt(catalog_dir, c.id, bool(out), detail)
         cat.event("code_generated" if out else "code_rejected", c, detail=detail)
         print(f"  {'generated' if out else 'rejected by checks'}: {c.id}  {detail}")
+
+
+def cmd_lock(a) -> int:
+    """The locked test job, one step per GitHub job. See leptokurtic/lockbox.py."""
+    from leptokurtic import lockbox
+
+    if a.step == "write":
+        lockbox.write_batch(a.catalog, a.code, a.limit, a.card or None)
+    elif a.step == "fetch":
+        print("  " + json.dumps(lockbox.fetch_inputs(a.inputs, a.ticker, a.provider)))
+    elif a.step == "run":
+        lockbox.run_one_to_stdout(a.strategy, a.inputs, a.sims)
+    elif a.step == "propose":
+        print(lockbox.propose(a.catalog, a.code, a.results))
+    return 0
 
 
 def cmd_picks(a) -> int:
@@ -460,6 +479,19 @@ def main(argv: list[str] | None = None) -> int:
                     help="first write code for this many new papers (off by default until the sandboxed job exists)")
     rp.add_argument("--provider", help="data source: yahoo (default), openbb, ... (or set LEPTO_DATA_PROVIDER)")
     rp.set_defaults(fn=cmd_replicate)
+
+    lk = sub.add_parser("lock", help="the locked test job for AI-written code (see leptokurtic/lockbox.py)")
+    lk.add_argument("step", choices=["write", "fetch", "run", "propose"])
+    lk.add_argument("--code", default="job/code")
+    lk.add_argument("--inputs", default="job/inputs")
+    lk.add_argument("--results", default="job/results")
+    lk.add_argument("--strategy", help="run: the strategy file")
+    lk.add_argument("--card", help="write: one card id instead of the best new papers")
+    lk.add_argument("--limit", type=int, default=2)
+    lk.add_argument("--ticker", default="SPY")
+    lk.add_argument("--provider")
+    lk.add_argument("--sims", type=int, default=1000)
+    lk.set_defaults(fn=cmd_lock)
 
     dc = sub.add_parser("data-check", help="test a data source on this machine (default: OpenBB)")
     dc.add_argument("--provider", default="openbb")

@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,15 +18,24 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…also estimate the Fama–French model augmented by the momentum factor (Carhart 1997) as follows: where BHRRm p,j is equally-weighted raw return of p…",
+      "value": "Carhart 4"
     },
     "families": [
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
       "momentum",
+      "sentiment_text",
       "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "862 stocks"
+    ],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -33,23 +43,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…little bearing on the results of the study. We have also conducted an out-of-sample test which employs US data during the period from 1987 to 2013 (see S…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…cteristics. Next, using a sample of UK listed firms during the period 1995–2011, we test the effec- tiveness of ESCORE in capturing the context of ea…",
+      "value": 2011
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…cteristics. Next, using a sample of UK listed firms during the period 1995–2011, we test the effec- tiveness of ESCORE in capturing the context of ea…",
+      "value": 1995
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…adings on the market, size, book-to-market and momentum factors up to one year after portfolio formation in the UK. This finding implies that invest…",
-      "value": 1.0
+      "snippet": "…cteristics. Next, using a sample of UK listed firms during the period 1995–2011, we test the effec- tiveness of ESCORE in capturing the context of ea…",
+      "value": 16.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,10 +74,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…6–9) 0.1573 0.2994 0.1032 0.2912 High—Low 0.1045 0.1660 0.0643 0.1821 t-stat 20.007*** 8.549*** 17.779*** 9.665*** 145 The context of earnings management…",
+      "value": 20.007
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 136644,
+    "pages": 47,
+    "source": "open-access copy listed by OpenAlex: https://link.springer.com/content/pdf/10.1007/s11156-022-01041-3.pdf"
+  },
   "id": "the-context-of-earnings-management-and-its-ability-to-predict-future-s",
   "key": "doi:10.1007/s11156-022-01041-3",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,20 +139,20 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 20.01: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 3.0,
-        "reason": "1 years of data (short: few regimes covered)"
+        "points": 14.0,
+        "reason": "16 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -158,15 +173,12 @@
         "reason": "journal: Review of Quantitative Finance and Accounting"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 53.0
   },
   "triage": {
     "asset_classes": [

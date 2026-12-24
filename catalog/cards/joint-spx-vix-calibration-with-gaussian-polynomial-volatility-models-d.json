@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ls. Of course, these weights can be chosen differently, e.g. based on liquidity and maturity, etc. We recall that the implied volatility of a call op…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -22,9 +23,13 @@
     },
     "families": [
       "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "regime_macro",
       "volatility"
     ],
     "instruments": [
+      "S&P 500",
       "VIX futures"
     ],
     "methods": [
@@ -71,7 +76,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -84,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 86574,
+    "pages": 42,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2212.08297"
+  },
   "id": "joint-spx-vix-calibration-with-gaussian-polynomial-volatility-models-d",
   "key": "doi:10.1111/mafi.12451",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -148,8 +158,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -166,13 +176,12 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 23.0
+    "total": 28.0
   },
   "triage": {
     "asset_classes": [

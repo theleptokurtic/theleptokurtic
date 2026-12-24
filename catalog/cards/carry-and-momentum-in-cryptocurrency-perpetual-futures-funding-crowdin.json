@@ -1,0 +1,186 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "carry_term_structure",
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "llm"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…-mitigated panel of 63 Binance USDT-margined perpetual contracts from 2020 through November 2026—explicitly reconstructing 10 delisted or settled contracts including…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…-mitigated panel of 63 Binance USDT-margined perpetual contracts from 2020 through November 2026—explicitly reconstructing 10 delisted or settled contracts including…",
+      "value": 2020
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…-mitigated panel of 63 Binance USDT-margined perpetual contracts from 2020 through November 2026—explicitly reconstructing 10 delisted or settled contracts including…",
+      "value": 6.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…(100%), internally netted 50/50 portfolio earns a net CAGR of 40.52%, Sharpe 1.57 (Lo-adjusted 1.52; Newey–West t = 3.96 at 7 lags and 3.86 at 30 lags;…",
+      "value": 1.57
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ank and surviving a joint 24-hour execution delay plus 10 bps one-way trading costs (Sharpe 1.25, t = 3.14). We also dissect the May 2022 Terra/LUNA and…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-24",
+  "fulltext": null,
+  "id": "carry-and-momentum-in-cryptocurrency-perpetual-futures-funding-crowdin",
+  "key": "doi:10.5281/zenodo.25529039",
+  "last_updated": "2026-12-24",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Xia Dong"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.25529039",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/25529040/files/Dong_2026_Carry_and_Momentum_Crypto_Perpetuals.pdf",
+    "published": "2026-12-22",
+    "source": "openalex",
+    "source_id": "W7253977336",
+    "title": "Carry and Momentum in Cryptocurrency Perpetual Futures: Funding Crowding, Structural Regimes, and Multi-Factor Portfolio Construction (2020–2026)",
+    "url": "https://doi.org/10.5281/zenodo.25529039",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 3.85: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm) on a short or unstated sample"
+      }
+    ],
+    "rubric_version": "1.0",
+    "total": 35.0
+  },
+  "triage": {
+    "asset_classes": [
+      "etfs",
+      "futures",
+      "fx",
+      "crypto",
+      "fixed_income"
+    ],
+    "decision": "review",
+    "reasons": [
+      "crypto-led study; check how much of it tests US stocks, ETFs or futures"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

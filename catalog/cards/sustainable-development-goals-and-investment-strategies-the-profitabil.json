@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ded like a stock. Moreover, ETFs have advantages in terms of intraday liquidity, transparency and ﬁscal eﬃciency that mutual funds do not have. Secon…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,14 +18,25 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ed in all cases. 5. Empirical Results At this stage, once the rolling Fama-French five-factor regressions for each ETF are estimated using the Eviews softwa…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "factor_investing"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
+      "microstructure_execution",
+      "momentum",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Dow Jones",
+      "Nasdaq",
+      "15 ETFs"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -32,23 +44,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r investing in these assets when the alpha was negative for the whole out-of-sample period. The main reason for this diﬀerent procedure is the fact that…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…842 2 of 16 regional Dow Jones Sustainability Indexes over the period 2006–2016 and stated that renewable energy indices are ﬁnancially unattractive;…",
+      "value": 2016
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…842 2 of 16 regional Dow Jones Sustainability Indexes over the period 2006–2016 and stated that renewable energy indices are ﬁnancially unattractive;…",
+      "value": 2006
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…842 2 of 16 regional Dow Jones Sustainability Indexes over the period 2006–2016 and stated that renewable energy indices are ﬁnancially unattractive;…",
+      "value": 10.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,7 +78,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…actor model when compared to an equally weighted portfolio, even when transaction costs are taken into consideration. In addition, it is proven that investor…",
@@ -79,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 47232,
+    "pages": 16,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2071-1050/12/5/1842/pdf?version=1583803091"
+  },
   "id": "sustainable-development-goals-and-investment-strategies-the-profitabil",
   "key": "doi:10.3390/su12051842",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,20 +142,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "10 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -153,16 +170,14 @@
         "reason": "journal: Sustainability"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 16.0
+    "total": 43.0
   },
   "triage": {
     "asset_classes": [],

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…OVX) and gold (GVZ). The cross-sectional regression analysis of stock liquidity changes that were caused by changes in shareholding structure found t…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,10 +22,17 @@
       "value": null
     },
     "families": [
+      "regime_macro",
+      "sentiment_text",
       "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,18 +45,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…l crisis (GFC). Baur and McDermott used regression analysis data from 1979 to 2009, which used virtual variables representing extreme market conditions…",
+      "value": 2009
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…l crisis (GFC). Baur and McDermott used regression analysis data from 1979 to 2009, which used virtual variables representing extreme market conditions…",
+      "value": 1979
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…l crisis (GFC). Baur and McDermott used regression analysis data from 1979 to 2009, which used virtual variables representing extreme market conditions…",
+      "value": 30.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -63,10 +71,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…. Test for residuals of the regression equation. Test Critical Values t-Statistic 10% level 0.26 15% level 0.29 20% level 0.28 As shown in Table 5, the re…",
+      "value": 10.0
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 43723,
+    "pages": 12,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2071-1050/10/11/4113/pdf?version=1541750273"
+  },
   "id": "research-on-sustainable-development-of-the-stock-market-based-on-vix-i",
   "key": "doi:10.3390/su10114113",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -117,14 +130,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 10.00: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "30 years of data"
       },
       {
         "max_points": 20.0,
@@ -135,8 +148,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -151,15 +164,12 @@
         "reason": "journal: Sustainability"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 56.0
   },
   "triage": {
     "asset_classes": [

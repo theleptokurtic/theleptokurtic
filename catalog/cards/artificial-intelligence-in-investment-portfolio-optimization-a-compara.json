@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…for analyzing time series data and next best prediction due to their capacity to hold long term memories. In portfolio optimization, they enable tr…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ck prices, interest rates, and indices from the databases: Bloomberg, Yahoo Finance, and Alpha Vantage. The time series data used in this study covers mo…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,7 +22,8 @@
       "value": null
     },
     "families": [
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "technical_indicators"
     ],
     "instruments": [],
     "methods": [
@@ -51,8 +53,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…pha Vantage. The time series data used in this study covers more than one year in order to incorporate different market conditions in the model asse…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -70,7 +72,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -83,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 28729,
+    "pages": 8,
+    "source": "open-access copy listed by OpenAlex: https://ijsra.net/sites/default/files/IJSRA-2022-0131.pdf"
+  },
   "id": "artificial-intelligence-in-investment-portfolio-optimization-a-compara",
   "key": "doi:10.30574/ijsra.2022.6.1.0131",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,8 +131,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -136,14 +143,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -152,10 +159,8 @@
         "reason": "journal: International Journal of Science and Research Archive"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
@@ -168,7 +173,7 @@
       }
     ],
     "rubric_version": "1.0",
-    "total": 0.0
+    "total": 8.0
   },
   "triage": {
     "asset_classes": [],

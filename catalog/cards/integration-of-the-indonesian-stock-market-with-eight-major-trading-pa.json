@@ -3,8 +3,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nd PSEI. These results reveal that any change in the Indonesian stock market impacts the Malaysian and Philippine stock markets’ movement. The findings h…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -13,19 +13,25 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ach country’s stock price index data consist of 595 observations from Yahoo Finance and ID Investing. All stock price index data were transformed into na…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al security returns in an economy to stay together. The International Capital Asset Pricing Model (ICAPM) is a more innovative theoret- ical basis for international st…",
+      "value": "CAPM"
     },
     "families": [
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
       "stat_arb_pairs"
     ],
-    "instruments": [],
+    "instruments": [
+      "Dow Jones"
+    ],
     "methods": [
+      "classical_ml",
       "econometric"
     ],
     "multiple_testing": {
@@ -69,11 +75,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nd PSEI. These results reveal that any change in the Indonesian stock market impacts the Malaysian and Philippine stock markets’ movement. The findings h…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 70713,
+    "pages": 22,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7099/12/12/350/pdf?version=1734609769"
+  },
   "id": "integration-of-the-indonesian-stock-market-with-eight-major-trading-pa",
   "key": "doi:10.3390/economies12120350",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -141,14 +152,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -157,16 +168,14 @@
         "reason": "journal: Economies"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 39.0
   },
   "triage": {
     "asset_classes": [

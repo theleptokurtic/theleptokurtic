@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…er feature innovation worth considering that enhances the informative capacity of sentiment scores. More specifically, we develop more focused senti…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…statistical and economic significance. It also evaluates whether past returns and publicly available signals offer viable pathways for systematic profit generation. The r…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,11 +22,26 @@
       "value": null
     },
     "families": [
-      "volatility",
-      "sentiment_text"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "event_driven",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq",
+      "Russell",
+      "6000 stocks"
+    ],
     "methods": [
+      "deep_learning",
       "llm",
       "classical_ml",
       "econometric"
@@ -37,28 +53,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ramework for testing the Efficient Market Hypothesis (EMH), including out-of-sample validation and walk-forward trading experiments. Our preliminary find…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ks and approximately 1.85 million headlines, spanning from 3 February 2010 to 4 June 2020. Then, we calculate initial sentiment scores for individual headlines…",
+      "value": 2020
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ks and approximately 1.85 million headlines, spanning from 3 February 2010 to 4 June 2020. Then, we calculate initial sentiment scores for individual headlines…",
+      "value": 2010
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ks and approximately 1.85 million headlines, spanning from 3 February 2010 to 4 June 2020. Then, we calculate initial sentiment scores for individual headlines…",
+      "value": 10.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…os in 4 out of the 8 assets, with the highest recorded for Financial (Sharpe = 0.6002). Even in cases where the Sharpe ratio was negative, such as for Ener…",
+      "value": 0.6002
     },
     "simulation_only": {
       "method": "heuristic",
@@ -71,23 +87,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…uracy). All results are computed both before and after accounting for transaction costs, set at δ = 0.001 (i.e., 0.1%). This ensures that the strategies rema…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…cient Market Hypothesis (EMH), including out-of-sample validation and walk-forward trading experiments. Our preliminary findings reveal that sentiment s…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 176846,
+    "pages": 54,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/18/8/412/pdf?version=1753499557"
+  },
   "id": "news-sentiment-and-stock-market-dynamics-a-machine-learning-investigat",
   "key": "doi:10.3390/jrfm18080412",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -123,31 +144,31 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 1.90: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "10 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -156,22 +177,12 @@
         "reason": "journal: Journal of risk and financial management"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
-    "penalties": [
-      {
-        "max_points": 0.0,
-        "name": "Overfitting risk",
-        "points": -10.0,
-        "reason": "flexible model (llm) on a short or unstated sample"
-      }
-    ],
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "C",
+    "penalties": [],
     "rubric_version": "1.0",
-    "total": 0.0
+    "total": 51.0
   },
   "triage": {
     "asset_classes": [
@@ -185,5 +196,8 @@
     "region": "us",
     "relevance": 0.78
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-24"
+  }
 }

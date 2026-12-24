@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,12 +22,19 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "microstructure_execution",
       "momentum",
+      "regime_macro",
+      "sentiment_text",
       "trend_following",
-      "allocation_portfolio"
+      "volatility"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "deep_learning",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +47,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…gh, low and closing Bitcoin prices, as well as volume from 13 October 2011 to 1 January 2019 from bitcoincharts.com. We also employ five groups of predictors to e…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…gh, low and closing Bitcoin prices, as well as volume from 13 October 2011 to 1 January 2019 from bitcoincharts.com. We also employ five groups of predictors to e…",
+      "value": 2011
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…gh, low and closing Bitcoin prices, as well as volume from 13 October 2011 to 1 January 2019 from bitcoincharts.com. We also employ five groups of predictors to e…",
+      "value": 8.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -65,26 +73,31 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ics. Specifically, FU outperforms all other predictors with the largest statistic of 7.92% at the 28-days horizon, confirming our in-sample test findings. Thes…",
+      "value": 7.92
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r investment horizons. [Insert Table 5 here] Recent studies highlight transaction costs’ role in trading strategies’ profits (Novy-Marx, 2014; Patton and Wel…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…o produce the first out-of-sample forecast at time m. Subsequently, a recursive forecast procedure is applied to any future time until (T – h), where T repres…",
+      "value": true
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 39684,
+    "pages": 51,
+    "source": "open-access copy listed by OpenAlex: https://discovery.dundee.ac.uk/ws/files/123385346/1374791_Cheah.pdf"
+  },
   "id": "predictability-of-bitcoin-returns",
   "key": "doi:10.1080/1351847x.2020.1835685",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -126,26 +139,26 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 7.92: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "out-of-sample test; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -160,16 +173,21 @@
         "reason": "European Journal of Finance (ABDC A)"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
-    "penalties": [],
+    "grade": "C",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 17.0
+    "total": 54.0
   },
   "triage": {
     "asset_classes": [
@@ -184,5 +202,15 @@
     "region": "unknown",
     "relevance": 0.75
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "valueflowlabs/zencharts mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/valueflowlabs/zencharts"
+      }
+    ],
+    "code_checked": "2026-12-24"
+  }
 }

@@ -1,14 +1,15 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s at multiple scales and translations, resulting in improved learning capacity. Typically a larger kernel ‘bandwidth’ results in greater averaging a…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…years, and so on. We present results for three different scenarios: 1https://github.com/kieranjwood/trading-momentum-transformer 2https://pinnacledata2.com/clc.html 1) Average test results over all…",
+      "value": "https://github.com/kieranjwood/trading-momentum-transformer"
     },
     "data_public": {
       "method": "heuristic",
@@ -17,18 +18,25 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ly in asset prices, meaning it performs contrary to the notion of the Capital Asset Pricing Model (CAPM) [2]. It has been observed that stocks with larger relative ret…",
+      "value": "CAPM"
     },
     "families": [
-      "momentum",
-      "trend_following",
+      "allocation_portfolio",
+      "factor_investing",
       "mean_reversion",
-      "regime_macro"
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following"
     ],
-    "instruments": [],
+    "instruments": [
+      "Commodity futures"
+    ],
     "methods": [
-      "deep_learning"
+      "deep_learning",
+      "classical_ml"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -37,28 +45,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…, where we initially use 1990–1995 for training-validation, then test out-of-sample on the period 1995–2000, expand the training-validation set to 1990–2…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…f 50 of the most liquid, continuous futures contracts over the period 1990–2020, extracted from the Pinnacle Data Corp CLC Database2. It is a balance…",
+      "value": 2020
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…f 50 of the most liquid, continuous futures contracts over the period 1990–2020, extracted from the Pinnacle Data Corp CLC Database2. It is a balance…",
+      "value": 1990
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…f 50 of the most liquid, continuous futures contracts over the period 1990–2020, extracted from the Pinnacle Data Corp CLC Database2. It is a balance…",
+      "value": 30.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ormance metrics for scenarios 1 and 2. Notably, compared to the LSTM, Sharpe 6 Exhibit 3: Strategy Performance Benchmark – Raw Signal Output. Return…",
+      "value": 6.0
     },
     "simulation_only": {
       "method": "heuristic",
@@ -71,23 +79,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…rm dependencies, improves performance when considering returns net of transaction costs and naturally adapts to new market regimes, such as during the SARS-C…",
+      "snippet": "…rm dependencies, improves performance when considering returns net of transaction costs and naturally adapts to new market regimes, such as during the SARS-…",
       "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t has been previously used to benchmark strategies [9, 26]. We use an expanding window approach, where we initially use 1990–1995 for training-validation, t…",
+      "value": true
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 43872,
+    "pages": 20,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2112.08534"
+  },
   "id": "trading-with-the-momentum-transformer-an-intelligent-and-interpretable",
   "key": "doi:10.48550/arxiv.2112.08534",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -118,32 +131,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 32.86: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "30 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -152,23 +165,14 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
-    "penalties": [
-      {
-        "max_points": 0.0,
-        "name": "Overfitting risk",
-        "points": -10.0,
-        "reason": "flexible model (deep_learning) on a short or unstated sample"
-      }
-    ],
+    "grade": "A",
+    "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 80.0
   },
   "triage": {
     "asset_classes": [],

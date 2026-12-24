@@ -1,19 +1,20 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…related derivative products will complete the market; enlargement by liquidity pools and non-fungible tokens will help to increase market eﬃciency.…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…work done and for the choice of making these data freely available at https://github.com/SystemsLab-Sapienza/pump-and-dump-dataset. 17 4. Side, string, either “buy” or “sell” to distinguish the operati…",
+      "value": "https://github.com/SystemsLab-Sapienza/pump-and-dump-dataset"
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…for the long and tedious work done and for the choice of making these data freely available at https://github.com/SystemsLab-Sapienza/pump-and-dump-dataset. 17 4…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,11 +22,16 @@
       "value": null
     },
     "families": [
-      "factor_investing"
+      "factor_investing",
+      "momentum",
+      "seasonality_calendar",
+      "sentiment_text"
     ],
     "instruments": [],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -34,8 +40,8 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…methodology, the authors use cross validation in order to compute the out of sample performance. As our methodology does not have use a training / test s…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -49,8 +55,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…unities from the social media. They follow these groups for more than three years and collect around 900 manipulation cases. They show that their machi…",
+      "value": 3.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,11 +74,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…to stop pump and dump schemes as they generate proﬁts for them due to transaction costs. As a matter of fact, some exchanges such as Yobit has have openly or…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 66714,
+    "pages": 32,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2201.02441"
+  },
   "id": "applications-of-signature-methods-to-market-anomaly-detection",
   "key": "doi:10.48550/arxiv.2201.02441",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -121,26 +132,26 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 10.0,
+        "reason": "code available; public data"
       },
       {
         "max_points": 10.0,
@@ -149,16 +160,21 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
-    "penalties": [],
+    "grade": "D",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 28.0
   },
   "triage": {
     "asset_classes": [

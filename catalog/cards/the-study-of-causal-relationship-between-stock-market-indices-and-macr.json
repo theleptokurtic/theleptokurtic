@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Vol. 6, No. 12; December 2011 ISSN 1833-3850 E-ISSN 1833-8119 148 and liquidity. The cointegration analysis through error correction mechanisms (ECM)…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,15 +18,20 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…early related to the factor loadings. The APT is a substitute for the Capital Asset Pricing Model (CAPM) in that both assert a linear relation between assets’ expected…",
+      "value": "CAPM"
     },
     "families": [
-      "stat_arb_pairs",
-      "regime_macro"
+      "factor_investing",
+      "mean_reversion",
+      "regime_macro",
+      "seasonality_calendar",
+      "stat_arb_pairs"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -38,18 +44,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nomic variables in stock market movement during the period of January 1999 to December 2007. We employed Stock Price Index (SPI) namely BRVM10, industrial produc…",
+      "value": 2007
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nomic variables in stock market movement during the period of January 1999 to December 2007. We employed Stock Price Index (SPI) namely BRVM10, industrial produc…",
+      "value": 1999
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nomic variables in stock market movement during the period of January 1999 to December 2007. We employed Stock Price Index (SPI) namely BRVM10, industrial produc…",
+      "value": 8.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -67,7 +73,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 62702,
+    "pages": 24,
+    "source": "open-access copy listed by OpenAlex: https://ccsenet.org/journal/index.php/ijbm/article/download/10908/9371"
+  },
   "id": "the-study-of-causal-relationship-between-stock-market-indices-and-macr",
   "key": "doi:10.5539/ijbm.v6n12p146",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -122,8 +133,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -134,8 +145,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -150,16 +161,15 @@
         "reason": "journal: International Journal of Business and Management"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 19.0
   },
   "triage": {
     "asset_classes": [

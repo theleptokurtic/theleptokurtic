@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…): Increasing the sequence length to 66 days will enhance the model’s capacity to capture long-term trends, thereby improving the accuracy of volati…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t consists of 2,252 data points, all of which have been obtained from Yahoo Finance. Four approaches were studies to enhance the accuracy of volatility p…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,11 +22,16 @@
       "value": null
     },
     "families": [
-      "volatility",
-      "sentiment_text"
+      "microstructure_execution",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "technical_indicators",
+      "volatility"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "Dow Jones"
     ],
     "methods": [
       "deep_learning",
@@ -39,23 +45,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nt in its predictive accuracy. Quantitative assessment of the model’s out-of-sample prediction accuracy is presented in Table 3. The MAE was 1.56 × 10−3…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…s data for S&P 500 and VIX index, covering the period from January 3, 2000, to December 21, 2023. Through rigorous testing and comparison, we found that machine learn…",
-      "value": 2023
+      "snippet": "…uning process was conducted on a dataset spanning fifteen years, from 2000 to 2015. The Keras Tuner library in Python, implementing a RandomSearch strat…",
+      "value": 2015
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…s data for S&P 500 and VIX index, covering the period from January 3, 2000, to December 21, 2023. Through rigorous testing and comparison, we found that machine learn…",
+      "snippet": "…uning process was conducted on a dataset spanning fifteen years, from 2000 to 2015. The Keras Tuner library in Python, implementing a RandomSearch strat…",
       "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…s data for S&P 500 and VIX index, covering the period from January 3, 2000, to December 21, 2023. Through rigorous testing and comparison, we found that machine learn…",
-      "value": 23.0
+      "snippet": "…uning process was conducted on a dataset spanning fifteen years, from 2000 to 2015. The Keras Tuner library in Python, implementing a RandomSearch strat…",
+      "value": 15.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -73,7 +79,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,15 +87,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…models, VIX index, machine learning, financial time series analysis, walk-forward process, hyperparameters tuning, deep learning, recurrent neural netw…",
+      "value": true
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-24",
+    "characters_read": 92061,
+    "pages": 41,
+    "source": "open-access copy listed by OpenAlex: https://doi.org/10.33138/2957-0506.2024.13.449"
+  },
   "id": "the-hybrid-forecast-of-s-p-500-volatility-ensembled-from-vix-garch-and",
   "key": "doi:10.33138/2957-0506.2024.13.449",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,26 +135,26 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 20.0,
-        "reason": "23 years of data"
+        "points": 14.0,
+        "reason": "15 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -152,15 +163,12 @@
         "reason": "journal: Working Papers"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "D",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [

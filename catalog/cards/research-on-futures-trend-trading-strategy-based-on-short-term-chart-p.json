@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ion date approaches open interest and so trading volume decreases and liquidity also lowers. In real trading low liquidity associates with bigger spr…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,9 +22,19 @@
       "value": null
     },
     "families": [
-      "technical_indicators"
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "technical_indicators",
+      "trend_following",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "E-mini S&P 500 futures",
+      "Russell"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -32,23 +43,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…stable results if compared to overall market ﬂ uctuations during back test period. Research has proved that applying the strategy diversiﬁ cation and s…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rom exchanges like GLOBEX, ECBOT, NYMEX, CFE, ICE and ICE- NYBOT from 1991 till 2011. CSI UA software developed by CSI Commodity Systems Inc. was chosen a…",
+      "value": 2011
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rom exchanges like GLOBEX, ECBOT, NYMEX, CFE, ICE and ICE- NYBOT from 1991 till 2011. CSI UA software developed by CSI Commodity Systems Inc. was chosen a…",
+      "value": 1991
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rom exchanges like GLOBEX, ECBOT, NYMEX, CFE, ICE and ICE- NYBOT from 1991 till 2011. CSI UA software developed by CSI Commodity Systems Inc. was chosen a…",
+      "value": 20.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,10 +77,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…research related to the size of trading portfolio and trade execution slippage are also discussed in the paper. The proposed strategy can be attract…",
+      "snippet": "…and 15 futures is optimal amount for this data set. Considering that trading costs consist of commissions and also possible trade execution slippage add…",
       "value": true
     },
     "walk_forward": {
@@ -79,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 34708,
+    "pages": 16,
+    "source": "open-access copy listed by OpenAlex: https://journals.vilniustech.lt/index.php/JBEM/article/download/4436/3773"
+  },
   "id": "research-on-futures-trend-trading-strategy-based-on-short-term-chart-p",
   "key": "doi:10.3846/16111699.2012.705252",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,20 +144,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "20 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -156,16 +172,14 @@
         "reason": "journal: Journal of Business Economics and Management"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 16.0
+    "total": 49.0
   },
   "triage": {
     "asset_classes": [

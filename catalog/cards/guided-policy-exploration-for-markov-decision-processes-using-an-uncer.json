@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,8 +22,11 @@
       "value": null
     },
     "families": [],
-    "instruments": [],
+    "instruments": [
+      "E-mini S&P 500 futures"
+    ],
     "methods": [
+      "deep_learning",
       "reinforcement_learning"
     ],
     "multiple_testing": {
@@ -66,7 +70,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 97647,
+    "pages": 21,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1802.01518"
+  },
   "id": "guided-policy-exploration-for-markov-decision-processes-using-an-uncer",
   "key": "doi:10.1109/tnnls.2018.2812709",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -161,7 +170,6 @@
     ],
     "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
@@ -171,7 +179,7 @@
         "max_points": 0.0,
         "name": "Overfitting risk",
         "points": -10.0,
-        "reason": "flexible model (reinforcement_learning) on a short or unstated sample"
+        "reason": "flexible model (deep_learning, reinforcement_learning) on a short or unstated sample"
       }
     ],
     "rubric_version": "1.0",

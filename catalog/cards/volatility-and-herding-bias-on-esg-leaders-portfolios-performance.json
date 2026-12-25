@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,14 +18,27 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ctor loadings given by the CAPM, the Fama–French three (FF3), and the five-factor model (FF5), and test the performance and the validity of adding two more f…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "factor_investing"
+      "allocation_portfolio",
+      "factor_investing",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "stat_arb_pairs",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,17 +51,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…ESG leaders’ portfolios generated significant negative alphas during 2012–2022, corroborating the literature’s negative argument. The negative abnor…",
+      "snippet": "…lars, ending in a full-sample cumulative return of 76.01% from 1 June 2012 to 15 July 2022. The performance of the STOXX Europe ESG leaders’ portfolio (9.92%) i…",
       "value": 2022
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…ESG leaders’ portfolios generated significant negative alphas during 2012–2022, corroborating the literature’s negative argument. The negative abnor…",
+      "snippet": "…lars, ending in a full-sample cumulative return of 76.01% from 1 June 2012 to 15 July 2022. The performance of the STOXX Europe ESG leaders’ portfolio (9.92%) i…",
       "value": 2012
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…ESG leaders’ portfolios generated significant negative alphas during 2012–2022, corroborating the literature’s negative argument. The negative abnor…",
+      "snippet": "…lars, ending in a full-sample cumulative return of 76.01% from 1 June 2012 to 15 July 2022. The performance of the STOXX Europe ESG leaders’ portfolio (9.92%) i…",
       "value": 10.0
     },
     "sharpe": {
@@ -66,7 +80,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +93,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 66314,
+    "pages": 22,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/17/2/77/pdf?version=1708078196"
+  },
   "id": "volatility-and-herding-bias-on-esg-leaders-portfolios-performance",
   "key": "doi:10.3390/jrfm17020077",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -153,7 +172,6 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],

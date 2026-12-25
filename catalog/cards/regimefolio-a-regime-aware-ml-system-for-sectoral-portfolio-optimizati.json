@@ -5,8 +5,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…unique to specific market states. As a result, their general- ization capacity deteriorates under novel or extreme volatility conditions. In contras…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -15,8 +15,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…macroeconomic conditions are characterized using indicators from the FRED database [39]. Specifically, we employ the three month treasury bill…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -24,42 +24,57 @@
       "value": null
     },
     "families": [
-      "volatility",
       "allocation_portfolio",
-      "regime_macro"
+      "carry_term_structure",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "GICS sectors",
+      "CRSP stocks",
+      "Russell",
+      "34 stocks"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "reinforcement_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rmance stems from genuine alpha generation rather than overfitting or data snooping. (a) Strategy Performance Across Market Regimes. (b) Sector Wise Perf…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rst trained on data from January 2020 to December 2023 (48 months). • Out-of-Sample Testing: The trained models are then used to make predictions and con…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…llocation. We evaluate RegimeFolio on 34 large cap U.S. equities from 2020 to 2024. The framework achieves a annualized return of 25.1%, a Sharpe ratio…",
+      "snippet": "…optimization framework using realistic financial market data spanning 2020-2024. We demonstrate substantially superior performance across multiple ev…",
       "value": 2024
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…llocation. We evaluate RegimeFolio on 34 large cap U.S. equities from 2020 to 2024. The framework achieves a annualized return of 25.1%, a Sharpe ratio…",
+      "snippet": "…optimization framework using realistic financial market data spanning 2020-2024. We demonstrate substantially superior performance across multiple ev…",
       "value": 2020
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…llocation. We evaluate RegimeFolio on 34 large cap U.S. equities from 2020 to 2024. The framework achieves a annualized return of 25.1%, a Sharpe ratio…",
+      "snippet": "…optimization framework using realistic financial market data spanning 2020-2024. We demonstrate substantially superior performance across multiple ev…",
       "value": 4.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": "…2020 to 2024. The framework achieves a annualized return of 25.1%, a Sharpe ratio of 1.17, a 12% lower maximum drawdown, and a 15–20% improvement in forecast a…",
+      "snippet": "…m 2020 to 2024. The framework achieves a cumulative return of 137%, a Sharpe ratio of 1.17, a 12% lower maximum drawdown, and a 15–20% improvement in forecast a…",
       "value": 1.17
     },
     "simulation_only": {
@@ -73,23 +88,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s per-asset concentration limits, and κ controls turnover to mitigate transaction costs. This dynamic optimization process ensures that portfolio allocations…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…otocol and Hyperparameter Tuning: Our eval- uation employs a rigorous walk-forward backtesting protocol to simulate real world investment decisions and…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 68865,
+    "pages": 17,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2510.14986v1"
+  },
   "id": "regimefolio-a-regime-aware-ml-system-for-sectoral-portfolio-optimizati",
   "key": "arxiv:2510.14986",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "Financial markets are inherently non-stationary, with shifting volatility regimes that alter asset co-movements and return distributions. Standard portfolio optimization methods, typically built on stationarity or regime-agnostic assumptions, struggle to adapt to such changes. To address these challenges, we propose RegimeFolio, a novel regime-aware and sector-specialized framework that, unlike existing regime-agnostic models such as DeepVol and DRL optimizers, integrates explicit volatility regime segmentation with sector-specific ensemble forecasting and adaptive mean-variance allocation. This modular architecture ensures forecasts and portfolio decisions remain aligned with current market conditions, enhancing robustness and interpretability in dynamic markets. RegimeFolio combines three components: (i) an interpretable VIX-based classifier for market regime detection; (ii) regime and sector-specific ensemble learners (Random Forest, Gradient Boosting) to capture conditional return structures; and (iii) a dynamic mean-variance optimizer with shrinkage-regularized covariance estimates for regime-aware allocation. We evaluate RegimeFolio on 34 large cap U.S. equities from 2020 to 2024. The framework achieves a cumulative return of 137 percent, a Sharpe ratio of 1.17, a 12 percent lower maximum drawdown, and a 15 to 20 percent improvement in forecast accuracy compared to conventional and advanced machine learning benchmarks. These results show that explicitly modeling volatility regimes in predictive learning and portfolio allocation enhances robustness and leads to more dependable decision-making in real markets.",
     "abstract_license": "CC0",
@@ -146,20 +166,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -168,14 +188,19 @@
         "reason": "preprint with later publication (IEEE Access (2025))"
       }
     ],
-    "coverage": 0.5,
-    "flags": [
-      "abstract_only"
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "C",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning, reinforcement_learning) on a short or unstated sample"
+      }
     ],
-    "grade": "E",
-    "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 49.0
   },
   "triage": {
     "asset_classes": [

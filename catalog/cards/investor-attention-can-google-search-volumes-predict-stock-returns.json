@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ot sector-based. Since we focus on Ibovespa firms, which are the most liquid and relevant stocks representing market movement, it should be approx…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,14 +18,24 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nonetheless, use 2007 data to build 52-week rolling betas used in the CAPM model to test for excess return. Furthermore, they choose to restrain…",
+      "value": "CAPM"
     },
-    "families": [],
+    "families": [
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text"
+    ],
     "instruments": [
+      "S&P 500",
       "57 stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -66,11 +77,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…the effect is not strong enough to be profitable after accounting for transaction costs. Methodologically, the authors admit to the unreliability of Google T…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 41036,
+    "pages": 17,
+    "source": "open-access copy listed by OpenAlex: https://doi.org/10.15728/bbr.2020.17.5.3"
+  },
   "id": "investor-attention-can-google-search-volumes-predict-stock-returns",
   "key": "doi:10.15728/bbr.2020.17.5.3",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -135,8 +151,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -151,15 +167,12 @@
         "reason": "journal: Brazilian Business Review"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 24.0
   },
   "triage": {
     "asset_classes": [

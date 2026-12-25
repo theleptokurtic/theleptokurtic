@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,11 +22,18 @@
       "value": null
     },
     "families": [
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
       "seasonality_calendar",
-      "factor_investing"
+      "sentiment_text"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -38,18 +46,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…omberg closing prices for the futures on these indexes for the period 1991 to 2008, except for the IBEX35 for which closing prices are available only fr…",
+      "value": 2008
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…omberg closing prices for the futures on these indexes for the period 1991 to 2008, except for the IBEX35 for which closing prices are available only fr…",
+      "value": 1991
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…omberg closing prices for the futures on these indexes for the period 1991 to 2008, except for the IBEX35 for which closing prices are available only fr…",
+      "value": 17.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -67,11 +75,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ude of the effect is such that the profits cannot easily be eroded by transaction costs. This is an issue that we will return to later, however. We continue…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -80,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 48137,
+    "pages": 30,
+    "source": "open-access copy listed by OpenAlex: https://academica-e.unavarra.es/bitstreams/c1c21323-19e9-44c1-a3e8-00b9745014d1/download"
+  },
   "id": "the-effect-of-us-holidays-on-the-european-markets-when-the-cats-away",
   "key": "doi:10.1111/j.1467-629x.2011.00460.x",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -130,8 +143,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "17 years of data"
       },
       {
         "max_points": 20.0,
@@ -142,8 +155,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -158,15 +171,12 @@
         "reason": "Accounting and Finance (ABDC A)"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 33.0
   },
   "triage": {
     "asset_classes": [

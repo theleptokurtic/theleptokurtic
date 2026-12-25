@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…vement, which may result in the neglect of hazards. Additionally, the capacity to adjust to new information or organizational changes during the aud…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,12 +22,19 @@
       "value": null
     },
     "families": [
-      "sentiment_text",
-      "factor_investing"
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text"
     ],
     "instruments": [],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "reinforcement_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -35,8 +43,8 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tencies. The utilization of conflicting validation techniques (single holdout versus k-fold cross-validation), diverse dataset sizes (ranging from…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -50,8 +58,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eporting processes. It is expected that adoption may reach 99% within 3 years. Likewise, Gartner (2024) stated that 41% of internal audit teams are…",
+      "value": 3.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -69,7 +77,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -82,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 97215,
+    "pages": 23,
+    "source": "open-access copy listed by OpenAlex: https://public-pages-files-2025.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1718854/pdf"
+  },
   "id": "enhancing-audit-quality-and-reducing-costs-the-impact-of-ai-in-banking",
   "key": "doi:10.3389/frai.2025.1718854",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -136,20 +149,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -164,16 +177,21 @@
         "reason": "journal: Frontiers in Artificial Intelligence"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning, reinforcement_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 12.0
   },
   "triage": {
     "asset_classes": [],

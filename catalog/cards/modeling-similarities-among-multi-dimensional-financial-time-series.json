@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,12 +22,15 @@
       "value": null
     },
     "families": [
+      "factor_investing",
       "stat_arb_pairs"
     ],
     "instruments": [
       "S&P 500"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +43,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…this paper, ADF testing is applied on stock data collected from Jan, 2014 to Jan 2015, as we only need to verify the cointegration in the latest time. The…",
+      "value": 2015
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…this paper, ADF testing is applied on stock data collected from Jan, 2014 to Jan 2015, as we only need to verify the cointegration in the latest time. The…",
+      "value": 2014
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…this paper, ADF testing is applied on stock data collected from Jan, 2014 to Jan 2015, as we only need to verify the cointegration in the latest time. The…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,11 +72,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…D LIQING ZHANG1, (Member, IEEE) 1Key Laboratory of Shanghai Education Commission for Intelligent Interaction and Cognitive Engineering, Department of…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 34166,
+    "pages": 10,
+    "source": "open-access copy listed by OpenAlex: https://ieeexplore.ieee.org/ielx7/6287639/8274985/08425030.pdf?arnumber=8425030"
+  },
   "id": "modeling-similarities-among-multi-dimensional-financial-time-series",
   "key": "doi:10.1109/access.2018.2862908",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -132,8 +141,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -144,8 +153,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -160,15 +169,12 @@
         "reason": "journal: IEEE Access"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 19.0
   },
   "triage": {
     "asset_classes": [

@@ -1,14 +1,15 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…from sequential processing constraints that limit parallelization and scalability on long sequences. In parallel, we have seen other advances in n…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": "…ba-ProbTSF and the code for its implementation is available on GitHub https://github.com/PessoaP/Mamba-ProbTSF. Evaluating this approach on synthetic and real-world benchmark datase…",
-      "value": "https://github.com/PessoaP/Mamba-ProbTSF"
+      "snippet": null,
+      "value": null
     },
     "data_public": {
       "method": "heuristic",
@@ -20,9 +21,15 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "factor_investing",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text"
+    ],
     "instruments": [],
     "methods": [
+      "deep_learning",
       "econometric"
     ],
     "multiple_testing": {
@@ -32,8 +39,8 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ude ARIMA in our benchmarking, we constrained all models to a smaller test set containing 4992 trajectories. Nonetheless, ARIMA forecasts are evalua…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -66,7 +73,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 59544,
+    "pages": 24,
+    "source": "open-access copy listed by OpenAlex: https://iopscience.iop.org/article/10.1088/2632-2153/adec3b/pdf"
+  },
   "id": "mamba-time-series-forecasting-with-uncertainty-quantification",
   "key": "doi:10.1088/2632-2153/adec3b",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -136,20 +148,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 6.0,
-        "reason": "code available"
+        "points": 0.0,
+        "reason": "no code or public-data statement"
       },
       {
         "max_points": 10.0,
@@ -160,14 +172,20 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 12.0
+    "total": 9.0
   },
   "triage": {
     "asset_classes": [],

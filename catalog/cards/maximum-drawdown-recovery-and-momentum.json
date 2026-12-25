@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,16 +18,29 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ios are also reduced with respect to the benchmark portfolios. In the Carhart four-factor analysis, higher factor-neutral intercepts for the altern…",
+      "value": "Carhart 4"
     },
     "families": [
-      "momentum",
+      "allocation_portfolio",
+      "factor_investing",
       "mean_reversion",
-      "factor_investing"
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
+      "stat_arb_pairs",
+      "trend_following",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Sector ETFs",
+      "200 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +53,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ange list are downloaded from Korea Exchange. The period from January 2003 to December 2012 is considered. 3.1.2. U.S. Equity Market: SPDR U.S. Sector ETFs Secto…",
+      "value": 2012
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ange list are downloaded from Korea Exchange. The period from January 2003 to December 2012 is considered. 3.1.2. U.S. Equity Market: SPDR U.S. Sector ETFs Secto…",
+      "value": 2003
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ange list are downloaded from Korea Exchange. The period from January 2003 to December 2012 is considered. 3.1.2. U.S. Equity Market: SPDR U.S. Sector ETFs Secto…",
+      "value": 9.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,11 +82,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…trategy. Even the CR portfolio also yields almost the similar size of transaction cost with the traditional contrarian portfolio. In particular, the recover…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 80152,
+    "pages": 25,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/14/11/542/pdf?version=1636597972"
+  },
   "id": "maximum-drawdown-recovery-and-momentum",
   "key": "doi:10.3390/jrfm14110542",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,8 +143,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -136,8 +155,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -152,16 +171,14 @@
         "reason": "journal: Journal of risk and financial management"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 24.0
   },
   "triage": {
     "asset_classes": [

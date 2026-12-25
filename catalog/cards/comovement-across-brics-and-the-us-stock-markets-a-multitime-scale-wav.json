@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ls of shock transmission related to human behaviour. These causes are liquidity and incentive problems, infor- mation asymmetries and imperfect infor…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -20,9 +21,22 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "stat_arb_pairs",
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -64,11 +78,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…her causes, to a sluggish adjustment in absorbing bad news, extensive transaction costs and weak information linkage. On the other hand, nearly all the assoc…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 78080,
+    "pages": 21,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7072/10/2/27/pdf?version=1649745737"
+  },
   "id": "comovement-across-brics-and-the-us-stock-markets-a-multitime-scale-wav",
   "key": "doi:10.3390/ijfs10020027",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -135,8 +154,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -151,15 +170,12 @@
         "reason": "journal: International Journal of Financial Studies"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "D",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [

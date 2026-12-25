@@ -5,13 +5,13 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nine factors derived from price data, covering momentum, volatility, liquidity, re- versal, skewness, and volume–price interaction (Table 8). VIF sc…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…m native forecasting via knowledge cutoff and temporal masking, 2026. https://github.com/MaYiding/Orac leProto. Lingfei Qian, Xueqing Peng, Hanley Smith, Yi Han, Yueru He,…",
+      "value": "https://github.com/MaYiding/Orac"
     },
     "data_public": {
       "method": "heuristic",
@@ -24,11 +24,24 @@
       "value": null
     },
     "families": [
-      "regime_macro"
+      "allocation_portfolio",
+      "factor_investing",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "E-mini S&P 500 futures",
+      "20 stocks"
+    ],
     "methods": [
-      "llm"
+      "deep_learning",
+      "llm",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -42,23 +55,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eighteen machine learning baselines using Alpha9 features, trained on 2008–2022 data and validated on 2023 data, as well as CSI300 buy- and-hold. The…",
+      "value": 2022
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eighteen machine learning baselines using Alpha9 features, trained on 2008–2022 data and validated on 2023 data, as well as CSI300 buy- and-hold. The…",
+      "value": 2008
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eighteen machine learning baselines using Alpha9 features, trained on 2008–2022 data and validated on 2023 data, as well as CSI300 buy- and-hold. The…",
+      "value": 14.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…- Plus has the highest total return among the LLMs at +85.29%, with a Sharpe ratio of 1.13. Among the ML baselines, SFM has the highest total return at +86.58%,…",
+      "value": 1.13
     },
     "simulation_only": {
       "method": "heuristic",
@@ -71,11 +84,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…become available for sale on the next trading day under the T+1 rule. Trading costs are 5 basis points for buys and 15 basis points for sells, with a min…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -84,10 +97,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 80539,
+    "pages": 30,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2605.28359v2"
+  },
   "id": "ktd-fin-a-memory-controlled-benchmark-for-llm-trading-agents-on-stock",
   "key": "arxiv:2605.28359",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "Evaluating whether large language model (LLM) agents can profit in capital markets is increasingly framed as end-to-end trading: place an agent in a historical market, let it trade, and measure portfolio returns. This setup is vulnerable to two evaluation failures. First, long backtests often overlap with the knowledge cutoffs of frontier LLMs, allowing memorized tickers, dates, prices, and market narratives to substitute for investment reasoning. Second, raw returns are a noisy proxy for the ability to select stocks, since positive performance may come from market beta, style exposure, or favorable regimes rather than stock-selection alpha. We introduce KTD-FIN (Knowing-To-Doing Financial Benchmark), an end-to-end trading benchmark based on price data that addresses both issues. To mitigate knowledge leakage when backtests cover periods before LLMs' knowledge cutoffs, KTD-FIN applies masking at the data layer to anonymize key identifiers and calendar information consistently across prompts and tools, limiting the cues agents can use to retrieve memorized market information while enabling controlled comparisons of identifier access. It also incorporates a Barra-style performance attribution framework that decomposes portfolio returns into market, style, and stock-selection alpha components. This finer-grained decomposition allows stock-selection ability to be assessed separately from market and style exposures that can confound evaluations based on raw returns.",
     "abstract_license": "CC0",
@@ -127,14 +145,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 4.23: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "14 years of data"
       },
       {
         "max_points": 20.0,
@@ -145,14 +163,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -161,23 +179,14 @@
         "reason": "preprint with later publication (https://doi.org/10.48550/arxiv.2605.28359)"
       }
     ],
-    "coverage": 0.0,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
-    "penalties": [
-      {
-        "max_points": 0.0,
-        "name": "Overfitting risk",
-        "points": -10.0,
-        "reason": "flexible model (llm) on a short or unstated sample"
-      }
-    ],
+    "grade": "B",
+    "penalties": [],
     "rubric_version": "1.0",
-    "total": 0.0
+    "total": 65.0
   },
   "triage": {
     "asset_classes": [

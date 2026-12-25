@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,9 +21,18 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "regime_macro",
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -64,7 +74,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 55204,
+    "pages": 28,
+    "source": "open-access copy listed by OpenAlex: https://air.unipr.it/bitstream/11381/2921828/1/ASTIN_Accepted_GSAtargetvol_paper.pdf"
+  },
   "id": "target-volatility-strategies-for-group-self-annuity-portfolios",
   "key": "doi:10.1017/asb.2022.7",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -159,7 +174,6 @@
     ],
     "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],

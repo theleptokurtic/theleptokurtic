@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,9 +21,16 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "regime_macro",
+      "sentiment_text"
+    ],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,18 +43,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ient of the number of active correspondent banks per corridor between 2012 and 2022, using SWIFT data from the Bank for International Settle- ments (BIS)…",
+      "value": 2022
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ient of the number of active correspondent banks per corridor between 2012 and 2022, using SWIFT data from the Bank for International Settle- ments (BIS)…",
+      "value": 2012
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ient of the number of active correspondent banks per corridor between 2012 and 2022, using SWIFT data from the Bank for International Settle- ments (BIS)…",
+      "value": 10.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,7 +72,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 82992,
+    "pages": 79,
+    "source": "open-access copy listed by OpenAlex: https://ftp.zew.de/pub/zew-docs/dp/dp23064.pdf"
+  },
   "id": "broken-relationships-derisking-by-correspondent-banks-and-internationa",
   "key": "doi:10.1093/rfs/hhag045",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -131,8 +144,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "10 years of data"
       },
       {
         "max_points": 20.0,
@@ -159,16 +172,15 @@
         "reason": "journal: Review of Financial Studies"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 20.0
   },
   "triage": {
     "asset_classes": [],

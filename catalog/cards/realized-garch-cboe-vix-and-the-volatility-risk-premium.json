@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nd CBOE VIX. We obtain the daily VIX index and the daily returns from Yahoo Finance while the realized measure are downloaded from the Realized Library a…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,6 +22,10 @@
       "value": null
     },
     "families": [
+      "factor_investing",
+      "microstructure_execution",
+      "seasonality_calendar",
+      "stat_arb_pairs",
       "volatility"
     ],
     "instruments": [
@@ -36,23 +41,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…et al. (2013).4 We ﬁnd that the new model has the best in-sample and out-of-sample VIX pricing performance, and the proposed model does particularly wel…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…sures, see Appendix B.3. Our full sample spans 15 years, from January 2004 to December 2018. We will present empirical results based on the full sample period as…",
+      "value": 2018
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…sures, see Appendix B.3. Our full sample spans 15 years, from January 2004 to December 2018. We will present empirical results based on the full sample period as…",
+      "value": 2004
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…sures, see Appendix B.3. Our full sample spans 15 years, from January 2004 to December 2018. We will present empirical results based on the full sample period as…",
+      "value": 14.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -70,7 +75,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -83,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 56882,
+    "pages": 38,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2112.05302"
+  },
   "id": "realized-garch-cboe-vix-and-the-volatility-risk-premium",
   "key": "doi:10.1093/jjfinec/nbac033",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -135,14 +145,14 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "14 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -153,8 +163,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -163,15 +173,12 @@
         "reason": "journal: Journal of Financial Econometrics"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 32.0
   },
   "triage": {
     "asset_classes": [

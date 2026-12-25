@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…peculative efficiency implies the principles of arbitrage, sufficient liquidity is required for market efficiency. 2H focuses only on past forecast e…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -20,8 +21,15 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "carry_term_structure",
+      "factor_investing",
+      "seasonality_calendar",
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -64,11 +72,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…cy hypothesis implies under the condition of risk neutrality and zero transaction cost (1) Equation (1) outlines that the futures price ntF , with maturity…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-25",
+    "characters_read": 36306,
+    "pages": 14,
+    "source": "open-access copy listed by OpenAlex: https://ccsenet.org/journal/index.php/ijef/article/download/6836/6586"
+  },
   "id": "a-speculative-efficiency-analysis-of-the-london-metal-exchange-in-a-mu",
   "key": "doi:10.5539/ijef.v3n1p3",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -129,8 +142,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -145,16 +158,14 @@
         "reason": "journal: International Journal of Economics and Finance"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 35.0
   },
   "triage": {
     "asset_classes": [

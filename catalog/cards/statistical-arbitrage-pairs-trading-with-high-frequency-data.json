@@ -3,8 +3,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…09. Brogaard et al. (2014) point out that high-frequency trading is a liquidity providing strategy exploiting transitory pricing errors and, thus, po…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -18,17 +18,29 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ent behavior. This regression is called Fama-French 3+2 factor model (FF5). We download all data related to these models from Kenneth R. French…",
+      "value": "Fama-French 5"
     },
     "families": [
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
       "stat_arb_pairs",
-      "microstructure_execution"
+      "technical_indicators",
+      "value_fundamental",
+      "volatility"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq",
+      "177 U.S. stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric",
+      "stochastic_control"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -67,10 +79,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ing static thresholds (S) and varying thresholds (V), with Newey-West t-statistics above 3.13 after transaction costs. From an economic perspective the returns are…",
+      "value": 3.13
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…t returns of 50.50% p.a. and an annualized Sharpe ratio of 8.14 after transaction costs. Although most algorithms show declining returns over time, there sti…",
@@ -83,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 64157,
+    "pages": 13,
+    "source": "open-access copy listed by OpenAlex: https://econjournals.com/index.php/ijefi/article/download/5127/pdf"
+  },
   "id": "statistical-arbitrage-pairs-trading-with-high-frequency-data",
   "key": "title:statistical arbitrage pairs trading with high frequency data",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -121,7 +138,7 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 25.0,
-        "reason": "implied t (Sharpe x sqrt(years)) = 33.56: clears the t > 3.0 multiple-testing hurdle"
+        "reason": "t-stat = 3.13: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -138,8 +155,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -155,13 +172,11 @@
       }
     ],
     "coverage": 0.667,
-    "flags": [
-      "abstract_only"
-    ],
+    "flags": [],
     "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 55.0
+    "total": 60.0
   },
   "triage": {
     "asset_classes": [
@@ -183,6 +198,6 @@
         "url": "https://github.com/bryandjoufack/intraday-pairs-trading-ml"
       }
     ],
-    "code_checked": "2026-12-25"
+    "code_checked": "2026-12-26"
   }
 }

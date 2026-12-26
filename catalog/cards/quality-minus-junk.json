@@ -7,9 +7,9 @@
       "value": true
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of QuantZoneLab/quantzone-qmj-a-share cites 10.1007/s11142-018-9470-2",
+      "value": "https://github.com/QuantZoneLab/quantzone-qmj-a-share"
     },
     "data_public": {
       "method": "heuristic",
@@ -164,8 +164,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -174,14 +174,14 @@
         "reason": "journal: Review of Accounting Studies"
       }
     ],
-    "coverage": 0.833,
+    "coverage": 1.0,
     "flags": [
       "scope_review"
     ],
     "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 61.0
+    "total": 67.0
   },
   "triage": {
     "asset_classes": [],
@@ -195,7 +195,14 @@
     "relevance": 0.0
   },
   "verification": {
-    "code_candidates": [],
-    "code_checked": "2026-12-25"
+    "code_candidates": [
+      {
+        "evidence": "README of QuantZoneLab/quantzone-qmj-a-share cites 10.1007/s11142-018-9470-2",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/QuantZoneLab/quantzone-qmj-a-share"
+      }
+    ],
+    "code_checked": "2026-12-26"
   }
 }

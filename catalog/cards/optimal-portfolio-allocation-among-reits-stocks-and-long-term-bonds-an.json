@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…are also significant benefits to investors in terms of increasing the liquidity of their in- vestment and reducing the systematic risk of their portf…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -20,8 +21,16 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "allocation_portfolio",
+      "momentum",
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "1 Stocks"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -35,18 +44,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…om the global financial data base. The sample period of 11 years from 1997 to 2007 is the observed time period. The sample size is divided separately in…",
+      "value": 2007
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…om the global financial data base. The sample period of 11 years from 1997 to 2007 is the observed time period. The sample size is divided separately in…",
+      "value": 1997
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…om the global financial data base. The sample period of 11 years from 1997 to 2007 is the observed time period. The sample size is divided separately in…",
+      "value": 10.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,7 +73,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 29025,
+    "pages": 9,
+    "source": "open-access copy listed by OpenAlex: https://www.scirp.org/journal/PaperDownload.aspx?paperID=43035"
+  },
   "id": "optimal-portfolio-allocation-among-reits-stocks-and-long-term-bonds-an",
   "key": "doi:10.4236/jmf.2014.42010",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -120,8 +134,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "10 years of data"
       },
       {
         "max_points": 20.0,
@@ -132,8 +146,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -148,15 +162,14 @@
         "reason": "journal: Journal of Mathematical Finance"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 25.0
   },
   "triage": {
     "asset_classes": [

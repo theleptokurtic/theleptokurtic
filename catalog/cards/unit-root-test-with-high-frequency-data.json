@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,14 +22,19 @@
       "value": null
     },
     "families": [
-      "mean_reversion",
       "allocation_portfolio",
-      "microstructure_execution"
+      "mean_reversion",
+      "microstructure_execution",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text"
     ],
     "instruments": [
       "Nasdaq"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -41,18 +47,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ute log prices of the Nasdaq composite index over two sample periods (1995-05-01 to 2000-06-30 and 2015-05-01 to 2016-01-31). The data are downloaded from Tho…",
+      "value": 2000
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ute log prices of the Nasdaq composite index over two sample periods (1995-05-01 to 2000-06-30 and 2015-05-01 to 2016-01-31). The data are downloaded from Tho…",
+      "value": 1995
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ute log prices of the Nasdaq composite index over two sample periods (1995-05-01 to 2000-06-30 and 2015-05-01 to 2016-01-31). The data are downloaded from Tho…",
+      "value": 5.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -70,7 +76,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -83,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 117936,
+    "pages": 59,
+    "source": "open-access copy listed by OpenAlex: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CB454D130B47EDF0ECA88F7A1CE492A3/S0266466621000098a.pdf/div-class-title-unit-root-test-with-high-frequency-data-div.pdf"
+  },
   "id": "unit-root-test-with-high-frequency-data",
   "key": "doi:10.1017/s0266466621000098",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -133,8 +144,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -161,15 +172,14 @@
         "reason": "journal: Econometric Theory"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 14.0
   },
   "triage": {
     "asset_classes": [

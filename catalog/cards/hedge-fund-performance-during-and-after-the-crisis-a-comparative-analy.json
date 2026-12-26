@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…characteristic of a hedge fund is that they generally invest in less liquid assets, compared to mutual funds. This can be done by generating “loc…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -22,12 +23,20 @@
     },
     "families": [
       "factor_investing",
-      "regime_macro"
+      "momentum",
+      "regime_macro",
+      "trend_following",
+      "value_fundamental"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "Nasdaq",
+      "Commodity futures",
+      "CRSP stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -40,17 +49,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…nce during and after the Crisis: A Comparative Analysis of Strategies 2007–2017 The performance of hedge funds is of interest to investors looking fo…",
+      "snippet": "…nvestment in the S&P500. Over the entire period of the research (June 2007–January 2017), seven strategies performed better than the S&P500: Global Macro, Mu…",
       "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…nce during and after the Crisis: A Comparative Analysis of Strategies 2007–2017 The performance of hedge funds is of interest to investors looking fo…",
+      "snippet": "…nvestment in the S&P500. Over the entire period of the research (June 2007–January 2017), seven strategies performed better than the S&P500: Global Macro, Mu…",
       "value": 2007
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…nce during and after the Crisis: A Comparative Analysis of Strategies 2007–2017 The performance of hedge funds is of interest to investors looking fo…",
+      "snippet": "…nvestment in the S&P500. Over the entire period of the research (June 2007–January 2017), seven strategies performed better than the S&P500: Global Macro, Mu…",
       "value": 10.0
     },
     "sharpe": {
@@ -69,7 +78,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -82,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 77487,
+    "pages": 31,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7072/7/1/15/pdf?version=1551875732"
+  },
   "id": "hedge-fund-performance-during-and-after-the-crisis-a-comparative-analy",
   "key": "doi:10.3390/ijfs7010015",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -140,8 +154,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -158,13 +172,12 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 25.0
   },
   "triage": {
     "asset_classes": [

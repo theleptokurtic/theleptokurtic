@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…he dispersion of analysts’ forecasts about the ﬁrm’s future earnings, liquidity, co-skewness with the market, idiosyncratic volatility, and the perce…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,12 +18,22 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of 0.94% (around 11.3% on an annual basis). Based on the Fama-French-Carhart alpha, the risk- adjusted return of this portfolio is 0.55% per month…",
+      "value": "Carhart 4"
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "factor_investing",
+      "momentum",
+      "regime_macro",
+      "value_fundamental",
+      "volatility"
+    ],
+    "instruments": [
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,18 +46,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…We examine the cross-section of equity returns in the US from January 1996 to December 2012. Our dataset of stock prices is from the Center for Research in Secur…",
+      "value": 2012
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…We examine the cross-section of equity returns in the US from January 1996 to December 2012. Our dataset of stock prices is from the Center for Research in Secur…",
+      "value": 1996
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…We examine the cross-section of equity returns in the US from January 1996 to December 2012. Our dataset of stock prices is from the Center for Research in Secur…",
+      "value": 16.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -61,10 +72,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y reported for the 1-5 portfolio, but it is statistically signiﬁcant (t-stat = 2.87), supporting the hypothesis of dispersion risk being priced in the cr…",
+      "value": 2.87
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 61792,
+    "pages": 33,
+    "source": "open-access copy listed by OpenAlex: https://kar.kent.ac.uk/65041/1/Verousis%20%26%20Voukelatos%20%282017%29.pdf"
+  },
   "id": "cross-sectional-dispersion-and-expected-returns",
   "key": "doi:10.1080/14697688.2017.1414515",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -121,14 +137,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "t-stat = 2.87: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "16 years of data"
       },
       {
         "max_points": 20.0,
@@ -139,8 +155,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -155,16 +171,14 @@
         "reason": "Quantitative Finance (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 40.0
   },
   "triage": {
     "asset_classes": [

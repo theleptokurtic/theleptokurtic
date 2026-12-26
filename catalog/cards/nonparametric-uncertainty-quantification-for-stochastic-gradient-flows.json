@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,9 +21,14 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "mean_reversion",
+      "regime_macro"
+    ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -64,7 +70,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 64041,
+    "pages": 25,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1407.6972"
+  },
   "id": "nonparametric-uncertainty-quantification-for-stochastic-gradient-flows",
   "key": "doi:10.1137/14097940x",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -152,7 +163,6 @@
     ],
     "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],

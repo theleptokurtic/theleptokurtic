@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…This is fully confirmed by using 20 years of historical data on 3449 liquid US equities.",
+      "snippet": "…. This is fully conﬁrmed by using 20 years of historical data on 3449 liquid US equities. Key Words: Asset ranking, Sharpe ratio, drawdowns, unbia…",
       "value": true
     },
     "code_url": {
@@ -20,9 +21,14 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "microstructure_execution",
+      "regime_macro"
+    ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,23 +41,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…een used to estimate R0. unbiased historical data set of US equities (1995-01-01 to 2015-06-30) and focus on liquid assets, i.e. whose price is larger than $2…",
+      "value": 2015
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…een used to estimate R0. unbiased historical data set of US equities (1995-01-01 to 2015-06-30) and focus on liquid assets, i.e. whose price is larger than $2…",
+      "value": 1995
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…ecially in periods large volatility. This is fully confirmed by using 20 years of historical data on 3449 liquid US equities.",
+      "snippet": "…een used to estimate R0. unbiased historical data set of US equities (1995-01-01 to 2015-06-30) and focus on liquid assets, i.e. whose price is larger than $2…",
       "value": 20.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t˙amf 2000 2005 2010 2015 4 6 8 10 ν SPY 2000 2005 2010 2015 −1 0 1 2 3 Annualized Sharpe ratio SPY new vanilla Figure 7. Left plot: parametric ﬁt of the numbe…",
+      "value": 3.0
     },
     "simulation_only": {
       "method": "heuristic",
@@ -61,10 +67,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n other words, R0 ≃γn with ﬁxed γ at least for n> 100 and θ> 0.001 (a t-statistics of 0.01), as in the large θn limit, although nθ = 0.1 in this case is far fro…",
+      "value": 0.01
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 46239,
+    "pages": 21,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1505.01333"
+  },
   "id": "sharper-asset-ranking-from-total-drawdown-durations",
   "key": "doi:10.1080/1350486x.2017.1297728",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -118,7 +129,7 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = 0.01: not statistically significant"
       },
       {
         "max_points": 20.0,
@@ -151,11 +162,8 @@
         "reason": "journal: Applied Mathematical Finance"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",

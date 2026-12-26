@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…. The data is obtained from Datastream, the St Louis Federal Reserve (FRED) database and the website of Amit Goyal.9 We use quarterly data as we…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,9 +22,14 @@
       "value": null
     },
     "families": [
-      "carry_term_structure"
+      "carry_term_structure",
+      "momentum",
+      "regime_macro",
+      "value_fundamental"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500"
+    ],
     "methods": [
       "econometric"
     ],
@@ -34,23 +40,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…dependent upon identifying market regimes. This paper focuses on the out-of-sample forecast ability of a range of 25 variables that include financial ra…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…er the periods of the first half of the 1970s, the second half of the 1980s and first half of the 1990s. Less predictability is observed during the late 1970s and early 198…",
+      "value": 1990
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…er the periods of the first half of the 1970s, the second half of the 1980s and first half of the 1990s. Less predictability is observed during the late 1970s and early 198…",
+      "value": 1980
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…er the periods of the first half of the 1970s, the second half of the 1980s and first half of the 1990s. Less predictability is observed during the late 1970s and early 198…",
+      "value": 10.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,7 +74,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -76,15 +82,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…f time. This, therefore, further motivates the use of the rolling and recursive forecast schemes that can accommodate such patterns of behaviour. Given the br…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 65632,
+    "pages": 47,
+    "source": "open-access copy listed by OpenAlex: https://dspace.stir.ac.uk/bitstream/1893/30639/1/US%20Forec%20New_revised2.pdf"
+  },
   "id": "forecasting-u-s-stock-returns",
   "key": "doi:10.1080/1351847x.2020.1719175",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -129,14 +140,14 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "10 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -147,8 +158,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -157,15 +168,12 @@
         "reason": "European Journal of Finance (ABDC A)"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 39.0
   },
   "triage": {
     "asset_classes": [

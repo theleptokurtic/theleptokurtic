@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…ted through an Ornstein–Uhlenbeck (OU) process. Market makers provide liquidity in an attempt to monetize this oscillation. They enter a long positio…",
+      "snippet": "…ted through an Ornstein-Uhlenbeck (OU) process. Market makers provide liquidity in an attempt to monetize this oscillation. They enter a long positio…",
       "value": true
     },
     "code_url": {
@@ -21,11 +22,13 @@
       "value": null
     },
     "families": [
-      "mean_reversion"
+      "mean_reversion",
+      "regime_macro",
+      "stat_arb_pairs"
     ],
     "instruments": [],
     "methods": [
-      "classical_ml"
+      "stochastic_control"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -49,8 +52,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ce,even though the ﬁrst important use case was given by Lipton almost twenty years ago. Speciﬁcally, Lipton considered pricing barrier options with curv…",
+      "value": 20.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,10 +71,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…an equilibrium level. This oscillation is the result of the temporary market impact caused by waves of buyers and sellers. This price behavior can be app…",
+      "snippet": "…ve values of λ in Figure 11(b), while Figure 11 near here. 8.5 Linear transaction costs Several researchers, including de Lataillade et al., [24], concentrat…",
       "value": true
     },
     "walk_forward": {
@@ -81,10 +84,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-26",
+    "characters_read": 39255,
+    "pages": 32,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2003.10502"
+  },
   "id": "a-closed-form-solution-for-optimal-ornsteinuhlenbeck-driven-trading-st",
   "key": "doi:10.1142/s0219024920500569",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-26",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -129,8 +137,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "20 years of data"
       },
       {
         "max_points": 20.0,
@@ -157,16 +165,14 @@
         "reason": "journal: International Journal of Theoretical and Applied Finance"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 21.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [],

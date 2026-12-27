@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…econdary Market rate” series from the Federal Research Economic Data (FRED) repository of the Federal Reserve Bank of Saint Louis for the period…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -22,10 +23,19 @@
     },
     "families": [
       "allocation_portfolio",
-      "regime_macro"
+      "regime_macro",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -33,28 +43,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "Regime Shifts in Excess Stock Return Predictability: An Out-of-Sample Portfolio Analysis The authors analyze the out-of-sample performance…",
+      "snippet": "Regime Shifts in Excess Stock Return Predictability: An Out-of-Sample Portfolio Analysis WORKING PAPER SERIES WORKING PAPER N. 37 DECEMBER…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ing power for US equity excess returns over the sample period January 1956 – December 2012. Consistently with earlier papers (see, e.g., Almadi et al., 2014; Da…",
+      "value": 2012
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ing power for US equity excess returns over the sample period January 1956 – December 2012. Consistently with earlier papers (see, e.g., Almadi et al., 2014; Da…",
+      "value": 1956
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ing power for US equity excess returns over the sample period January 1956 – December 2012. Consistently with earlier papers (see, e.g., Almadi et al., 2014; Da…",
+      "value": 56.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e is 0.50% per month (6% on an annualized basis) and corresponds to a Sharpe ratio of approximately 0.32. All the series show deviations from a normal distribution and we can…",
+      "value": 0.32
     },
     "simulation_only": {
       "method": "heuristic",
@@ -67,23 +77,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…ient to yield significant portfolio outperformance, especially before transaction costs and when regimes are taken into account. However, also when regimes a…",
+      "snippet": "…ed by the complexity of the asset allocation models, the inclusion of transaction costs, and the length of the investment horizon when periodic rebalancing i…",
       "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…also applies to all the exercises presented in Sections 4 and 5. Such expanding window schemes are now typical in the literature, see, e.g., Almandi et al.…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-27",
+    "characters_read": 64924,
+    "pages": 39,
+    "source": "open-access copy listed by OpenAlex: https://repec.unibocconi.it/baffic/baf/papers/cbafwp1637.pdf"
+  },
   "id": "regime-shifts-in-excess-stock-return-predictability-an-out-of-sample-p",
   "key": "doi:10.3905/jpm.2018.2018.1.077",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-27",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,20 +140,20 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.39: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "56 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "out-of-sample test; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -149,8 +164,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -159,15 +174,14 @@
         "reason": "The Journal of Portfolio Management (ABDC A)"
       }
     ],
-    "coverage": 0.5,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
       "scope_review"
     ],
-    "grade": "D",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 27.0
+    "total": 67.0
   },
   "triage": {
     "asset_classes": [
@@ -180,5 +194,8 @@
     "region": "unknown",
     "relevance": 0.87
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-27"
+  }
 }

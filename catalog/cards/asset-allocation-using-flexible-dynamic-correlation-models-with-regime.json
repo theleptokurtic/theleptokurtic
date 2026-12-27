@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,14 +18,17 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n it is the most utilized approach. Other approaches are based on the Capital Asset Pricing Model (Sharpe, 1964), which introduces the hypothesis of equilibrium betwee…",
+      "value": "CAPM"
     },
     "families": [
       "allocation_portfolio",
+      "carry_term_structure",
       "regime_macro"
     ],
-    "instruments": [],
+    "instruments": [
+      "21 stocks"
+    ],
     "methods": [
       "econometric"
     ],
@@ -40,18 +44,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…by Min, Che and T ex). The data considered cover the period 4 January 2000 - 29 August 2003 (daily data; 954 observations)4 and in Figure 1 we show the 6 series…",
+      "value": 2003
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…by Min, Che and T ex). The data considered cover the period 4 January 2000 - 29 August 2003 (daily data; 954 observations)4 and in Figure 1 we show the 6 series…",
+      "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…by Min, Che and T ex). The data considered cover the period 4 January 2000 - 29 August 2003 (daily data; 954 observations)4 and in Figure 1 we show the 6 series…",
+      "value": 3.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -69,7 +73,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -82,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-27",
+    "characters_read": 55069,
+    "pages": 28,
+    "source": "open-access copy listed by OpenAlex: https://www.ssoar.info/ssoar/bitstream/document/23319/1/ssoar-2010-03-otranto-asset_allocation_using_flexible_dynamic.pdf"
+  },
   "id": "asset-allocation-using-flexible-dynamic-correlation-models-with-regime",
   "key": "doi:10.1080/14697680902856515",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-27",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -131,8 +140,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -159,16 +168,15 @@
         "reason": "Quantitative Finance (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 12.0
   },
   "triage": {
     "asset_classes": [],

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…LSTM is a branch of the recurrent neural network (RNN) model with the capacity of learning long-term dependencies. Sometimes, we need past informati…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,17 +22,24 @@
       "value": null
     },
     "families": [
-      "regime_macro"
+      "allocation_portfolio",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "technical_indicators"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500"
+    ],
     "methods": [
       "deep_learning",
+      "classical_ml",
       "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…M performed better than the other models. According to the results of deflated Sharpe ratio and considering the values of 0.15, 0.2 and 0.25 for the expect…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
@@ -40,23 +48,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…(The data were collected from www.finance.yahoo.com) from 17 February 2013, to 30 December 2019, before COVID-19, and from 31 December 2019, to 24 September 2020, af…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…(The data were collected from www.finance.yahoo.com) from 17 February 2013, to 30 December 2019, before COVID-19, and from 31 December 2019, to 24 September 2020, af…",
+      "value": 2013
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…(The data were collected from www.finance.yahoo.com) from 17 February 2013, to 30 December 2019, before COVID-19, and from 31 December 2019, to 24 September 2020, af…",
+      "value": 6.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ure with One-Day-Ahead Forecast. ANN PCA-ANN CNN-ANN LSTM 2D CNN-LSTM Sharpe Ratio 0.0808 0.0900 0.1441 0.1110 0.2582 Deﬂated Sharpe Ratio (0.15) 0.0163 0.0340…",
+      "value": 0.0808
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,11 +77,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t will not be closed at the end of the day to prevent the increase of transaction costs, while the transaction cost is reduced as a percentage of proﬁt. 3.2.…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-27",
+    "characters_read": 88801,
+    "pages": 23,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1996-1073/15/21/8124/pdf?version=1667889427"
+  },
   "id": "deep-learning-based-methods-for-forecasting-brent-crude-oil-return-con",
   "key": "doi:10.3390/en15218124",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-27",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,25 +141,25 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.20: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -161,13 +174,11 @@
         "reason": "journal: Energies"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [
       {
         "max_points": 0.0,
@@ -177,7 +188,7 @@
       }
     ],
     "rubric_version": "1.0",
-    "total": 0.0
+    "total": 27.0
   },
   "triage": {
     "asset_classes": [],

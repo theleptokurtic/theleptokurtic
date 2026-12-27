@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…inancial flows. The benefits to recipient economies include increased liquidity in financial markets and the fact that such financial flows are a sou…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -22,11 +23,14 @@
     },
     "families": [
       "mean_reversion",
-      "volatility",
-      "regime_macro"
+      "regime_macro",
+      "stat_arb_pairs",
+      "volatility"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,17 +43,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…hese countries. The study uses quarterly data for the period spanning 2000 to 2015. Main findings: The findings reveal that all the variables in the mod…",
+      "snippet": "…ountries using a P-ARDL model with quarterly data spanning the period 2000 to 2015. All the variables in the model were statistically significant in the…",
       "value": 2015
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…hese countries. The study uses quarterly data for the period spanning 2000 to 2015. Main findings: The findings reveal that all the variables in the mod…",
+      "snippet": "…ountries using a P-ARDL model with quarterly data spanning the period 2000 to 2015. All the variables in the model were statistically significant in the…",
       "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…hese countries. The study uses quarterly data for the period spanning 2000 to 2015. Main findings: The findings reveal that all the variables in the mod…",
+      "snippet": "…ountries using a P-ARDL model with quarterly data spanning the period 2000 to 2015. All the variables in the model were statistically significant in the…",
       "value": 15.0
     },
     "sharpe": {
@@ -68,7 +72,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-27",
+    "characters_read": 50055,
+    "pages": 11,
+    "source": "open-access copy listed by OpenAlex: https://jefjournal.org.za/index.php/jef/article/download/559/1014"
+  },
   "id": "modelling-short-run-and-long-run-predictors-of-foreign-portfolio-inves",
   "key": "doi:10.4102/jef.v13i1.559",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-27",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -135,8 +144,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -153,14 +162,13 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 25.0
   },
   "triage": {
     "asset_classes": [

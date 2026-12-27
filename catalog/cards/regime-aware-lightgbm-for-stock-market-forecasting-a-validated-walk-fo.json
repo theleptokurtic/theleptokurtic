@@ -3,8 +3,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…he objective was to determine whether the strategy’s alpha-generating capacity is confined to high-beta technology stocks or extends to the broader…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -13,48 +13,61 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…lar Index UUP Global liquidity conditions The caret symbol (ˆ) is the Yahoo Finance ticker prefix for index data. https://doi.org/10.3390/electronics1506…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ns: (i) Can machine learning models generate statistically validated, risk-adjusted alpha in equity markets after accounting for multiple testing? (ii) How sho…",
+      "value": "factor-adjusted"
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
       "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
       "technical_indicators",
-      "regime_macro"
+      "trend_following",
+      "volatility"
     ],
     "instruments": [
-      "Nasdaq"
+      "S&P 500",
+      "Nasdaq",
+      "120 stocks"
     ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "llm",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": "…block bootstrap tests confirm statistical significance (p<0.001), the Deflated Sharpe Ratio (0.69) does not reach formal significance after multiple testin…",
+      "snippet": "…ock bootstrap tests confirm statistical significance (p < 0.001), the Deflated Sharpe Ratio (0.69) does not reach formal significance after multiple testin…",
       "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…g and Bekaert [8]. Regime-switching models have been shown to improve out-of-sample forecasting by conditioning predictions on the identified market stat…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…liminating look-ahead bias. Backtested on 51 NASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.…",
+      "snippet": "…ta for 51 NASDAQ- 100 constituents covering the period from 1 January 2015 to 8 February 2026 (approximately 2791 trading days per ticker). Data were obtained via…",
       "value": 2026
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…liminating look-ahead bias. Backtested on 51 NASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.…",
+      "snippet": "…ta for 51 NASDAQ- 100 constituents covering the period from 1 January 2015 to 8 February 2026 (approximately 2791 trading days per ticker). Data were obtained via…",
       "value": 2015
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…liminating look-ahead bias. Backtested on 51 NASDAQ-100 constituents (2015–2026), the strategy achieved a portfolio Sharpe ratio of 1.18 (95% CI: [0.…",
+      "snippet": "…ta for 51 NASDAQ- 100 constituents covering the period from 1 January 2015 to 8 February 2026 (approximately 2791 trading days per ticker). Data were obtained via…",
       "value": 11.0
     },
     "sharpe": {
@@ -73,23 +86,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e-series momentum), and multi-dimensional sensitivity analysis across transaction costs, prediction horizons, VIX thresholds, and sub-periods. The system is…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": "Regime-Aware LightGBM for Stock Market Forecasting: A Validated Walk-Forward Framework with Statistical Rigor and Explainable AI Analysis Can mach…",
+      "snippet": "Regime-Aware LightGBM for Stock Market Forecasting: A Validated Walk-Forward Framework with Statistical Rigor and Explainable AI Analysis Academic…",
       "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-27",
+    "characters_read": 85843,
+    "pages": 30,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2079-9292/15/6/1334/pdf"
+  },
   "id": "regime-aware-lightgbm-for-stock-market-forecasting-a-validated-walk-fo",
   "key": "doi:10.3390/electronics15061334",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-27",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -142,14 +160,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -158,14 +176,12 @@
         "reason": "journal: Electronics"
       }
     ],
-    "coverage": 0.667,
-    "flags": [
-      "abstract_only"
-    ],
-    "grade": "B",
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 65.0
+    "total": 84.0
   },
   "triage": {
     "asset_classes": [
@@ -181,6 +197,6 @@
   },
   "verification": {
     "code_candidates": [],
-    "code_checked": "2026-12-26"
+    "code_checked": "2026-12-27"
   }
 }

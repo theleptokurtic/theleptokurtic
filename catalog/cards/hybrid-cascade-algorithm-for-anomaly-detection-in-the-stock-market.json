@@ -1,0 +1,172 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…020 with a chronological split and ten random initializations. On the test period in the main mode, F1 is 0.50 for the best single detector (Isolation…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ncoder) and context verification. Experiments use daily AAPL data for 2010–2020 with a chronological split and ten random initializations. On the tes…",
+      "value": 2020
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ncoder) and context verification. Experiments use daily AAPL data for 2010–2020 with a chronological split and ten random initializations. On the tes…",
+      "value": 2010
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ncoder) and context verification. Experiments use daily AAPL data for 2010–2020 with a chronological split and ten random initializations. On the tes…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-27",
+  "fulltext": null,
+  "id": "hybrid-cascade-algorithm-for-anomaly-detection-in-the-stock-market",
+  "key": "doi:10.5281/zenodo.24981860",
+  "last_updated": "2026-12-27",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Iskakova Ainagul Kuanshbaevna"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.24981860",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/24981861/files/CASJ-2026-4(32)-v3-p153.pdf",
+    "published": "2026-12-08",
+    "source": "openalex",
+    "source_id": "W7254802571",
+    "title": "Hybrid cascade algorithm for anomaly detection in the stock market",
+    "url": "https://doi.org/10.5281/zenodo.24981860",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 24.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.72
+  },
+  "verification": null
+}

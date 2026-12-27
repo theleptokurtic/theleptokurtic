@@ -1,0 +1,178 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…nd -6.71% high-volatility (VIX ≥ 20) annualized loss. Among the 3,959 Fama-French five-factor plus momentum regressions, it is the only strategy producing a…",
+      "value": "Fama-French 5"
+    },
+    "families": [
+      "momentum",
+      "mean_reversion",
+      "value_fundamental",
+      "volatility",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…analysis on 20 major PHLX Semiconductor Index (SOX) constituents from 2011 to 2026 using a bias-controlled backtesting framework (next-day open executio…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…analysis on 20 major PHLX Semiconductor Index (SOX) constituents from 2011 to 2026 using a bias-controlled backtesting framework (next-day open executio…",
+      "value": 2011
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…analysis on 20 major PHLX Semiconductor Index (SOX) constituents from 2011 to 2026 using a bias-controlled backtesting framework (next-day open executio…",
+      "value": 15.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…nt (p=0.0015) with a market beta of 0.17, considerable under a retail cost of 25 bps.",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-27",
+  "fulltext": null,
+  "id": "secular-trend-conditioning-and-downside-risk-management-in-semiconduct",
+  "key": "doi:10.37745/ejbir.2013/vol14n83141",
+  "last_updated": "2026-12-27",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Md Mehedi Hasan",
+      "Mohammed Enamullah"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.37745/ejbir.2013/vol14n83141",
+    "journal_ref": null,
+    "pdf_url": "https://eajournals.org/ejbir/wp-content/uploads/sites/20/2026/12/Secular-Trend-Conditioning.pdf",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7253853925",
+    "title": "Secular Trend Conditioning and Downside Risk Management in Semiconductor Stocks",
+    "url": "https://doi.org/10.37745/ejbir.2013/vol14n83141",
+    "venue": "European Journal of Business and Innovation Research",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "15 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: European Journal of Business and Innovation Research"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 30.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 1.00"
+    ],
+    "region": "us",
+    "relevance": 1.0
+  },
+  "verification": null
+}

@@ -1,0 +1,174 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…U.S. growth and value ETFs and Chinese growth and value indexes over 2016–2025 at six frequencies, from daily to annual. The Strong–Weak return equa…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…U.S. growth and value ETFs and Chinese growth and value indexes over 2016–2025 at six frequencies, from daily to annual. The Strong–Weak return equa…",
+      "value": 2016
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…U.S. growth and value ETFs and Chinese growth and value indexes over 2016–2025 at six frequencies, from daily to annual. The Strong–Weak return equa…",
+      "value": 9.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…otation do not. U.S. gross gains are small, insignificant, and vanish net of costs. Dividends strengthen the Chinese result and weaken the U.S. one. Ove…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…ssion. A rule selected on 2016–2019 data loses money afterward, and a walk-forward rule captures only half of the Chinese gain, so practical conclusions…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-27",
+  "fulltext": null,
+  "id": "momentum-driven-growthvalue-style-rotation-across-multiple-rebalancing",
+  "key": "doi:10.3390/investment1010003",
+  "last_updated": "2026-12-27",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Z.J. Wang",
+      "Weiqi Zhang",
+      "Eugene Pinsky"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/investment1010003",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/3043-2405/1/1/3/pdf",
+    "published": "2026-11-27",
+    "source": "openalex",
+    "source_id": "W7240260932",
+    "title": "Momentum-Driven Growth–Value Style Rotation Across Multiple Rebalancing Frequencies: Evidence from the U.S. and Chinese Equity Markets",
+    "url": "https://doi.org/10.3390/investment1010003",
+    "venue": "Investment",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "9 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Investment"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 36.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us_and_intl; relevance 0.81",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
+    ],
+    "region": "us_and_intl",
+    "relevance": 0.81
+  },
+  "verification": null
+}

@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,21 +13,29 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…. Specifically, using the market portfolio excess returns provided by Kenneth French, 13 we compute 𝑟𝑀,(𝑡+1𝑄,𝑡+ℎ𝑄) as continuously compounded returns from…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ot, we employ Fama and French’s (1993) three-factor model rather than Carhart’s (1997) four-factor model, which additionally includes the momentum…",
+      "value": "Carhart 4"
     },
     "families": [
-      "momentum"
+      "carry_term_structure",
+      "factor_investing",
+      "momentum",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "value_fundamental"
     ],
     "instruments": [
       "Commodity futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +48,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…The daily data obtained from Datastream span the period from January 1979 to December 2017, and the quarterly factor series span the period from the first quart…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…The daily data obtained from Datastream span the period from January 1979 to December 2017, and the quarterly factor series span the period from the first quart…",
+      "value": 1979
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…The daily data obtained from Datastream span the period from January 1979 to December 2017, and the quarterly factor series span the period from the first quart…",
+      "value": 38.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -65,10 +74,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…2.11, while Model 7 in Table III shows a coefficient of 0.074, with a t-statistic of 1.77. These results imply that a subset of commodity futures factors could…",
+      "value": 1.77
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-27",
+    "characters_read": 73863,
+    "pages": 66,
+    "source": "open-access copy listed by OpenAlex: https://strathprints.strath.ac.uk/73866/1/Kang_Kwon_JFM_2020_Can_commmodity_futures_risk_factors_predict_economic.pdf"
+  },
   "id": "can-commodity-futures-risk-factors-predict-economic-growth",
   "key": "doi:10.1002/fut.22155",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-27",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -126,13 +140,13 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = 1.77: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "38 years of data"
       },
       {
         "max_points": 20.0,
@@ -149,8 +163,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -159,16 +173,14 @@
         "reason": "Journal of Futures Markets (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 33.0
   },
   "triage": {
     "asset_classes": [

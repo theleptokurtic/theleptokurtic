@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…fﬁcient investment tool that is able to capture the economic sectors’ liquidity (breadth and depth) and evolution. The GICS is a hierarchical classiﬁ…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -20,8 +21,14 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "mean_reversion",
+      "regime_macro",
+      "sentiment_text"
+    ],
+    "instruments": [
+      "Dow Jones"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -35,17 +42,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…ificant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
+      "snippet": "…niﬁcant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
       "value": 2021
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…ificant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
+      "snippet": "…niﬁcant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
       "value": 2020
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…ificant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
+      "snippet": "…niﬁcant differences between the analysed stock market sectors in both 2020 and 2021. The analysis implied that the performance of stock market companies…",
       "value": 1.0
     },
     "sharpe": {
@@ -64,7 +71,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +84,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-27",
+    "characters_read": 78476,
+    "pages": 26,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1996-1073/15/1/106/pdf?version=1640332659"
+  },
   "id": "companies-stock-market-performance-in-the-time-of-covid-19-alternative",
   "key": "doi:10.3390/en15010106",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-27",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -136,8 +148,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -154,14 +166,13 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 14.0
   },
   "triage": {
     "asset_classes": [

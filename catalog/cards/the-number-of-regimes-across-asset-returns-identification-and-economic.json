@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…estment universe. We retained four key exchange rates for their ample liquidity and well known economic interest: the Euro, the Yen, the Swiss Franc…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,11 +22,17 @@
       "value": null
     },
     "families": [
-      "volatility",
-      "regime_macro"
+      "allocation_portfolio",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Dow Jones"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -38,18 +45,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ormance compared to a two-regime based strategy. More precisely, from 2007 to 2010, taking into account the right number of regimes allows reaching a be…",
+      "value": 2010
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ormance compared to a two-regime based strategy. More precisely, from 2007 to 2010, taking into account the right number of regimes allows reaching a be…",
+      "value": 2007
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ormance compared to a two-regime based strategy. More precisely, from 2007 to 2010, taking into account the right number of regimes allows reaching a be…",
+      "value": 3.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -67,7 +74,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-28",
+    "characters_read": 40997,
+    "pages": 24,
+    "source": "open-access copy listed by OpenAlex: https://shs.hal.science/halshs-00658540v1/file/CR_2011-05_E2.pdf"
+  },
   "id": "the-number-of-regimes-across-asset-returns-identification-and-economic",
   "key": "doi:10.1142/s021902491450040x",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-28",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,8 +140,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -140,8 +152,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -156,16 +168,14 @@
         "reason": "journal: International Journal of Theoretical and Applied Finance"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 14.0
+    "total": 22.0
   },
   "triage": {
     "asset_classes": [

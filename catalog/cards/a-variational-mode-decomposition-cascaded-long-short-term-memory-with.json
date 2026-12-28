@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s that it provides a much more flexible and powerful representational capacity compared to a simple LSTM. This offers a sig- nificant benefit in tas…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…period from January 2020 to December 2024 and were collected from the Yahoo Finance platform. This study specifically employed data starting from 2020 to…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,13 +22,24 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
       "volatility"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "Nasdaq",
+      "Commodity futures",
+      "500 stocks"
     ],
     "methods": [
-      "deep_learning"
+      "deep_learning",
+      "reinforcement_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -36,22 +48,22 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…information leakage. The last year (2024) was used exclusively as the out-of-sample test set to ensure realistic evaluation. To evaluate the model’s robu…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…nce. Experimental evaluations using VIX and S&P 500 data from January 2020 to December 2024 demonstrate the superior predictive capability of the proposed model…",
+      "snippet": "…rket volatility and movements. The data cover the period from January 2020 to December 2024 and were collected from the Yahoo Finance platform. This study specif…",
       "value": 2024
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…nce. Experimental evaluations using VIX and S&P 500 data from January 2020 to December 2024 demonstrate the superior predictive capability of the proposed model…",
+      "snippet": "…rket volatility and movements. The data cover the period from January 2020 to December 2024 and were collected from the Yahoo Finance platform. This study specif…",
       "value": 2020
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…nce. Experimental evaluations using VIX and S&P 500 data from January 2020 to December 2024 demonstrate the superior predictive capability of the proposed model…",
+      "snippet": "…rket volatility and movements. The data cover the period from January 2020 to December 2024 and were collected from the Yahoo Finance platform. This study specif…",
       "value": 4.0
     },
     "sharpe": {
@@ -70,7 +82,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -83,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-28",
+    "characters_read": 84605,
+    "pages": 28,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2076-3417/15/10/5630/pdf?version=1747557986"
+  },
   "id": "a-variational-mode-decomposition-cascaded-long-short-term-memory-with",
   "key": "doi:10.3390/app15105630",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-28",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -138,20 +155,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -160,22 +177,19 @@
         "reason": "journal: Applied Sciences"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.667,
+    "flags": [],
     "grade": "E",
     "penalties": [
       {
         "max_points": 0.0,
         "name": "Overfitting risk",
         "points": -10.0,
-        "reason": "flexible model (deep_learning) on a short or unstated sample"
+        "reason": "flexible model (deep_learning, reinforcement_learning) on a short or unstated sample"
       }
     ],
     "rubric_version": "1.0",
-    "total": 0.0
+    "total": 16.0
   },
   "triage": {
     "asset_classes": [

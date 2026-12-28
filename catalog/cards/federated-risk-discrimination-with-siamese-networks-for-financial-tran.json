@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…spaces across diﬀerent clients. As the dimensionality increases, the capacity of the embeddings also grows. This makes it easier for local represen…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ommons CC BY license. 6 of 10 ARFD [25] 0.868 0.779 0.821 0.918 0.684 FRED [26] 0.889 0.812 0.849 0.931 0.703 SAAF [27] 0.873 0.825 0.848 0.928…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,10 +22,15 @@
       "value": null
     },
     "families": [
-      "factor_investing"
+      "carry_term_structure",
+      "factor_investing",
+      "microstructure_execution"
     ],
     "instruments": [],
     "methods": [
+      "deep_learning",
+      "reinforcement_learning",
+      "llm",
       "classical_ml"
     ],
     "multiple_testing": {
@@ -68,7 +74,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-28",
+    "characters_read": 30928,
+    "pages": 11,
+    "source": "open-access copy listed by OpenAlex: https://www.preprints.org/frontend/manuscript/9fe7f032a8908678f4ba1baa2d5a3a43/download_pub"
+  },
   "id": "federated-risk-discrimination-with-siamese-networks-for-financial-tran",
   "key": "doi:10.20944/preprints202510.1311.v1",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-28",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -134,14 +145,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -150,16 +161,22 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning, llm, reinforcement_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 1.0
   },
   "triage": {
     "asset_classes": [],

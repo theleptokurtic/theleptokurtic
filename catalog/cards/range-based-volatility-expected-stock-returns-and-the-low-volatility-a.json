@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,20 +13,27 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…in any medium, provided the original author and source are credited. Data Availability Statement: The data are publicly available. The Center for Research on Security Prices (CRSP) and Compustat are…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of daily residual returns, where residuals are obtained from a daily four-factor model. Beta is the slope coefficient from estimating a daily CAPM. We note…",
+      "value": "Carhart 4"
     },
     "families": [
-      "volatility",
-      "factor_investing"
+      "factor_investing",
+      "momentum",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Nasdaq",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -38,18 +46,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…k value of equity to be positive. The sample time period extends from 1980 to 2012. After com- bining the data from each of these sources for our time p…",
+      "value": 2012
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…k value of equity to be positive. The sample time period extends from 1980 to 2012. After com- bining the data from each of these sources for our time p…",
+      "value": 1980
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…k value of equity to be positive. The sample time period extends from 1980 to 2012. After com- bining the data from each of these sources for our time p…",
+      "value": 32.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,14 +72,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eRange) portfolios. The Q5 –Q1 difference in mean returns is -0.0114 (t-statistic = -4.15). Similar results are found when looking at adjusted returns. These h…",
+      "value": -4.15
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…or model, the alpha in the lowest range-based volatility portfolio is 92 basis points per month. The high-minus- low difference yields an alpha of slightly mor…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -80,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-28",
+    "characters_read": 66680,
+    "pages": 19,
+    "source": "open-access copy listed by OpenAlex: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0188517&type=printable"
+  },
   "id": "range-based-volatility-expected-stock-returns-and-the-low-volatility-a",
   "key": "doi:10.1371/journal.pone.0188517",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-28",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,13 +141,13 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = -4.15: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "32 years of data"
       },
       {
         "max_points": 20.0,
@@ -145,14 +158,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -161,16 +174,14 @@
         "reason": "journal: PLoS ONE"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 40.0
   },
   "triage": {
     "asset_classes": [

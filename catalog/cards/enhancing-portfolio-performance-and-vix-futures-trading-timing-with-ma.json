@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of variance deriva- tives pricing models. Models that allowed a more liquid market for VIX futures markets. Also, these works were an important c…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y are avail- able on request from the corresponding author. The input data used herein is not publicly available, given the ﬁnancial data base user agreement restrictions. The input…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,12 +22,17 @@
       "value": null
     },
     "families": [
-      "volatility",
-      "regime_macro"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
     "instruments": [
       "S&P 500",
-      "VIX futures"
+      "VIX futures",
+      "500 stocks"
     ],
     "methods": [
       "econometric"
@@ -72,11 +78,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…manage a stock portfolio with our strategy is not feasible. The stock trading costs erode the performance benefits. This, as expected and similar to Alex…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -85,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-28",
+    "characters_read": 75377,
+    "pages": 22,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7390/9/2/185/pdf?version=1611312514"
+  },
   "id": "enhancing-portfolio-performance-and-vix-futures-trading-timing-with-ma",
   "key": "doi:10.3390/math9020185",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-28",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -143,14 +154,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -159,15 +170,12 @@
         "reason": "journal: Mathematics"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 39.0
   },
   "triage": {
     "asset_classes": [

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hoose assets and construct pairs. More precisely, based on the market capacity, we select the 5 largest banks to construct the group of large banks…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,40 +22,46 @@
       "value": null
     },
     "families": [
+      "carry_term_structure",
+      "factor_investing",
       "mean_reversion",
       "stat_arb_pairs"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ing on US banks listed on NYSE during 01/01/2013-01/10/2019. To avoid data snooping and make our results more concrete, we use a simple way to choose ass…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…t of the existing popular approaches, are compared both in-sample and out-of-sample. In almost all the cases considered, our approach can significantly i…",
+      "snippet": "…oach with that of the existing popular approaches, both in-sample and out-of-sample. Interestingly, we ﬁnd that our approach can signiﬁcantly improve the…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…oston University Economics Department. †Email: gzhang46@bu.edu. arXiv:2005.09794v1 [q-fin.PM] 19 May 2020 1 Introduction In early 1980s, a group of physicists, mathematicians…",
+      "value": 2020
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…oston University Economics Department. †Email: gzhang46@bu.edu. arXiv:2005.09794v1 [q-fin.PM] 19 May 2020 1 Introduction In early 1980s, a group of physicists, mathematicians…",
+      "value": 2005
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…oston University Economics Department. †Email: gzhang46@bu.edu. arXiv:2005.09794v1 [q-fin.PM] 19 May 2020 1 Introduction In early 1980s, a group of physicists, mathematicians…",
+      "value": 15.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…we ﬁnd that our approach achieves an annualized return of 0.2186 and Sharpe ratio of 2.9518 on the PEP/KO pair and an annualized return of 0.3184 and Sharpe rati…",
+      "value": 2.9518
     },
     "simulation_only": {
       "method": "heuristic",
@@ -67,11 +74,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…et the simulation size to be N = 10000. For simplicity, we assume the transaction cost is 20 bp (0.2%) 3, and annualized risk free rate is set to be 0. In T…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -80,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-28",
+    "characters_read": 39725,
+    "pages": 45,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2005.09794"
+  },
   "id": "pairs-trading-with-general-state-space-models",
   "key": "doi:10.1080/14697688.2021.1890806",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-28",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -123,26 +135,26 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 11.43: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "15 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "out-of-sample test; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -157,15 +169,12 @@
         "reason": "Quantitative Finance (ABDC A)"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 17.0
+    "total": 79.0
   },
   "triage": {
     "asset_classes": [
@@ -178,5 +187,27 @@
     "region": "us",
     "relevance": 1.0
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "HUGO-ROCHA-MONDRAGON/PAIRS_TRADING_SSM mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/HUGO-ROCHA-MONDRAGON/PAIRS_TRADING_SSM"
+      },
+      {
+        "evidence": "Mariuscalaque/Mariuscalaque mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/Mariuscalaque/Mariuscalaque"
+      },
+      {
+        "evidence": "rockandrolla13/bond-statarb-engine mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/rockandrolla13/bond-statarb-engine"
+      }
+    ],
+    "code_checked": "2026-12-28"
+  }
 }

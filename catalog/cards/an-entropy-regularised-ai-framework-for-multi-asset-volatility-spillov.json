@@ -1,0 +1,183 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "factor_investing",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "deep_learning",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…a 32-asset global panel covering 2014 to 2025, the model delivers an out-of-sample R2 of 0.331, an annualised Sharpe ratio of 1.46 against 0.83 for an e…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…he realised connectedness matrix. On a 32-asset global panel covering 2014 to 2025, the model delivers an out-of-sample R2 of 0.331, an annualised Sharp…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…he realised connectedness matrix. On a 32-asset global panel covering 2014 to 2025, the model delivers an out-of-sample R2 of 0.331, an annualised Sharp…",
+      "value": 2014
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…he realised connectedness matrix. On a 32-asset global panel covering 2014 to 2025, the model delivers an out-of-sample R2 of 0.331, an annualised Sharp…",
+      "value": 11.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…2025, the model delivers an out-of-sample R2 of 0.331, an annualised Sharpe ratio of 1.46 against 0.83 for an equally weighted benchmark, a maximum drawdown of…",
+      "value": 1.46
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-28",
+  "fulltext": null,
+  "id": "an-entropy-regularised-ai-framework-for-multi-asset-volatility-spillov",
+  "key": "doi:10.3390/e28070756",
+  "last_updated": "2026-12-28",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Jiawei Yu",
+      "Lu Wang",
+      "Xinyan Sun"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/e28070756",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1099-4300/28/7/756/pdf?version=1782912807",
+    "published": "2026-07-01",
+    "source": "openalex",
+    "source_id": "W7166844348",
+    "title": "An Entropy-Regularised AI Framework for Multi-Asset Volatility Spillover Forecasting and CVaR-Constrained Portfolio Allocation in Financial Markets",
+    "url": "https://doi.org/10.3390/e28070756",
+    "venue": "Entropy",
+    "venue_lists": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 4.84: clears the t > 3.0 multiple-testing hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "11 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Entropy"
+      }
+    ],
+    "coverage": 0.667,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "C",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 53.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

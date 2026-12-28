@@ -1,0 +1,192 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "stat_arb_pairs",
+      "carry_term_structure"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…remain even after accounting for transaction costs and are robust to data-snooping bias.",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ies approach where the commodity pairs share a similar underlying. An out-of-sample test is employed to infer the performance of these pairs, allowing us…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…international commodity futures contracts covering the period January 2004 to February 2018. We use a time-series approach where the commodity pairs share a simi…",
+      "value": 2018
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…international commodity futures contracts covering the period January 2004 to February 2018. We use a time-series approach where the commodity pairs share a simi…",
+      "value": 2004
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…international commodity futures contracts covering the period January 2004 to February 2018. We use a time-series approach where the commodity pairs share a simi…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…folio of commodities yields an excess return of 2.08% per annum and a Sharpe ratio of 0.79. For a portfolio of metal futures, this strategy yields 5.32% excess…",
+      "value": 0.79
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…portunities in these commodity pairs remain even after accounting for transaction costs and are robust to data-snooping bias.",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-28",
+  "fulltext": null,
+  "id": "pairs-trading-of-chinese-and-international-commodities",
+  "key": "doi:10.1080/00036846.2020.1761009",
+  "last_updated": "2026-12-28",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Adrián Fernández-Pérez",
+      "Bart Frijns",
+      "Ivan Indriawan",
+      "Yiuman Tse"
+    ],
+    "categories": [],
+    "cited_by": 9,
+    "comment": null,
+    "doi": "https://doi.org/10.1080/00036846.2020.1761009",
+    "journal_ref": null,
+    "pdf_url": null,
+    "published": "2020-06-11",
+    "source": "openalex",
+    "source_id": "W3035523601",
+    "title": "Pairs trading of Chinese and international commodities",
+    "url": "https://doi.org/10.1080/00036846.2020.1761009",
+    "venue": "Applied Economics",
+    "venue_lists": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-3",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.96: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 9.0,
+        "reason": "Applied Economics (ABDC A)"
+      }
+    ],
+    "coverage": 0.833,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 61.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "mainly about a non-US market; the US comparison may be minor, so it waits for a scope check"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-28"
+  }
+}

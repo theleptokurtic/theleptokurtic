@@ -1,0 +1,168 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…crostructure Regime: Friction-to-Stop Thresholds, Announcement-Minute Liquidity Spikes, and Out-of-Sample Execution Diagnostics in Spot Gold Stop-bou…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…airs survive Benjamini–Hochberg FDR control, and 0/25 Post-6h survive Bonferroni); and (2) across six distinct architecture–validation configurations…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…riction-to-Stop Thresholds, Announcement-Minute Liquidity Spikes, and Out-of-Sample Execution Diagnostics in Spot Gold Stop-bounded quantitative strategi…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…g role and limits: (1) across n = 179 M1 macroeconomic announcements (2021–2026), median 1-minute range jumps 4.67× at release (USD 1.68/oz to USD 7.…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…g role and limits: (1) across n = 179 M1 macroeconomic announcements (2021–2026), median 1-minute range jumps 4.67× at release (USD 1.68/oz to USD 7.…",
+      "value": 2021
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…g role and limits: (1) across n = 179 M1 macroeconomic announcements (2021–2026), median 1-minute range jumps 4.67× at release (USD 1.68/oz to USD 7.…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…ations (M5, M15, and Dual M15+M5 under chronological 70/30 vs. purged Walk-Forward over a USD 300 reference account at fixed 1.00 oz sizing) plus a fail…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-28",
+  "fulltext": null,
+  "id": "the-leidenfrost-microstructure-regime-friction-to-stop-thresholds-anno",
+  "key": "doi:10.5281/zenodo.25649463",
+  "last_updated": "2026-12-28",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Mikael Bradford S. R. Sepaul"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.25649463",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/25649464/files/Sepaul_TR_2026_03_Leidenfrost_Microstructure_SSRN.pdf",
+    "published": "2026-12-25",
+    "source": "openalex",
+    "source_id": "W7254801752",
+    "title": "The Leidenfrost Microstructure Regime: Friction-to-Stop Thresholds, Announcement-Minute Liquidity Spikes, and Out-of-Sample Execution Diagnostics in Spot Gold",
+    "url": "https://doi.org/10.5281/zenodo.25649463",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 35.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.69
+  },
+  "verification": null
+}

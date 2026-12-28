@@ -1,0 +1,174 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…tal across asset classes under return targets, liability constraints, liquidity needs and governance oversight. The classical mean-variance framework…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…through a credibility weight determined by the forecast's own rolling out-of-sample accuracy; and a constrained optimiser with regimedependent risk avers…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…ward backtest across ten asset classes over 180 out-of-sample months (2007 to 2021), using a monthly return panel generated from a regime-switching, fat…",
+      "value": 2021
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…ward backtest across ten asset classes over 180 out-of-sample months (2007 to 2021), using a monthly return panel generated from a regime-switching, fat…",
+      "value": 2007
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…ward backtest across ten asset classes over 180 out-of-sample months (2007 to 2021), using a monthly return panel generated from a regime-switching, fat…",
+      "value": 14.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…chmarks under 10 basis points of transaction costs. DD-PO delivered a Sharpe ratio of 0.54 with 5.9% volatility and a maximum drawdown of 13.2%, against 0.56, 1…",
+      "value": 0.54
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…nd compared with five widely used benchmarks under 10 basis points of transaction costs. DD-PO delivered a Sharpe ratio of 0.54 with 5.9% volatility and a ma…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…penalty, long-only and concentration limits. The model is tested in a walk-forward backtest across ten asset classes over 180 out-of-sample months (2007…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-28",
+  "fulltext": null,
+  "id": "development-of-a-data-driven-portfolio-optimization-model-for-institut",
+  "key": "title:development of a data driven portfolio optimization model for institutional investment management",
+  "last_updated": "2026-12-28",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Adebayo Emmanuel Oshinaga",
+      "Kehinde Enoch Adio",
+      "Chioma Isaiah"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": null,
+    "journal_ref": null,
+    "pdf_url": "https://ijtmh.com/index.php/ijtmh/article/download/587/559",
+    "published": "2022-12-04",
+    "source": "openalex",
+    "source_id": "W7248993582",
+    "title": "Development of a Data-Driven Portfolio Optimization Model for Institutional Investment Management",
+    "url": "https://ijtmh.com/index.php/ijtmh/article/view/587",
+    "venue": "International Journal of Technology, Management and Humanities",
+    "venue_lists": [],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.02: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "14 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Technology, Management and Humanities"
+      }
+    ],
+    "coverage": 0.833,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 59.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 1.0
+  },
+  "verification": null
+}

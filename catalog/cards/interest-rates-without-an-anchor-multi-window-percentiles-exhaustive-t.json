@@ -1,0 +1,184 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…te institutional interface may also require suﬃcient market depth and liquidity. The two natural experiments reveal a hierarchical structure of insti…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": "…cing in the years ahead. Declarations Data Availability Statement All data used in this study are sourced from publicly available databases, including China Central Depository & Clearing Co. (ChinaBo…",
+      "value": true
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": "…Weights Traditional asset pricing factor models (Fama & French, 1993; Carhart, 1997) implicitly assume that factor exposures are stable. The thresh…",
+      "value": "Carhart 4"
+    },
+    "families": [
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…—it rules out the possibility that the optimal window is a product of data snooping. This ﬁnding also has theoretical implications: ﬁnancial time series…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…tween the two countries’ interest rates (in-sample R² = 0.315; pseudo out-of-sample predictive correlation = 0.963); the sign of the spread serves as the…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…− 1.48% Note: ^† The 30-year ETF backtest period is relatively short (2023–2026); extreme historical returns are not indicative of future performance…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…− 1.48% Note: ^† The 30-year ETF backtest period is relatively short (2023–2026); extreme historical returns are not indicative of future performance…",
+      "value": 2023
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…− 1.48% Note: ^† The 30-year ETF backtest period is relatively short (2023–2026); extreme historical returns are not indicative of future performance…",
+      "value": 3.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…10-year ETF, substantially higher than the corresponding rate-factor Sharpe ratios of 3.26 and 3.95. This cross-duration consistency indicates that spread facto…",
+      "value": 3.26
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": "…Maturity Table 5 Regression Results by Maturity Maturity R² Coeﬃcient t-statistic 1Y 0.404 –0.2156 –62.18 2Y 0.353 –0.1895 –55.79 3Y 0.381 –0.1951 –59.20…",
+      "value": 1.0
+    },
+    "text_basis": "full_text",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…ion, apply no leverage, and restrict positions to the [0,1] interval. Transaction costs are set at 4 basis points per round trip (covering commissions and sl…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-28",
+  "fulltext": {
+    "added": "2026-12-28",
+    "characters_read": 64542,
+    "pages": 26,
+    "source": "open-access copy listed by OpenAlex: https://www.researchsquare.com/article/rs-10339033/latest.pdf"
+  },
+  "id": "interest-rates-without-an-anchor-multi-window-percentiles-exhaustive-t",
+  "key": "doi:10.21203/rs.3.rs-10339033/v1",
+  "last_updated": "2026-12-28",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Shuiping Tang"
+    ],
+    "categories": [],
+    "cited_by": 16,
+    "comment": null,
+    "doi": "https://doi.org/10.21203/rs.3.rs-10339033/v1",
+    "journal_ref": null,
+    "pdf_url": "https://www.researchsquare.com/article/rs-10339033/latest.pdf",
+    "published": "2026-07-01",
+    "source": "openalex",
+    "source_id": "W7166876101",
+    "title": "Interest Rates Without an Anchor: Multi-Window Percentiles, Exhaustive Testing, and the Pricing Logic of the China-U.S. Yield Spread -On the Dual-Anchor Regime and Institutional Interface Theory of Global Asset Pricing",
+    "url": "https://doi.org/10.21203/rs.3.rs-10339033/v1",
+    "venue": "Research Square",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "t-stat = 1.00: not statistically significant"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 3.0,
+        "reason": "3 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 4.0,
+        "reason": "public data"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "C",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 40.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs, futures; region us_and_intl; relevance 1.00",
+      "compares or combines US and non-US markets: kept, because the US evidence is part of it"
+    ],
+    "region": "us_and_intl",
+    "relevance": 1.0
+  },
+  "verification": null
+}

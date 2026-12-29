@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,14 +18,22 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…constraints in the distributionally robust framework. The Fama–French three-factor model is used to reformulate the robust chance constraint of random variabl…",
+      "value": "Fama-French 3"
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
       "regime_macro"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "100 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -32,23 +41,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…enhanced indexation portfolio. The testing data set, also called the out-of-sample set, consists of the rest of the data and is used to test the perform…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e Weeks Out-of-Sample Period (Weeks) Test 1 100 FTSE 100 5, 10, 20 50 2004.12.23–2018.12.27 (732) Test 2 500 S&P 500 5, 10, 20 50 2007.12.24–2018.12.31 (57…",
+      "value": 2018
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e Weeks Out-of-Sample Period (Weeks) Test 1 100 FTSE 100 5, 10, 20 50 2004.12.23–2018.12.27 (732) Test 2 500 S&P 500 5, 10, 20 50 2007.12.24–2018.12.31 (57…",
+      "value": 2004
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e Weeks Out-of-Sample Period (Weeks) Test 1 100 FTSE 100 5, 10, 20 50 2004.12.23–2018.12.27 (732) Test 2 500 S&P 500 5, 10, 20 50 2007.12.24–2018.12.31 (57…",
+      "value": 14.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,11 +75,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…market index [7–21]. Due to the existence of market frictions such as transaction costs and management expenses, the number of invested assets in the trackin…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 41696,
+    "pages": 14,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2071-1050/11/15/4055/pdf?version=1564210754"
+  },
   "id": "a-sustainability-oriented-enhanced-indexation-model-with-regime-switch",
   "key": "doi:10.3390/su11154055",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,20 +139,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "14 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -153,16 +167,14 @@
         "reason": "journal: Sustainability"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 38.0
   },
   "triage": {
     "asset_classes": [],

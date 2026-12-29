@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…ume data and are analogous to size (price), volatility, momentum, and liquidity (volume). Historical regressions à la Fama and MacBeth (1973) suggest…",
+      "snippet": "…lume data and are analogous to size (price), volatility, momentum and liquidity (volume). Historical regressions a la Fama and MacBeth (1973) sug- ge…",
       "value": true
     },
     "code_url": {
@@ -17,17 +18,22 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "4-Factor Model for Overnight Returns arXiv:1410.5513v2 [q-fin.PM] 5 Jun 2015 4-Facto…",
+      "value": "Carhart 4"
     },
     "families": [
-      "momentum",
-      "mean_reversion",
-      "seasonality_calendar",
+      "allocation_portfolio",
+      "carry_term_structure",
       "factor_investing",
-      "microstructure_execution"
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "seasonality_calendar",
+      "value_fundamental"
     ],
-    "instruments": [],
+    "instruments": [
+      "10 stocks"
+    ],
     "methods": [
       "econometric"
     ],
@@ -38,23 +44,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…the computation, the regression results corresponding to (4) are 100% out-of-sample. However, in practice data providers sometimes can miss dividends for…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…on http://ﬁnance.yahoo.com (accessed on 9/6/2014) for the period 8/1/2008 through 9/5/2014. We restrict this universe to include only U.S. listed common stocks…",
+      "value": 2014
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…on http://ﬁnance.yahoo.com (accessed on 9/6/2014) for the period 8/1/2008 through 9/5/2014. We restrict this universe to include only U.S. listed common stocks…",
+      "value": 2008
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…on http://ﬁnance.yahoo.com (accessed on 9/6/2014) for the period 8/1/2008 through 9/5/2014. We restrict this universe to include only U.S. listed common stocks…",
+      "value": 6.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -72,7 +78,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -85,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 27972,
+    "pages": 19,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1410.5513"
+  },
   "id": "4-factor-model-for-overnight-returns",
   "key": "doi:10.1002/wilm.10448",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,14 +136,14 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -153,16 +164,14 @@
         "reason": "journal: Wilmott"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 11.0
+    "total": 27.0
   },
   "triage": {
     "asset_classes": [],

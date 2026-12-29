@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…crisis of survival, and resulted in a sharp decline in ﬁlm production capacity in 2020. On the other hand, various theater crews were also aﬀected b…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,17 +13,24 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…in order to detect and disclose any new epidemics in a timely manner. Data availability statement Publicly available datasets were analyzed in this study. This data can be found here: ht…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "carry_term_structure",
+      "sentiment_text"
+    ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -45,8 +53,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…% cultural companies’ liquidity in the accounts can only maintain for 3 months. Cultural companies face great operating pressure, and some companies…",
+      "value": 0.25
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,11 +72,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…osed restrictions on the movement of people. Since the Chinese Health Commission began to release data related to COVID-19 on January 11, 2020, this p…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 56085,
+    "pages": 12,
+    "source": "open-access copy listed by OpenAlex: https://www.frontiersin.org/articles/10.3389/fpubh.2022.806045/pdf"
+  },
   "id": "the-impact-of-covid-19-on-cultural-industries-an-empirical-research-ba",
   "key": "doi:10.3389/fpubh.2022.806045",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -126,8 +139,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "0.25 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -138,14 +151,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -154,16 +167,21 @@
         "reason": "journal: Frontiers in Public Health"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 18.0
   },
   "triage": {
     "asset_classes": [

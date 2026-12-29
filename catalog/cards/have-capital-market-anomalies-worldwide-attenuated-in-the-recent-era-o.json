@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…pital market anomalies worldwide attenuated in the recent era of high liquidity and trading activity? We revisit and extend the study by Chordia, Sub…",
+      "snippet": "…pital market anomalies worldwide attenuated in the recent era of high liquidity and trading activity? 7204 2018 August 2018 Have Capital Market Anoma…",
       "value": true
     },
     "code_url": {
@@ -21,11 +22,17 @@
       "value": null
     },
     "families": [
-      "momentum",
+      "allocation_portfolio",
       "factor_investing",
-      "regime_macro"
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
+    "instruments": [
+      "CRSP stocks"
+    ],
     "methods": [
       "econometric"
     ],
@@ -41,18 +48,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "….70a pos. (sign.) 23 (23) neg. (sign.) 3 (3) For the period from July 1990 to January 2017 and our 21 international stock markets and ﬁve aggregates, this table…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "….70a pos. (sign.) 23 (23) neg. (sign.) 3 (3) For the period from July 1990 to January 2017 and our 21 international stock markets and ﬁve aggregates, this table…",
+      "value": 1990
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "….70a pos. (sign.) 23 (23) neg. (sign.) 3 (3) For the period from July 1990 to January 2017 and our 21 international stock markets and ﬁve aggregates, this table…",
+      "value": 27.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -70,11 +77,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tead of the bid-ask spread is typically justiﬁed by the fact that low transaction costs increase the number of active participants and trades in a market and…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -83,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 67156,
+    "pages": 32,
+    "source": "open-access copy listed by OpenAlex: https://www.cesifo.org/DocDL/cesifo1_wp7204.pdf"
+  },
   "id": "have-capital-market-anomalies-worldwide-attenuated-in-the-recent-era-o",
   "key": "doi:10.1016/j.jeconbus.2018.12.003",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -131,8 +143,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "27 years of data"
       },
       {
         "max_points": 20.0,
@@ -143,8 +155,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 5.0,
-        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -159,15 +171,12 @@
         "reason": "journal: Journal of Economics and Business"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 11.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [

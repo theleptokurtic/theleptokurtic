@@ -3,7 +3,7 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "Role of Liquidity in Explaining Anomalous Returns: Evidence from Emerging Market This s…",
+      "snippet": "Role of Liquidity in Explaining Anomalous Returns: Evidence from Emerging Market Busine…",
       "value": true
     },
     "code_url": {
@@ -13,19 +13,28 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…usted R2 is presented below in prentices. 7. Conclusion The anomalous returns using the publicly available information are reported extensively across different markets as a ch…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": "…icient Market Hypothesis (EMH). For this purpose, Liquidity Augmented Capital Asset Pricing Models (LCAPM) proposed by (Acharya & Pederson, 2005) has been used. Result…",
-      "value": "CAPM"
+      "snippet": "…, Xue, and Zhang (2014) and Fama and French (2015) Five Factor Model (FF5) with the realization that the investment and operating profitability…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "factor_investing"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "19 Stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -33,8 +42,8 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s by holding the stocks from emerging markets in their portfolios. 6. Out of Sample Analysis 6.1. Estimation of betas for India and Brazil In this paper,…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -64,14 +73,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ize related portfolio is positive with the value 0.034 and associated t-stat of 3.62. Using this coefficient and following relationship, ߙ∗{ܥ(ܧଵ) −ܥ(ܧହ)}…",
+      "value": 3.62
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t for this proxy to measure liquidity is that, if on a particular day transaction cost (buying and selling costs) is high, rationale investors will avoid tr…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -80,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 66195,
+    "pages": 35,
+    "source": "open-access copy listed by OpenAlex: https://doi.org/10.22547/ber/9.3.1"
+  },
   "id": "role-of-liquidity-in-explaining-anomalous-returns-evidence-from-emergi",
   "key": "doi:10.22547/ber/9.3.1",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -114,8 +128,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 3.62: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -126,20 +140,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 5.0,
-        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -148,16 +162,14 @@
         "reason": "journal: Business & Economic Review"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "D",
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 31.0
+    "total": 78.0
   },
   "triage": {
     "asset_classes": [
@@ -172,5 +184,8 @@
     "region": "us_and_intl",
     "relevance": 0.93
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-29"
+  }
 }

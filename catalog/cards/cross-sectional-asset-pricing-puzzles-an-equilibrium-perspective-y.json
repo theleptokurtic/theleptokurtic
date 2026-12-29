@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,14 +18,23 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…their portfolios. All three puzzling eﬀects remain unexplained by the CAPM of Sharpe (1964) and Lintner (1965) and the CAPM augmented by the siz…",
+      "value": "CAPM"
     },
     "families": [
-      "sentiment_text"
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,18 +47,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ameters which we borrow directly from Hore (2008). Based on post-war (1948-2006) data on aggregate dividends from the CRSP Value-Weighted Market Port…",
+      "value": 2006
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ameters which we borrow directly from Hore (2008). Based on post-war (1948-2006) data on aggregate dividends from the CRSP Value-Weighted Market Port…",
+      "value": 1948
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ameters which we borrow directly from Hore (2008). Based on post-war (1948-2006) data on aggregate dividends from the CRSP Value-Weighted Market Port…",
+      "value": 58.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,7 +76,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 72640,
+    "pages": 58,
+    "source": "open-access copy listed by OpenAlex: http://centerforpbbefr.rutgers.edu/20thFEA/FinancePapers/Session1/Avramov,%20Cederburg,%20and%20Hore.pdf"
+  },
   "id": "cross-sectional-asset-pricing-puzzles-an-equilibrium-perspective-y",
   "key": "title:cross sectional asset pricing puzzles an equilibrium perspective y",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -118,8 +133,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "58 years of data"
       },
       {
         "max_points": 20.0,
@@ -146,16 +161,15 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.0,
+    "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 22.0
   },
   "triage": {
     "asset_classes": [

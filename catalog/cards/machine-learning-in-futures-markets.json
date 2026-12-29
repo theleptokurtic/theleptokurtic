@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…from our available futures universe. Third, trading hours and market liquidity can vary substantially across futures exchanges. We hence restrict ou…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,11 +22,21 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
       "stat_arb_pairs"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -34,28 +45,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…and assess the financial performance of the resulting portfolio in an out-of-sample testing period. Thereby, we find the machine learning models to yield…",
+      "snippet": "…and assess the ﬁnancial performance of the resulting portfolio in an out-of-sample testing period. Thereby, we ﬁnd the machine learning models to yield…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s composed of minute-binned futures time series ranging from 28 April 2005, to 1 April 2019. For each of the 1225 collected continuous futures time series, a tim…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s composed of minute-binned futures time series ranging from 28 April 2005, to 1 April 2019. For each of the 1225 collected continuous futures time series, a tim…",
+      "value": 2005
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…mework and compile a data set comprised of 60 futures covering nearly 10 trading years. Next, we train several machine learning models to predict whether th…",
-      "value": 10.0
+      "snippet": "…s composed of minute-binned futures time series ranging from 28 April 2005, to 1 April 2019. For each of the 1225 collected continuous futures time series, a tim…",
+      "value": 14.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…0.15331 0.16232 0.06067 Calmar ratio 0.01124 0.84986 0.95750 0.71971 Sharpe ratio 0.11715 1.00666 1.19216 0.96752 Sortino ratio 0.16416 1.58896 2.00973 1.43528…",
+      "value": 0.11715
     },
     "simulation_only": {
       "method": "heuristic",
@@ -68,10 +79,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…ng models to yield statistically significant out-of-sample break-even transaction costs of 6.3 bp—a clear challenge to the semi-strong form of market efficie…",
+      "snippet": "…ing models to yield statistically signiﬁcant out-of-sample break-even transaction costs of 6.3 bp—a clear challenge to the semi-strong form of market efﬁcien…",
       "value": true
     },
     "walk_forward": {
@@ -81,10 +92,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 46311,
+    "pages": 14,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/14/3/119/pdf?version=1616559630"
+  },
   "id": "machine-learning-in-futures-markets",
   "key": "doi:10.3390/jrfm14030119",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -122,13 +138,13 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.44: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
         "points": 14.0,
-        "reason": "10 years of data"
+        "reason": "14 years of data"
       },
       {
         "max_points": 20.0,
@@ -139,8 +155,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -155,15 +171,14 @@
         "reason": "journal: Journal of risk and financial management"
       }
     ],
-    "coverage": 0.667,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
       "scope_review"
     ],
-    "grade": "D",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 38.0
+    "total": 43.0
   },
   "triage": {
     "asset_classes": [

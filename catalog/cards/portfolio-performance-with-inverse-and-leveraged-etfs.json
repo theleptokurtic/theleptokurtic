@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,9 +22,17 @@
       "value": null
     },
     "families": [
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq",
+      "Russell",
+      "500 ETFs"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -37,23 +46,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ts include the small and midcap results in both 10-year time periods (1991–2000 and 2001–2010), but our Nasdaq, short term, and long term bond index mutual funds c…",
+      "value": 2010
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ts include the small and midcap results in both 10-year time periods (1991–2000 and 2001–2010), but our Nasdaq, short term, and long term bond index mutual funds c…",
+      "value": 1991
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ts include the small and midcap results in both 10-year time periods (1991–2000 and 2001–2010), but our Nasdaq, short term, and long term bond index mutual funds c…",
+      "value": 19.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…efﬁcient of variation 0.576 0.474 0.379 0.458 0.371 0.289 0.516 0.426 0.342 Sharpe ratio statistics Standard deviation 0.093 0.093 0.093 0.093 0.093 0.0…",
+      "value": 0.342
     },
     "simulation_only": {
       "method": "heuristic",
@@ -66,11 +75,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y returns, to include the combined cost of the expense ratio, trading commissions, and a bid-ask spread potentially resulting from lower volume ETFs.3…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 70369,
+    "pages": 27,
+    "source": "open-access copy listed by OpenAlex: https://openjournals.libs.uga.edu/fsr/article/download/3131/2798"
+  },
   "id": "portfolio-performance-with-inverse-and-leveraged-etfs",
   "key": "doi:10.61190/fsr.v23i2.3131",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -118,13 +132,13 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 1.49: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "19 years of data"
       },
       {
         "max_points": 20.0,
@@ -135,8 +149,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -151,16 +165,14 @@
         "reason": "journal: Financial Services Review"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 30.0
   },
   "triage": {
     "asset_classes": [

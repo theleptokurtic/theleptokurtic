@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…aturities (below four months), for which VIX derivatives are the most liquid. In all these works, the VIX model is based on a ﬁnite-dimensional Ma…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,9 +22,13 @@
       "value": null
     },
     "families": [
+      "carry_term_structure",
+      "mean_reversion",
+      "regime_macro",
       "volatility"
     ],
     "instruments": [
+      "S&P 500",
       "VIX futures"
     ],
     "methods": [],
@@ -49,8 +54,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…, but their accuracy seems to deteriorate for short maturities (below four months), for which VIX derivatives are the most liquid. In all these works,…",
+      "value": 0.33
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,7 +73,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 84860,
+    "pages": 40,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2202.10413"
+  },
   "id": "weak-approximations-and-vix-option-price-expansions-in-forward-varianc",
   "key": "doi:10.1080/14697688.2023.2227230",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -132,8 +142,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "0.33 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -144,8 +154,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -160,15 +170,14 @@
         "reason": "Quantitative Finance (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 17.0
   },
   "triage": {
     "asset_classes": [

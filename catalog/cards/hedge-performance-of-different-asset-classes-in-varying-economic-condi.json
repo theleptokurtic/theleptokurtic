@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…cquisition and preprocessing Asset price histories were obtained from Yahoo Finance, and economic indicator data were sourced from Federal Reserve Econom…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,10 +22,24 @@
       "value": null
     },
     "families": [
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq",
+      "VIX futures",
+      "Russell",
+      "2000 stocks"
+    ],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,18 +52,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…peration and Development over a period stretching up to four decades (1959–1999). This study confirms that some asset prices can occasionally forecas…",
+      "value": 1999
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…peration and Development over a period stretching up to four decades (1959–1999). This study confirms that some asset prices can occasionally forecas…",
+      "value": 1959
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…peration and Development over a period stretching up to four decades (1959–1999). This study confirms that some asset prices can occasionally forecas…",
+      "value": 40.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,7 +81,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +94,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 61270,
+    "pages": 18,
+    "source": "open-access copy listed by OpenAlex: https://nti.khai.edu/ojs/index.php/reks/article/download/reks.2024.1.17/2283"
+  },
   "id": "hedge-performance-of-different-asset-classes-in-varying-economic-condi",
   "key": "doi:10.32620/reks.2024.1.17",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -120,8 +140,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "40 years of data"
       },
       {
         "max_points": 20.0,
@@ -138,8 +158,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -148,16 +168,14 @@
         "reason": "journal: RADIOELECTRONIC AND COMPUTER SYSTEMS"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 30.0
   },
   "triage": {
     "asset_classes": [

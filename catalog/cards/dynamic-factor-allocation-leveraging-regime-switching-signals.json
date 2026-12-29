@@ -15,21 +15,35 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…pansion. We use the aforementioned variables, easily sourced from the FRED Database, as proxies for the general market environment. These variab…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…10.14841v1 [q-fin.PM] 18 Oct 2024 1 Introduction Originating from the Capital Asset Pricing Model (CAPM) (Sharpe, 1964), which identifies the market as the sole source…",
+      "value": "CAPM"
     },
     "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "microstructure_execution",
       "momentum",
-      "volatility",
-      "regime_macro"
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Nasdaq",
+      "Russell"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,28 +51,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t Strategy and Correlation of Strategy Returns Among Factors Over the Test Period of 2007–2024 When the expected return exceeds 5% per annum, the strat…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al returns for these indices from Bloomberg, covering the period from 1993 to mid-2024.5 The six smart beta indices deviate from market capitalization weigh…",
+      "value": 2024
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al returns for these indices from Bloomberg, covering the period from 1993 to mid-2024.5 The six smart beta indices deviate from market capitalization weigh…",
+      "value": 1993
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al returns for these indices from Bloomberg, covering the period from 1993 to mid-2024.5 The six smart beta indices deviate from market capitalization weigh…",
+      "value": 31.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Short Strategy Performance Value Size Momentum Quality Low Vol Growth Sharpe Ratio 0.39 0.20 0.16 0.21 0.30 0.37 #(Shifts) 3.16 2.57 3.66 0.64 1.78 1.31 Pane…",
+      "value": 0.39
     },
     "simulation_only": {
       "method": "heuristic",
@@ -68,14 +82,14 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…4.8 −40.4 −30.9 −12.1 −40.6 −42.5 α (%) 0.36 0.13 3.10 1.31 0.98 0.29 t-stat 0.35 0.15 2.27 2.17 1.21 0.31 β 1.00 1.00 0.99 0.97 0.78 1.05 Notes: α and…",
+      "value": 0.35
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ratios. Additionally, we incorporate realistic constraints, including transaction costs and a one-day delay in applying the online regime inference. Our meth…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -84,10 +98,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 61866,
+    "pages": 23,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2410.14841v1"
+  },
   "id": "dynamic-factor-allocation-leveraging-regime-switching-signals",
   "key": "arxiv:2410.14841",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "This article explores dynamic factor allocation by analyzing the cyclical performance of factors through regime analysis. The authors focus on a U.S. equity investment universe comprising seven long-only indices representing the market and six style factors: value, size, momentum, quality, low volatility, and growth. Their approach integrates factor-specific regime inferences of each factor index's active performance relative to the market into the Black-Litterman model to construct a fully-invested, long-only multi-factor portfolio. First, the authors apply the sparse jump model (SJM) to identify bull and bear market regimes for individual factors, using a feature set based on risk and return measures from historical factor active returns, as well as variables reflecting the broader market environment. The regimes identified by the SJM exhibit enhanced stability and interpretability compared to traditional methods. A hypothetical single-factor long-short strategy is then used to assess these regime inferences and fine-tune hyperparameters, resulting in a positive Sharpe ratio of this strategy across all factors with low correlation among them. These regime inferences are then incorporated into the Black-Litterman framework to dynamically adjust allocations among the seven indices, with an equally weighted (EW) portfolio serving as the benchmark. Empirical results show that the constructed multi-factor portfolio significantly improves the information ratio (IR) relative to the market, raising it from just 0.05 for the EW benchmark to approximately 0.4. When measured relative to the EW benchmark itself, the dynamic allocation achieves an IR of around 0.4 to 0.5. The strategy also enhances absolute portfolio performance across key metrics such as the Sharpe ratio and maximum drawdown.",
     "abstract_license": "CC0",
@@ -132,31 +151,31 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = 0.35: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "31 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -165,15 +184,12 @@
         "reason": "None (ABDC A)"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 51.0
   },
   "triage": {
     "asset_classes": [

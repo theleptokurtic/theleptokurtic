@@ -1,0 +1,184 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…onds, listed real estate, gold, and commodities—each represented by a liquid, predominantly US public-market index that can be tracked with ETFs.…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "volatility",
+      "allocation_portfolio",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [
+      "reinforcement_learning"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…policy-gradient rollouts. In a walk-forward backtest from 20 October 2011 through 5 June 2026, the four-asset strategy earns a gross total return of 374% and a Sha…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…policy-gradient rollouts. In a walk-forward backtest from 20 October 2011 through 5 June 2026, the four-asset strategy earns a gross total return of 374% and a Sha…",
+      "value": 2011
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…policy-gradient rollouts. In a walk-forward backtest from 20 October 2011 through 5 June 2026, the four-asset strategy earns a gross total return of 374% and a Sha…",
+      "value": 15.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…026, the four-asset strategy earns a gross total return of 374% and a Sharpe ratio of 0.77, against 235% and 0.62 for Markowitz tangency portfolio and 222% and…",
+      "value": 0.77
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…portfolio and 222% and 0.68 for an equally weighted portfolio. Net of trading costs of 10 basis points, these are 342%, 228%, and 220%, with Sharpe ratio…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": "…ised model, without value functions or policy-gradient rollouts. In a walk-forward backtest from 20 October 2011 through 5 June 2026, the four-asset str…",
+      "value": true
+    }
+  },
+  "first_seen": "2026-12-29",
+  "fulltext": null,
+  "id": "dynamic-asset-allocation-with-direct-policy-optimization-evidence-from",
+  "key": "doi:10.3390/jrfm19110855",
+  "last_updated": "2026-12-29",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Simon A. Broda",
+      "Gianluca De Nard",
+      "Patrick S. Walker"
+    ],
+    "categories": [],
+    "cited_by": 1,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/jrfm19110855",
+    "journal_ref": null,
+    "pdf_url": "https://www.mdpi.com/1911-8074/19/11/855/pdf",
+    "published": "2026-10-30",
+    "source": "openalex",
+    "source_id": "W4409481188",
+    "title": "Dynamic Asset Allocation with Direct Policy Optimization: Evidence from a US Public-Market Multi-Asset Universe",
+    "url": "https://doi.org/10.3390/jrfm19110855",
+    "venue": "Journal of risk and financial management",
+    "venue_lists": [
+      "anvur-scientific",
+      "canadian-journals",
+      "cwts-core",
+      "poland-20",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.98: significant at 5% but below the t > 3.0 hurdle"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "15 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Journal of risk and financial management"
+      }
+    ],
+    "coverage": 0.833,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "B",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 59.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures",
+      "fixed_income"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs, futures; region us; relevance 0.63"
+    ],
+    "region": "us",
+    "relevance": 0.63
+  },
+  "verification": null
+}

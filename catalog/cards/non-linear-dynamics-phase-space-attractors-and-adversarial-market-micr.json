@@ -1,0 +1,172 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "carry_term_structure",
+      "volatility",
+      "microstructure_execution"
+    ],
+    "instruments": [],
+    "methods": [
+      "econometric"
+    ],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ticks (Venue A vs. Venue B, September 24–December 21, 2026), applying out-of-sample (OOS) parameter freezing, surrogate nulls, HAC Diebold–Mariano tests,…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…Gold (XAU/USD) across six years of intraday bars (Venue A, January 3, 2021–October 1, 2026; M5, M15, H1), 93.94 million 2026 Bid/Ask ticks (S15–H1), and 55.97 m…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…Gold (XAU/USD) across six years of intraday bars (Venue A, January 3, 2021–October 1, 2026; M5, M15, H1), 93.94 million 2026 Bid/Ask ticks (S15–H1), and 55.97 m…",
+      "value": 2021
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…Gold (XAU/USD) across six years of intraday bars (Venue A, January 3, 2021–October 1, 2026; M5, M15, H1), 93.94 million 2026 Bid/Ask ticks (S15–H1), and 55.97 m…",
+      "value": 5.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-29",
+  "fulltext": null,
+  "id": "non-linear-dynamics-phase-space-attractors-and-adversarial-market-micr",
+  "key": "doi:10.5281/zenodo.25689169",
+  "last_updated": "2026-12-29",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Mikael Bradford S. R. Sepaul"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.25689169",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/25689170/files/Sepaul_TR_2026_01_Nonlinear_Dynamics_SSRN.pdf",
+    "published": "2026-12-27",
+    "source": "openalex",
+    "source_id": "W7254840131",
+    "title": "Non-Linear Dynamics, Phase-Space Attractors, and Adversarial Market Microstructures",
+    "url": "https://doi.org/10.5281/zenodo.25689169",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 18.0
+  },
+  "triage": {
+    "asset_classes": [],
+    "decision": "review",
+    "reasons": [
+      "asset class not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.51
+  },
+  "verification": null
+}

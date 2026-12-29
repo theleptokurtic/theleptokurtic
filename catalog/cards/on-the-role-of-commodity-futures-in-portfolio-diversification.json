@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,11 +21,20 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "sentiment_text"
+    ],
     "instruments": [
+      "S&P 500",
       "Commodity futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -32,23 +42,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…017) ﬁnd that commodities provide diversiﬁcation beneﬁts both in- and out-of-sample. In their recent study that revisits the diversiﬁcation, hedging, and…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Op. Res. 30 (2023) 2374–2394 2377 relevant to our study period (April 1990 to November 2017) as it easily accommodates the con- ditional heteroscedasticity and t…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Op. Res. 30 (2023) 2374–2394 2377 relevant to our study period (April 1990 to November 2017) as it easily accommodates the con- ditional heteroscedasticity and t…",
+      "value": 1990
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…n the role of commodity futures in portfolio diversification The last two decades have witnessed major financial crises that led investors to seek alte…",
-      "value": 20.0
+      "snippet": "…Op. Res. 30 (2023) 2374–2394 2377 relevant to our study period (April 1990 to November 2017) as it easily accommodates the con- ditional heteroscedasticity and t…",
+      "value": 27.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,7 +76,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 61092,
+    "pages": 21,
+    "source": "open-access copy listed by OpenAlex: https://repository.bilkent.edu.tr/bitstreams/c2fdd8fb-ba2e-4552-981a-2ccce9eb8a2e/download"
+  },
   "id": "on-the-role-of-commodity-futures-in-portfolio-diversification",
   "key": "doi:10.1111/itor.13067",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -131,13 +146,13 @@
         "max_points": 20.0,
         "name": "Sample length",
         "points": 20.0,
-        "reason": "20 years of data"
+        "reason": "27 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -158,16 +173,14 @@
         "reason": "journal: International Transactions in Operational Research"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 34.0
   },
   "triage": {
     "asset_classes": [

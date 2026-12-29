@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -7,13 +8,13 @@
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ics, 43(2), 153-193. [14] Farrell J. A. ”SP500” (2024). available at: https://github.com/fja05680/sp500?tab=MIT- 1-ov-file, last accessed 17.04.2024 [15] Freund, Y., & Schap…",
+      "value": "https://github.com/fja05680/sp500"
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…3 Methodology 3.1 Data used The data used in the study comes from the Yahoo Finance database. In order to ensure a sufficient degree of realism, historic…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,11 +22,22 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
       "stat_arb_pairs"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "500 stocks"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -34,28 +46,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rion, and innovative stop loss and take profit functions is tested on out of sample, testing dataset. Several novelties are present in the study. Firstly…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…on the daily data of constituents of S&P500, spanning from January 1, 2000, to December 31, 2022. To address the formulated questions, the proposed approach involves…",
+      "value": 2022
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…on the daily data of constituents of S&P500, spanning from January 1, 2000, to December 31, 2022. To address the formulated questions, the proposed approach involves…",
+      "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…on the daily data of constituents of S&P500, spanning from January 1, 2000, to December 31, 2022. To address the formulated questions, the proposed approach involves…",
+      "value": 22.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…buy and hold benchmark, achieving annualized returns equal to 12.2%, Sharpe ratio of 1.1 and Sortino ratio of 2.01. However, the overall implementation of the…",
+      "value": 1.1
     },
     "simulation_only": {
       "method": "heuristic",
@@ -68,7 +80,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…en used to improve risk-adjusted returns and increase the immunity to transaction costs over existing approaches. The study seeks to provide an integrated ap…",
@@ -81,10 +93,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 96070,
+    "pages": 47,
+    "source": "open-access copy listed by OpenAlex: https://doi.org/10.33138/2957-0506.2024.9.445"
+  },
   "id": "statistical-arbitrage-in-multi-pair-trading-strategy-based-on-graph-cl",
   "key": "doi:10.33138/2957-0506.2024.9.445",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -113,20 +130,20 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 5.16: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "22 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -137,8 +154,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 10.0,
+        "reason": "code available; public data"
       },
       {
         "max_points": 10.0,
@@ -147,15 +164,12 @@
         "reason": "journal: Working Papers"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 16.0
+    "total": 79.0
   },
   "triage": {
     "asset_classes": [

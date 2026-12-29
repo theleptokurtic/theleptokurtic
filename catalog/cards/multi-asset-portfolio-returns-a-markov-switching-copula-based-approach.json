@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -24,8 +25,12 @@
       "allocation_portfolio",
       "regime_macro"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -38,18 +43,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…serve that the 2 main sub periods (box plot line) consist of the July 2008 to April 2009 and June 2013 to April 2014 mostly take place in market downturn. The…",
+      "value": 2009
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…serve that the 2 main sub periods (box plot line) consist of the July 2008 to April 2009 and June 2013 to April 2014 mostly take place in market downturn. The…",
+      "value": 2008
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…serve that the 2 main sub periods (box plot line) consist of the July 2008 to April 2009 and June 2013 to April 2014 mostly take place in market downturn. The…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -67,7 +72,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-29",
+    "characters_read": 34215,
+    "pages": 18,
+    "source": "open-access copy listed by OpenAlex: https://thaijmath.com/index.php/thaijmath/article/download/572/568"
+  },
   "id": "multi-asset-portfolio-returns-a-markov-switching-copula-based-approach",
   "key": "title:multi asset portfolio returns a markov switching copula based approach",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-29",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,8 +134,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -152,16 +162,15 @@
         "reason": "journal: Thai Journal of Mathematics"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 9.0
   },
   "triage": {
     "asset_classes": [],

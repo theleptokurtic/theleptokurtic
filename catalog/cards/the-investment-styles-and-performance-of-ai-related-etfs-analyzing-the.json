@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s, ETFs combine the diversification benefits of mutual funds with the liquidity and real-time pricing of individual stocks. Their structural efficien…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,17 +13,33 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y), and investment aggressiveness—using benchmark portfolios from the Kenneth French Data Library. This study contributes to the growing literature on the…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of financial research. Foundational work by Sharpe [8] introduced the Capital Asset Pricing Model (CAPM), which decomposed fund returns into systematic and idiosyncrat…",
+      "value": "CAPM"
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "value_fundamental"
+    ],
+    "instruments": [
+      "Dow Jones",
+      "Nasdaq",
+      "17 ETFs"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -61,10 +78,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…significance and skill involved in active management. UBOT records a T-statistic of 1.27 and ranks in the 89.78th percentile, suggesting a high probability th…",
+      "value": 1.27
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +94,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 49989,
+    "pages": 17,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2674-1032/4/2/20/pdf?version=1748513039"
+  },
   "id": "the-investment-styles-and-performance-of-ai-related-etfs-analyzing-the",
   "key": "doi:10.3390/fintech4020020",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -114,7 +136,7 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = 1.27: not statistically significant"
       },
       {
         "max_points": 20.0,
@@ -131,14 +153,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -147,15 +169,19 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.667,
+    "flags": [],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 5.0
+    "total": 4.0
   },
   "triage": {
     "asset_classes": [

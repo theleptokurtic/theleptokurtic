@@ -5,8 +5,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ng book. The investable universe is derived from the S&P 100 — large, liquid, survivorship-controlled names with point-in-time membership. Each ru…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -15,18 +15,34 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ce Live source Price/Volume OHLCV + adjusted close (252-day lookback) Yahoo Finance Yahoo Finance / broker snapshot Fundamentals P/E, EPS, revenue, earni…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "value_fundamental",
+      "volatility"
+    ],
+    "instruments": [
+      "S&P 500",
+      "E-mini S&P 500 futures"
+    ],
     "methods": [
-      "llm"
+      "llm",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -35,8 +51,8 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eriods, and two cadences (one superseded read of +0.34, under the pre-hold-out protocol of Appendix C, is excluded). Nor is the divergence an artifa…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
@@ -50,13 +66,13 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…l symbol not currently held: • Dimension 1 — Technical Momentum (mi): 12-month minus 1-month price return. • Dimension 2 — Core Fundamentals (fi): m…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ty row. • gemini-2.5-flash-lite · structured posts a healthy +24.8% / Sharpe 2.31 (five- seed means, Table 5) yet Reliability 0.61. Residual parse-fail…",
+      "value": 2.31
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,10 +85,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…market path, and apparent alpha can dissolve once look-ahead bias and trading costs are controlled. We introduce CLQT, a closed-loop benchmark that refra…",
+      "snippet": "…models, autonomous agents, portfolio management, algorithmic trading, transaction costs, backtesting, agent evaluation. 1. Introduction Generative AI in fina…",
       "value": true
     },
     "walk_forward": {
@@ -82,10 +98,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 123267,
+    "pages": 53,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2606.29771v3"
+  },
   "id": "clqt-a-closed-loop-cost-aware-strategy-consistent-benchmark-for-diagno",
   "key": "arxiv:2606.29771",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "LLM agents are increasingly cast as autonomous portfolio managers, yet the dominant evaluation idiom, a leaderboard of returns over a fixed window, certifies neither the soundness of an agent's process nor the durability of its edge: one period's return is dominated by the market path, and apparent alpha can dissolve once look-ahead bias and trading costs are controlled. We introduce CLQT, a closed-loop benchmark that reframes LLM trading evaluation as diagnosis rather than ranking. CLQT enforces point-in-time data access through a hard TimeGate, models institutional transaction and financing costs, scores strategy consistency across rounds, and seals every gather-analyze-decide-execute-reflect cycle into a recompute-verifiable audit chain; the same model runs as a constrained investment committee or a single autonomous orchestrator, making scaffolding an experimental variable. From the audit trail CLQT computes a five-axis capability scorecard (Coherence, Acuity, Composure, Discipline, Reliability), with coherence scored partly by a held-out LLM judge to curb self-preference bias. We validate CLQT on a contamination-controlled, year-long multi-model backtest campaign with a 13-configuration ablation grid and a four-week live broker paper-trading track on post-cutoff data. The diagnosis-first read shows that the capability leader is not the Sharpe leader; that agents' allocations systematically fail to follow their own stated analysis, a stating-versus-doing gap stable across both tracks (+0.30 backtest, +0.23 live); and that module value registers on the capability and behavioral axes when returns alone cannot separate it. Net of realistic costs, agents clear defensive baselines but do not cleanly beat the index. Credible evaluation of LLM investment agents must therefore diagnose the process rather than rank a period's return, the standard CLQT operationalizes and makes auditable.",
     "abstract_license": "CC0",
@@ -119,32 +140,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.31: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -153,13 +174,11 @@
         "reason": "preprint with later publication (https://doi.org/10.48550/arxiv.2606.29771)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [
       {
         "max_points": 0.0,
@@ -169,7 +188,7 @@
       }
     ],
     "rubric_version": "1.0",
-    "total": 5.0
+    "total": 37.0
   },
   "triage": {
     "asset_classes": [],

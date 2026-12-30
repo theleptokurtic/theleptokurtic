@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e been taken in the existing economics literature to applying Shannon capacity to economic modeling, whilst both critiquing existing models and sugg…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,12 +22,18 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "stat_arb_pairs",
       "volatility"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "VIX futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +46,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…series for the VIX in terms of a long sample drawn from the CBOE from 1990 to mid 2011 and a set of returns from SIRCA’s TRTH datasets from March 2005 to-da…",
-      "value": 2011
+      "snippet": "…ntinuously compounded VIX returns for our four subsample periods from 2005 to 2012. The bootstrap test is conducted by sampling with replacement from th…",
+      "value": 2012
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…series for the VIX in terms of a long sample drawn from the CBOE from 1990 to mid 2011 and a set of returns from SIRCA’s TRTH datasets from March 2005 to-da…",
-      "value": 1990
+      "snippet": "…ntinuously compounded VIX returns for our four subsample periods from 2005 to 2012. The bootstrap test is conducted by sampling with replacement from th…",
+      "value": 2005
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…series for the VIX in terms of a long sample drawn from the CBOE from 1990 to mid 2011 and a set of returns from SIRCA’s TRTH datasets from March 2005 to-da…",
-      "value": 21.0
+      "snippet": "…ntinuously compounded VIX returns for our four subsample periods from 2005 to 2012. The bootstrap test is conducted by sampling with replacement from th…",
+      "value": 7.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,7 +75,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 98909,
+    "pages": 25,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/6/1/6/pdf?version=1382366670"
+  },
   "id": "a-non-parametric-and-entropy-based-analysis-of-the-relationship-betwee",
   "key": "doi:10.3390/jrfm6010006",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -127,8 +139,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 20.0,
-        "reason": "21 years of data"
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -139,8 +151,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -157,13 +169,12 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage"
     ],
-    "grade": "D",
+    "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 19.0
   },
   "triage": {
     "asset_classes": [

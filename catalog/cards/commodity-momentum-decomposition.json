@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ecent work of Kang et al. (2020) also reveals that speculators demand liquidity at short-term horizons while commodity producers demand hedging at lo…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,21 +13,31 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…-production.htm • The interest rate data is openly available from the FRED (Federal Reserve Economic Data) service, maintained by the Federal Re…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…most recent month, which is widely used in momentum literature (e.g., Carhart, 1997; Asness et al., 2013; Ilmanen et al., 2021). The reason for ski…",
+      "value": "Carhart 4"
     },
     "families": [
-      "momentum"
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "trend_following",
+      "volatility"
     ],
     "instruments": [
+      "S&P 500",
       "Commodity futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -39,18 +50,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…d from Jeffrey Wurgler’s website, and the data period is from January 1986 to December 2018. To capture liquidity shocks, we adopt the TED spread calculated as t…",
+      "value": 2018
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…d from Jeffrey Wurgler’s website, and the data period is from January 1986 to December 2018. To capture liquidity shocks, we adopt the TED spread calculated as t…",
+      "value": 1986
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…d from Jeffrey Wurgler’s website, and the data period is from January 1986 to December 2018. To capture liquidity shocks, we adopt the TED spread calculated as t…",
+      "value": 32.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,11 +79,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…le from Commitment of Trader reports on the Commodity Futures Trading Commission website, at: https://www.cftc.gov/MarketReports/CommitmentsofTraders/…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +92,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 42471,
+    "pages": 56,
+    "source": "open-access copy listed by OpenAlex: https://ousar.lib.okayama-u.ac.jp/files/public/6/63990/20241002090955626670/fulltext20221017-5.pdf"
+  },
   "id": "commodity-momentum-decomposition",
   "key": "doi:10.1002/fut.22382",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -130,8 +146,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "32 years of data"
       },
       {
         "max_points": 20.0,
@@ -142,14 +158,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -158,16 +174,14 @@
         "reason": "Journal of Futures Markets (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 48.0
   },
   "triage": {
     "asset_classes": [

@@ -26,7 +26,9 @@
       "stat_arb_pairs"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -68,11 +70,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ybean costs per ton, with any variations in price being attributed to transaction costs. However, the aver- age prices in the markets of China and Argentina…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -81,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-28",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 44114,
+    "pages": 18,
+    "source": "open-access copy listed by OpenAlex: https://www.scirp.org/journal/PaperDownload.aspx?paperID=123497"
+  },
   "id": "asymmetric-price-transmission-analysis-of-the-international-soybean-ma",
   "key": "doi:10.4236/as.2023.143020",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -134,8 +141,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -150,15 +157,12 @@
         "reason": "journal: Agricultural Sciences"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.5,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 30.0
   },
   "triage": {
     "asset_classes": [

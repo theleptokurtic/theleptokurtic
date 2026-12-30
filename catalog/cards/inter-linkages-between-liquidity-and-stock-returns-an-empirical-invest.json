@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,14 +18,19 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ture. The first theory that discusses risk and return relationship is Capital asset pricing model. The model assumes that financial markets are frictionless. The cost…",
+      "value": "CAPM"
     },
     "families": [
-      "stat_arb_pairs"
+      "factor_investing",
+      "microstructure_execution",
+      "stat_arb_pairs",
+      "value_fundamental"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,17 +43,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…in oil and gas sector of an emerging stock market for the time period 2009-2015. Conventional liquidity ratio and Amihud ratio are used to capture Pr…",
+      "snippet": "…among liquidity factors and equity returns during the sample period (2009-2015). Multi-dimensional concept of liquidity proposed by Liu (2006) has b…",
       "value": 2015
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…in oil and gas sector of an emerging stock market for the time period 2009-2015. Conventional liquidity ratio and Amihud ratio are used to capture Pr…",
+      "snippet": "…among liquidity factors and equity returns during the sample period (2009-2015). Multi-dimensional concept of liquidity proposed by Liu (2006) has b…",
       "value": 2009
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…in oil and gas sector of an emerging stock market for the time period 2009-2015. Conventional liquidity ratio and Amihud ratio are used to capture Pr…",
+      "snippet": "…among liquidity factors and equity returns during the sample period (2009-2015). Multi-dimensional concept of liquidity proposed by Liu (2006) has b…",
       "value": 6.0
     },
     "sharpe": {
@@ -66,7 +72,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…pact. Roll estimator is employed to quantify the effective spread and transaction cost aspect of liquidity. The depth of market is measured through volume a…",
@@ -79,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 52554,
+    "pages": 21,
+    "source": "open-access copy listed by OpenAlex: https://jes.ac.pk/index.php/jes/article/download/269/269"
+  },
   "id": "inter-linkages-between-liquidity-and-stock-returns-an-empirical-invest",
   "key": "title:inter linkages between liquidity and stock returns an empirical investigation through panel cointegration",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -152,7 +163,6 @@
     ],
     "coverage": 0.5,
     "flags": [
-      "abstract_only",
       "scope_review"
     ],
     "grade": "D",

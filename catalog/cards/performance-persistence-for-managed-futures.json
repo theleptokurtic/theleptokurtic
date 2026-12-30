@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "….00104 percentage points lower. This 348 could occur due to increased liquidity costs from larger trade sizes. Returns would go to zero when a CT A h…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,12 +18,18 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ance which is consistent with past research. The model is akin to the capital asset pricing model. We also considered models which dropped the (3,rf term and instead i…",
+      "value": "CAPM"
     },
-    "families": [],
+    "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "trend_following"
+    ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -30,23 +37,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…and will reject true null hypotheses too often. Third, we conduct an out-of-sample test of various methods of selecting the top funds. Fourth, since we…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…having missing months of data. The fIrst 5-year period evaluated was 1980-84. The next five-year period was 1981-85. We consider three methods ofranking the funds: the a's (intercept…",
+      "value": 1981
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…having missing months of data. The fIrst 5-year period evaluated was 1980-84. The next five-year period was 1981-85. We consider three methods ofranking the funds: the a's (intercept…",
+      "value": 1980
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…having missing months of data. The fIrst 5-year period evaluated was 1980-84. The next five-year period was 1981-85. We consider three methods ofranking the funds: the a's (intercept…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,11 +71,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ded by LaPorte Asset Allocation required some assumptions be made. If commissions, administrative fees, and incentive fees were all listed as zero, the…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +84,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 37706,
+    "pages": 19,
+    "source": "open-access copy listed by OpenAlex: https://ageconsearch.umn.edu/record/285724/files/confp23-98.pdf"
+  },
   "id": "performance-persistence-for-managed-futures",
   "key": "doi:10.3905/jai.2002.319032",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,20 +136,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -152,16 +164,14 @@
         "reason": "journal: The Journal of Alternative Investments"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 32.0
   },
   "triage": {
     "asset_classes": [

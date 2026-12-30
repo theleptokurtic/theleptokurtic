@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…h as individual risk tolerance, financial literacy, and socioeconomic capacity also predict investment decisions, suggesting that rotation effects a…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,19 +13,28 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…price data were sourced from Investing.com and cross-referenced with Yahoo Finance historical records. Third, the S&P 500 index serves as the broad mark…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [
-      "S&P 500"
+    "families": [
+      "allocation_portfolio",
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators"
     ],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Sector ETFs"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,17 +47,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…and the Disrupted Growth Trajectory of Global Health Sector Equities (2024–2026) The escalation of armed conflict in the Middle East and the resultin…",
+      "snippet": "…de oil prices surged from approximately $73.86 per barrel in December 2024 to over $112 per barrel by March 2026, a rise of roughly 52 percent in under 15 months. This study investig…",
       "value": 2026
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…and the Disrupted Growth Trajectory of Global Health Sector Equities (2024–2026) The escalation of armed conflict in the Middle East and the resultin…",
+      "snippet": "…de oil prices surged from approximately $73.86 per barrel in December 2024 to over $112 per barrel by March 2026, a rise of roughly 52 percent in under 15 months. This study investig…",
       "value": 2024
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…and the Disrupted Growth Trajectory of Global Health Sector Equities (2024–2026) The escalation of armed conflict in the Middle East and the resultin…",
+      "snippet": "…de oil prices surged from approximately $73.86 per barrel in December 2024 to over $112 per barrel by March 2026, a rise of roughly 52 percent in under 15 months. This study investig…",
       "value": 2.0
     },
     "sharpe": {
@@ -66,7 +76,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 46374,
+    "pages": 11,
+    "source": "open-access copy listed by OpenAlex: https://journal.ijhba.com/index.php/ijhba/article/download/105/105"
+  },
   "id": "below-the-trendline-oil-price-shocks-the-strait-of-hormuz-crisis-and-t",
   "key": "doi:10.65166/emmhmm48",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -130,14 +145,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -146,15 +161,12 @@
         "reason": "journal: International Journal of Health & Business Analytics"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 18.0
   },
   "triage": {
     "asset_classes": [

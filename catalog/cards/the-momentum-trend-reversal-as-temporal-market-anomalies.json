@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…speculators earning a premium via time-series momentum for providing liquidity to hedgers. Decomposing futures returns into the effect of price chan…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ference materials or links to sites, have been compiled unbiased from publicly available sources believed to be reliable and are for general informational and researc…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,14 +22,25 @@
       "value": null
     },
     "families": [
-      "momentum",
-      "mean_reversion",
-      "seasonality_calendar",
+      "carry_term_structure",
+      "event_driven",
       "factor_investing",
-      "microstructure_execution"
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "seasonality_calendar",
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -41,17 +53,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…we use the trade data of the SPDR S&P 500 ETF (SPY), from January 1, 2000 to June 30, 2016. For this comparative TTF we define the daytime return as the differe…",
+      "value": 2016
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…we use the trade data of the SPDR S&P 500 ETF (SPY), from January 1, 2000 to June 30, 2016. For this comparative TTF we define the daytime return as the differe…",
+      "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…m investors and hedgers. After back-testing our research in available 16-year data, we found that overnight-position speculators profit from the pr…",
+      "snippet": "…we use the trade data of the SPDR S&P 500 ETF (SPY), from January 1, 2000 to June 30, 2016. For this comparative TTF we define the daytime return as the differe…",
       "value": 16.0
     },
     "sharpe": {
@@ -70,11 +82,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…nctionality, we choose the SEC-approved (U.S. Securities and Exchange Commission; SEC.gov) category of leveraged “instruments” for mom-and-pop investo…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -83,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 64726,
+    "pages": 19,
+    "source": "open-access copy listed by OpenAlex: https://www.ccsenet.org/journal/index.php/ijef/article/download/65327/36605"
+  },
   "id": "the-momentum-trend-reversal-as-temporal-market-anomalies",
   "key": "doi:10.5539/ijef.v9n5p1",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -135,14 +152,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -151,16 +168,14 @@
         "reason": "journal: International Journal of Economics and Finance"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 39.0
   },
   "triage": {
     "asset_classes": [],

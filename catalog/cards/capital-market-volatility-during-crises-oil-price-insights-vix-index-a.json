@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…aggregate demand-driven oil price shocks hold significant predictive capacity for both current and future volatilities. This observation remains co…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…monthly changes in gold closing stock price, the source of data being Yahoo Finance. The choice of variables has been based on a combination of the exist…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,11 +22,21 @@
       "value": null
     },
     "families": [
+      "microstructure_execution",
       "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "stat_arb_pairs",
       "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -67,7 +78,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 61076,
+    "pages": 25,
+    "source": "open-access copy listed by OpenAlex: https://sciendo.com/pdf/10.2478/mmcks-2023-0016"
+  },
   "id": "capital-market-volatility-during-crises-oil-price-insights-vix-index-a",
   "key": "doi:10.2478/mmcks-2023-0016",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -137,14 +153,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -153,16 +169,14 @@
         "reason": "journal: Management & Marketing"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 29.0
   },
   "triage": {
     "asset_classes": [],

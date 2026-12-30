@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,9 +22,18 @@
       "value": null
     },
     "families": [
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "microstructure_execution",
+      "regime_macro",
+      "stat_arb_pairs",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "VIX futures"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -66,11 +76,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…or the naïve approach. In addition, naïve diversification reduces the transaction costs, limits the extreme position of one asset and is a sensible choice fo…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-30",
+    "characters_read": 82926,
+    "pages": 41,
+    "source": "open-access copy listed by OpenAlex: https://www.journals.ue.poznan.pl/ebr/article/download/380/276"
+  },
   "id": "does-the-inclusion-of-exposure-to-volatility-into-diversified-portfoli",
   "key": "doi:10.18559/ebr.2020.1.3",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-30",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -137,8 +152,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
@@ -153,16 +168,14 @@
         "reason": "journal: Economics and Business Review/The Poznań University of Economics Review"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 14.0
+    "total": 24.0
   },
   "triage": {
     "asset_classes": [],

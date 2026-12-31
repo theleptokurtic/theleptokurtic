@@ -85,3 +85,23 @@ def test_notebook_runs_top_to_bottom_for_both_markets(strategy, monkeypatch, cap
 def test_notebook_stays_educational():
     text = "".join("".join(c["source"]) for c in build_universal("a/b")["cells"])
     assert "not investment advice" in text and "CHANGE ME" in text and "leptokurtic.com/methodology" in text
+
+
+def test_missing_prices_are_removed_and_reported_not_filled():
+    from leptokurtic.runner import adjusted_bars
+
+    class Prov:
+        def __init__(self, holes):
+            self.holes = holes
+
+        def daily_bars(self, *a):
+            df = bars().assign(adj_close=lambda d: d["close"])
+            df.iloc[self.holes, :5] = np.nan
+            df.iloc[self.holes, df.columns.get_loc("adj_close")] = np.nan
+            return df
+
+    out = adjusted_bars(Prov([700, -1]))
+    assert len(out) == len(bars()) - 2 and len(out.attrs["dropped"]) == 2 and not out[["close"]].isna().any().any()
+    assert out.loc["2015":].attrs["dropped"] == out.attrs["dropped"]
+    with pytest.raises(ValueError, match="broken"):
+        adjusted_bars(Prov(list(range(100, 140))))

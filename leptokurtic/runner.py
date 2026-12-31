@@ -46,12 +46,22 @@ def implemented(card_ids: set[str]) -> dict[str, tuple[Path, str]]:
 
 
 def adjusted_bars(prov, ticker: str = "SPY"):
-    """Daily bars with the dividend/split adjustment applied to all prices."""
+    """Daily bars with the dividend/split adjustment applied to all prices.
+
+    Days with a missing price are removed, never filled in, and listed in df.attrs["dropped"]. Free data often has
+    one, for example an unfinished row for today. More than a handful means the download is broken, so stop.
+    """
     raw = prov.daily_bars(ticker, date(2000, 1, 1), date.today())
     ratio = raw["adj_close"] / raw["close"]
     df = raw[["open", "high", "low", "close", "volume"]].copy()
     for c in ("open", "high", "low", "close"):
         df[c] = df[c] * ratio
+    bad = df[["open", "high", "low", "close"]].isna().any(axis=1)
+    if bad.sum() > max(5, len(df) // 1000):
+        raise ValueError(f"{ticker}: {int(bad.sum())} days have missing prices; the download looks broken, try again")
+    dropped = [str(d.date()) for d in df.index[bad]]
+    df = df[~bad].copy()
+    df.attrs["dropped"] = dropped
     return df
 
 

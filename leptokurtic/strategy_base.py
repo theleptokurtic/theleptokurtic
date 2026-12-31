@@ -64,6 +64,6 @@ class BaseSignalGenerator(ABC):
     def returns(self, df: pd.DataFrame, cost_per_trade: float = 0.0, **kw) -> pd.Series:
         """Close-to-close strategy returns net of a simple per-trade cost (fraction of notional)."""
         pos = self.positions(df, **kw)
-        r = df["close"].pct_change().fillna(0)
+        r = df["close"].pct_change(fill_method=None).fillna(0)
         trades = pos.diff().abs().fillna(pos.abs())
         return pos * r - trades * cost_per_trade

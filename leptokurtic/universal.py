@@ -54,11 +54,12 @@ def check(df, name):
     if df.index.duplicated().any(): problems.append("duplicate dates")
     if (df["low"] > df[["open", "close"]].min(axis=1) * 1.001).any(): problems.append("low above open or close")
     if (df["high"] < df[["open", "close"]].max(axis=1) * 0.999).any(): problems.append("high below open or close")
-    if (df["close"].pct_change().abs() > 0.35).any(): problems.append("a one-day move above 35%")
+    if (df["close"].pct_change(fill_method=None).abs() > 0.35).any(): problems.append("a one-day move above 35%")
     gap = df.index.to_series().diff().dt.days.max()
     if gap > 7: problems.append(f"a gap of {gap:.0f} days")
     print(f"{name}: {len(df):,} days, {df.index[0].date()} to {df.index[-1].date()}",
           "- PROBLEMS: " + "; ".join(problems) if problems else "- data looks fine")
+    if df.attrs.get("dropped"): print("   removed days with a missing price:", ", ".join(df.attrs["dropped"]))
 
 data = {}
 for name, ticker in MARKETS.items():
@@ -84,7 +85,8 @@ def row(rep):
             "Buy and hold, same period": num(r.benchmark_oos_sharpe, ".2f"),
             "Worst drawdown": num(r.max_drawdown, ".0%"),
             "Walk-forward efficiency": num(r.walk_forward_efficiency, ".2f"),
-            "Chance it is luck (p)": num(r.mc_p_value, ".3f"), "Timing beats random (p)": num(r.permutation_p, ".3f")}
+            "Worthless rule does this well (p)": num(r.mc_p_value, ".3f"),
+            "Random timing does this well (p)": num(r.permutation_p, ".3f")}
 
 print(f"{rule.name}, settings {rule.params}\\n")
 display(pd.DataFrame({name: row(rep) for name, rep in reports.items()}))
@@ -100,7 +102,8 @@ fig, axes = plt.subplots(len(data), 1, figsize=(10, 4 * len(data)), squeeze=Fals
 for ax, (name, df) in zip(axes[:, 0], data.items()):
     net, pos = strategy_returns(rule(), df, costs)
     (1 + net).cumprod().plot(ax=ax, label=f"{rule.name}, after costs", color="#6d28d9")
-    (1 + df["close"].pct_change().fillna(0)).cumprod().plot(ax=ax, label="Buy and hold", color="#94a3b8")
+    hold = df["close"].pct_change(fill_method=None).fillna(0)
+    (1 + hold).cumprod().plot(ax=ax, label="Buy and hold", color="#94a3b8")
     ax.axvspan(net.index[int(len(net) * 0.8)], net.index[-1], color="#f59e0b", alpha=0.12, label="Unseen last 20%")
     ax.set_yscale("log"); ax.set_title(f"{name}: invested {(pos != 0).mean():.0%} of days"); ax.set_xlabel("")
     ax.legend(loc="upper left")
@@ -111,6 +114,8 @@ OUTRO = """## Before you believe a good result
 1. **Does it work on both markets?** A rule that works on only one is more likely to be luck. The two indexes also share
    many of the same stocks, so passing both is weaker proof than it looks.
 2. **Does it beat simply holding the index?** Compare the first two numbers in the table.
+   The two p rows say how often a rule with no edge, or random timing, would look at least this good. Lower is better,
+   and below 0.05 is the usual bar. They are not the chance that your rule is luck.
 3. **How many versions did you try?** Each try raises the chance of a lucky winner. Update `VERSIONS_TRIED`.
 4. **You can only use the last 20% once.** After you have seen it and changed the rule, it is no longer unseen.
 

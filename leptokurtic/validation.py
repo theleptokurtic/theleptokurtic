@@ -56,7 +56,7 @@ class CostModel:
         impact = 0.0
         if "volume" in df.columns and self.impact_coef:
             adv = (df["close"] * df["volume"]).rolling(20, min_periods=5).mean().shift(1)   # known before trading
-            vol = df["close"].pct_change().rolling(20, min_periods=5).std().shift(1)
+            vol = df["close"].pct_change(fill_method=None).rolling(20, min_periods=5).std().shift(1)
             no_liquidity = adv.notna() & (adv <= 0)     # audit F10: zero volume gave an infinite cost
             part = (self.aum * turnover / adv.where(adv > 0)).clip(lower=0, upper=1.0).fillna(0)
             part = part.mask(no_liquidity & (turnover > 0), 1.0)   # no volume: charge the capped maximum
@@ -67,7 +67,7 @@ class CostModel:
 def strategy_returns(strategy, df: pd.DataFrame, costs: CostModel | None = None) -> tuple[pd.Series, pd.Series]:
     """Net daily returns and the (already one-bar-lagged) position series."""
     pos = strategy.positions(df).astype(float)
-    ret = df["close"].pct_change().fillna(0)
+    ret = df["close"].pct_change(fill_method=None).fillna(0)
     turnover = pos.diff().abs().fillna(pos.abs())
     gross = pos * ret
     net = gross - (costs or CostModel()).cost(df, turnover)
@@ -423,7 +423,7 @@ def validate(strategy_cls, df: pd.DataFrame, params: dict | None = None, grid: l
 
     table, stitched, wf = walk_forward(strategy_cls, df, grid, costs=costs)
     boot = block_bootstrap(net, n_sims=n_sims)
-    perm = permutation_test(pos, df["close"].pct_change().fillna(0), n_perm=n_sims)
+    perm = permutation_test(pos, df["close"].pct_change(fill_method=None).fillna(0), n_perm=n_sims)
     R = variant_returns(strategy_cls, df, grid, costs)
     pbo = pbo_cscv(R) if R.shape[1] >= 2 else {}
     trial_sr = [sharpe(R[c]) for c in R.columns] if not R.empty else None
@@ -449,7 +449,7 @@ def validate(strategy_cls, df: pd.DataFrame, params: dict | None = None, grid: l
         walk_forward_efficiency=wf.get("wfe") if wf.get("wfe") == wf.get("wfe") else None,
         wfe_undefined_loss=bool(wf.get("windows")) and wf.get("is_mean", 1.0) <= 0,
         permutation_p=perm.get("p_value") if perm else None,
-        benchmark_oos_sharpe=perf_stats(df["close"].pct_change().reindex(sp.test).fillna(0)).get("sharpe"),
+        benchmark_oos_sharpe=perf_stats(df["close"].pct_change(fill_method=None).reindex(sp.test).fillna(0)).get("sharpe"),
         mc_p_value=boot.get("p_value"), pbo=pbo.get("pbo"), deflated_sharpe=dsr.get("dsr"),
         look_ahead_detected=bool(la), critical_flags=critical)
     verdict, reasons = decide(result)

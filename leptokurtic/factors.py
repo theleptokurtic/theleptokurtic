@@ -55,7 +55,7 @@ def load_french_factors() -> pd.DataFrame:
 def etf_proxy_factors(load_daily) -> pd.DataFrame:
     """Long-short ETF proxies built with the notebook's `load_daily(ticker)` function. RF is set to 0."""
     px = {t: load_daily(t)["close"] for t in ("SPY", "IWM", "IWD", "IWF", "MTUM", "QUAL", "USMV")}
-    r = pd.DataFrame(px).pct_change().dropna()
+    r = pd.DataFrame(px).pct_change(fill_method=None).dropna()
     return pd.DataFrame({"SPY": r["SPY"], "IWM-SPY": r["IWM"] - r["SPY"], "IWD-IWF": r["IWD"] - r["IWF"],
                          "MTUM-SPY": r["MTUM"] - r["SPY"], "QUAL-SPY": r["QUAL"] - r["SPY"],
                          "USMV-SPY": r["USMV"] - r["SPY"], "RF": 0.0})

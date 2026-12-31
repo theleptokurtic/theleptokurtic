@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ther hand, speculation reduces price volatility, by increasing market liquidity. Figure 10 illustrates the revisions in forecasted volatility because…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -20,11 +21,17 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "microstructure_execution",
+      "sentiment_text",
+      "technical_indicators"
+    ],
     "instruments": [
       "Commodity futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,18 +44,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rest cocoa futures contracts. Observations range from the 2nd January 2002 to the 31st January 2006, with a total of 1012 daily observations. The second dataset contains…",
+      "value": 2006
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rest cocoa futures contracts. Observations range from the 2nd January 2002 to the 31st January 2006, with a total of 1012 daily observations. The second dataset contains…",
+      "value": 2002
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…rest cocoa futures contracts. Observations range from the 2nd January 2002 to the 31st January 2006, with a total of 1012 daily observations. The second dataset contains…",
+      "value": 4.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,11 +73,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…is increased steadily. According to the US Commodity Futures Trading Commission, the share of open interest held by non-commercial traders (i.e. spec…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 35471,
+    "pages": 34,
+    "source": "open-access copy listed by OpenAlex: https://ageconsearch.umn.edu/record/7970/files/cp07na01.pdf"
+  },
   "id": "price-efficiency-and-speculative-trading-in-cocoa-futures-markets",
   "key": "doi:10.22004/ag.econ.7970",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -117,8 +129,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "4 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -129,8 +141,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -145,16 +157,14 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 20.0
   },
   "triage": {
     "asset_classes": [

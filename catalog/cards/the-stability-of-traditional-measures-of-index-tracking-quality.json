@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,17 +13,26 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…commercial purposes, to exhibit the documents publicly, to make them publicly available on the internet, or to distribute or otherwise use the documents in publ…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "factor_investing",
+      "stat_arb_pairs"
+    ],
+    "instruments": [
+      "S&P 500",
+      "30 stocks"
+    ],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,18 +45,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…c capital market situations, we select different time periods between 2004 and 2010. Every time period covers a different capital market situation (see f…",
+      "value": 2010
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…c capital market situations, we select different time periods between 2004 and 2010. Every time period covers a different capital market situation (see f…",
+      "value": 2004
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…c capital market situations, we select different time periods between 2004 and 2010. Every time period covers a different capital market situation (see f…",
+      "value": 6.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,11 +74,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…be revised in order to keep the full replication state, resulting in transaction costs. 5 The amount of the necessary transaction costs depends on the frequ…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 116875,
+    "pages": 46,
+    "source": "open-access copy listed by OpenAlex: https://www.econstor.eu/bitstream/10419/45496/1/657399566.pdf"
+  },
   "id": "the-stability-of-traditional-measures-of-index-tracking-quality",
   "key": "title:the stability of traditional measures of index tracking quality",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -115,8 +130,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -127,14 +142,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 10.0,
+        "reason": "transaction costs considered"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -143,16 +158,14 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 24.0
   },
   "triage": {
     "asset_classes": [

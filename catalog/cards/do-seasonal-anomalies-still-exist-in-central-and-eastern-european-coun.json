@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…xtensively studied for the developed countries (with a high degree of liquidity) given their long track records of public market data and a robust da…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,11 +22,18 @@
       "value": null
     },
     "families": [
+      "carry_term_structure",
+      "event_driven",
+      "factor_investing",
       "seasonality_calendar",
-      "factor_investing"
+      "sentiment_text"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -67,10 +75,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…nomalies by designing profitable trading strategies which account for transaction costs and make abnormal returns.",
+      "snippet": "…nomalies by designing profitable trading strategies which account for transaction costs and make abnormal returns. Keywords: seasonal anomalies, efficient ma…",
       "value": true
     },
     "walk_forward": {
@@ -80,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 62533,
+    "pages": 24,
+    "source": "open-access copy listed by OpenAlex: https://www.ipe.ro/rjef/rjef4_17/rjef4_2017p60-83.pdf"
+  },
   "id": "do-seasonal-anomalies-still-exist-in-central-and-eastern-european-coun",
   "key": "title:do seasonal anomalies still exist in central and eastern european countries a conditional variance approach",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -138,8 +151,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -156,13 +169,12 @@
     ],
     "coverage": 0.5,
     "flags": [
-      "abstract_only",
       "scope_review"
     ],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 30.0
+    "total": 35.0
   },
   "triage": {
     "asset_classes": [],

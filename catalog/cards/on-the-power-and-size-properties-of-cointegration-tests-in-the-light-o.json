@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tory” or “observable jumps” in continuous time trading with temporary liquidity shortages. • An alternative addition of non-reversible jumps represen…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,11 +22,17 @@
       "value": null
     },
     "families": [
-      "stat_arb_pairs",
-      "microstructure_execution"
+      "mean_reversion",
+      "microstructure_execution",
+      "regime_macro",
+      "seasonality_calendar",
+      "stat_arb_pairs"
     ],
-    "instruments": [],
+    "instruments": [
+      "30 stocks"
+    ],
     "methods": [
+      "deep_learning",
       "econometric"
     ],
     "multiple_testing": {
@@ -69,11 +76,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…STAR(1)1-GARCH(1,1) with its different regimes to model the impact of transaction cost on arbitrage: In its middle regime, the cointegration residual truly…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 72982,
+    "pages": 24,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/10/1/7/pdf?version=1486468684"
+  },
   "id": "on-the-power-and-size-properties-of-cointegration-tests-in-the-light-o",
   "key": "doi:10.3390/jrfm10010007",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -138,8 +150,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -154,16 +166,22 @@
         "reason": "journal: Journal of risk and financial management"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 11.0
   },
   "triage": {
     "asset_classes": [

@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "…study uses the newly available data from the CFTC to investigate the market impact of futures trading by large hedge funds and CTAs. Regression results…",
+      "snippet": "…nd soybean contracts are only lightly traded through their existence. Liquidity in these markets shifts in late June from the July contract to the ne…",
       "value": true
     },
     "code_url": {
@@ -20,15 +21,22 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "seasonality_calendar",
+      "technical_indicators",
+      "trend_following"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Commodity futures"
+    ],
     "methods": [
       "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e ratios across holding periods a joint test statistic is needed. The Bonferroni inequality provides a simple means for testing the joint null hypothe…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
@@ -37,18 +45,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ample period considered is the previous six-month period from October 1993 through March 1994.4 In this case, only six of 78 variance ratios are significantly diff…",
+      "value": 1994
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ample period considered is the previous six-month period from October 1993 through March 1994.4 In this case, only six of 78 variance ratios are significantly diff…",
+      "value": 1993
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ample period considered is the previous six-month period from October 1993 through March 1994.4 In this case, only six of 78 variance ratios are significantly diff…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,10 +74,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…study uses the newly available data from the CFTC to investigate the market impact of futures trading by large hedge funds and CTAs. Regression results…",
+      "snippet": "…well aware of the size of their own trading volume, seek to minimize slippage and other costs associated with large volume orders in less liquid ma…",
       "value": true
     },
     "walk_forward": {
@@ -79,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 42385,
+    "pages": 30,
+    "source": "open-access copy listed by OpenAlex: https://ageconsearch.umn.edu/record/18935/files/cp00ho01.pdf"
+  },
   "id": "the-effects-of-futures-trading-by-large-hedge-funds-and-ctas-on-market",
   "key": "doi:10.22004/ag.econ.18935",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -117,14 +130,14 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "no out-of-sample test mentioned; controls for multiple testing"
       },
       {
         "max_points": 15.0,
@@ -145,16 +158,14 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 17.0
+    "total": 28.0
   },
   "triage": {
     "asset_classes": [

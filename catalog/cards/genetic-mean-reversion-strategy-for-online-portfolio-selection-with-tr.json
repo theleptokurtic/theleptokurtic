@@ -1,14 +1,15 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…of Interest: The authors declare no conﬂict of interest. Appendix A. Scalability of GMR We conducted experiments to test whether GMR scales well…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…taset in .mat and .csv formats is available at the following address: https://github.com/uramoon/mr_dataset (Accessed on: 13 February 2022). A detailed description of the datase…",
+      "value": "https://github.com/uramoon/mr_dataset"
     },
     "data_public": {
       "method": "heuristic",
@@ -21,13 +22,19 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "factor_investing",
       "mean_reversion",
-      "allocation_portfolio"
+      "momentum",
+      "trend_following"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "389 stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -69,10 +76,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "Genetic Mean Reversion Strategy for Online Portfolio Selection with Transaction Costs Online portfolio selection (OLPS) is a procedure for allocating portf…",
+      "snippet": "Genetic Mean Reversion Strategy for Online Portfolio Selection with Transaction Costs /gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00…",
       "value": true
     },
     "walk_forward": {
@@ -82,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 47600,
+    "pages": 20,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7390/10/7/1073/pdf?version=1648540126"
+  },
   "id": "genetic-mean-reversion-strategy-for-online-portfolio-selection-with-tr",
   "key": "doi:10.3390/math10071073",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -139,14 +151,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -155,14 +167,12 @@
         "reason": "journal: Mathematics"
       }
     ],
-    "coverage": 0.5,
-    "flags": [
-      "abstract_only"
-    ],
-    "grade": "D",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 30.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [

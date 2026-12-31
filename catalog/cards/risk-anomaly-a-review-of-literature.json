@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hoice of universe- developed countries vs. emerging markets, size and liquidity of the stocks • Weighing scheme: Equally weighted vs. value weighted…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,13 +18,21 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": "…cases. This surprising contradiction to classic finance theory led by CAPM has held its ground over long periods of time, across different marke…",
+      "snippet": "…well. This surprising contradiction to classic finance theory led by CAPM has held its ground over long periods of time, across different marke…",
       "value": "CAPM"
     },
     "families": [
-      "factor_investing"
+      "allocation_portfolio",
+      "factor_investing",
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "CRSP stocks"
+    ],
     "methods": [],
     "multiple_testing": {
       "method": "heuristic",
@@ -37,23 +46,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ionship between beta and cross section of returns in U.S. markets for 1963-1990 period. (Haugen & Baker, 1991) and (Haugen & Baker, 1996) offer initi…",
+      "value": 1990
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ionship between beta and cross section of returns in U.S. markets for 1963-1990 period. (Haugen & Baker, 1991) and (Haugen & Baker, 1996) offer initi…",
+      "value": 1963
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ionship between beta and cross section of returns in U.S. markets for 1963-1990 period. (Haugen & Baker, 1991) and (Haugen & Baker, 1996) offer initi…",
+      "value": 27.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…variance) would outperform the Wilshire 5000 index (provide a higher Sharpe ratio3). Today, the body of research supporting the low risk anomaly studies…",
+      "value": 3.0
     },
     "simulation_only": {
       "method": "heuristic",
@@ -66,11 +75,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…stment strategy vis-à-vis value weighted market portfolio in light of transaction cost, impact cost, taxes and such other microstructure issues. Asian Journ…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +88,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 33452,
+    "pages": 14,
+    "source": "open-access copy listed by OpenAlex: https://www.macrothink.org/journal/index.php/ajfa/article/download/8262/6838"
+  },
   "id": "risk-anomaly-a-review-of-literature",
   "key": "doi:10.5296/ajfa.v7i2.8262",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -114,14 +128,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 15.59: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "27 years of data"
       },
       {
         "max_points": 20.0,
@@ -132,8 +146,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -148,16 +162,14 @@
         "reason": "journal: Asian Journal of Finance & Accounting"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 66.0
   },
   "triage": {
     "asset_classes": [
@@ -171,5 +183,8 @@
     "region": "unknown",
     "relevance": 0.36
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-31"
+  }
 }

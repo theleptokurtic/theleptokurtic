@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ovement or comovement is reflected in prices only with a lag due to a capacity constraint in information processing (Cohen and Frazzini (2008), Cohe…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,19 +13,28 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tfolios based on the signals. A. CFTC Positions Data We use positions data and trader classification from the publicly available CFTC DCOT reports. The report provides weekly information on aggregat…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e to the Carhart (1997) 4-factor model and the Fama and French (2015) 5-factor model, we show that abnormal return remains relative to the Stambaugh and Y…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "factor_investing"
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
+      "trend_following"
     ],
     "instruments": [
-      "Commodity futures"
+      "Nasdaq",
+      "Commodity futures",
+      "CRSP stocks",
+      "17 Stocks"
     ],
     "methods": [
       "econometric"
@@ -41,23 +51,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…djusted by the delisting returns. Overall, our panel sample from Jan. 2007 to Mar. 2020 has 116,340 observations on the firm-week level, and contains 341 fir…",
+      "value": 2020
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…djusted by the delisting returns. Overall, our panel sample from Jan. 2007 to Mar. 2020 has 116,340 observations on the firm-week level, and contains 341 fir…",
+      "value": 2007
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…djusted by the delisting returns. Overall, our panel sample from Jan. 2007 to Mar. 2020 has 116,340 observations on the firm-week level, and contains 341 fir…",
+      "value": 13.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…5 2.33 2.36 2.30 2.29 t-Stat 2.61 3.27 3.01 3.24 2.18 2.88 Annualized Sharpe ratio 0.72 0.90 0.83 0.89 0.60 0.79 Cumulative return of $1 invested 4.45 6.54 5…",
+      "value": 0.72
     },
     "simulation_only": {
       "method": "heuristic",
@@ -67,26 +77,31 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…0.29 0.19 0.25 Std. Dev. (%, per week) 2.26 2.25 2.33 2.36 2.30 2.29 t-Stat 2.61 3.27 3.01 3.24 2.18 2.88 Annualized Sharpe ratio 0.72 0.90 0.83 0.89…",
+      "value": 2.61
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…we require a minimum coverage of three analysts per stock. Exogenous transaction costs, demand pressure, inventory, and search friction risk are all possibl…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n of the MM Net Change (NET) signal into two components by running an expanding window recursive estimation separately for each commodity c and week t: NETc…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 105956,
+    "pages": 30,
+    "source": "open-access copy listed by OpenAlex: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1BE53A3150FC165F3A509BCBBC23A692/S0022109023000066a.pdf/div-class-title-is-there-smart-money-how-information-in-the-commodity-futures-market-is-priced-into-the-cross-section-of-stock-returns-with-delay-div.pdf"
+  },
   "id": "is-there-smart-money-how-information-in-the-commodity-futures-market-i",
   "key": "doi:10.1017/s0022109023000066",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,32 +143,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "t-stat = 2.61: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "13 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -162,16 +177,14 @@
         "reason": "journal: Journal of Financial and Quantitative Analysis"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 63.0
   },
   "triage": {
     "asset_classes": [
@@ -185,5 +198,8 @@
     "region": "unknown",
     "relevance": 0.39
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-31"
+  }
 }

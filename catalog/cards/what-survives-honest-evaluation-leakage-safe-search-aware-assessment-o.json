@@ -5,8 +5,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ng; the tradeable universe is re-selected point-in-time from trailing liquidity, so universe membership embeds no future information. Relation to str…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -15,48 +15,63 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ses. Raw market data were obtained from Tiingo, SEC EDGAR, GDELT, and FRED under their respective terms of use and cannot be redistributed by th…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
+    "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following",
+      "volatility"
+    ],
+    "instruments": [
+      "39 ETFs"
+    ],
     "methods": [
-      "llm"
+      "reinforcement_learning",
+      "llm",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": "…on: a deliberately leaky oracle posting a Sharpe ratio of 35 survives Deflated Sharpe and probability-of-backtest-overfitting testing completely. Second, t…",
+      "snippet": "…words: large language models algorithmic trading backtest overfitting deflated Sharpe ratio data leakage agent evaluation ABSTRACT Large language models (L…",
       "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…ct, and borrow costs, honest evaluation certifies passive benchmarks (out-of-sample confidence intervals excluding zero), rejects every LLM-discovered st…",
+      "snippet": "…eated runs), catching selection luck, predicted rank degradation, and out-of-sample collapse through complementary instruments,andevaluatesahumantrader’s…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…3 liquid US large-capitalization stocks plus the SPY benchmark(Tiingo,2015–2026).Thetradeablesetisre-selectedpoint-in-timeasthetop200namesbytrailing6…",
+      "value": 2026
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…3 liquid US large-capitalization stocks plus the SPY benchmark(Tiingo,2015–2026).Thetradeablesetisre-selectedpoint-in-timeasthetop200namesbytrailing6…",
+      "value": 2015
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…3 liquid US large-capitalization stocks plus the SPY benchmark(Tiingo,2015–2026).Thetradeablesetisre-selectedpoint-in-timeasthetop200namesbytrailing6…",
+      "value": 11.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…indicates the caution, with the discovery collapsing to an evaluation Sharpe of 0.18 (+4.7% over fouryears,CI[−0.80,+1.14])whilebuy-and-holdreturned+40.8%…",
+      "value": 0.18
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,11 +84,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ity universe and a 39-ETF multi-asset universe, with realistic costs (commissions, spreads, square-root market impact, short borrow) and held-out evalu…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +97,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 50140,
+    "pages": 15,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2608.27734v1"
+  },
   "id": "what-survives-honest-evaluation-leakage-safe-search-aware-assessment-o",
   "key": "arxiv:2608.27734",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "Large language models (LLMs) are increasingly used to discover trading strategies, and much of the resulting literature shares a methodological weakness: many candidate strategies are generated, the best is reported, and neither look-ahead bias nor the intensity of the search behind the reported result is corrected for. We present a strategy-discovery system that makes both corrections structural rather than procedural. First, the agent can only act through registry-validated tools whose feature space excludes look-ahead by construction; we show that this guardrail is not redundant with statistical correction: a deliberately leaky oracle posting a Sharpe ratio of 35 survives Deflated Sharpe and probability-of-backtest-overfitting testing completely. Second, the system records every strategy evaluation its search performs and deflates all reported performance by that trial count, tracing how the best in-sample Sharpe ratio climbs with each trial while the deflation threshold, driven by the agent's own search, climbs faster. Across a 453-stock point-in-time US equity universe and a 39-ETF multi-asset universe with realistic transaction, impact, and borrow costs, honest evaluation certifies passive benchmarks (out-of-sample confidence intervals excluding zero), rejects every LLM-discovered strategy (across two frontier models, search budgets up to one hundred candidates, and five repeated runs), catching selection luck, predicted rank degradation, and out-of-sample collapse through complementary instruments, and evaluates a human trader's production rule system under identical instruments. The framework formalizes why pre-registered hypotheses earn lower evidential bars than brute search, and quantifies the sample sizes that credible certification of moderate edges actually requires.",
     "abstract_license": "CC0",
@@ -116,13 +136,13 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.60: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "11 years of data"
       },
       {
         "max_points": 20.0,
@@ -133,14 +153,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -149,22 +169,12 @@
         "reason": "preprint with later publication (https://doi.org/10.48550/arxiv.2608.27734)"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
-    "penalties": [
-      {
-        "max_points": 0.0,
-        "name": "Overfitting risk",
-        "points": -10.0,
-        "reason": "flexible model (llm) on a short or unstated sample"
-      }
-    ],
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "C",
+    "penalties": [],
     "rubric_version": "1.0",
-    "total": 11.0
+    "total": 54.0
   },
   "triage": {
     "asset_classes": [

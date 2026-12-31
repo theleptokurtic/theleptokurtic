@@ -1,0 +1,179 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": "…this holds for commodities using Bloomberg total-return indices of 15 liquid commodity futures (2008–September 2026) and six Invesco DB commodity…",
+      "value": true
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum"
+    ],
+    "instruments": [
+      "Commodity futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…using Bloomberg total-return indices of 15 liquid commodity futures (2008–September 2026) and six Invesco DB commodity exchange-traded funds (ETFs; 2008–2025)…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…using Bloomberg total-return indices of 15 liquid commodity futures (2008–September 2026) and six Invesco DB commodity exchange-traded funds (ETFs; 2008–2025)…",
+      "value": 2008
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…using Bloomberg total-return indices of 15 liquid commodity futures (2008–September 2026) and six Invesco DB commodity exchange-traded funds (ETFs; 2008–2025)…",
+      "value": 18.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": "…anking led at low frequencies (semiannual median: USD 100 to USD 170, Sharpe ratio 0.17), but no difference was statistically significant (reality check p=0.…",
+      "value": 0.17
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-31",
+  "fulltext": null,
+  "id": "should-commodity-investors-chase-the-winners-momentum-median-and-contr",
+  "key": "doi:10.3390/commodities0004661003",
+  "last_updated": "2026-12-31",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Aryan Meena",
+      "Eugene Pinsky"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.3390/commodities0004661003",
+    "journal_ref": null,
+    "pdf_url": "https://doi.org/10.3390/commodities0004661003",
+    "published": "2026-12-30",
+    "source": "openalex",
+    "source_id": "W7255207220",
+    "title": "Should Commodity Investors Chase the Winners? Momentum, Median, and Contrarian Rotation in Commodity Futures and ETFs",
+    "url": "https://doi.org/10.3390/commodities0004661003",
+    "venue": "Commodities",
+    "venue_lists": [
+      "cwts-core",
+      "doaj",
+      "norway-1"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 0.72: not statistically significant"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "18 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Commodities"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only",
+      "scope_review"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 25.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs",
+      "futures"
+    ],
+    "decision": "review",
+    "reasons": [
+      "market/region not stated in the abstract"
+    ],
+    "region": "unknown",
+    "relevance": 0.66
+  },
+  "verification": null
+}

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e (SMB), book-to-market (HML), profitability (RMW), investment (CMA), liquidity (LIQ), finance (FIN), and post-earnings announcement drift (PEAD) at…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,19 +13,35 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ch factors, risk-free rate, and industry classification data are from Kenneth French’s data library.14 The Fama-French factor data includes the excess mar…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…2002) illiquidity measure. Panel A of Table 8 presents the respective FF5, q-factor, BS6, and DHS3 alpha spreads between high-βMEI and low-βMEI…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "sentiment_text"
+      "carry_term_structure",
+      "event_driven",
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "value_fundamental",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "CRSP stocks",
+      "1000 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -37,23 +54,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…inancial statements. The index is available for a period of 12 years (2003-2014) but as we estimate rolling regressions of 60-months to measure beta,…",
+      "value": 2014
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…inancial statements. The index is available for a period of 12 years (2003-2014) but as we estimate rolling regressions of 60-months to measure beta,…",
+      "value": 2003
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…inancial statements. The index is available for a period of 12 years (2003-2014) but as we estimate rolling regressions of 60-months to measure beta,…",
+      "value": 11.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…-French five-factor alphas in about 75% of the cases, with an average Sharpe ratio of 1.33 over our sample period. Further, a $1 investment in the long-only hig…",
+      "value": 1.33
     },
     "simulation_only": {
       "method": "heuristic",
@@ -63,26 +80,31 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…alue-weighted abnormal returns ranging from 0.53% to 0.75% per month (t-statistics = 3.25 to 4.24, respectively) on a risk- adjusted basis. This emotion beta-b…",
+      "value": 3.25
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n beta stocks in 1995 grows to about $21 by 2022. We acknowledge that transaction costs are an important consideration, as monthly rebalancing and short sale…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…predict the cross-sectional stock returns in the following month. Our rolling window estimation method is similar to that of Bali et al. (2017), and Addoum and Ku…",
+      "value": true
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 79439,
+    "pages": 48,
+    "source": "open-access copy found by Unpaywall: https://centaur.reading.ac.uk/122581/1/UTF-8FAJ%2BMain%2BPaper.pdf"
+  },
   "id": "investor-emotions-and-asset-prices",
   "key": "doi:10.1080/0015198x.2025.2509485",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -123,32 +145,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 3.25: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "11 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -157,16 +179,14 @@
         "reason": "Financial Analysts Journal (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 79.0
   },
   "triage": {
     "asset_classes": [
@@ -180,5 +200,8 @@
     "region": "unknown",
     "relevance": 0.48
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-31"
+  }
 }

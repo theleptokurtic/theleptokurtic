@@ -1,0 +1,176 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "trend_following",
+      "microstructure_execution"
+    ],
+    "instruments": [
+      "Nasdaq",
+      "E-mini S&P 500 futures"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…Strategies under LucidPro 25K Evaluation Rules - Nasdaq-100, January 2019 - November 2026 A breakout and retest of the 10:00–10:30 a.m. New York range on the N…",
+      "value": 2026
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…Strategies under LucidPro 25K Evaluation Rules - Nasdaq-100, January 2019 - November 2026 A breakout and retest of the 10:00–10:30 a.m. New York range on the N…",
+      "value": 2019
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…Strategies under LucidPro 25K Evaluation Rules - Nasdaq-100, January 2019 - November 2026 A breakout and retest of the 10:00–10:30 a.m. New York range on the N…",
+      "value": 7.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2026-12-31",
+  "fulltext": null,
+  "id": "can-a-10-a-m-breakout-pass-a-prop-firm-evaluation-the-10-00-range-brea",
+  "key": "doi:10.5281/zenodo.25771582",
+  "last_updated": "2026-12-31",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Abdul Rasheed Syed"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.25771582",
+    "journal_ref": null,
+    "pdf_url": "https://zenodo.org/records/25771583/files/Syed_10am_Breakout_PropFirm_DOI_25771583.pdf",
+    "published": "2026-12-30",
+    "source": "openalex",
+    "source_id": "W7255054795",
+    "title": "Can a 10 a.m. Breakout Pass a Prop-Firm Evaluation? The 10:00 Range Breakout and Retest Tested Against 54 Intraday Strategies under LucidPro 25K Evaluation Rules - Nasdaq-100, January 2019 - November 2026",
+    "url": "https://doi.org/10.5281/zenodo.25771582",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 10.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "futures"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, futures; region us; relevance 0.57"
+    ],
+    "region": "us",
+    "relevance": 0.57
+  },
+  "verification": null
+}

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tial factors. The high dimensionality of potential factors limits the capacity of conventional statistical inference on factor loadings. Standard OL…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,25 +13,35 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…MKT and 11 individual anomalies are obtained from the data library of Kenneth French (http:// mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n step: i) a 4-factor model including MKT, BAB, LRSK, and CRDT; ii) a 6-factor model including MKT, BAB, LRSK, TSMOM, AGR, and CRDT; and iii) a 9-factor m…",
+      "value": "Fama-French 6"
     },
     "families": [
-      "trend_following",
+      "carry_term_structure",
       "factor_investing",
-      "regime_macro"
+      "mean_reversion",
+      "momentum",
+      "regime_macro",
+      "seasonality_calendar",
+      "trend_following",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hedge fund industry portfolios. 2. Candidate Factors Given there are multiple testing assets at the fund level and category level, we calculate the fractio…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
@@ -39,18 +50,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…percentiles of each factor over the entire sample period from January 1997 to August 2019.10 C. Method It is reasonable to assume that not all potential factor…",
+      "value": 2019
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…percentiles of each factor over the entire sample period from January 1997 to August 2019.10 C. Method It is reasonable to assume that not all potential factor…",
+      "value": 1997
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…percentiles of each factor over the entire sample period from January 1997 to August 2019.10 C. Method It is reasonable to assume that not all potential factor…",
+      "value": 22.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -65,10 +76,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…he first column exhibits the highest alpha of 0.16 with a significant t-statistic of 2.09, whereas both the 6-factor and 9-factor models have smaller alphas wi…",
+      "value": 2.09
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +92,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 101738,
+    "pages": 34,
+    "source": "open-access copy listed by OpenAlex: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D4A8F2EEF79625CDD7B72C990AE91351/S0022109025101270a.pdf/div-class-title-anomalies-as-new-hedge-fund-factors-div.pdf"
+  },
   "id": "anomalies-as-new-hedge-fund-factors",
   "key": "doi:10.1017/s0022109025101270",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -129,32 +145,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "t-stat = 2.09: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "22 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 8.0,
-        "reason": "out-of-sample test; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -163,16 +179,14 @@
         "reason": "journal: Journal of Financial and Quantitative Analysis"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 14.0
+    "total": 63.0
   },
   "triage": {
     "asset_classes": [
@@ -185,5 +199,8 @@
     "region": "unknown",
     "relevance": 0.9
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2026-12-31"
+  }
 }

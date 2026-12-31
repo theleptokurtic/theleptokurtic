@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…We make the choice of using average daily volume (ADV) as a proxy for liquidity.4 ADV is simply the average volume 1|·| denotes the dimension of a ve…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,36 +22,47 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
       "stat_arb_pairs",
       "technical_indicators",
-      "microstructure_execution"
+      "trend_following"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "42 stocks"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…st overﬁtting, by estimating the probability of back-test overﬁtting (PBO) inherent in multiple simulations of the algorithm on subsets of hist…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…egy be considered a statistical arbitrage, and can it generalise well out-of-sample? Concretely, here we are concerned with the idea of understanding whe…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…01. The data set consists of data for 42 stocks over the period 01-01-2005 to 29-04-2016 however we will only utilise the stocks which traded more than 60% of…",
+      "value": 2016
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…01. The data set consists of data for 42 stocks over the period 01-01-2005 to 29-04-2016 however we will only utilise the stocks which traded more than 60% of…",
+      "value": 2005
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…01. The data set consists of data for 42 stocks over the period 01-01-2005 to 29-04-2016 however we will only utilise the stocks which traded more than 60% of…",
+      "value": 11.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,10 +80,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…costs. The estimates of trading strategy success, cost of trading and slippage are considered along with an offline benchmark portfolio algorithm fo…",
+      "snippet": "…. As a note, here, the CRP strategies we consider are long-only. 2.5. Transaction Costs and Market Frictions Apart from the (direct) transaction fees (commis…",
       "value": true
     },
     "walk_forward": {
@@ -81,10 +93,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 95802,
+    "pages": 35,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1903.02228"
+  },
   "id": "learning-the-dynamics-of-technical-trading-strategies",
   "key": "doi:10.1080/14697688.2020.1869292",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -131,20 +148,20 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "11 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -159,16 +176,14 @@
         "reason": "Quantitative Finance (ABDC A)"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 19.0
+    "total": 54.0
   },
   "triage": {
     "asset_classes": [

@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,16 +18,22 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…from the corresponding author upon reasonable request. Data Citation [Fama-French Factors] Fama, E.F. and French, K.R.; 1993; http://mba.tuck.dartmouth.edu/pag…",
+      "value": "Fama-French 3"
     },
     "families": [
-      "momentum"
+      "carry_term_structure",
+      "factor_investing",
+      "momentum",
+      "value_fundamental",
+      "volatility"
     ],
     "instruments": [
       "Commodity futures"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -34,23 +41,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…y management from the 12-month momentum and market portfolio, but the out-of-sample results show that volatility management fails to improve real-time pe…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…with that of the commodity futures portfolios, which is from January 1979 to December 2017. We use the daily and monthly factor return data provided by Kenneth…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…with that of the commodity futures portfolios, which is from January 1979 to December 2017. We use the daily and monthly factor return data provided by Kenneth…",
+      "value": 1979
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…with that of the commodity futures portfolios, which is from January 1979 to December 2017. We use the daily and monthly factor return data provided by Kenneth…",
+      "value": 38.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -65,10 +72,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…or example, in case of BS, b1 appears to be marginally significant as t-statistics = 1.76 and the R2 value is also extremely low as 0.67%. In case of MOM1, the…",
+      "value": 1.76
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -76,15 +83,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…factors using a fixed rolling window (120 months) instead of using an expanding window and investigate the improvement from applying volatility management i…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 61688,
+    "pages": 47,
+    "source": "open-access copy listed by OpenAlex: https://strathprints.strath.ac.uk/82764/1/Kang_Kwon_JFM_2020_Volatility_managed_commodity_futures_portfolios.pdf"
+  },
   "id": "volatilitymanaged-commodity-futures-portfolios",
   "key": "doi:10.1002/fut.22175",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,19 +137,19 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = 1.76: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "38 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -158,16 +170,14 @@
         "reason": "Journal of Futures Markets (ABDC A)"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [

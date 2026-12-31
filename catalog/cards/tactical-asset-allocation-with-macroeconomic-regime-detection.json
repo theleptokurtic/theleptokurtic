@@ -9,13 +9,13 @@
       "value": null
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of klmtseng/regime-conditioned-allocation cites 2503.11499",
+      "value": "https://github.com/klmtseng/regime-conditioned-allocation"
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": "…timize portfolio allocations. Using a macroeconomic data set from the FRED-MD database, our approach employs a modified k-means algorithm to ens…",
+      "snippet": "…ze portfolio allocations. Utilizing a macroeconomic data set from the FRED-MD database, our approach employs a modified k-means algorithm to ens…",
       "value": true
     },
     "factor_model": {
@@ -25,11 +25,19 @@
     },
     "families": [
       "allocation_portfolio",
-      "regime_macro"
+      "carry_term_structure",
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -43,23 +51,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Data Services (WRDS). The ETF dataset covers the period from February 2000 to December 2022. After merging the two datasets, the final dataset comprises 746 mont…",
+      "value": 2022
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Data Services (WRDS). The ETF dataset covers the period from February 2000 to December 2022. After merging the two datasets, the final dataset comprises 746 mont…",
+      "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Data Services (WRDS). The ETF dataset covers the period from February 2000 to December 2022. After merging the two datasets, the final dataset comprises 746 mont…",
+      "value": 22.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t Rank p-value Panel A: Naive Random vs not Random Regimes Portfolios Sharpe 1.333 1.667 0.082* Sortino 1.167 1.833 0.019** MaxDD 1.500 1.500 0.480 % Po…",
+      "value": 1.333
     },
     "simulation_only": {
       "method": "heuristic",
@@ -72,7 +80,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,15 +88,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…on models. Using this estimation window, we implement a fixed-window, walk-forward prediction exercise, where predictions are made one month ahead. We u…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2026-12-31",
+    "characters_read": 61574,
+    "pages": 26,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2503.11499v2"
+  },
   "id": "tactical-asset-allocation-with-macroeconomic-regime-detection",
   "key": "arxiv:2503.11499",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-31",
   "paper": {
     "abstract": "This paper extends the tactical asset allocation literature by incorporating regime modeling using techniques from machine learning. We propose a novel model that classifies current regimes, forecasts the distribution of future regimes, and integrates these forecasts with the historical performance of individual assets to optimize portfolio allocations. Utilizing a macroeconomic data set from the FRED-MD database, our approach employs a modified k-means algorithm to ensure consistent regime classification over time. We then leverage these regime predictions to estimate expected returns and volatilities, which are subsequently mapped into portfolio allocations using various sizing schemes. Our method outperforms traditional benchmarks such as equal-weight, buy-and-hold, and random regime models. Additionally, we are the first to apply a regime detection model from a large macroeconomic dataset to tactical asset allocation, demonstrating significant improvements in portfolio performance. Our work presents several key contributions, including a novel data-driven regime detection algorithm tailored for uncertainty in forecasted regimes and applying the FRED-MD data set for tactical asset allocation.",
     "abstract_license": "CC0",
@@ -134,20 +147,20 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 6.25: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "22 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -158,8 +171,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 4.0,
-        "reason": "public data"
+        "points": 10.0,
+        "reason": "code available; public data"
       },
       {
         "max_points": 10.0,
@@ -168,16 +181,14 @@
         "reason": "None (ABDC A)"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 13.0
+    "total": 76.0
   },
   "triage": {
     "asset_classes": [],
@@ -188,5 +199,33 @@
     "region": "unknown",
     "relevance": 0.93
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of klmtseng/regime-conditioned-allocation cites 2503.11499",
+        "match": "strong",
+        "stars": 1,
+        "url": "https://github.com/klmtseng/regime-conditioned-allocation"
+      },
+      {
+        "evidence": "README of gyeongdokim/macro-signal cites 2503.11499",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/gyeongdokim/macro-signal"
+      },
+      {
+        "evidence": "JATINDHURVE/Regime-Identification-using-Hidden-Markov-Model-and-Portfolio-optimization mentions the paper's title",
+        "match": "title",
+        "stars": 12,
+        "url": "https://github.com/JATINDHURVE/Regime-Identification-using-Hidden-Markov-Model-and-Portfolio-optimization"
+      },
+      {
+        "evidence": "jennyyq/macro_regime_taa mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/jennyyq/macro_regime_taa"
+      }
+    ],
+    "code_checked": "2026-12-31"
+  }
 }

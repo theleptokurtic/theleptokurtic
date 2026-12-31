@@ -28,6 +28,7 @@ from leptokurtic.picks import recent_days
 from leptokurtic.score import GRADES, RUBRIC_VERSION
 from leptokurtic.site.digest import atom_feed, daily_feed, weeks
 from leptokurtic.site.glossary import GLOSSARY, LEARNING_PATH
+from leptokurtic.taxonomy import STRATEGY_TYPES, strategy_types
 
 HERE = Path(__file__).parent
 # each strategy family gets its own colour, used consistently on chips across the site
@@ -151,7 +152,7 @@ def screener_rows(cards: list[dict], reviews: list[dict]) -> list[dict]:
         cands = (d.get("verification") or {}).get("code_candidates") or []
         rows.append({
             "k": "p", "id": d["id"], "t": p["title"], "y": (p["published"] or "")[:4],
-            "fam": x["families"][:4],
+            "fam": x["families"][:4], "ty": strategy_types(x["families"]),
             "a": [a for a in d["triage"]["asset_classes"] if a in ("equities", "etfs", "futures")],
             "r": d["triage"]["region"], "g": display_grade(s["grade"], s["coverage"]), "s": round(s["total"]),
             "sh": v(x, "sharpe"), "ts": v(x, "t_stat"), "yr": v(x, "sample_years"),
@@ -167,7 +168,7 @@ def screener_rows(cards: list[dict], reviews: list[dict]) -> list[dict]:
             continue
         rows.append({
             "k": "r", "id": r["id"], "t": r["title"], "y": str(r.get("data_end") or ""),
-            "fam": r.get("families", [])[:4],
+            "fam": r.get("families", [])[:4], "ty": strategy_types(r.get("families", [])),
             "a": ["futures"] if "futures" in (r.get("portfolio") or "").lower() else ["equities"]
             if re.search(r"stock|equit|s&p|etf", r.get("portfolio") or "", re.I) else [],
             "r": "us", "g": f"R{r['rating']}" if r.get("rating") else "R?", "s": None,
@@ -470,6 +471,14 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     render("paper_to_python.html", out / "paper-to-python.html", page="p2p", root="",
            p2p_colab=f"https://colab.research.google.com/github/{repo_url.split('github.com/')[1]}"
                      "/blob/main/notebooks/paper_to_python.ipynb")
+    from leptokurtic.universal import build_universal
+    uni = build_universal(repo_url.split("github.com/")[1], site_url=ctx["base_url"])
+    write_notebook(uni, out / "notebooks" / "universal_backtest.ipynb")
+    if notebooks_dir:
+        write_notebook(uni, Path(notebooks_dir) / "universal_backtest.ipynb")
+    render("backtest.html", out / "backtest.html", page="backtest", root="",
+           uni_colab=f"https://colab.research.google.com/github/{repo_url.split('github.com/')[1]}"
+                     "/blob/main/notebooks/universal_backtest.ipynb")
     for d in cards:
         render("paper.html", out / "paper" / f"{d['id']}.html", page="paper", root="../", c=d,
                key_terms=paper_terms.get(d["id"], [])[:12])
@@ -511,7 +520,9 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
                                                   separators=(",", ":")), encoding="utf-8")
     render("screener.html", out / "screener.html", page="screener", root="",
            n_rows=len(scr), n_papers_scr=sum(1 for r in scr if r["k"] == "p"),
-           n_reviews_scr=sum(1 for r in scr if r["k"] == "r"))
+           n_reviews_scr=sum(1 for r in scr if r["k"] == "r"),
+           types=[{"key": k, **t, "families": [FAMILY_LABELS[f] for f in t["families"]],
+                   "n": sum(1 for r in scr if k in r["ty"])} for k, t in STRATEGY_TYPES.items()])
     (out / "daily.xml").write_text(daily_feed(pick_days, ctx["base_url"], ctx["site_name"]), encoding="utf-8")
     costs_path = Path(catalog_dir).resolve().parent / "config" / "costs.yaml"
     costs = (yaml.safe_load(costs_path.read_text(encoding="utf-8")) if costs_path.exists() else None) or {}
@@ -552,7 +563,7 @@ def build(catalog_dir: str = "catalog", out_dir: str = "site", base_url: str = "
     urls = (["", "research.html", "start.html", "reviews.html", "methodology.html", "about.html", "resources.html",
              "activity.html",
              "fulltext-wanted.html", "paper-to-python.html", "whats-new.html", "today.html", "costs.html",
-             "screener.html"]
+             "screener.html", "backtest.html"]
             + [f"paper/{d['id']}.html" for d in cards] + glossary_pages
             + [f"review/{r['id']}.html" for r in review_pages])
     (out / "sitemap.xml").write_text(

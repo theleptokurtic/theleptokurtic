@@ -40,6 +40,21 @@ FAMILIES: dict[str, list[str]] = {
                                  r"high[- ]frequency", r"intraday", r"market making"],
 }
 
+# --- Strategy types: the two bets most trading rules make ------------------------------
+# Both are autoregressive in the statistical sense (the sign of the coefficient differs); the names follow common use.
+STRATEGY_TYPES: dict[str, dict] = {
+    "mr": {"label": "Mean reversion", "bet": "Prices snap back after a stretch.",
+           "families": ["mean_reversion", "stat_arb_pairs"]},
+    "ar": {"label": "Autoregression", "bet": "The past predicts the next move, and moves tend to continue.",
+           "families": ["trend_following", "momentum"]},
+}
+
+
+def strategy_types(families: list[str]) -> list[str]:
+    """Which of the two bets a paper is about: one, both, or neither."""
+    return [k for k, t in STRATEGY_TYPES.items() if set(families) & set(t["families"])]
+
+
 # --- Methods (how the signal is built) -- used for overfitting-risk flags --------------
 METHODS: dict[str, list[str]] = {
     "deep_learning": [r"deep (neural|learning)", r"\blstm\b", r"\btransformer", r"convolutional",

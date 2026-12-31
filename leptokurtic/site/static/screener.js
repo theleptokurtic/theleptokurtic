@@ -6,7 +6,7 @@
   const PAGE = 100;
   const GRADE_ORDER = { A: 6, B: 5, C: 4, D: 3, E: 2, NI: 1 };
   const VERDICT_ORDER = { APPROVE: 3, CONDITIONAL: 2, REJECT: 1 };
-  let rows = [], view = [], shown = PAGE, sortKey = "g", sortDir = -1;
+  let rows = [], view = [], shown = PAGE, sortKey = "g", sortDir = -1, type = "";
   const labels = {};
   for (const id of ["f-fam", "f-a"]) {
     for (const o of $(id).options) if (o.value) labels[o.value] = o.textContent;
@@ -29,6 +29,7 @@
     const need = { sh: $("f-sh").checked, oos: $("f-oos").checked, tc: $("f-tc").checked, code: $("f-code").checked, v: $("f-v").checked };
     view = rows.filter((r) => {
       if (q && !(r.t || "").toLowerCase().includes(q)) return false;
+      if (type && !(r.ty || []).includes(type)) return false;
       if (fam && !(r.fam || []).includes(fam)) return false;
       if (a && !(r.a || []).includes(a)) return false;
       if (k && r.k !== k) return false;
@@ -101,7 +102,16 @@
 
   for (const id of ["f-q", "f-yr"]) $(id).addEventListener("input", apply);
   for (const id of ["f-fam", "f-a", "f-g", "f-k", "f-sh", "f-oos", "f-tc", "f-code", "f-v"]) $(id).addEventListener("change", apply);
-  $("f-reset").addEventListener("click", () => { $("scr-form").reset(); apply(); });
+  // The two overarching types. The choice is kept in the address (?type=mr) so a view can be shared.
+  const cards = [...document.querySelectorAll(".type-card")];
+  function setType(t, keep) {
+    type = cards.some((c) => c.dataset.type === t) ? t : "";
+    for (const c of cards) c.setAttribute("aria-pressed", String(c.dataset.type === type));
+    if (keep) history.replaceState(null, "", type ? `?type=${type}` : location.pathname);
+  }
+  for (const c of cards) c.addEventListener("click", () => { setType(c.dataset.type, true); apply(); });
+  setType(new URLSearchParams(location.search).get("type") || "", false);
+  $("f-reset").addEventListener("click", () => { $("scr-form").reset(); setType("", true); apply(); });
   $("f-csv").addEventListener("click", csv);
   $("scr-more").addEventListener("click", () => { shown += PAGE; render(); });
   for (const th of document.querySelectorAll("#scr-table th[aria-sort] button")) {

@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}Universal backtest template · {{ site_name }}{% endblock %}
+{% block description %}One free notebook that tests any daily trading rule on the S&P 500 and the Nasdaq-100 with the same checks: costs, unseen data, walk-forward, luck and overfitting.{% endblock %}
+{% block band %}
+<section class="hero-band">
+  <div class="wrap"><div class="hero">
+    <p class="kicker">Universal backtest template</p>
+    <h1>One test for any strategy.</h1>
+    <p class="lede">Pick a rule, press run, and see how it holds up on the S&amp;P 500 and the Nasdaq-100. Every rule faces the same checks we use on published papers. Free, in your browser, nothing to install.</p>
+    <p class="hero-ctas">
+      <a class="btn btn-primary" href="{{ uni_colab }}" rel="noopener">▶ Open in Google Colab</a>
+      <a class="btn btn-ghost" href="notebooks/universal_backtest.ipynb" download>⬇ Download .ipynb</a>
+    </p>
+  </div></div>
+</section>
+{% endblock %}
+{% block content %}
+<div class="prose" data-pagefind-body><span data-pagefind-filter="type:Guide"></span>
+<h2>Two bets behind most trading rules</h2>
+<div class="bets">
+  <div class="bet mr">
+    <h3>Mean reversion</h3>
+    <svg viewBox="0 0 320 120" role="img" aria-label="Price swings below and above its average and returns to it each time"><line class="avg" x1="8" y1="60" x2="312" y2="60"/><path class="px" d="M8 60 C28 40 40 24 58 26 S92 74 112 94 S146 66 164 42 S196 20 212 34 S240 92 262 94 S292 72 312 58"/><circle class="dot" cx="117" cy="95" r="6"/><circle class="dot" cx="262" cy="94" r="6"/><text x="160" y="80">average</text></svg>
+    <p><b>Prices snap back after a stretch.</b> Buy when the price is unusually far below its average, sell when it returns.</p>
+    <p class="muted">Example in the template: Bollinger bands. <a href="screener.html?type=mr">See the research →</a></p>
+  </div>
+  <div class="bet ar">
+    <h3>Autoregression</h3>
+    <svg viewBox="0 0 320 120" role="img" aria-label="Price keeps moving in the direction it was already going"><path class="px" d="M8 104 C30 98 38 100 54 90 S80 92 98 78 S126 80 144 64"/><path class="avg" d="M144 64 C166 58 180 56 198 44 S232 42 252 30 S288 24 312 12"/><circle class="dot" cx="144" cy="64" r="6"/><text x="152" y="84">forecast from the past</text></svg>
+    <p><b>The past predicts the next move.</b> Usually that means moves continue, as in trend following and momentum.</p>
+    <p class="muted">Example in the template: an AR model, refitted on past data only. <a href="screener.html?type=ar">See the research →</a></p>
+  </div>
+</div>
+<p class="muted small">For the statistically minded: both are autoregressive. A negative coefficient means prices reverse, a positive one means they continue. The template measures which one a market shows, with the variance ratio test of Lo and MacKinlay (1988).</p>
+
+<h2>How it works</h2>
+<div class="steps3">
+  <div class="step3"><span class="n">1</span><h3>Choose</h3><p>Mean reversion, autoregression, or your own rules. To use your own, change three marked lines.</p></div>
+  <div class="step3"><span class="n">2</span><h3>Run</h3><p>In Colab, press <i>Runtime → Run all</i>. It downloads free daily prices and checks them first.</p></div>
+  <div class="step3"><span class="n">3</span><h3>Read</h3><p>Both markets side by side, next to simply holding the index, with the reasons for each verdict.</p></div>
+</div>
+
+<h2>What every rule is tested on</h2>
+<ul>
+  <li><b>Costs:</b> commission, spread, slippage and market impact on every trade.</li>
+  <li><b>Unseen data:</b> the last 20% of history is scored separately.</li>
+  <li><b>Walk-forward:</b> settings chosen on one year are tried on the next quarter, again and again.</li>
+  <li><b>Luck:</b> 1,000 reshuffled histories, and 1,000 random timings with the same time in the market.</li>
+  <li><b>Overfitting:</b> how often the best setting disappoints later.</li>
+  <li><b>Look-ahead:</b> the template changes future prices and checks that past signals do not move.</li>
+</ul>
+
+<h2>Good to know</h2>
+<ul>
+  <li>It uses the funds <b>SPY</b> and <b>QQQ</b>, which follow the same indexes as the ES and NQ futures. It does not model futures contracts themselves.</li>
+  <li>It tests daily rules on one market at a time. It is not for intraday trading or for picking single stocks.</li>
+  <li>The example rules come from textbooks, to show how the template works. Expect them to be rejected often. That is the test doing its job.</li>
+  <li>This is educational scientific research, not investment advice. Your rules and results stay in your own Colab session.</li>
+</ul>
+<p>Full method: <a href="methodology.html">Methodology</a>. All code is free to reuse under the MIT licence: <a href="{{ repo_url }}/blob/main/leptokurtic/universal_rules.py" rel="noopener">the rules</a> and <a href="{{ repo_url }}/blob/main/leptokurtic/validation.py" rel="noopener">the tests</a>.</p>
+</div>
+{% endblock %}

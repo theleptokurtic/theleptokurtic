@@ -10,6 +10,12 @@
 </section>
 
 <section class="scr" aria-label="Screener">
+  <div class="types" role="group" aria-label="Strategy type">
+    <button type="button" class="type-card" data-type="" aria-pressed="true"><b>All strategies</b><span>Every paper and review</span><em>{{ "{:,}".format(n_rows) }}</em></button>
+    {% for t in types %}<button type="button" class="type-card type-{{ t.key }}" data-type="{{ t.key }}" aria-pressed="false"><b>{{ t.label }}</b><span>{{ t.bet }} <small>{{ t.families|join(", ") }}</small></span><em>{{ "{:,}".format(t.n) }}</em></button>
+    {% endfor %}
+  </div>
+  <p class="types-note">Most trading rules make one of these two bets. Some papers study both, and many study neither. Want to try one yourself? <a href="backtest.html">Open the universal backtest template →</a></p>
   <form class="scr-bar" id="scr-form" onsubmit="return false">
     <label class="scr-q"><span class="sr-only">Search titles</span>
       <input type="search" id="f-q" placeholder="Search titles…" autocomplete="off"></label>

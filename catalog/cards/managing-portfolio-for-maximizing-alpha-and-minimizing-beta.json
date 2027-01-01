@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n affect an investment portfolio, including market risk, credit risk, liquidity risk, and operational risk. Market risk is the risk of losses due to…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,7 +22,13 @@
       "value": null
     },
     "families": [
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "value_fundamental"
     ],
     "instruments": [],
     "methods": [],
@@ -66,11 +73,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…have negative consequences, such as lower potential returns or higher transaction costs. Finding the right balance between diversiﬁcation and concentration i…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 43396,
+    "pages": 8,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2304.05900"
+  },
   "id": "managing-portfolio-for-maximizing-alpha-and-minimizing-beta",
   "key": "doi:10.48550/arxiv.2304.05900",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -128,8 +140,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -144,16 +156,15 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 17.0
   },
   "triage": {
     "asset_classes": [],

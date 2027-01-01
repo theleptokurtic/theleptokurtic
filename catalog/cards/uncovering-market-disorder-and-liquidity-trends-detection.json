@@ -1,8 +1,9 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": "Uncovering Market Disorder and Liquidity Trends Detection The primary objective of this paper is to conceive a…",
+      "snippet": "Uncovering Market Disorder and Liquidity Trends Detection Uncovering Market Disorder and Liquidity Trends Dete…",
       "value": true
     },
     "code_url": {
@@ -21,10 +22,16 @@
       "value": null
     },
     "families": [
-      "microstructure_execution"
+      "carry_term_structure",
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
     "instruments": [],
-    "methods": [],
+    "methods": [
+      "classical_ml"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -66,10 +73,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…iveness of optimal execution algorithms, minimizing market impact and transaction costs, and serving as a reliable indicator of market liquidity for market m…",
+      "snippet": "…market are considered since trading slowly can help mitigate implicit transaction costs. Typical indicators in this category include value traded and volatil…",
       "value": true
     },
     "walk_forward": {
@@ -79,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-19",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 54250,
+    "pages": 35,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2310.09273"
+  },
   "id": "uncovering-market-disorder-and-liquidity-trends-detection",
   "key": "doi:10.48550/arxiv.2310.09273",
-  "last_updated": "2026-12-19",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -148,7 +160,6 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],

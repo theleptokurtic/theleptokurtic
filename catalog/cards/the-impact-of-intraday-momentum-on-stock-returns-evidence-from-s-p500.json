@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…or cannot deal with details to escape nocturnal hazards and use high liquidity. Besides, late customers in the last half-hour follow the same way as…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,13 +22,24 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
       "momentum",
-      "microstructure_execution"
+      "seasonality_calendar",
+      "sentiment_text",
+      "technical_indicators",
+      "volatility"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -50,8 +62,8 @@
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n stock sales have performed poorly during the holding period of past 3-months to the 12-months. Besides, these forms of momentum gain are inappropr…",
+      "value": 0.25
     },
     "sharpe": {
       "method": "heuristic",
@@ -69,11 +81,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e substantial than another momentum. It also endures after reasonable transaction costs are considered; in addition to the S&P500 index, it is also strong an…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +94,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 52393,
+    "pages": 18,
+    "source": "open-access copy listed by OpenAlex: https://doi.org/10.15240/tul/001/2021-4-008"
+  },
   "id": "the-impact-of-intraday-momentum-on-stock-returns-evidence-from-s-p500",
   "key": "doi:10.15240/tul/001/2021-4-008",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -130,8 +147,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "0.25 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -142,8 +159,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -158,15 +175,12 @@
         "reason": "journal: E+M Ekonomie a Management"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 24.0
   },
   "triage": {
     "asset_classes": [

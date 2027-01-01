@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,6 +22,7 @@
       "value": null
     },
     "families": [
+      "factor_investing",
       "volatility"
     ],
     "instruments": [],
@@ -32,23 +34,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…right of which correspond to the training period (2016–2017) and the test period (2018), respectively. SPX VIX mean deviation skewness kurtosis mean d…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hod or Monte Carlo simulation. Our experiment using options data from 2016 to 2018 shows that the model reduces the errors on the training sets of the S…",
+      "value": 2018
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hod or Monte Carlo simulation. Our experiment using options data from 2016 to 2018 shows that the model reduces the errors on the training sets of the S…",
+      "value": 2016
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…dures using a numerical scheme. Our experiment using options data for 3 years shows that the model reduces about 20% of the errors for a single‐sca…",
-      "value": 3.0
+      "snippet": "…hod or Monte Carlo simulation. Our experiment using options data from 2016 to 2018 shows that the model reduces the errors on the training sets of the S…",
+      "value": 2.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,7 +68,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +81,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 29618,
+    "pages": 16,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1909.10187"
+  },
   "id": "consistent-and-efficient-pricing-of-spx-and-vix-options-under-multisca",
   "key": "doi:10.1002/fut.22190",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -131,13 +138,13 @@
         "max_points": 20.0,
         "name": "Sample length",
         "points": 3.0,
-        "reason": "3 years of data (short: few regimes covered)"
+        "reason": "2 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -158,16 +165,14 @@
         "reason": "Journal of Futures Markets (ABDC A)"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 12.0
+    "total": 20.0
   },
   "triage": {
     "asset_classes": [],

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s that during the recent financial crisis, the returns from providing liquidity increased and the stocks traded by hedge funds that used Lehman Broth…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,11 +18,17 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…hows, the differences between required returns on equity based on the CAPM and those based on downside risk can be substantia. 3.3. Hedge Funds…",
+      "value": "CAPM"
     },
-    "families": [],
+    "families": [
+      "event_driven",
+      "momentum",
+      "regime_macro",
+      "trend_following"
+    ],
     "instruments": [
+      "S&P 500",
       "Dow Jones"
     ],
     "methods": [],
@@ -37,23 +44,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…e) and Credit Suisse Hedge Fund Index. The Data is taken from January 1994 to December 2018 and is taken from Credit Suisse Hedge fund database. The study finds…",
-      "value": 2018
+      "snippet": "…tters After calculating the Calmar ratio for the full sample (January 1996 to De- cember 2017) we take the average value to arrive at the Calmar ratio for hedge fu…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…e) and Credit Suisse Hedge Fund Index. The Data is taken from January 1994 to December 2018 and is taken from Credit Suisse Hedge fund database. The study finds…",
-      "value": 1994
+      "snippet": "…tters After calculating the Calmar ratio for the full sample (January 1996 to De- cember 2017) we take the average value to arrive at the Calmar ratio for hedge fu…",
+      "value": 1996
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…e) and Credit Suisse Hedge Fund Index. The Data is taken from January 1994 to December 2018 and is taken from Credit Suisse Hedge fund database. The study finds…",
-      "value": 24.0
+      "snippet": "…tters After calculating the Calmar ratio for the full sample (January 1996 to De- cember 2017) we take the average value to arrive at the Calmar ratio for hedge fu…",
+      "value": 21.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eturn for per unit of volatility. In Table 6, we see that the highest Sharpe ratio is 0.345 and it belongs to Event Driven Distressed Hedge Fund Index. It can be…",
+      "value": 0.345
     },
     "simulation_only": {
       "method": "heuristic",
@@ -66,7 +73,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +86,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 52932,
+    "pages": 22,
+    "source": "open-access copy listed by OpenAlex: https://www.scirp.org/journal/PaperDownload.aspx?paperID=94782"
+  },
   "id": "performance-characteristics-of-hedge-fund-indices",
   "key": "doi:10.4236/tel.2019.96138",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -115,13 +127,13 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "implied t (Sharpe x sqrt(years)) = 1.58: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
         "points": 20.0,
-        "reason": "24 years of data"
+        "reason": "21 years of data"
       },
       {
         "max_points": 20.0,
@@ -132,8 +144,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -148,15 +160,12 @@
         "reason": "journal: Theoretical Economics Letters"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 31.0
   },
   "triage": {
     "asset_classes": [

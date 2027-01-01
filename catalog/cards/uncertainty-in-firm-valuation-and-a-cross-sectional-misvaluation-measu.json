@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…riability of the UMO factor, was dramatically reduced. The subsequent liquidity crisis induced a signiﬁcant misvaluation in several sectors, which le…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,19 +13,28 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…al growth rate g is equal to the 5-year T bond rate obtained from the FRED database (Federal Reserve Bank in St. Louis). 2.2 The revenues model…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…when CB-GR and B-HR are employed LSV LSV +FF3 +MOM LSV +FF3 +UMO LSV +FF5 +MOM +UMO LSV⊥ +FF5 +MOM +UMO LSVCB-GR 0.026 0.033 0.354◦ 0.228 [0.14…",
+      "value": "Fama-French 5"
     },
     "families": [
-      "factor_investing"
+      "factor_investing",
+      "momentum",
+      "seasonality_calendar",
+      "sentiment_text",
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "138 stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -32,28 +42,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…the loadings of LSV,we investigate this relation in an in-sample and out-of-sample setting.7 Table 7 exhibits in-sample Fama-MacBeth results based on mo…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…gins and discount factors Our analysis covers the period from January 2009 to December 2017. We estimate the margins in (2) reconstructing the operating cash ﬂow…",
+      "value": 2017
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…gins and discount factors Our analysis covers the period from January 2009 to December 2017. We estimate the margins in (2) reconstructing the operating cash ﬂow…",
+      "value": 2009
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…gins and discount factors Our analysis covers the period from January 2009 to December 2017. We estimate the margins in (2) reconstructing the operating cash ﬂow…",
+      "value": 8.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t Cap. (%) 34 16 50 100 Avg. Annual Return(%) 17.63 18.07 20.83 19.04 Sharpe Ratio 1.05 1.15 1.43 1.24 Sortino Ratio 1.36 1.48 1.87 1.59 For each portfolio,…",
+      "value": 1.05
     },
     "simulation_only": {
       "method": "heuristic",
@@ -66,7 +76,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 67008,
+    "pages": 31,
+    "source": "open-access copy listed by OpenAlex: https://link.springer.com/content/pdf/10.1007/s10436-022-00423-w.pdf"
+  },
   "id": "uncertainty-in-firm-valuation-and-a-cross-sectional-misvaluation-measu",
   "key": "doi:10.1007/s10436-022-00423-w",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -123,32 +138,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.97: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -157,15 +172,12 @@
         "reason": "journal: Annals of Finance"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 43.0
   },
   "triage": {
     "asset_classes": [

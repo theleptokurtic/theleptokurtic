@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,19 +13,32 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e Federal Reserve Economic Database of the Bank of St. Louis (https://fred.stlouisfed.org/). The original sample comprised 4,280 daily observati…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r stock volatility, which can roughly be divided into one-, two-, and three-factor models. First, two mean-reverting volatility models are widely used in the…",
+      "value": "Fama-French 3"
     },
     "families": [
+      "allocation_portfolio",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "regime_macro",
       "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "VIX futures"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -32,22 +46,22 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…�1 𝑁𝑁 � �𝑉𝑉�𝑡𝑡 − 𝑉𝑉𝑡𝑡� 2 𝑟𝑟+𝑁𝑁 𝑡𝑡=𝑟𝑟+1 (18) where N is the number of out-of-sample observations, 𝑉𝑉𝑡𝑡 is the realized value of the VIX, and 𝑉𝑉�𝑡𝑡 is the…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…recasting VIX with Stock and Oil Prices Using daily observations from 2004 to 2020, we find that separately, both stocks and oil price variables improve…",
+      "snippet": "…nal Chiayi University, Taiwan Abstract1 Using daily observations from 2004 to 2020, we find that separately, both stocks and oil price variables improve…",
       "value": 2020
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…recasting VIX with Stock and Oil Prices Using daily observations from 2004 to 2020, we find that separately, both stocks and oil price variables improve…",
+      "snippet": "…nal Chiayi University, Taiwan Abstract1 Using daily observations from 2004 to 2020, we find that separately, both stocks and oil price variables improve…",
       "value": 2004
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…recasting VIX with Stock and Oil Prices Using daily observations from 2004 to 2020, we find that separately, both stocks and oil price variables improve…",
+      "snippet": "…nal Chiayi University, Taiwan Abstract1 Using daily observations from 2004 to 2020, we find that separately, both stocks and oil price variables improve…",
       "value": 16.0
     },
     "sharpe": {
@@ -66,7 +80,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -74,15 +88,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e-varying betas 𝜷𝜷𝑡𝑡, rolling-based forecasting approaches (including expanding window and moving window approaches) were used to select the observations of…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 81442,
+    "pages": 32,
+    "source": "open-access copy listed by OpenAlex: https://journal.fsv.cuni.cz/wp-content/uploads/sites/17/articles/1512_attachment.pdf"
+  },
   "id": "forecasting-vix-with-stock-and-oil-prices",
   "key": "doi:10.32065/cjef.2023.01.02",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -130,8 +149,8 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
@@ -142,8 +161,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -152,15 +171,12 @@
         "reason": "journal: Finance A Uver-czech Journal of Economics and Finance"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 36.0
   },
   "triage": {
     "asset_classes": [

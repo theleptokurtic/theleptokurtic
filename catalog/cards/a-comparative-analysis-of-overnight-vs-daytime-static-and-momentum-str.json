@@ -1,14 +1,15 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…institutional investors, the depth of drawdown also impacts leverage capacity and risk management. Strategies with typical drawdowns of −8% to −12%…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…funding. Data Availability Statement: Data and code are available at https://github.com/gouravsalottra/ etf_day_night_momentum (accessed on 31 December 2025). Acknowledgment…",
+      "value": "https://github.com/gouravsalottra/"
     },
     "data_public": {
       "method": "heuristic",
@@ -17,17 +18,35 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…profitability of these strategies has been addressed by many authors (Carhart 1997; Daniel and Moskowitz 2016; Dobrynskaya 2019; Hanauer and Windmü…",
+      "value": "Carhart 4"
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "event_driven",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
       "momentum",
-      "mean_reversion"
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "technical_indicators",
+      "volatility"
     ],
     "instruments": [
-      "Sector ETFs"
+      "S&P 500",
+      "Nasdaq",
+      "Sector ETFs",
+      "CRSP stocks",
+      "100 ETFs"
     ],
-    "methods": [],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -35,28 +54,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…3 periods degrades performance by a factor of 5–10 (see Appendix I). Out-of-sample robustness: Because all 24 strategies are purely rule-based and conta…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…to ten sector Exchange-traded funds (ETFs) over a 27-year period from 1999 to 2025. Our findings reveal that several such strategies, particularly rever…",
+      "snippet": "…erformance during the four major crisis episodes that fall within the 1999–2025 sample period. Table A15 reports the excess kurtosis of the overnight…",
       "value": 2025
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…to ten sector Exchange-traded funds (ETFs) over a 27-year period from 1999 to 2025. Our findings reveal that several such strategies, particularly rever…",
+      "snippet": "…erformance during the four major crisis episodes that fall within the 1999–2025 sample period. Table A15 reports the excess kurtosis of the overnight…",
       "value": 1999
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…to ten sector Exchange-traded funds (ETFs) over a 27-year period from 1999 to 2025. Our findings reveal that several such strategies, particularly rever…",
+      "snippet": "…erformance during the four major crisis episodes that fall within the 1999–2025 sample period. Table A15 reports the excess kurtosis of the overnight…",
       "value": 26.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…o 1.32 (XLU), with 9 of 10 ETFs exceeding 0.78. The strategy achieves Sharpe ratios above 1.0 in five sectors (XLU: 1.32, XLK: 1.07, XLE: 1.02, XLI: 1.01, SPY: 1.0…",
+      "value": 1.0
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,7 +88,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…and-hold strategies. This outperformance decreases significantly when transaction costs are taken into account. We consider two transaction-cost scenarios (1…",
@@ -82,10 +101,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 208039,
+    "pages": 63,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-9091/14/4/84/pdf?version=1775660778"
+  },
   "id": "a-comparative-analysis-of-overnight-vs-daytime-static-and-momentum-str",
   "key": "doi:10.3390/risks14040084",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -124,8 +148,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 5.10: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -136,20 +160,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -158,15 +182,14 @@
         "reason": "journal: Risks"
       }
     ],
-    "coverage": 0.5,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
       "scope_review"
     ],
-    "grade": "D",
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 36.0
+    "total": 80.0
   },
   "triage": {
     "asset_classes": [

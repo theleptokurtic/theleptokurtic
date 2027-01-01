@@ -1,14 +1,15 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e-varying bid-ask spreads, intraday order book dynamics, and episodic liquidity droughts may introduce non-trivial frictions in real-world execution.…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e trading. Correspondence: Jiaheng Liu at liujiaheng@nju.edu.cn Code: https://github.com/NJU-LINK/AlphaCrafter Date: December 2026 1 Introduction Financial markets constitute high-…",
+      "value": "https://github.com/NJU-LINK/AlphaCrafter"
     },
     "data_public": {
       "method": "heuristic",
@@ -17,14 +18,33 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…itative strategies have evolved from classical factor pricing models (Carhart, 1997; Fama andFrench,1993)tomachinelearningmethodssuchasXGBoost(Chen…",
+      "value": "Carhart 4"
     },
-    "families": [],
-    "instruments": [
-      "S&P 500"
+    "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "seasonality_calendar",
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following",
+      "volatility"
     ],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "E-mini S&P 500 futures"
+    ],
+    "methods": [
+      "deep_learning",
+      "llm",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -32,23 +52,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…oring the fundamental challenge of generalizing data-driven models to out-of-sample conditions. Agent-based methods reveal a clear dichotomy. Role-playin…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e Trading Market Training Validation Backtesting Live Trading CSI 300 2016.01.04–2022.12.30 2023.01.03–2023.12.29 2024.01.02–2026.02.27 2026.03.02–2026.06.…",
+      "value": 2022
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e Trading Market Training Validation Backtesting Live Trading CSI 300 2016.01.04–2022.12.30 2023.01.03–2023.12.29 2024.01.02–2026.02.27 2026.03.02–2026.06.…",
+      "value": 2016
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e Trading Market Training Validation Backtesting Live Trading CSI 300 2016.01.04–2022.12.30 2023.01.03–2023.12.29 2024.01.02–2026.02.27 2026.03.02–2026.06.…",
+      "value": 6.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,11 +86,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…and LASSE HEJE PEDERSEN. Dynamic trading with predictable returns and transaction costs. The Journal of Finance, 68(6):2309–2340, 2013. doi: https://doi.org/…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -79,10 +99,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 78082,
+    "pages": 23,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/2605.05580"
+  },
   "id": "alphacrafter-harnessing-multi-agent-workflows-for-cross-sectional-quan",
   "key": "doi:10.48550/arxiv.2605.05580",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -120,26 +145,26 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 8.0,
+        "reason": "out-of-sample test; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -148,15 +173,19 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "D",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning, llm) on a short or unstated sample"
+      }
     ],
-    "grade": "E",
-    "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 29.0
   },
   "triage": {
     "asset_classes": [

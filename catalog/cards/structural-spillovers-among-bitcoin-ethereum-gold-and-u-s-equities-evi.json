@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…roeconomic shocks. Rising correlations may reflect shared exposure to liquidity conditions and investor risk sentiment rather than structural transmi…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…the NASDAQ Composite, the S&P 500, and Gold, were retrieved from the Yahoo Finance public database (https://finance.yahoo.com accessed on 20 February 20…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,9 +22,14 @@
       "value": null
     },
     "families": [
-      "regime_macro"
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq"
+    ],
     "methods": [
       "econometric"
     ],
@@ -39,17 +45,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…including Bitcoin, Ethereum, U.S. equities, and gold, over the period 2017–2024. Particular attention is given to the structural shift associated wit…",
+      "snippet": "…accessed on 20 February 2026). The sample period spans from 1 January 2017 to 31 December 2024. The compiled dataset used for the analysis is available from the cor…",
       "value": 2024
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…including Bitcoin, Ethereum, U.S. equities, and gold, over the period 2017–2024. Particular attention is given to the structural shift associated wit…",
+      "snippet": "…accessed on 20 February 2026). The sample period spans from 1 January 2017 to 31 December 2024. The compiled dataset used for the analysis is available from the cor…",
       "value": 2017
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…including Bitcoin, Ethereum, U.S. equities, and gold, over the period 2017–2024. Particular attention is given to the structural shift associated wit…",
+      "snippet": "…accessed on 20 February 2026). The sample period spans from 1 January 2017 to 31 December 2024. The compiled dataset used for the analysis is available from the cor…",
       "value": 7.0
     },
     "sharpe": {
@@ -68,7 +74,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…d Value-at-Risk by up to 5%, although economic gains are sensitive to transaction costs. Overall, the findings suggest that cryptocurrencies function as a pa…",
@@ -81,10 +87,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 48202,
+    "pages": 18,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7099/14/4/143/pdf?version=1776594106"
+  },
   "id": "structural-spillovers-among-bitcoin-ethereum-gold-and-u-s-equities-evi",
   "key": "doi:10.3390/economies14040143",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -139,14 +150,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -155,14 +166,12 @@
         "reason": "journal: Economies"
       }
     ],
-    "coverage": 0.5,
-    "flags": [
-      "abstract_only"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 24.0
+    "total": 33.0
   },
   "triage": {
     "asset_classes": [

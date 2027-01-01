@@ -3,7 +3,7 @@
 {% block description %}Turn a trading paper you can read into a tested Python strategy in your own Google Colab. Your PDF never leaves your session.{% endblock %}
 {% block band %}
 <section class="hero-band">
-  <div class="wrap"><div class="hero">
+  <div class="wrap bt-hero"><div class="hero">
     <p class="kicker">Bring your own paper</p>
     <h1>Paper → Python</h1>
     <p class="lede">Have a trading paper you can read: your own, open access, or from your library? Open our notebook in Google Colab, upload the PDF, and in a few minutes you have its key facts with quotes, a credibility grade, Python code checked for look-ahead bias, and a backtest after costs.</p>
@@ -11,6 +11,16 @@
       <a class="btn btn-primary" href="{{ p2p_colab }}" rel="noopener">▶ Open in Google Colab</a>
       <a class="btn btn-ghost" href="notebooks/paper_to_python.ipynb" download>⬇ Download .ipynb</a>
     </p>
+    <p class="bt-free">Free · runs in your browser · your PDF never comes to us</p>
+  </div>
+  <div class="bt-panel">
+    <h2>What you get from one PDF</h2>
+    <ol>
+      <li><b>The key facts</b><span>Each one with the sentence it came from</span></li>
+      <li><b>A credibility grade</b><span>The same rules we use on every paper</span></li>
+      <li><b>Python code</b><span>Checked for look-ahead bias</span></li>
+      <li><b>A backtest</b><span>After trading costs, on free daily data</span></li>
+    </ol>
   </div></div>
 </section>
 {% endblock %}

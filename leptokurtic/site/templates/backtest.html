@@ -3,14 +3,25 @@
 {% block description %}One free notebook that tests any daily trading rule on the S&P 500 and the Nasdaq-100 with the same checks: costs, unseen data, walk-forward, luck and overfitting.{% endblock %}
 {% block band %}
 <section class="hero-band">
-  <div class="wrap"><div class="hero">
+  <div class="wrap bt-hero"><div class="hero">
     <p class="kicker">Universal backtest template</p>
     <h1>One test for any strategy.</h1>
-    <p class="lede">Pick a rule, press run, and see how it holds up on the S&amp;P 500 and the Nasdaq-100. Every rule faces the same checks we use on published papers. Free, in your browser, nothing to install.</p>
+    <p class="lede">Pick a rule, press run, and see how it holds up on the S&amp;P 500 and the Nasdaq-100. Every rule faces the same checks we use on published papers.</p>
     <p class="hero-ctas">
       <a class="btn btn-primary" href="{{ uni_colab }}" rel="noopener">▶ Open in Google Colab</a>
       <a class="btn btn-ghost" href="notebooks/universal_backtest.ipynb" download>⬇ Download .ipynb</a>
     </p>
+    <p class="bt-free">Free · runs in your browser · nothing to install</p>
+  </div>
+  <div class="bt-panel">
+    <h2>Every run answers four questions</h2>
+    <ol>
+      <li><b>Does it beat simply holding the index?</b><span>Shown side by side, after costs</span></li>
+      <li><b>Does it work on data it has never seen?</b><span>The last 20% of history is kept apart</span></li>
+      <li><b>Could a worthless rule do this well?</b><span>Compared with 1,000 random versions</span></li>
+      <li><b>How bad can it get?</b><span>The worst fall from a peak</span></li>
+    </ol>
+    <p class="bt-verdict"><span>Then one verdict:</span> <b class="v-a">APPROVE</b><b class="v-c">CONDITIONAL</b><b class="v-r">REJECT</b></p>
   </div></div>
 </section>
 {% endblock %}
@@ -31,32 +42,35 @@
     <p class="muted">Example in the template: an AR model, refitted on past data only. <a href="screener.html?type=ar">See the research →</a></p>
   </div>
 </div>
-<p class="muted small">For the statistically minded: both are autoregressive. A negative coefficient means prices reverse, a positive one means they continue. The template measures which one a market shows, with the variance ratio test of Lo and MacKinlay (1988).</p>
+<p class="muted small wide">For the statistically minded: both are autoregressive. A negative coefficient means prices reverse, a positive one means they continue. The template measures which one a market shows, with the variance ratio test of Lo and MacKinlay (1988).</p>
 
 <h2>How it works</h2>
-<div class="steps3">
+<div class="steps3 three">
   <div class="step3"><span class="n">1</span><h3>Choose</h3><p>Mean reversion, autoregression, or your own rules. To use your own, change three marked lines.</p></div>
   <div class="step3"><span class="n">2</span><h3>Run</h3><p>In Colab, press <i>Runtime → Run all</i>. It downloads free daily prices and checks them first.</p></div>
   <div class="step3"><span class="n">3</span><h3>Read</h3><p>Both markets side by side, next to simply holding the index, with the reasons for each verdict.</p></div>
 </div>
 
 <h2>What every rule is tested on</h2>
-<ul>
-  <li><b>Costs:</b> commission, spread, slippage and market impact on every trade.</li>
-  <li><b>Unseen data:</b> the last 20% of history is scored separately.</li>
-  <li><b>Walk-forward:</b> settings chosen on one year are tried on the next quarter, again and again.</li>
-  <li><b>Luck:</b> 1,000 reshuffled histories, and 1,000 random timings with the same time in the market.</li>
-  <li><b>Overfitting:</b> how often the best setting disappoints later.</li>
-  <li><b>Look-ahead:</b> the template changes future prices and checks that past signals do not move.</li>
-</ul>
+<div class="tiles six">
+  <div class="tile"><h3>Costs</h3><p>Commission, spread, slippage and market impact on every trade.</p></div>
+  <div class="tile"><h3>Unseen data</h3><p>The last 20% of history is scored separately.</p></div>
+  <div class="tile"><h3>Walk-forward</h3><p>Settings chosen on one year are tried on the next quarter, again and again.</p></div>
+  <div class="tile"><h3>Luck</h3><p>1,000 reshuffled histories, and 1,000 random timings with the same time in the market.</p></div>
+  <div class="tile"><h3>Overfitting</h3><p>How often the best setting disappoints later.</p></div>
+  <div class="tile"><h3>Look-ahead</h3><p>The template changes future prices and checks that past signals do not move.</p></div>
+</div>
 
 <h2>Good to know</h2>
-<ul>
-  <li>It uses the funds <b>SPY</b> and <b>QQQ</b>, which follow the same indexes as the ES and NQ futures. It does not model futures contracts themselves.</li>
-  <li>It tests daily rules on one market at a time. It is not for intraday trading or for picking single stocks.</li>
-  <li>The example rules come from textbooks, to show how the template works. Expect them to be rejected often. That is the test doing its job.</li>
-  <li>This is educational scientific research, not investment advice. Your rules and results stay in your own Colab session.</li>
-</ul>
-<p>Full method: <a href="methodology.html">Methodology</a>. All code is free to reuse under the MIT licence: <a href="{{ repo_url }}/blob/main/leptokurtic/universal_rules.py" rel="noopener">the rules</a> and <a href="{{ repo_url }}/blob/main/leptokurtic/validation.py" rel="noopener">the tests</a>.</p>
+<div class="tiles four">
+  <div class="tile plain"><h3>SPY and QQQ</h3><p>These funds follow the same indexes as the ES and NQ futures. The futures contracts themselves are not modelled.</p></div>
+  <div class="tile plain"><h3>Daily rules only</h3><p>One market at a time. It is not for intraday trading or for picking single stocks.</p></div>
+  <div class="tile plain"><h3>Expect rejections</h3><p>The example rules come from textbooks, to show how it works. Most simple rules fail. That is the test doing its job.</p></div>
+  <div class="tile plain"><h3>Yours stays yours</h3><p>Your rules and results stay in your own Colab session. Educational scientific research, not investment advice.</p></div>
+</div>
+<div class="bt-end">
+  <div><h3>Ready to try one?</h3><p>It takes a few minutes, and you can change everything. All code is free to reuse under the MIT licence: <a href="{{ repo_url }}/blob/main/leptokurtic/universal_rules.py" rel="noopener">the rules</a>, <a href="{{ repo_url }}/blob/main/leptokurtic/validation.py" rel="noopener">the tests</a> and the <a href="methodology.html">full method</a>.</p></div>
+  <a class="btn btn-primary" href="{{ uni_colab }}" rel="noopener">▶ Open in Google Colab</a>
+</div>
 </div>
 {% endblock %}

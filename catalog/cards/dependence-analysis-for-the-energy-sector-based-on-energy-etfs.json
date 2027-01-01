@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…a non-investment asset, and an ETF is. ETFs are characterized by high liquidity and allow investors to gain quick exposure to Energies 2023, 16, 1329…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,17 +13,30 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tor weight, fund family, and the underlying index. The data source is Yahoo Finance (accessed on 1 October 2022) (https://www.yahoo.com). Initially, we a…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
       "snippet": null,
       "value": null
     },
-    "families": [],
-    "instruments": [],
-    "methods": [],
+    "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "momentum",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Nasdaq",
+      "Commodity futures",
+      "18 ETFs"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -64,7 +78,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -77,10 +91,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-01",
+    "characters_read": 74623,
+    "pages": 30,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1996-1073/16/3/1329/pdf?version=1675823357"
+  },
   "id": "dependence-analysis-for-the-energy-sector-based-on-energy-etfs",
   "key": "doi:10.3390/en16031329",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-01",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -136,14 +155,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -152,15 +171,12 @@
         "reason": "journal: Energies"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
+    "coverage": 0.5,
+    "flags": [],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 14.0
+    "total": 23.0
   },
   "triage": {
     "asset_classes": [

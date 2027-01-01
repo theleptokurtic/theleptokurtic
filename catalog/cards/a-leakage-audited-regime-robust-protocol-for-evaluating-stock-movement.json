@@ -1,0 +1,180 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "sentiment_text",
+      "technical_indicators",
+      "regime_macro"
+    ],
+    "instruments": [],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": "…noise placebo at any horizon in either test year after correction for multiple testing. Sentiment correlates with returns only on the same day (mean absolut…",
+      "value": true
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": "…ol combines an automated leakage audit, a strict chronological split, out-of-sample testing in a bear year and a bull year, and a noise-placebo falsifica…",
+      "value": true
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…cial-media and news messages on seven U.S. mega-cap companies between 2015 and 2023, with 2023 held out. Gradient-boosted and recurrent models are traine…",
+      "value": 2023
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…cial-media and news messages on seven U.S. mega-cap companies between 2015 and 2023, with 2023 held out. Gradient-boosted and recurrent models are traine…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…cial-media and news messages on seven U.S. mega-cap companies between 2015 and 2023, with 2023 held out. Gradient-boosted and recurrent models are traine…",
+      "value": 8.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2027-01-01",
+  "fulltext": null,
+  "id": "a-leakage-audited-regime-robust-protocol-for-evaluating-stock-movement",
+  "key": "doi:10.14569/ijacsa.2026.01712124",
+  "last_updated": "2027-01-01",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Abdelkhaleq El Haddad",
+      "Saïd Achchab",
+      "Younès Lahrichi"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.14569/ijacsa.2026.01712124",
+    "journal_ref": null,
+    "pdf_url": "https://thesai.org/Downloads/Volume17No12/Paper_124-A_Leakage_Audited_Regime_Robust_Protocol.pdf",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7255385643",
+    "title": "A Leakage-Audited, Regime-Robust Protocol for Evaluating Stock-Movement Prediction from Affective Text",
+    "url": "https://thesai.org/Publications/ViewPaper?Volume=17&Issue=12&Code=IJACSA&SerialNo=124",
+    "venue": "International Journal of Advanced Computer Science and Applications",
+    "venue_lists": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-3",
+      "vabb-shw"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "8 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: International Journal of Advanced Computer Science and Applications"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "D",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 30.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.69"
+    ],
+    "region": "us",
+    "relevance": 0.69
+  },
+  "verification": null
+}

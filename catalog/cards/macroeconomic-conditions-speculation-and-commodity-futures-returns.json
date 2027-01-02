@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…potential of financial distress, which can have an inverse impact on liquidity. Similarly, as noted by Cheng et al. (2015), CITs and hedge funds rea…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,9 +22,14 @@
       "value": null
     },
     "families": [
-      "regime_macro"
+      "carry_term_structure",
+      "microstructure_execution",
+      "regime_macro",
+      "sentiment_text",
+      "volatility"
     ],
     "instruments": [
+      "S&P 500",
       "Commodity futures"
     ],
     "methods": [
@@ -41,17 +47,17 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…rs compassing 29 commodities. Using weekly data spanning from January 2000 to July 2023, we construct comprehensive measures of commodity market speculation…",
+      "snippet": "…compassing 29 com- modities. Using weekly data spanning from January 2000 to July 2023, we construct comprehensive measures of commodity market speculation…",
       "value": 2023
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…rs compassing 29 commodities. Using weekly data spanning from January 2000 to July 2023, we construct comprehensive measures of commodity market speculation…",
+      "snippet": "…compassing 29 com- modities. Using weekly data spanning from January 2000 to July 2023, we construct comprehensive measures of commodity market speculation…",
       "value": 2000
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…rs compassing 29 commodities. Using weekly data spanning from January 2000 to July 2023, we construct comprehensive measures of commodity market speculation…",
+      "snippet": "…compassing 29 com- modities. Using weekly data spanning from January 2000 to July 2023, we construct comprehensive measures of commodity market speculation…",
       "value": 23.0
     },
     "sharpe": {
@@ -70,11 +76,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…us commodity markets are retrieved from the Commodity Futures Trading Commission (CFTC). For completeness of the paper, we provide a brief description…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -83,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 86581,
+    "pages": 26,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7072/13/1/5/pdf?version=1736342664"
+  },
   "id": "macroeconomic-conditions-speculation-and-commodity-futures-returns",
   "key": "doi:10.3390/ijfs13010005",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -141,8 +152,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -157,16 +168,14 @@
         "reason": "journal: International Journal of Financial Studies"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "D",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 26.0
+    "total": 41.0
   },
   "triage": {
     "asset_classes": [

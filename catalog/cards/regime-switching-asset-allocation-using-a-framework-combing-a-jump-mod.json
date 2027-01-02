@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…weighted benchmark is economically intuitive. It arises from the JM’s capacity to identify and dynamically adapt to distinct market regimes (see Fig…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…r the risk-free rate, sourced from the Federal Reserve Economic Data (FRED) database. Daily cumulative returns of the asset ETF were derived fro…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -22,10 +23,23 @@
     },
     "families": [
       "allocation_portfolio",
-      "regime_macro"
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "volatility"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Dow Jones",
+      "Russell"
+    ],
+    "methods": [
+      "deep_learning",
+      "classical_ml"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -33,28 +47,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…irst, computing the MPC-derived portfolio weights; second, conducting out-of-sample backtests over the historical data; and finally, selecting the config…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…8 of 20 We obtained daily ETF price data for the selected assets from 2011 to 2025 using the Bloomberg Terminal. Additionally, we employ the US three-mo…",
+      "value": 2025
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…8 of 20 We obtained daily ETF price data for the selected assets from 2011 to 2025 using the Bloomberg Terminal. Additionally, we employ the US three-mo…",
+      "value": 2011
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…8 of 20 We obtained daily ETF price data for the selected assets from 2011 to 2025 using the Bloomberg Terminal. Additionally, we employ the US three-mo…",
+      "value": 14.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s different assets. While equities like EFA delivered strong returns (Sharpe ratio = 0.76), bonds (TLT and HYG) and commodities (DBC and USO) underper- formed…",
+      "value": 0.76
     },
     "simulation_only": {
       "method": "heuristic",
@@ -67,23 +81,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…t + H ∑ i wτ = 1, ∀τ = t + 1, . . . , t + H (11) where κ denotes the transaction cost penalty coefficient, ρ represents the holding cost penalty coefficien…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ver the full sample. To establish a dynamic framework, we implement a rolling-window estimation and forecasting procedure, as outlined in Algorithm 2. Within each…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 48596,
+    "pages": 20,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/2227-7390/13/17/2837/pdf?version=1756884151"
+  },
   "id": "regime-switching-asset-allocation-using-a-framework-combing-a-jump-mod",
   "key": "doi:10.3390/math13172837",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -121,32 +140,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 12.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 2.84: significant at 5% but below the t > 3.0 hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "14 years of data"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -155,16 +174,14 @@
         "reason": "journal: Mathematics"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 1.0,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 63.0
   },
   "triage": {
     "asset_classes": [],

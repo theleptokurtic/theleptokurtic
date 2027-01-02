@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…st that might arise in the trading of S&P 500 constituents. Given the liquidity of the stocks in the Index, they assume no market impact. We assume l…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,51 +13,63 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…While for the Fama-French models, we utilized the data from Professor Kenneth French’s website, for the q- factor model, we use the data from ‘global-q.or…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…factor models along with two other alternatives which are namely the q-factor model of Hou et al. (2015) and the model intro- duced in Petkova (2006). We…",
+      "value": "q-factor model"
     },
     "families": [
+      "carry_term_structure",
+      "factor_investing",
       "mean_reversion",
-      "stat_arb_pairs"
+      "microstructure_execution",
+      "momentum",
+      "sentiment_text",
+      "stat_arb_pairs",
+      "value_fundamental"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "CRSP stocks",
+      "500 stocks"
     ],
-    "methods": [],
+    "methods": [
+      "deep_learning",
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…utcome of pairs trades in Gatev et al. (2006) cannot be the result of data snooping, and the returns have low expo- sure to the systemic factors of a Fam…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…exercises. Our empirical results are based on seven different yearly out-of-sample periods. Particularly, we undertake our study between the years 2010…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ports sample return levels of around 2.5% to 14.30% between the years 2011 and 2018 with average Sharpe ratio values in between 0.25–1.34 (per our calcul…",
+      "value": 2018
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ports sample return levels of around 2.5% to 14.30% between the years 2011 and 2018 with average Sharpe ratio values in between 0.25–1.34 (per our calcul…",
+      "value": 2011
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ports sample return levels of around 2.5% to 14.30% between the years 2011 and 2018 with average Sharpe ratio values in between 0.25–1.34 (per our calcul…",
+      "value": 7.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…R (5%) − 153.99% − 87.01% − 107.67% − 109.13% − 55.71% − 76.10% Sym22 Sharpe Ratio 1.4652 5.4395 2.8199 2.4752 5.2853 3.6925 Max. Drawdown 0.65% 4.75% 2.30% 0.…",
+      "value": 1.4652
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,11 +82,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ion costs. Thus, if abnormal returns exist, they may not be robust to transaction costs, or at best, offer low-risk and low-return opportunities to instituti…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -82,10 +95,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 98623,
+    "pages": 27,
+    "source": "open-access copy listed by OpenAlex: https://repository.bilkent.edu.tr/bitstreams/0332a69d-35b1-4590-9a2c-3c456936cdab/download"
+  },
   "id": "pairs-trading-with-wavelet-transform",
   "key": "doi:10.1080/14697688.2023.2230249",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -127,32 +145,32 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 3.88: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 16.0,
+        "reason": "out-of-sample test; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -161,15 +179,19 @@
         "reason": "Quantitative Finance (ABDC A)"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
+    "coverage": 1.0,
+    "flags": [],
+    "grade": "B",
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (deep_learning) on a short or unstated sample"
+      }
     ],
-    "grade": "E",
-    "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 67.0
   },
   "triage": {
     "asset_classes": [
@@ -182,5 +204,21 @@
     "region": "us",
     "relevance": 0.63
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "financialnoob/pairs_trading mentions the paper's title",
+        "match": "title",
+        "stars": 350,
+        "url": "https://github.com/financialnoob/pairs_trading"
+      },
+      {
+        "evidence": "dtmasters/qts_final_project mentions the paper's title",
+        "match": "title",
+        "stars": 0,
+        "url": "https://github.com/dtmasters/qts_final_project"
+      }
+    ],
+    "code_checked": "2027-01-02"
+  }
 }

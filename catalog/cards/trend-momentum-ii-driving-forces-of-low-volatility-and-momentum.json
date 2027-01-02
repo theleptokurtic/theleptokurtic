@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -17,13 +18,14 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tt, Titman and Wermers (1994), Chan, Jegadeesh and Lakonishok (1996), Carhart (1997), Rouwenhorst (1998), Liew and Vassalou (1999), Moskowitz and G…",
+      "value": "Carhart 4"
     },
     "families": [
+      "factor_investing",
+      "mean_reversion",
       "momentum",
-      "volatility",
-      "factor_investing"
+      "volatility"
     ],
     "instruments": [],
     "methods": [],
@@ -39,18 +41,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n of below 0.01 at each month. We focus our analysis on the period of 2005 to 2016, affording 12 years of backtesting. Due to limited investability, we…",
+      "value": 2016
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n of below 0.01 at each month. We focus our analysis on the period of 2005 to 2016, affording 12 years of backtesting. Due to limited investability, we…",
+      "value": 2005
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n of below 0.01 at each month. We focus our analysis on the period of 2005 to 2016, affording 12 years of backtesting. Due to limited investability, we…",
+      "value": 11.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -68,7 +70,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -81,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 36823,
+    "pages": 20,
+    "source": "open-access copy listed by OpenAlex: https://www.sciedu.ca/journal/index.php/ijfr/article/download/20073/12342"
+  },
   "id": "trend-momentum-ii-driving-forces-of-low-volatility-and-momentum",
   "key": "doi:10.5430/ijfr.v12n3p300",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -125,8 +132,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 14.0,
+        "reason": "11 years of data"
       },
       {
         "max_points": 20.0,
@@ -153,16 +160,15 @@
         "reason": "journal: International Journal of Financial Research"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 20.0
   },
   "triage": {
     "asset_classes": [],

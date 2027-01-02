@@ -5,8 +5,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…el parents rather than one shared hierarchy per market. Execution and capacity scope. The common ledger models commissions, slippage, stamp duty, ro…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -24,40 +24,49 @@
       "value": null
     },
     "families": [
-      "trend_following",
+      "allocation_portfolio",
       "mean_reversion",
-      "regime_macro"
+      "regime_macro",
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "15 ETFs"
+    ],
+    "methods": [
+      "reinforcement_learning",
+      "llm",
+      "classical_ml"
+    ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": "…ata-snooping tests also reject their prespecified nulls (SPA p= .039; Reality Check p= .021); we therefore interpret the evidence as benchmark-relative s…",
+      "snippet": "…Predictive Ability (SPA), Probability of Backtest Overfitting (PBO), Deflated Sharpe Ratio, and System Parameter Permutation diagnose selection risk; Baye…",
       "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…s using five training seeds and a frozen July 2025--June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per unit of executed…",
+      "snippet": "…es using five training seeds and a frozen July 2025–June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per unit of executed…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…across five asset classes using five training seeds and a frozen July 2025--June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per…",
+      "snippet": "…across five asset classes using five training seeds and a frozen July 2025–June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per…",
       "value": 2026
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…across five asset classes using five training seeds and a frozen July 2025--June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per…",
+      "snippet": "…across five asset classes using five training seeds and a frozen July 2025–June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per…",
       "value": 2025
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…across five asset classes using five training seeds and a frozen July 2025--June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per…",
+      "snippet": "…across five asset classes using five training seeds and a frozen July 2025–June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per…",
       "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": "…points per unit of executed turnover, MM-ARC attains an equal-market Sharpe ratio of 1.33 and maximum drawdown of -13.7, versus 0.53 and -18.3 for the LLMoE-st…",
+      "snippet": "…points per unit of executed turnover, MM-ARC attains an equal-market Sharpe ratio of 1.33 and maximum drawdown of −13.7%, versus 0.53 and −18.3% for the LLMoE-…",
       "value": 1.33
     },
     "simulation_only": {
@@ -71,23 +80,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…frozen July 2025--June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per unit of executed turnover, MM-ARC attains an equal-…",
+      "snippet": "…apital, violate market constraints, or disap- pear after turnover and transaction costs. The central problem is therefore not perception alone, but the conve…",
       "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…st-only blocks provide the five ranks in 𝑆RABO, and a full after-cost walk-forward audit admits the top five to shared market–expert–regime pools with b…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 39233,
+    "pages": 17,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2509.05080v3"
+  },
   "id": "mm-arc-multimodal-adaptive-routing-of-capital-with-robustness-audited",
   "key": "arxiv:2509.05080",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "Financial trading systems must convert multimodal market history into executable positions while limiting overfitting from repeated strategy search. We introduce MM-ARC (MultiModal Adaptive Routing of Capital), which routes capital across trend, reversal, breakout, and exposure-control experts using aligned chart, numerical, and technical-text views. Within each market, regime-conditioned strategy pools are shared with bounded asset-specific adjustments. Robustness-Audited Bayesian Optimization (RABO) filters candidates proposed by Bayesian optimization on purged validation blocks using after-cost benchmark exceedance, lower-tail performance, stability, and turnover; a common portfolio layer then produces market-feasible orders. We evaluate 62 instruments across five asset classes using five training seeds and a frozen July 2025--June 2026 trading holdout. Under an all-in one-way cost of 10 basis points per unit of executed turnover, MM-ARC attains an equal-market Sharpe ratio of 1.33 and maximum drawdown of -13.7, versus 0.53 and -18.3 for the LLMoE-style routing baseline. The global learned-static control reaches 1.12 and -15.3, respectively. Paired block-bootstrap intervals favor the prespecified contrasts, while ablation point estimates are consistent with contributions from visual inputs, adaptive routing, exposure control, and robustness-audited admission. Family-level data-snooping tests also reject their prespecified nulls (SPA p= .039; Reality Check p= .021); we therefore interpret the evidence as benchmark-relative support within the evaluated candidate family and holdout, not as universal or future-regime superiority.",
     "abstract_license": "CC0",
@@ -138,14 +152,14 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 16.0,
-        "reason": "out-of-sample test; controls for multiple testing"
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -162,13 +176,19 @@
     ],
     "coverage": 0.667,
     "flags": [
-      "abstract_only",
       "scope_review"
     ],
     "grade": "D",
-    "penalties": [],
+    "penalties": [
+      {
+        "max_points": 0.0,
+        "name": "Overfitting risk",
+        "points": -10.0,
+        "reason": "flexible model (llm, reinforcement_learning) on a short or unstated sample"
+      }
+    ],
     "rubric_version": "1.0",
-    "total": 34.0
+    "total": 33.0
   },
   "triage": {
     "asset_classes": [],

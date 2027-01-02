@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…commercial purposes, to exhibit the documents publicly, to make them publicly available on the internet, or to distribute or otherwise use the documents in publ…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -22,7 +23,8 @@
     },
     "families": [
       "allocation_portfolio",
-      "regime_macro"
+      "regime_macro",
+      "volatility"
     ],
     "instruments": [
       "S&P 500"
@@ -40,18 +42,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…iables around business cycles where 21 OECD countries over the period 1960-2007 are taken into account. Their findings give evidence that the interac…",
+      "value": 2007
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…iables around business cycles where 21 OECD countries over the period 1960-2007 are taken into account. Their findings give evidence that the interac…",
+      "value": 1960
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…iables around business cycles where 21 OECD countries over the period 1960-2007 are taken into account. Their findings give evidence that the interac…",
+      "value": 47.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,10 +68,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…tsd  (7) H3: 0 :H 4, 0 tsd  versus 1 :H 4, 0 tsd  (8) where the test statistic 1 concerning equation (6) is under the null hypothesis asymptotically…",
+      "value": 1.0
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -82,10 +84,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 34408,
+    "pages": 22,
+    "source": "open-access copy listed by OpenAlex: https://www.econstor.eu/bitstream/10419/58002/1/688936989.pdf"
+  },
   "id": "have-bull-and-bear-markets-changed-over-time-empirical-evidence-from-t",
   "key": "title:have bull and bear markets changed over time empirical evidence from the us stock market",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -118,13 +125,13 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "reason": "t-stat = 1.00: not statistically significant"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "47 years of data"
       },
       {
         "max_points": 20.0,
@@ -141,8 +148,8 @@
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -151,15 +158,12 @@
         "reason": "journal: Journal of finance and investment analysis"
       }
     ],
-    "coverage": 0.167,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 30.0
   },
   "triage": {
     "asset_classes": [

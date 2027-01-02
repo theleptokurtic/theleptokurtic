@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…earch shows that there is a limit to the central cognitive-processing capacity of the human brain.2 The implication of attention theory in financial…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -12,8 +13,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…lue-weighted index (or the market portfolio) in month t obtained from Kenneth French’s data library. Following Fama and French (1992), we computed the sto…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -21,11 +22,20 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "event_driven",
+      "factor_investing",
       "sentiment_text",
-      "allocation_portfolio"
+      "value_fundamental"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "CRSP stocks",
+      "1500 stocks"
+    ],
+    "methods": [
+      "classical_ml",
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -38,18 +48,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…, and 600 small-cap stocks (S&P 1500 stocks) covering the period from 2002–December 2016. Our news co-occurrence sample covers the period of May 2007–December…",
+      "value": 2016
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…, and 600 small-cap stocks (S&P 1500 stocks) covering the period from 2002–December 2016. Our news co-occurrence sample covers the period of May 2007–December…",
+      "value": 2002
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…pected and shock components significantly predict return correlations 12 months into the future. Finally, a global minimum variance (GMV) portfolio w…",
-      "value": 1.0
+      "snippet": "…, and 600 small-cap stocks (S&P 1500 stocks) covering the period from 2002–December 2016. Our news co-occurrence sample covers the period of May 2007–December…",
+      "value": 14.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -64,10 +74,10 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e shock component (LNTFR) was 0.005 and was highly significant with a t-statistic of 3.95. This average slope coefficient implies that for a one-unit increase…",
+      "value": 3.95
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 62496,
+    "pages": 21,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1911-8074/12/1/45/pdf?version=1552985933"
+  },
   "id": "news-co-occurrences-stock-return-correlations-and-portfolio-constructi",
   "key": "doi:10.3390/jrfm12010045",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -119,14 +134,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "t-stat = 3.95: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 3.0,
-        "reason": "1 years of data (short: few regimes covered)"
+        "points": 14.0,
+        "reason": "14 years of data"
       },
       {
         "max_points": 20.0,
@@ -137,14 +152,14 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -153,16 +168,14 @@
         "reason": "journal: Journal of risk and financial management"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.667,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "E",
+    "grade": "C",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 9.0
+    "total": 54.0
   },
   "triage": {
     "asset_classes": [

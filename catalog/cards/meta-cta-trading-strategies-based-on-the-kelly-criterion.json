@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ct scales with amount of directed buy or sell activity. The necessary liquidity is provided by dedicated market makers and nowadays to some extent al…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -20,7 +21,14 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "allocation_portfolio",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
+      "stat_arb_pairs",
+      "trend_following"
+    ],
     "instruments": [],
     "methods": [],
     "multiple_testing": {
@@ -64,11 +72,11 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…assets under management in this strategy have ballooned. As a result, slippage becomes an issue and the proﬁtabilities of conventional CTA strategie…",
+      "value": true
     },
     "walk_forward": {
       "method": "heuristic",
@@ -77,10 +85,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 30806,
+    "pages": 12,
+    "source": "open-access copy listed by OpenAlex: https://arxiv.org/pdf/1610.10029"
+  },
   "id": "meta-cta-trading-strategies-based-on-the-kelly-criterion",
   "key": "doi:10.48550/arxiv.1610.10029",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -126,8 +139,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -142,16 +155,15 @@
         "reason": "preprint, not peer reviewed"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 2.0
+    "total": 17.0
   },
   "triage": {
     "asset_classes": [

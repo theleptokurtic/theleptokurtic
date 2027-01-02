@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -20,10 +21,13 @@
       "snippet": null,
       "value": null
     },
-    "families": [],
+    "families": [
+      "seasonality_calendar"
+    ],
     "instruments": [],
     "methods": [
-      "deep_learning"
+      "deep_learning",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -37,18 +41,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eiroz (ESALQ) database and corresponds to the period from 14 November 2008 to 20 December 2013, for which periodicity is weekly. In order to test whether the sample…",
+      "value": 2013
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eiroz (ESALQ) database and corresponds to the period from 14 November 2008 to 20 December 2013, for which periodicity is weekly. In order to test whether the sample…",
+      "value": 2008
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…eiroz (ESALQ) database and corresponds to the period from 14 November 2008 to 20 December 2013, for which periodicity is weekly. In order to test whether the sample…",
+      "value": 5.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -66,7 +70,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 57570,
+    "pages": 29,
+    "source": "open-access copy listed by OpenAlex: https://bbronline.com.br/index.php/bbr/article/download/106/154"
+  },
   "id": "price-forecasting-through-multivariate-spectral-analysis-evidence-for",
   "key": "doi:10.15728/bbr.2016.13.5.6",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -123,8 +132,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 8.0,
+        "reason": "5 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -151,10 +160,8 @@
         "reason": "journal: Brazilian Business Review"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.5,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
     "grade": "E",
@@ -167,7 +174,7 @@
       }
     ],
     "rubric_version": "1.0",
-    "total": 4.0
+    "total": 12.0
   },
   "triage": {
     "asset_classes": [

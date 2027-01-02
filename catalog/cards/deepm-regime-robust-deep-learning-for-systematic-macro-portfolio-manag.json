@@ -5,13 +5,13 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ypical observations. 5. Feature Subsets and Parsimony. Given the high capacity of the DeePM architecture, supplying highly correlated inputs (e.g.,…",
+      "value": true
     },
     "code_url": {
-      "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "method": "github-search",
+      "snippet": "README of jackywong1228/CTA-Quant-Papers cites 2601.05975",
+      "value": "https://github.com/jackywong1228/CTA-Quant-Papers"
     },
     "data_public": {
       "method": "heuristic",
@@ -24,13 +24,23 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
+      "carry_term_structure",
+      "mean_reversion",
+      "microstructure_execution",
       "momentum",
+      "regime_macro",
+      "technical_indicators",
       "trend_following",
-      "regime_macro"
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500"
+    ],
     "methods": [
-      "deep_learning"
+      "deep_learning",
+      "reinforcement_learning",
+      "classical_ml"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -39,28 +49,28 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ortfolio management is to construct asset allocations that generalize out-of-sample under heavy-tailed returns, regime shifts, and significant trading fr…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…the most adverse historical subperiods. In large-scale backtests from 2010-2025 on 50 diversified futures with highly realistic transaction costs, De…",
+      "snippet": "…riod. We report performance on the union of out-of-sample blocks from 2010–2025 (inclusive). To ensure robustness against initialization noise, we tr…",
       "value": 2025
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…the most adverse historical subperiods. In large-scale backtests from 2010-2025 on 50 diversified futures with highly realistic transaction costs, De…",
+      "snippet": "…riod. We report performance on the union of out-of-sample blocks from 2010–2025 (inclusive). To ensure robustness against initialization noise, we tr…",
       "value": 2010
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…the most adverse historical subperiods. In large-scale backtests from 2010-2025 on 50 diversified futures with highly realistic transaction costs, De…",
+      "snippet": "…riod. We report performance on the union of out-of-sample blocks from 2010–2025 (inclusive). To ensure robustness against initialization noise, we tr…",
       "value": 15.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…jective employs a SoftMin penalty, defined in Sec. 5.1, over windowed Sharpe1 ratios. As we detail in App. D, this is mathematically isomorphic to…",
+      "value": 1.0
     },
     "simulation_only": {
       "method": "heuristic",
@@ -73,23 +83,28 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…ktests from 2010-2025 on 50 diversified futures with highly realistic transaction costs, DeePM attains net risk-adjusted returns that are roughly twice those…",
+      "snippet": "…ktests from 2010–2025 on 50 diversified futures with highly realistic transaction costs, DeePM attains net risk-adjusted returns that are roughly twice those…",
       "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…raining Protocol and Data Splits We evaluate the model using a strict Walk-Forward Validation scheme to prevent look-ahead bias. We partition the datase…",
+      "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 88038,
+    "pages": 35,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2601.05975v1"
+  },
   "id": "deepm-regime-robust-deep-learning-for-systematic-macro-portfolio-manag",
   "key": "arxiv:2601.05975",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "We propose DeePM (Deep Portfolio Manager), a structured deep-learning macro portfolio manager trained end-to-end to maximize a robust, risk-adjusted utility. DeePM addresses three fundamental challenges in financial learning: (1) it resolves the asynchronous \"ragged filtration\" problem via a Directed Delay (Causal Sieve) mechanism that prioritizes causal impulse-response learning over information freshness; (2) it combats low signal-to-noise ratios via a Macroeconomic Graph Prior, regularizing cross-asset dependence according to economic first principles; and (3) it optimizes a distributionally robust objective where a smooth worst-window penalty serves as a differentiable proxy for Entropic Value-at-Risk (EVaR) - a window-robust utility encouraging strong performance in the most adverse historical subperiods. In large-scale backtests from 2010-2025 on 50 diversified futures with highly realistic transaction costs, DeePM attains net risk-adjusted returns that are roughly twice those of classical trend-following strategies and passive benchmarks, solely using daily closing prices. Furthermore, DeePM improves upon the state-of-the-art Momentum Transformer architecture by roughly fifty percent. The model demonstrates structural resilience across the 2010s \"CTA (Commodity Trading Advisor) Winter\" and the post-2020 volatility regime shift, maintaining consistent performance through the pandemic, inflation shocks, and the subsequent higher-for-longer environment. Ablation studies confirm that strictly lagged cross-sectional attention, graph prior, principled treatment of transaction costs, and robust minimax optimization are the primary drivers of this generalization capability.",
     "abstract_license": "CC0",
@@ -123,8 +138,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 3.87: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
@@ -135,20 +150,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 0.0,
-        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+        "points": 12.0,
+        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 6.0,
+        "reason": "code available"
       },
       {
         "max_points": 10.0,
@@ -157,16 +172,14 @@
         "reason": "preprint with later publication (https://doi.org/10.48550/arxiv.2601.05975)"
       }
     ],
-    "coverage": 0.333,
+    "coverage": 0.833,
     "flags": [
-      "abstract_only",
-      "low_coverage",
       "scope_review"
     ],
-    "grade": "D",
+    "grade": "A",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 29.0
+    "total": 77.0
   },
   "triage": {
     "asset_classes": [
@@ -179,5 +192,39 @@
     "region": "unknown",
     "relevance": 1.0
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [
+      {
+        "evidence": "README of jackywong1228/CTA-Quant-Papers cites 2601.05975",
+        "match": "strong",
+        "stars": 79,
+        "url": "https://github.com/jackywong1228/CTA-Quant-Papers"
+      },
+      {
+        "evidence": "README of kieranjwood/deepm cites 2601.05975",
+        "match": "strong",
+        "stars": 28,
+        "url": "https://github.com/kieranjwood/deepm"
+      },
+      {
+        "evidence": "README of randyy179/deep-momentum-etf cites 2601.05975",
+        "match": "strong",
+        "stars": 1,
+        "url": "https://github.com/randyy179/deep-momentum-etf"
+      },
+      {
+        "evidence": "README of khanhlinh1308/DIN-Portfolio-Lab cites 2601.05975",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/khanhlinh1308/DIN-Portfolio-Lab"
+      },
+      {
+        "evidence": "README of HiteshKV/deepm cites 2601.05975",
+        "match": "strong",
+        "stars": 0,
+        "url": "https://github.com/HiteshKV/deepm"
+      }
+    ],
+    "code_checked": "2027-01-02"
+  }
 }

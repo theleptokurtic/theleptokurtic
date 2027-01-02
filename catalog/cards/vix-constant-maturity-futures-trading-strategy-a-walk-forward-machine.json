@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,13 +22,22 @@
       "value": null
     },
     "families": [
+      "allocation_portfolio",
       "carry_term_structure",
-      "volatility",
-      "allocation_portfolio"
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "regime_macro",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "VIX futures"
+    ],
     "methods": [
-      "classical_ml"
+      "deep_learning",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
@@ -36,23 +46,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…s and find that this approach shows better portfolio perfor- mance in out-of-sample backtesting [15]. PLOS ONE VIX constant maturity futures trading stra…",
+      "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…th the details provided in Table 5. The sample period is December 20, 2005 to August 7, 2022. Three distinct feature sets are utilized to incrementally examine th…",
+      "value": 2022
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…th the details provided in Table 5. The sample period is December 20, 2005 to August 7, 2022. Three distinct feature sets are utilized to incrementally examine th…",
+      "value": 2005
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…arning models and their backtesting performance. Over a comprehensive 11-year period, the experiment adheres to a strict walk-forward expanding-win…",
-      "value": 11.0
+      "snippet": "…th the details provided in Table 5. The sample period is December 20, 2005 to August 7, 2022. Three distinct feature sets are utilized to incrementally examine th…",
+      "value": 17.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -70,7 +80,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -78,15 +88,20 @@
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": "VIX constant maturity futures trading strategy: A walk-forward machine learning study This study employs seven advanced machine lear…",
+      "snippet": "VIX constant maturity futures trading strategy: A walk-forward machine learning study RESEARCH ARTICLE VIX constant maturity futures…",
       "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 58122,
+    "pages": 22,
+    "source": "open-access copy listed by OpenAlex: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0302289&type=printable"
+  },
   "id": "vix-constant-maturity-futures-trading-strategy-a-walk-forward-machine",
   "key": "doi:10.1371/journal.pone.0302289",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -140,7 +155,7 @@
         "max_points": 20.0,
         "name": "Sample length",
         "points": 14.0,
-        "reason": "11 years of data"
+        "reason": "17 years of data"
       },
       {
         "max_points": 20.0,
@@ -168,9 +183,7 @@
       }
     ],
     "coverage": 0.5,
-    "flags": [
-      "abstract_only"
-    ],
+    "flags": [],
     "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",

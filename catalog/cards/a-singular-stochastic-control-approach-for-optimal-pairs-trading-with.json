@@ -24,11 +24,15 @@
       "value": null
     },
     "families": [
-      "stat_arb_pairs",
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "carry_term_structure",
+      "mean_reversion",
+      "regime_macro",
+      "stat_arb_pairs"
     ],
     "instruments": [],
     "methods": [
+      "econometric",
       "stochastic_control"
     ],
     "multiple_testing": {
@@ -38,23 +42,23 @@
     },
     "out_of_sample": {
       "method": "heuristic",
-      "snippet": "…e impact of different parameters on transaction regions. We study the out-of-sample performance in an empirical study that consists of six pairs of U.S.…",
+      "snippet": "…he impact of diﬀerent parameters on transaction regions. We study the out-of-sample performance in an empirical study that consists of six pairs of U.S.…",
       "value": true
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…103 94.271 6.734 8 1.623 1.623 2016 135 65.957 6.296 0 0 0 (GS, JPM) 2015 100 7.654 0.195 6 -2.54 -2.54 2016 200 94.542 2.375 8 -1.66 -1.66 (KO, PEP) 2015 142 37.51 0.675 22 10.1…",
+      "value": 2016
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…103 94.271 6.734 8 1.623 1.623 2016 135 65.957 6.296 0 0 0 (GS, JPM) 2015 100 7.654 0.195 6 -2.54 -2.54 2016 200 94.542 2.375 8 -1.66 -1.66 (KO, PEP) 2015 142 37.51 0.675 22 10.1…",
+      "value": 2015
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…103 94.271 6.734 8 1.623 1.623 2016 135 65.957 6.296 0 0 0 (GS, JPM) 2015 100 7.654 0.195 6 -2.54 -2.54 2016 200 94.542 2.375 8 -1.66 -1.66 (KO, PEP) 2015 142 37.51 0.675 22 10.1…",
+      "value": 1.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -72,10 +76,10 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…ochastic Control Approach for Optimal Pairs Trading with Proportional Transaction Costs Optimal trading strategies for pairs trading have been studied by mod…",
+      "snippet": "…ochastic control approach for optimal pairs trading with proportional transaction costs A singular stochastic control approach for optimal pairs trading with…",
       "value": true
     },
     "walk_forward": {
@@ -85,10 +89,15 @@
     }
   },
   "first_seen": "2026-12-16",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 41931,
+    "pages": 39,
+    "source": "arXiv preprint: https://arxiv.org/pdf/1911.10450v1"
+  },
   "id": "a-singular-stochastic-control-approach-for-optimal-pairs-trading-with",
   "key": "arxiv:1911.10450",
-  "last_updated": "2026-12-16",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "Optimal trading strategies for pairs trading have been studied by models that try to find either optimal shares of stocks by assuming no transaction costs or optimal timing of trading fixed numbers of shares of stocks with transaction costs. To find optimal strategies which determine optimally both trade times and number of shares in pairs trading process, we use a singular stochastic control approach to study an optimal pairs trading problem with proportional transaction costs. Assuming a cointegrated relationship for a pair of stock log-prices, we consider a portfolio optimization problem which involves dynamic trading strategies with proportional transaction costs. We show that the value function of the control problem is the unique viscosity solution of a nonlinear quasi-variational inequality, which is equivalent to a free boundary problem for the singular stochastic control value function. We then develop a discrete time dynamic programming algorithm to compute the transaction regions, and show the convergence of the discretization scheme. We illustrate our approach with numerical examples and discuss the impact of different parameters on transaction regions. We study the out-of-sample performance in an empirical study that consists of six pairs of U.S. stocks selected from different industry sectors, and demonstrate the efficiency of the optimal strategy.",
     "abstract_license": "CC0",
@@ -131,8 +140,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 3.0,
+        "reason": "1 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -159,14 +168,12 @@
         "reason": "preprint with later publication (Journal of risk and financial management (2022))"
       }
     ],
-    "coverage": 0.5,
-    "flags": [
-      "abstract_only"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "D",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 23.0
+    "total": 26.0
   },
   "triage": {
     "asset_classes": [

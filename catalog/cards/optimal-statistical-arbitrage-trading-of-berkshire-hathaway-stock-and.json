@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ns of pairs trading strategies, such as accounting information, news, liquidity, sensitivity, transaction costs, etc. [8–10, 23–25]. Jegadeesh and Ti…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -17,17 +18,26 @@
     },
     "factor_model": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ok-to-market in forecasting the cross-section of average returns. The five-factor model added the factors of profitability and investment; the evidence showe…",
+      "value": "Fama-French 5"
     },
     "families": [
+      "factor_investing",
+      "mean_reversion",
+      "momentum",
+      "sentiment_text",
       "stat_arb_pairs",
-      "factor_investing"
+      "value_fundamental",
+      "volatility"
     ],
     "instruments": [
-      "S&P 500"
+      "S&P 500",
+      "CRSP stocks",
+      "50 most liquid stocks"
     ],
-    "methods": [],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -40,23 +50,23 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e 2010 paper on the U.S. CRSP stock but extend the sample period from 1963 to 2009. In the newer study, they considered transaction costs and allowed se…",
+      "value": 2009
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e 2010 paper on the U.S. CRSP stock but extend the sample period from 1963 to 2009. In the newer study, they considered transaction costs and allowed se…",
+      "value": 1963
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…e 2010 paper on the U.S. CRSP stock but extend the sample period from 1963 to 2009. In the newer study, they considered transaction costs and allowed se…",
+      "value": 46.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…enerates excess returns of 16.38% per year. Moreover, it also gives a Sharpe Ratio of 1.34 and a low correlation with the market. Mean reversion is key to pairs…",
+      "value": 1.34
     },
     "simulation_only": {
       "method": "heuristic",
@@ -69,7 +79,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": "…eplicating asset. We also compute the average returns under different transaction costs. For the statistical arbitrage using the replicating asset of the fac…",
@@ -82,10 +92,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 59518,
+    "pages": 22,
+    "source": "open-access copy listed by OpenAlex: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0244541&type=printable"
+  },
   "id": "optimal-statistical-arbitrage-trading-of-berkshire-hathaway-stock-and",
   "key": "doi:10.1371/journal.pone.0244541",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -129,14 +144,14 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 25.0,
+        "reason": "implied t (Sharpe x sqrt(years)) = 9.09: clears the t > 3.0 multiple-testing hurdle"
       },
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 0.0,
-        "reason": "test period not stated"
+        "points": 20.0,
+        "reason": "46 years of data"
       },
       {
         "max_points": 20.0,
@@ -147,8 +162,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -163,15 +178,12 @@
         "reason": "journal: PLoS ONE"
       }
     ],
-    "coverage": 0.333,
-    "flags": [
-      "abstract_only",
-      "low_coverage"
-    ],
-    "grade": "E",
+    "coverage": 0.667,
+    "flags": [],
+    "grade": "B",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 16.0
+    "total": 66.0
   },
   "triage": {
     "asset_classes": [
@@ -185,5 +197,8 @@
     "region": "us",
     "relevance": 0.48
   },
-  "verification": null
+  "verification": {
+    "code_candidates": [],
+    "code_checked": "2027-01-02"
+  }
 }

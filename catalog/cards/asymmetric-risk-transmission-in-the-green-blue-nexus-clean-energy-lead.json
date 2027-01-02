@@ -1,0 +1,178 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "regime_macro"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…Correlation Analysis (tvDCCA). Using daily data for ICLN and CGW from 2015 to 2025, the results reveal regime-contingent, asymmetric, and time-varying l…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…Correlation Analysis (tvDCCA). Using daily data for ICLN and CGW from 2015 to 2025, the results reveal regime-contingent, asymmetric, and time-varying l…",
+      "value": 2015
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…Correlation Analysis (tvDCCA). Using daily data for ICLN and CGW from 2015 to 2025, the results reveal regime-contingent, asymmetric, and time-varying l…",
+      "value": 10.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2027-01-02",
+  "fulltext": null,
+  "id": "asymmetric-risk-transmission-in-the-green-blue-nexus-clean-energy-lead",
+  "key": "doi:10.36543/kauiibfd.2026.029",
+  "last_updated": "2027-01-02",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Ahmet Furkan Sak"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.36543/kauiibfd.2026.029",
+    "journal_ref": null,
+    "pdf_url": "https://dergipark.org.tr/en/download/article-file/5858194",
+    "published": "2026-12-30",
+    "source": "openalex",
+    "source_id": "W7255208113",
+    "title": "Asymmetric Risk Transmission in the Green-Blue Nexus: Clean Energy Leadership and Water Strength as a Risk-Off Signal",
+    "url": "https://doi.org/10.36543/kauiibfd.2026.029",
+    "venue": "Kafkas Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi",
+    "venue_lists": [
+      "doaj",
+      "erih-plus",
+      "tr-dizin"
+    ],
+    "venue_type": "journal"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 14.0,
+        "reason": "10 years of data"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 0.0,
+        "reason": "no transaction costs mentioned"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 6.0,
+        "reason": "journal: Kafkas Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi"
+      }
+    ],
+    "coverage": 0.333,
+    "flags": [
+      "abstract_only",
+      "low_coverage"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities",
+      "etfs"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities, etfs; region us; relevance 0.84"
+    ],
+    "region": "us",
+    "relevance": 0.84
+  },
+  "verification": null
+}

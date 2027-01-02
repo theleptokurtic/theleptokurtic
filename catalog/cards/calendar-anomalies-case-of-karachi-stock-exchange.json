@@ -1,4 +1,5 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
@@ -21,11 +22,20 @@
       "value": null
     },
     "families": [
+      "factor_investing",
+      "mean_reversion",
       "seasonality_calendar",
-      "factor_investing"
+      "sentiment_text",
+      "technical_indicators"
     ],
-    "instruments": [],
-    "methods": [],
+    "instruments": [
+      "S&P 500",
+      "Nasdaq",
+      "CRSP stocks"
+    ],
+    "methods": [
+      "econometric"
+    ],
     "multiple_testing": {
       "method": "heuristic",
       "snippet": null,
@@ -38,18 +48,18 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…stock index has been gathered for the period starting from November, 1991 to December, 2007. Daily logarithmic market returns are then calculated from this data…",
-      "value": 2007
+      "snippet": "…ased on working days of a week. First sub period is from 2nd November 1991 to 28th February 1997 with Friday being off day in a week and second sub period is from 1st…",
+      "value": 1997
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…stock index has been gathered for the period starting from November, 1991 to December, 2007. Daily logarithmic market returns are then calculated from this data…",
+      "snippet": "…ased on working days of a week. First sub period is from 2nd November 1991 to 28th February 1997 with Friday being off day in a week and second sub period is from 1st…",
       "value": 1991
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…stock index has been gathered for the period starting from November, 1991 to December, 2007. Daily logarithmic market returns are then calculated from this data…",
-      "value": 16.0
+      "snippet": "…ased on working days of a week. First sub period is from 2nd November 1991 to 28th February 1997 with Friday being off day in a week and second sub period is from 1st…",
+      "value": 6.0
     },
     "sharpe": {
       "method": "heuristic",
@@ -67,7 +77,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -80,10 +90,15 @@
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 32712,
+    "pages": 11,
+    "source": "open-access copy listed by OpenAlex: https://academicjournals.org/journal/AJBM/article-full-text-pdf/5EB897338467"
+  },
   "id": "calendar-anomalies-case-of-karachi-stock-exchange",
   "key": "doi:10.5897/ajbm11.1847",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -120,8 +135,8 @@
       {
         "max_points": 20.0,
         "name": "Sample length",
-        "points": 14.0,
-        "reason": "16 years of data"
+        "points": 8.0,
+        "reason": "6 years of data (short: few regimes covered)"
       },
       {
         "max_points": 20.0,
@@ -150,14 +165,13 @@
     ],
     "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 20.0
+    "total": 14.0
   },
   "triage": {
     "asset_classes": [

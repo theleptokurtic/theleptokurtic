@@ -5,8 +5,8 @@
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…imate but doesn’t capture time-of-day effects, order size impacts, or liquidity variations. More sophisticated cost models could be integrated. Singl…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -15,8 +15,8 @@
     },
     "data_public": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ter. All remaining errors are our own. Data and Code Availability All data used in this study are publicly available from Yahoo Finance (https://finance. yahoo.com). Python code implemen…",
+      "value": true
     },
     "factor_model": {
       "method": "heuristic",
@@ -24,19 +24,31 @@
       "value": null
     },
     "families": [
-      "sentiment_text",
+      "factor_investing",
+      "mean_reversion",
+      "microstructure_execution",
+      "momentum",
       "regime_macro",
-      "microstructure_execution"
+      "sentiment_text",
+      "technical_indicators",
+      "trend_following",
+      "volatility"
     ],
-    "instruments": [],
+    "instruments": [
+      "S&P 500",
+      "10 stocks"
+    ],
     "methods": [
+      "deep_learning",
       "reinforcement_learning",
-      "llm"
+      "llm",
+      "classical_ml",
+      "econometric"
     ],
     "multiple_testing": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…ns interpretability. We combine rigorous walk-forward validation with deflated Sharpe ratios, multiple-testing adjustments, and inherently interpretable hy…",
+      "value": true
     },
     "out_of_sample": {
       "method": "heuristic",
@@ -45,22 +57,22 @@
     },
     "sample_end": {
       "method": "heuristic",
-      "snippet": "…ating five market microstructure patterns across 100 US equities from 2015 to 2024, the system yields modest annualized returns (0.55%, Sharpe ratio 0.3…",
+      "snippet": "…N = 100 US equities spanning T = 2, 475 trading days from January 2, 2015 to October 31, 2024. Securities were selected according to pre-specified criteria: Select…",
       "value": 2024
     },
     "sample_start": {
       "method": "heuristic",
-      "snippet": "…ating five market microstructure patterns across 100 US equities from 2015 to 2024, the system yields modest annualized returns (0.55%, Sharpe ratio 0.3…",
+      "snippet": "…N = 100 US equities spanning T = 2, 475 trading days from January 2, 2015 to October 31, 2024. Securities were selected according to pre-specified criteria: Select…",
       "value": 2015
     },
     "sample_years": {
       "method": "heuristic",
-      "snippet": "…ating five market microstructure patterns across 100 US equities from 2015 to 2024, the system yields modest annualized returns (0.55%, Sharpe ratio 0.3…",
+      "snippet": "…N = 100 US equities spanning T = 2, 475 trading days from January 2, 2015 to October 31, 2024. Securities were selected according to pre-specified criteria: Select…",
       "value": 9.0
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": "…rom 2015 to 2024, the system yields modest annualized returns (0.55%, Sharpe ratio 0.33) with exceptional downside protection (maximum drawdown -2.76%) and m…",
+      "snippet": "…rom 2015 to 2024, the system yields modest annualized returns (0.55%, Sharpe ratio 0.33) with exceptional downside protection (maximum drawdown −2.76%) and m…",
       "value": 0.33
     },
     "simulation_only": {
@@ -71,26 +83,31 @@
     "summary": null,
     "t_stat": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…is H0 : µ = 0 cannot be rejected at conventional significance levels: t-statistic = 0.96, p-value = 0.34 (two-sided), degrees of freedom = 33. The 95% bootstr…",
+      "value": 0.96
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
-      "snippet": "…natural language hypothesis explanations, and incorporates realistic transaction costs and position constraints. Validating five market microstructure patte…",
+      "snippet": "…atural language hypothesis explanations, and incorporates re- alistic transaction costs and position constraints. Validating five market microstructure patte…",
       "value": true
     },
     "walk_forward": {
       "method": "heuristic",
-      "snippet": "Interpretable Hypothesis-Driven Trading:A Rigorous Walk-Forward Validation Framework for Market Microstructure Signals We develop a r…",
+      "snippet": "Interpretable Hypothesis-Driven Trading:A Rigorous Walk-Forward Validation Framework for Market Microstructure Signals Interpretable…",
       "value": true
     }
   },
   "first_seen": "2026-12-18",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 51716,
+    "pages": 35,
+    "source": "arXiv preprint: https://arxiv.org/pdf/2512.12924v1"
+  },
   "id": "interpretable-hypothesis-driven-trading-a-rigorous-walk-forward-valida",
   "key": "arxiv:2512.12924",
-  "last_updated": "2026-12-18",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "We develop a rigorous walk-forward validation framework for algorithmic trading designed to mitigate overfitting and lookahead bias. Our methodology combines interpretable hypothesis-driven signal generation with reinforcement learning and strict out-of-sample testing. The framework enforces strict information set discipline, employs rolling window validation across 34 independent test periods, maintains complete interpretability through natural language hypothesis explanations, and incorporates realistic transaction costs and position constraints. Validating five market microstructure patterns across 100 US equities from 2015 to 2024, the system yields modest annualized returns (0.55%, Sharpe ratio 0.33) with exceptional downside protection (maximum drawdown -2.76%) and market-neutral characteristics (beta = 0.058). Performance exhibits strong regime dependence, generating positive returns during high-volatility periods (0.60% quarterly, 2020-2024) while underperforming in stable markets (-0.16%, 2015-2019). We report statistically insignificant aggregate results (p-value 0.34) to demonstrate a reproducible, honest validation protocol that prioritizes interpretability and extends naturally to advanced hypothesis generators, including large language models. The key empirical finding reveals that daily OHLCV-based microstructure signals require elevated information arrival and trading activity to function effectively. The framework provides complete mathematical specifications and open-source implementation, establishing a template for rigorous trading system evaluation that addresses the reproducibility crisis in quantitative finance research. For researchers, practitioners, and regulators, this work demonstrates that interpretable algorithmic trading strategies can be rigorously validated without sacrificing transparency or regulatory compliance.",
     "abstract_license": "CC0",
@@ -125,7 +142,7 @@
         "max_points": 25.0,
         "name": "Evidence strength",
         "points": 0.0,
-        "reason": "implied t (Sharpe x sqrt(years)) = 0.99: not statistically significant"
+        "reason": "t-stat = 0.96: not statistically significant"
       },
       {
         "max_points": 20.0,
@@ -136,20 +153,20 @@
       {
         "max_points": 20.0,
         "name": "Validation",
-        "points": 12.0,
-        "reason": "walk-forward / non-anticipative testing; no multiple-testing control"
+        "points": 20.0,
+        "reason": "walk-forward / non-anticipative testing; controls for multiple testing"
       },
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 10.0,
-        "reason": "transaction costs considered"
+        "points": 15.0,
+        "reason": "transaction costs considered; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
         "name": "Transparency",
-        "points": 0.0,
-        "reason": "no code or public-data statement"
+        "points": 4.0,
+        "reason": "public data"
       },
       {
         "max_points": 10.0,
@@ -158,21 +175,19 @@
         "reason": "preprint with later publication (https://doi.org/10.48550/arxiv.2512.12924)"
       }
     ],
-    "coverage": 0.667,
-    "flags": [
-      "abstract_only"
-    ],
-    "grade": "D",
+    "coverage": 0.833,
+    "flags": [],
+    "grade": "C",
     "penalties": [
       {
         "max_points": 0.0,
         "name": "Overfitting risk",
         "points": -10.0,
-        "reason": "flexible model (llm, reinforcement_learning) on a short or unstated sample"
+        "reason": "flexible model (deep_learning, llm, reinforcement_learning) on a short or unstated sample"
       }
     ],
     "rubric_version": "1.0",
-    "total": 25.0
+    "total": 42.0
   },
   "triage": {
     "asset_classes": [

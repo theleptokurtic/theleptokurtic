@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…Significant decline; exposure to downside risk Severe volatility and liquidity- driven losses Ackermann et al. (1999); Liang (1999) Event- Driven St…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,7 +22,10 @@
       "value": null
     },
     "families": [
-      "trend_following"
+      "allocation_portfolio",
+      "regime_macro",
+      "trend_following",
+      "value_fundamental"
     ],
     "instruments": [],
     "methods": [],
@@ -52,8 +56,8 @@
     },
     "sharpe": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…trategy Metric Pre- Crisis Crisis Post- Crisis Key Insight Equity L/S Sharpe 1.20 -0.30 0.80 Highly sensitive to equity drawdowns; rebounds moderately…",
+      "value": 1.2
     },
     "simulation_only": {
       "method": "heuristic",
@@ -66,7 +70,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +83,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 61377,
+    "pages": 24,
+    "source": "open-access copy listed by OpenAlex: https://ijhit.info/index.php/ijhit/article/download/78/80"
+  },
   "id": "comparing-sharpe-ratios-across-market-cycles-for-hedge-fund-strategies",
   "key": "doi:10.21590/ijhit.spcl.01.01",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -110,8 +119,8 @@
       {
         "max_points": 25.0,
         "name": "Evidence strength",
-        "points": 0.0,
-        "reason": "no t-stat or Sharpe ratio reported in the text read"
+        "points": 6.0,
+        "reason": "Sharpe 1.2 reported, but no sample length or t-stat to judge significance"
       },
       {
         "max_points": 20.0,
@@ -128,8 +137,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -144,16 +153,15 @@
         "reason": "journal: International Journal of Humanities and Information Technology"
       }
     ],
-    "coverage": 0.167,
+    "coverage": 0.333,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 17.0
   },
   "triage": {
     "asset_classes": [

@@ -1,9 +1,10 @@
 {
+  "aliases": [],
   "extraction": {
     "capacity": {
       "method": "heuristic",
-      "snippet": null,
-      "value": null
+      "snippet": "…n a generation portfolio matching the yearly load duration curve (and capacity reserve) of a given power system, i.e., a generation portfolio that m…",
+      "value": true
     },
     "code_url": {
       "method": "heuristic",
@@ -21,7 +22,8 @@
       "value": null
     },
     "families": [
-      "allocation_portfolio"
+      "allocation_portfolio",
+      "mean_reversion"
     ],
     "instruments": [],
     "methods": [],
@@ -66,7 +68,7 @@
       "snippet": null,
       "value": null
     },
-    "text_basis": "abstract",
+    "text_basis": "full_text",
     "transaction_costs": {
       "method": "heuristic",
       "snippet": null,
@@ -79,10 +81,15 @@
     }
   },
   "first_seen": "2026-12-20",
-  "fulltext": null,
+  "fulltext": {
+    "added": "2027-01-02",
+    "characters_read": 56532,
+    "pages": 18,
+    "source": "open-access copy listed by OpenAlex: https://www.mdpi.com/1996-1073/11/7/1903/pdf?version=1532092625"
+  },
   "id": "co2-price-volatility-effects-on-optimal-power-system-portfolios",
   "key": "doi:10.3390/en11071903",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-02",
   "paper": {
     "abstract": "",
     "abstract_license": null,
@@ -137,8 +144,8 @@
       {
         "max_points": 15.0,
         "name": "Implementability",
-        "points": 0.0,
-        "reason": "no transaction costs mentioned"
+        "points": 5.0,
+        "reason": "no transaction costs mentioned; liquidity/capacity discussed"
       },
       {
         "max_points": 10.0,
@@ -155,14 +162,13 @@
     ],
     "coverage": 0.167,
     "flags": [
-      "abstract_only",
       "low_coverage",
       "scope_review"
     ],
     "grade": "E",
     "penalties": [],
     "rubric_version": "1.0",
-    "total": 6.0
+    "total": 11.0
   },
   "triage": {
     "asset_classes": [],

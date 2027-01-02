@@ -1,0 +1,174 @@
+{
+  "aliases": [],
+  "extraction": {
+    "capacity": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "code_url": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "data_public": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "factor_model": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "families": [
+      "momentum",
+      "allocation_portfolio"
+    ],
+    "instruments": [
+      "S&P 500"
+    ],
+    "methods": [],
+    "multiple_testing": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "out_of_sample": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "sample_end": {
+      "method": "heuristic",
+      "snippet": "…proach is evaluated with 1,000 randomized twelve-month backtests over 2018–2025, executed with point-in-time fundamentals, a historically reconstruct…",
+      "value": 2025
+    },
+    "sample_start": {
+      "method": "heuristic",
+      "snippet": "…proach is evaluated with 1,000 randomized twelve-month backtests over 2018–2025, executed with point-in-time fundamentals, a historically reconstruct…",
+      "value": 2018
+    },
+    "sample_years": {
+      "method": "heuristic",
+      "snippet": "…proach is evaluated with 1,000 randomized twelve-month backtests over 2018–2025, executed with point-in-time fundamentals, a historically reconstruct…",
+      "value": 7.0
+    },
+    "sharpe": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "simulation_only": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "summary": null,
+    "t_stat": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    },
+    "text_basis": "abstract",
+    "transaction_costs": {
+      "method": "heuristic",
+      "snippet": "…nt-in-time fundamentals, a historically reconstructed index universe, transaction costs and quarterly rebalancing. The Balanced profile achieved a mean twelv…",
+      "value": true
+    },
+    "walk_forward": {
+      "method": "heuristic",
+      "snippet": null,
+      "value": null
+    }
+  },
+  "first_seen": "2027-01-02",
+  "fulltext": null,
+  "id": "automated-creation-and-management-of-investment-portfolios-through-mul",
+  "key": "doi:10.5281/zenodo.25839286",
+  "last_updated": "2027-01-02",
+  "paper": {
+    "abstract": "",
+    "abstract_license": null,
+    "authors": [
+      "Stefan-Andrei ROSCA",
+      "Alexandru TABUSCA",
+      "Andrei Luchici"
+    ],
+    "categories": [],
+    "cited_by": 0,
+    "comment": null,
+    "doi": "https://doi.org/10.5281/zenodo.25839286",
+    "journal_ref": null,
+    "pdf_url": "http://www.rebe.rau.ro/RePEc/rau/jisomg/WI26/JISOM-WI26-A20.pdf",
+    "published": "2026-01-01",
+    "source": "openalex",
+    "source_id": "W7255610483",
+    "title": "AUTOMATED CREATION AND MANAGEMENT OF INVESTMENT PORTFOLIOS THROUGH MULTI-STAGE SCREENING AND MEAN-VARIANCE OPTIMIZATION",
+    "url": "http://www.rebe.rau.ro/RePEc/rau/jisomg/WI26/JISOM-WI26-A20.pdf",
+    "venue": "RePEc: Research Papers in Economics",
+    "venue_lists": [],
+    "venue_type": "repository"
+  },
+  "replication": null,
+  "score": {
+    "components": [
+      {
+        "max_points": 25.0,
+        "name": "Evidence strength",
+        "points": 0.0,
+        "reason": "no t-stat or Sharpe ratio reported in the text read"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Sample length",
+        "points": 8.0,
+        "reason": "7 years of data (short: few regimes covered)"
+      },
+      {
+        "max_points": 20.0,
+        "name": "Validation",
+        "points": 0.0,
+        "reason": "no out-of-sample test mentioned; no multiple-testing control"
+      },
+      {
+        "max_points": 15.0,
+        "name": "Implementability",
+        "points": 10.0,
+        "reason": "transaction costs considered"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Transparency",
+        "points": 0.0,
+        "reason": "no code or public-data statement"
+      },
+      {
+        "max_points": 10.0,
+        "name": "Peer review",
+        "points": 2.0,
+        "reason": "preprint, not peer reviewed"
+      }
+    ],
+    "coverage": 0.5,
+    "flags": [
+      "abstract_only"
+    ],
+    "grade": "E",
+    "penalties": [],
+    "rubric_version": "1.0",
+    "total": 20.0
+  },
+  "triage": {
+    "asset_classes": [
+      "equities"
+    ],
+    "decision": "accept",
+    "reasons": [
+      "in scope: equities; region us; relevance 0.96"
+    ],
+    "region": "us",
+    "relevance": 0.96
+  },
+  "verification": null
+}
